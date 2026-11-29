@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T21:41:08.025Z",
-  "checkedAt": "2026-11-28T21:41:08.025Z",
+  "updatedAt": "2026-11-29T02:38:56.056Z",
+  "checkedAt": "2026-11-29T02:38:56.056Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,21 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-tras-la-clasificacion-de-qatar-colapinto-indico-es-un-fin-de-semana-que-esta-siendo-negro",
-      "title": "Tras la clasificación, Colapinto indicó: «Es un fin de semana que está siendo negro»",
-      "summary": "Falta de agarre y balance, son los motivos por los cuales no están rindiendo los Alpine en Qatar, y tras la compleja clasificación el argentino y el equipo de Enstone buscan resolverlo para la carrera.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/tras-la-clasificacion-de-qatar-colapinto-indico-es-un-fin-de-semana-que-esta-siendo-negro/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/261128-F1-FColapinto.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-28T19:49:07.000Z",
-      "addedAt": "2026-11-28T21:41:11.047Z",
-      "category": "argentino",
-      "tag": "Franco"
-    },
     {
       "id": "campeones-com-ar-fin-de-semana-de-campeones-con-franco-colapinto-en-la-f1-2",
       "title": "Fin de semana de CAMPEONES con Franco COLAPINTO",
@@ -235,21 +220,6 @@
       "tag": "Franco"
     },
     {
-      "id": "campeones-com-ar-los-ingenieros-palpitan-la-gran-definicion-del-tn",
-      "title": "Los ingenieros de Canapino y Santero palpitan la gran definición del TN C3 | Campeones",
-      "summary": "En Viedma, Guillermo Cruzzetti y Marcelo Ambrogio, encargados de los autos de Agustín Canapino y Julián Santero, nos cuentan cómo palpitan el coronación de la Clase 3.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-ingenieros-palpitan-la-gran-definicion-del-tn/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/09/Canapino-Santero-Podio-TN-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-27T23:32:05.000Z",
-      "addedAt": "2026-11-27T23:36:41.232Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
       "id": "campeones-com-ar-cross-country-y-rally-argentino-como-preparacion-de-kevin-benavides-al-dakar",
       "title": "Rally Raid y Rally Argentino como preparación de Kevin Benavides al Dakar",
       "summary": "El salteño confirmó su intenso cierre de temporada con el SARR Series en San Juan y el Rally Argentino en San Luis antes del Dakar 2027.",
@@ -338,6 +308,21 @@
       "addedAt": "2026-11-26T14:30:18.778Z",
       "category": "general",
       "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-los-ingenieros-palpitan-la-gran-definicion-del-tn",
+      "title": "Los ingenieros de Canapino y Santero palpitan la gran definición del TN C3 | Campeones",
+      "summary": "En Viedma, Guillermo Cruzzetti y Marcelo Ambrogio, encargados de los autos de Agustín Canapino y Julián Santero, nos cuentan cómo palpitan el coronación de la Clase 3.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-ingenieros-palpitan-la-gran-definicion-del-tn/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/09/Canapino-Santero-Podio-TN-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-27T23:32:05.000Z",
+      "addedAt": "2026-11-27T23:36:41.232Z",
+      "category": "argentino",
+      "tag": "Argentino"
     },
     {
       "id": "campeones-com-ar-canapino-vs-santero-el-primer-mano-a-mano-en-el-tn-clase-3-desde-2019",
@@ -1195,21 +1180,6 @@
       "tag": "F1"
     },
     {
-      "id": "campeones-com-ar-actc-hugo-mazzacane-solicito-licencia-a-su-cargo-de-presidente-y-asumira-su-hijo-gaston",
-      "title": "ACTC: Hugo Mazzacane solicitó licencia a su cargo de Presidente y asumirá su hijo Gastón",
-      "summary": "La Asociación Corredores Turismo Carretera (ACTC) anunció que el presidente de la entidad, Hugo Mazzacane, solicitó licencia a su cargo por motivos de salud. Del mismo modo, afirmaron que su hijo, Gastón Mazzacane, será el presidente en ejercicio durante el período, siguiendo los pasos institucionales por ser el vicepresidente 1° de la ACTC. COMUNICADO DE [...]",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/actc-hugo-mazzacane-solicito-licencia-a-su-cargo-de-presidente-y-asumira-su-hijo-gaston/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/05/Hugo-Mazzacane-ACTC-1.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-25T22:44:23.000Z",
-      "addedAt": "2026-11-25T22:48:29.750Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
       "id": "campeones-com-ar-el-espectaculo-de-la-f1-en-las-vegas-realidad-o-ficcion",
       "title": "El espectáculo de la F1 en Las Vegas: ¿realidad o ficción? | Campeones",
       "summary": "En la pluma del profesor Alberto Juárez, indagamos acerca de lo brindado por la \"Máxima\" en el callejero estadounidense.",
@@ -1401,6 +1371,21 @@
       "language": "es",
       "publishedAt": "2026-10-31T18:27:20.000Z",
       "addedAt": "2026-10-31T19:54:11.959Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-actc-hugo-mazzacane-solicito-licencia-a-su-cargo-de-presidente-y-asumira-su-hijo-gaston",
+      "title": "ACTC: Hugo Mazzacane solicitó licencia a su cargo de Presidente y asumirá su hijo Gastón",
+      "summary": "La Asociación Corredores Turismo Carretera (ACTC) anunció que el presidente de la entidad, Hugo Mazzacane, solicitó licencia a su cargo por motivos de salud. Del mismo modo, afirmaron que su hijo, Gastón Mazzacane, será el presidente en ejercicio durante el período, siguiendo los pasos institucionales por ser el vicepresidente 1° de la ACTC. COMUNICADO DE [...]",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/actc-hugo-mazzacane-solicito-licencia-a-su-cargo-de-presidente-y-asumira-su-hijo-gaston/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/05/Hugo-Mazzacane-ACTC-1.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-25T22:44:23.000Z",
+      "addedAt": "2026-11-25T22:48:29.750Z",
       "category": "general",
       "tag": "F1"
     },
@@ -2738,25 +2723,40 @@
       "addedAt": "2026-11-20T19:11:10.388Z",
       "category": "general",
       "tag": "F1"
+    },
+    {
+      "id": "carburando-com-ar-blog-el-plan-de-juan-angel-rosso-para-afianzarse-en-el-tcr-south-america",
+      "title": "El plan de Juan Ángel Rosso para afianzarse en el TCR South America",
+      "summary": "El piloto argentino detalla cómo busca consolidar su vínculo con la marca y escalar en la categoría sudamericana de turismos. Un proyecto técnico…",
+      "source": "Carburando",
+      "sourceLabel": "Carburando",
+      "url": "https://carburando.com.ar/blog/el-plan-de-juan-angel-rosso-para-afianzarse-en-el-tcr-south-america",
+      "image": "https://carburando.com.ar/covers/22/el-plan-de-juan-angel-rosso-para-afianzarse-en-el-tcr-south-23087.webp",
+      "body": "El piloto argentino detalla cómo busca consolidar su vínculo con la marca y escalar en la categoría sudamericana de turismos. Un proyecto técnico y estratégico que apunta a crecer de forma sostenida.\n\nJuan Ángel Rosso encara la temporada 2026 del TCR South America con un objetivo claro: afianzarse definitivamente con la marca que representa y transformar su presencia en la categoría en un proyecto sólido y a largo plazo.\n\nEl cordobés, que ya acumula experiencia en diferentes categorías del automovilismo nacional e internacional, entiende que el TCR es un escalón clave para proyectarse. \"Estamos tratando de afianzarnos con la marca\", explica con la franqueza que lo caracteriza. Esa frase resume una estrategia que va más allá de correr una o dos fechas: se trata de construir una relación técnica y comercial duradera con el equipo y el fabricante.\n\nEn el TCR South America los autos compiten bajo un reglamento técnico basado en el TCR International, con motores turbo de 2.0 litros, tracción delantera y un peso mínimo que ronda los 1.280 kilos según la balanza de performance. Esto obliga a los pilotos y equipos a trabajar muy cerca del fabricante para lograr el setup ideal en cada circuito. Rosso sabe que solo con continuidad se pueden extraer los datos necesarios para evolucionar el paquete.\n\nEl plan pasa por varias patas. Primero, la parte técnica: lograr que el auto se adapte mejor a los trazados sudamericanos, que tienen características muy distintas a los europeos. Segundo, la deportiva: sumar kilómetros y resultados consistentes que permitan pelear por podios y victorias de manera regular. Y tercero, la comercial: fortalecer la imagen de la marca en el mercado argentino y regional, algo que los sponsors valoran especialmente en un contexto económico complejo.",
+      "language": "es",
+      "publishedAt": "2026-09-11T21:20:22.000Z",
+      "addedAt": "2026-11-29T02:38:57.135Z",
+      "category": "argentino",
+      "tag": "Argentino"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-11-28T21:41:19.550Z",
+      "createdAt": "2026-11-29T02:39:08.007Z",
       "items": [
         {
-          "id": "www-tycsports-com-automovilismo-tras-la-clasificacion-colapinto-no-oculto-su-frustracion-en-el-gp-de-qatar-no-encontramo",
-          "title": "Colapinto no ocultó su frustración en el GP de Qatar: \"No encontramos...\"",
-          "summary": "El argentino fue contundente después de su 14° puesto en la clasificación en Lusail. El Alpine, que brilló en Las Vegas, no encuentra el balance en tierras qataríes: \"Estamos demasiado lejos de lo que esperamos\".",
+          "id": "www-tycsports-com-automovilismo-f1-qatar-gran-premio-grilla-partida-sancion-camara-bortoleto-id773408-html",
+          "title": "Sanción y cambio en la grilla de partida para el GP de Qatar de F1: quiénes se beneficiaron",
+          "summary": "El brasileño Camara fue penalizado con tres lugares por una \"obstrucción indebida\" a Bortoletto, en la clasificación de este sábado. Colapinto largará 14&ordm; con el Alpine.",
           "source": "TyC Sports",
           "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/tras-la-clasificacion-colapinto-no-oculto-su-frustracion-en-el-gp-de-qatar-no-encontramos-la-vuelta-de-rosca-id773397.html",
-          "image": "https://media.tycsports.com/files/2026/11/28/1008111/franco-colapinto-en-el-gp-de-qatar_1440x810.webp",
-          "body": "El argentino fue contundente después de su 14° puesto en la clasificación en Lusail. El Alpine, que brilló en Las Vegas, no encuentra el balance en tierras qataríes: \"Estamos demasiado lejos de lo que esperamos\".\n\nFranco Colapinto en el GP de Qatar + Seguinos en Franco Colapinto saldrá 14° en el Gran Premio de Qatar 2026. El argentino fue directo después de la clasificación en el circuito de Lusail y no buscó excusas: el Alpine no funciona en este trazado y el equipo no encontró la solución en todo el fin de semana . \"Es un fin de semana bastante negro\", admitió.\n\nDesde la primera práctica, Colapinto y el equipo de Enstone trabajaron para adaptar el A526 a las exigencias de Qatar, pero sin resultados. El monoplaza que había brillado en Las Vegas no respondió en Lusail. Su compañero Pierre Gasly tampoco: el francés fue 12°. El propio piloto argentino describió con precisión los problemas que sintió al volante: \"Tenemos poco agarre adelante en las curvas rápidas, es un balance muy desconectado, en curva lenta y curva rápida es muy distinto a lo que necesitamos. Es complicado trabajar con el auto, cambiamos muchas cosas en FP1, FP2 y FP3, y en la clasificación de vuelta cambiamos muchos, pero el auto no va\".\n\nLa frustración fue evidente al repasar el contraste con la fecha anterior. \"Venimos de la mejor carrera del año para nosotros en cuanto a performance y este es un fin de semana que está siendo bastante negro. No encontramos la vuelta de rosca para dar con la performance y nos falta carga, eso lo sabemos de siempre... Estamos demasiado lejos de lo que esperamos\" , sentenció.\n\nA pesar del mal punto de partida, Alpine no estará muy lejos de la zona de puntos y la carrera puede ofrecer oportunidades. El Gran Premio de Qatar se disputará este domingo desde las 13.00 (hora ",
+          "url": "https://www.tycsports.com/automovilismo/f1-qatar-gran-premio-grilla-partida-sancion-camara-bortoleto--id773408.html",
+          "image": "https://media.tycsports.com/files/2026/10/25/999449/gabriel-bortoleto_1440x810.webp",
+          "body": "El brasileño Camara fue penalizado con tres lugares por una \"obstrucción indebida\" a Bortoletto, en la clasificación de este sábado. Colapinto largará 14º con el Alpine.\n\nEl brasileño Bortoleto sufrió una obstrucción de Camara y su compatriota fue sancionado con tres lugares en la grilla (Jayce Illman/Getty Images) + Seguinos en El Gran Premio de Qatar de Fórmula 1 que se correrá este domingo en el circuito Internacional de Lusain sufrió modificaciones en la grilla de partida por una sanción que sufrió el brasileño Rafael Cámara , a bordo del Haas, en la clasificación que dejó a Franco Colapinto en la 14ª posición.\n\nLa sanción de tres posiciones a Cámara no cambiará la posición de Colapinto, debido a el brasileño justo había terminado por detrás del argentino en la qualy.\n\nLa sanción a Camara se produjo por una \"obstrucción indebida\" sobre justamente el otro brasileño de la parrilla, Gabriel Bortoleto, quien finalizó la clasificación en el puesto 13 al bordo del Audi.\n\n\"Los comisarios escucharon al piloto del coche 51 (Rafael Camara) y al piloto del coche 5 (Gabriel Bortoleto), así como a los representantes de sus respectivos equipos; asimismo, examinaron los datos del sistema de posicionamiento y señalización, grabaciones de vídeo, telemetría, comunicaciones por radio y las imágenes captadas desde el interior de los vehículos\", explicó el comunicado de la FIA.",
           "language": "es",
-          "publishedAt": "2026-11-28T20:43:21.000Z",
-          "addedAt": "2026-11-28T21:41:09.037Z",
+          "publishedAt": "2026-11-28T23:53:38.000Z",
+          "addedAt": "2026-11-29T02:38:57.347Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2767,10 +2767,10 @@
           "source": "TyC Sports",
           "sourceLabel": "TyC Sports",
           "url": "https://www.tycsports.com/automovilismo/f1-hora-y-donde-ver-en-vivo-la-clasificacion-de-colapinto-en-el-gp-de-qatar-id773102.html",
-          "image": "https://media.tycsports.com/files/2026/11/05/1003130/franco-colapinto_1440x810.webp",
-          "body": "El argentino de Alpine superó por poco el primer corte y quedó eliminado en la Q2. Mercedes copó la primera fila con George Russell y Kimi Antonelli, mientras que Lando Norris fue tercero con McLaren.\n\nFranco Colapinto (Getty Images: Clive Rose). + Seguinos en Franco Colapinto terminó 14° en la clasificación del Gran Premio de Qatar de Fórmula 1 . El piloto de Alpine avanzó con lo justo a la Q2 en el Circuito Internacional de Lusail y quedó eliminado en el segundo corte. George Russell se llevó la pole por delante de su compañero en Mercedes, Kimi Antonelli, y de Lando Norris, de McLaren.\n\nEl argentino, que había sido 16° en la última práctica libre, volvió a quedar en ese puesto en la Q1 y se metió en la segunda tanda con el último lugar disponible. En la Q2 llegó a estar último entre los 16 pilotos que seguían en pista y terminó 14°. Su compañero Pierre Gasly también quedó afuera en ese tramo, en el que Liam Lawson se quedó con el último boleto a la Q3 por apenas 15 milésimas sobre Oliver Bearman .\n\nRussell, por su parte, fue el más rápido en la Q1 y en la Q2, y completó el trabajo en la tanda decisiva . Antonelli había liderado las tres prácticas libres, pero el británico se impuso en la clasificación y aseguró el 1-2 de Mercedes. Norris completó los tres primeros en Lusail, donde la carrera se disputará este domingo desde las 13, hora argentina.",
+          "image": "https://media.tycsports.com/files/2026/11/28/1008137/colapinto-en-el-gp-de-qatar_1440x810.webp",
+          "body": "El argentino de Alpine superó por poco el primer corte y quedó eliminado en la Q2. Mercedes copó la primera fila con George Russell y Kimi Antonelli, mientras que Lando Norris fue tercero con McLaren.\n\n+ Seguinos en Franco Colapinto terminó 14° en la clasificación del Gran Premio de Qatar de Fórmula 1 . El piloto de Alpine avanzó con lo justo a la Q2 en el Circuito Internacional de Lusail y quedó eliminado en el segundo corte. George Russell se llevó la pole por delante de su compañero en Mercedes, Kimi Antonelli, y de Lando Norris, de McLaren.\n\nEl argentino, que había sido 16° en la última práctica libre, volvió a quedar en ese puesto en la Q1 y se metió en la segunda tanda con el último lugar disponible. En la Q2 llegó a estar último entre los 16 pilotos que seguían en pista y terminó 14°. Su compañero Pierre Gasly también quedó afuera en ese tramo, en el que Liam Lawson se quedó con el último boleto a la Q3 por apenas 15 milésimas sobre Oliver Bearman .\n\nRussell, por su parte, fue el más rápido en la Q1 y en la Q2, y completó el trabajo en la tanda decisiva . Antonelli había liderado las tres prácticas libres, pero el británico se impuso en la clasificación y aseguró el 1-2 de Mercedes. Norris completó los tres primeros en Lusail, donde la carrera se disputará este domingo desde las 13, hora argentina.",
           "language": "es",
-          "publishedAt": "2026-11-28T19:42:50.000Z",
+          "publishedAt": "2026-11-29T00:00:17.000Z",
           "addedAt": "2026-11-28T21:41:09.054Z",
           "category": "argentino",
           "tag": "Franco"
@@ -2802,6 +2802,21 @@
           "language": "es",
           "publishedAt": "2026-11-26T18:47:36.000Z",
           "addedAt": "2026-11-26T23:20:15.605Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-tras-la-clasificacion-colapinto-no-oculto-su-frustracion-en-el-gp-de-qatar-no-encontramo",
+          "title": "Tras la qualy, Colapinto no ocultó su frustración en el GP de Qatar: \"No encontramos...\"",
+          "summary": "El argentino fue contundente después de su 14° puesto en la clasificación en Lusail. El Alpine, que brilló en Las Vegas, no encuentra el balance en tierras qataríes: \"Estamos demasiado lejos de lo que esperamos\".",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/tras-la-clasificacion-colapinto-no-oculto-su-frustracion-en-el-gp-de-qatar-no-encontramos-la-vuelta-de-rosca-id773397.html",
+          "image": "https://media.tycsports.com/files/2026/11/28/1008111/franco-colapinto-en-el-gp-de-qatar_1440x810.webp",
+          "body": "El argentino fue contundente después de su 14° puesto en la clasificación en Lusail. El Alpine, que brilló en Las Vegas, no encuentra el balance en tierras qataríes: \"Estamos demasiado lejos de lo que esperamos\".\n\nFranco Colapinto en el GP de Qatar + Seguinos en Franco Colapinto saldrá 14° en el Gran Premio de Qatar 2026. El argentino fue directo después de la clasificación en el circuito de Lusail y no buscó excusas: el Alpine no funciona en este trazado y el equipo no encontró la solución en todo el fin de semana . \"Es un fin de semana bastante negro\", admitió.\n\nDesde la primera práctica, Colapinto y el equipo de Enstone trabajaron para adaptar el A526 a las exigencias de Qatar, pero sin resultados. El monoplaza que había brillado en Las Vegas no respondió en Lusail. Su compañero Pierre Gasly tampoco: el francés fue 12°. El propio piloto argentino describió con precisión los problemas que sintió al volante: \"Tenemos poco agarre adelante en las curvas rápidas, es un balance muy desconectado, en curva lenta y curva rápida es muy distinto a lo que necesitamos. Es complicado trabajar con el auto, cambiamos muchas cosas en FP1, FP2 y FP3, y en la clasificación de vuelta cambiamos muchos, pero el auto no va\".\n\nLa frustración fue evidente al repasar el contraste con la fecha anterior. \"Venimos de la mejor carrera del año para nosotros en cuanto a performance y este es un fin de semana que está siendo bastante negro. No encontramos la vuelta de rosca para dar con la performance y nos falta carga, eso lo sabemos de siempre... Estamos demasiado lejos de lo que esperamos\" , sentenció.\n\nA pesar del mal punto de partida, Alpine no estará muy lejos de la zona de puntos y la carrera puede ofrecer oportunidades. El Gran Premio de Qatar se disputará este domingo desde las 13.00 (hora ",
+          "language": "es",
+          "publishedAt": "2026-11-28T22:15:17.000Z",
+          "addedAt": "2026-11-28T21:41:09.037Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2862,6 +2877,21 @@
           "language": "es",
           "publishedAt": "2026-11-22T10:48:04.000Z",
           "addedAt": "2026-11-21T08:12:14.878Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-tras-la-clasificacion-de-qatar-colapinto-indico-es-un-fin-de-semana-que-esta-siendo-negro",
+          "title": "Tras la clasificación, Colapinto indicó: «Es un fin de semana que está siendo negro»",
+          "summary": "Falta de agarre y balance, son los motivos por los cuales no están rindiendo los Alpine en Qatar, y tras la compleja clasificación el argentino y el equipo de Enstone buscan resolverlo para la carrera.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/tras-la-clasificacion-de-qatar-colapinto-indico-es-un-fin-de-semana-que-esta-siendo-negro/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/11/261128-F1-FColapinto.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-11-28T19:49:07.000Z",
+          "addedAt": "2026-11-28T21:41:11.047Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2984,7 +3014,13 @@
           "addedAt": "2026-11-27T23:36:39.765Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "createdAt": "2026-11-29T02:39:08.007Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-disconforme-post-practicas-gp-de-catar-id773206-html",
           "title": "Colapinto, disconforme con el rendimiento del Alpine en las prácticas del GP de Qatar: “No fue un buen día”",
@@ -3000,27 +3036,6 @@
           "category": "argentino",
           "tag": "Franco"
         },
-        {
-          "id": "www-tycsports-com-automovilismo-por-que-alpine-recibio-sancion-formula-1-antes-gran-premio-qatar-id772970-html",
-          "title": "Por qué Alpine recibió una sanción de la Fórmula 1 antes del Gran Premio de Qatar",
-          "summary": "La escudería de Franco Colapinto reconoció errores en sus informes financieros de 2025 y deberá pagar una multa pese a no superar el límite presupuestario.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/por-que-alpine-recibio-sancion-formula-1-antes-gran-premio-qatar-id772970.html",
-          "image": "https://media.tycsports.com/files/2026/11/01/1002067/colapinto_1440x810.webp",
-          "body": "La escudería de Franco Colapinto reconoció errores en sus informes financieros de 2025 y deberá pagar una multa pese a no superar el límite presupuestario.\n\nColapinto, cuando se quedó sin nada en el Gran Premio de México por una sanción (Clive Mason/Getty Images) + Seguinos en La FIA sancionó a Alpine en la previa al Gran Premio de Qatar de la Fórmula 1 , luego de detectar imprecisiones en los informes financieros correspondientes a la temporada 2025 . La escudería de Franco Colapinto llegó a un acuerdo con el organismo rector y deberá afrontar una multa económica.\n\nEl caso fue catalogado como una infracción de procedimiento ya que el equipo con sede en Enstone, si bien no superó el presupuesto, excluyó de manera incorrecta gastos de marketing y recursos humanos por no vincularse con la actividad competitiva, según informó Motorsport. La sanción económica no fue revelada oficialmente, aunque el medio especializado estima que este tipo de irregularidades suele derivar en multas de entre 300 y 500 mil dólares. Además, Alpine deberá hacerse cargo de los gastos correspondientes a la Administración del Límite Presupuestario (CCA, por sus siglas en inglés).\n\nEn un comunicado , el equipo reconoció la infracción y aceptó las conclusiones de la entidad . “BWT Alpine Formula One Team reconoce y acepta las conclusiones de la Administración del Límite Presupuestario correspondientes al período de presentación de informes de 2025. El equipo acepta que cometió involuntariamente una infracción de procedimiento como resultado de imprecisiones en la documentación del informe anual completo relativas a costos asociados con exclusiones y ajustes”, expresó.\n\n“Los errores e imprecisiones en los informes estaban relacionados específicamente con gastos ajenos a la competición y costos operati",
-          "language": "es",
-          "publishedAt": "2026-11-26T00:20:22.000Z",
-          "addedAt": "2026-11-26T04:30:56.774Z",
-          "category": "argentino",
-          "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "createdAt": "2026-11-28T21:41:19.550Z",
-      "items": [
         {
           "id": "www-tycsports-com-automovilismo-formula-1-franco-colapinto-gp-de-las-vegas-elogio-top-10-power-rankings-id772837-html",
           "title": "\"Era justo lo que necesitaba\": Colapinto, al top 10 de los Power Rankings de la F1 tras un gran GP de Las Vegas",
@@ -3063,6 +3078,21 @@
           "language": "es",
           "publishedAt": "2026-11-23T12:01:02.000Z",
           "addedAt": "2026-11-23T12:15:49.612Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-por-que-alpine-recibio-sancion-formula-1-antes-gran-premio-qatar-id772970-html",
+          "title": "Por qué Alpine recibió una sanción de la Fórmula 1 antes del Gran Premio de Qatar",
+          "summary": "La escudería de Franco Colapinto reconoció errores en sus informes financieros de 2025 y deberá pagar una multa pese a no superar el límite presupuestario.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/por-que-alpine-recibio-sancion-formula-1-antes-gran-premio-qatar-id772970.html",
+          "image": "https://media.tycsports.com/files/2026/11/01/1002067/colapinto_1440x810.webp",
+          "body": "La escudería de Franco Colapinto reconoció errores en sus informes financieros de 2025 y deberá pagar una multa pese a no superar el límite presupuestario.\n\nColapinto, cuando se quedó sin nada en el Gran Premio de México por una sanción (Clive Mason/Getty Images) + Seguinos en La FIA sancionó a Alpine en la previa al Gran Premio de Qatar de la Fórmula 1 , luego de detectar imprecisiones en los informes financieros correspondientes a la temporada 2025 . La escudería de Franco Colapinto llegó a un acuerdo con el organismo rector y deberá afrontar una multa económica.\n\nEl caso fue catalogado como una infracción de procedimiento ya que el equipo con sede en Enstone, si bien no superó el presupuesto, excluyó de manera incorrecta gastos de marketing y recursos humanos por no vincularse con la actividad competitiva, según informó Motorsport. La sanción económica no fue revelada oficialmente, aunque el medio especializado estima que este tipo de irregularidades suele derivar en multas de entre 300 y 500 mil dólares. Además, Alpine deberá hacerse cargo de los gastos correspondientes a la Administración del Límite Presupuestario (CCA, por sus siglas en inglés).\n\nEn un comunicado , el equipo reconoció la infracción y aceptó las conclusiones de la entidad . “BWT Alpine Formula One Team reconoce y acepta las conclusiones de la Administración del Límite Presupuestario correspondientes al período de presentación de informes de 2025. El equipo acepta que cometió involuntariamente una infracción de procedimiento como resultado de imprecisiones en la documentación del informe anual completo relativas a costos asociados con exclusiones y ajustes”, expresó.\n\n“Los errores e imprecisiones en los informes estaban relacionados específicamente con gastos ajenos a la competición y costos operati",
+          "language": "es",
+          "publishedAt": "2026-11-26T00:20:22.000Z",
+          "addedAt": "2026-11-26T04:30:56.774Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3123,21 +3153,6 @@
           "language": "es",
           "publishedAt": "2026-11-18T23:10:26.000Z",
           "addedAt": "2026-11-18T16:37:27.877Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-la-grilla-de-largada-del-gp-de-las-vegas-verstappen-desde-la-pole-y-colapinto-desde-el-9-puesto",
-          "title": "La grilla de largada del GP de Las Vegas: Verstappen desde la \"pole\" y Colapinto desde el 9.° puesto",
-          "summary": "Andrea Kimi Antonelli (Mercedes) firmó en Nevada su octava pole position de la temporada, pero fue sancionado y Max Verstappen (Red Bull) largará desde la primera posición, mientras que Franco Colapinto (Alpine) saldrá 9° por la penalización a Oscar Piastri (McLaren).",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/la-grilla-de-largada-del-gp-de-las-vegas-verstappen-desde-la-pole-y-colapinto-desde-el-9-puesto/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/11/261121-F1-LV-FColapinto-Q3.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-11-21T22:18:01.000Z",
-          "addedAt": "2026-11-22T01:38:22.095Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3275,27 +3290,12 @@
           "addedAt": "2026-11-27T23:36:39.835Z",
           "category": "argentino",
           "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-la-frustracion-de-colapinto-tras-terminar-decimo-en-la-clasificacion-de-las-vegas-estaba",
-          "title": "La frustración de Colapinto tras terminar décimo en la clasificación de Las Vegas: \"Estábamos para mucho más\"",
-          "summary": "El piloto argentino no se quedó conforme con su rendimiento en la instancia previa a la carrera en Estados Unidos. La temperatura de los neumáticos, un factor que conspiró en su contra.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/la-frustracion-de-colapinto-tras-terminar-decimo-en-la-clasificacion-de-las-vegas-estabamos-para-mucho-mas-id772468.html",
-          "image": "https://media.tycsports.com/files/2026/11/21/1006421/colapinto-qualy-las-vegas_1440x810.webp",
-          "body": "El piloto argentino no se quedó conforme con su rendimiento en la instancia previa a la carrera en Estados Unidos. La temperatura de los neumáticos, un factor que conspiró en su contra.\n\nColapinto tras su clasificación en Las Vegas (Getty Images). + Seguinos en El final del año se acerca y la vara sube para Franco Colapinto en la Fórmula 1 . Tanto que un décimo puesto en la clasificación de Las Vegas, en otro contexto un resultado más que destacado, fue objeto de la frustración del piloto argentino de Alpine. Y del deseo de ir por más en la carrera, que se disputará este domingo a la 1.00.\n\n\"Conforme no estoy, obviamente, porque estábamos para mucho más. Es una pena haber quedado tan atrás en la Q3 porque estábamos competitivos, pero siento que en ningún momento de la clasificación pusimos el auto a punto\" , analizó el oriundo de Pilar, cuya actuación estuvo condicionada por una puesta a punto deficitaria de los neumáticos.\n\nEn relación a este inconvienente, Colapinto disparó: \"Las gomas, muy frías, no entraban en temperatura. Es un desastre. Una pena porque el potencial estaba, pero habrá que avanzar en la carrera\" . La declaración de Franco deja en claro que un correcto estado de las cuatro lo podría haber llevado a luchar mucho más arriba.\n\nSin embargo, también reflexionó positivamente sobre el rendimiento del A526 en las curvas: \"Tenemos buena velocidad en las rectas, lo cual es positivo. Hay que intentar poner todo junto y vamos a hacer una buena carrera, sobre todo si tenemos una buena largada\".",
-          "language": "es",
-          "publishedAt": "2026-11-21T10:54:58.000Z",
-          "addedAt": "2026-11-21T16:16:58.904Z",
-          "category": "argentino",
-          "tag": "Franco"
         }
       ]
     },
     {
       "page": 3,
-      "createdAt": "2026-11-28T21:41:19.550Z",
+      "createdAt": "2026-11-29T02:39:08.007Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-checo-perez-sancion-formula-1-gp-de-qatar-id772575-html",
@@ -3433,21 +3433,6 @@
           "tag": "F1"
         },
         {
-          "id": "www-tycsports-com-automovilismo-antonelli-enciende-las-alarmas-en-mercedes-antes-del-gran-premio-de-mexico-id769332-html",
-          "title": "Antonelli enciende las alarmas en Mercedes antes del Gran Premio de México",
-          "summary": "En vísperas al inicio a las activiades en el Autódromo Hermanos Rodríguez donde puede consagrarse campeón de la Fórmula 1, el joven piloto italiano fue baja en las actividades de este jueves por un estado viral que pone en duda su presencia para las prácticas libres del viernes.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/antonelli-enciende-las-alarmas-en-mercedes-antes-del-gran-premio-de-mexico-id769332.html",
-          "image": "https://media.tycsports.com/files/2026/10/29/1001065/kimi-antonelli-mercedes-formula-1-_1440x810.webp?v=1",
-          "body": "En vísperas al inicio a las activiades en el Autódromo Hermanos Rodríguez donde puede consagrarse campeón de la Fórmula 1, el joven piloto italiano fue baja en las actividades de este jueves por un estado viral que pone en duda su presencia para las prácticas libres del viernes.\n\nKimi Antonelli sufrió un cortatiempo en la antesala del Gran Premio de México de la Fórmula 1. (Kym Illman/Getty Images) + Seguinos en Kimi Antonelli puede consagarse campeón del campeonato de pilotos de la Fórmula 1 en este inminente Gran Premio de México , aunque el fin de semana en el Distrito Federal inició con un contratiempo para el joven italiano que le obligó a perderse el \"media day\" y pone en duda su presencia para las sesiones de prácticas libres de este viernes.\n\n\"Kimi se siente indispuesto hoy mientras se recupera de una enfermedad viral. Como precaución, la FIA lo ha eximido de sus obligaciones mediáticas obligatorias para darle la oportunidad de descansar antes del fin de semana. Esperamos que regrese mañana\" , dio a conocer la escudería alemana para dar a conocer el motivo detrás de la ausencia del corredor de 20 años en las charlas con la prensa obligatorias antes de cada Gran Premio.\n\nEste fin de semana puede ser uno histórico para la categoría reina del automovilismo a nivel mundial, ya que si Antonelli logra coronarse en México se transformará en el piloto más joven en consagrarse campeón , superando la marca que impuso Sebastian Vettel en 2010 al obtener el primero de sus cuatro títulos consecutivos con Red Bull.\n\nEl piloto de Mercedes suma 365 puntos y aventaja por 123 a su compañero de equipo , quien finalizó octavo en Austin y ocupa el segundo lugar con 242. Con 125 unidades aún en juego, a falta de cinco fechas para que concluya el Campeonato, Antonelli tendrá la oportu",
-          "language": "es",
-          "publishedAt": "2026-10-29T22:33:00.000Z",
-          "addedAt": "2026-10-29T23:26:50.398Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-cadillac-bottas-checo-perez-pilotos-temporada-2027-grilla-id772061-html",
           "title": "Cadillac confirmó sus pilotos y solo queda una duda en la grilla de la temporada 2027 de la F1",
           "summary": "Bottas continuará en la escudería el año que viene y así se despejó otra duda respecto al año que viene. ¿Qué resta definirse?",
@@ -3566,13 +3551,7 @@
           "addedAt": "2026-10-27T14:45:19.524Z",
           "category": "general",
           "tag": "Estrategia"
-        }
-      ]
-    },
-    {
-      "page": 4,
-      "createdAt": "2026-11-28T21:41:19.550Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-f1-los-horarios-y-el-cronograma-completo-del-gp-de-mexico-id768545-html",
           "title": "F1: horarios y cronograma del GP de México",
@@ -3587,7 +3566,13 @@
           "addedAt": "2026-10-25T23:34:59.885Z",
           "category": "general",
           "tag": "Carrera"
-        },
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "createdAt": "2026-11-29T02:39:08.007Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-era-lider-de-la-f1-un-accidente-le-destrozo-las-piernas-y-perdio-el-titulo-la-historia-d",
           "title": "Era líder de la F1, un accidente le destrozó las piernas y perdió el título: la historia de Didier Pironi",
@@ -3662,6 +3647,36 @@
           "addedAt": "2026-10-22T11:40:44.470Z",
           "category": "general",
           "tag": "Carrera"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-antonelli-enciende-las-alarmas-en-mercedes-antes-del-gran-premio-de-mexico-id769332-html",
+          "title": "Antonelli enciende las alarmas en Mercedes antes del Gran Premio de México",
+          "summary": "En vísperas al inicio a las activiades en el Autódromo Hermanos Rodríguez donde puede consagrarse campeón de la Fórmula 1, el joven piloto italiano fue baja en las actividades de este jueves por un estado viral que pone en duda su presencia para las prácticas libres del viernes.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/antonelli-enciende-las-alarmas-en-mercedes-antes-del-gran-premio-de-mexico-id769332.html",
+          "image": "https://media.tycsports.com/files/2026/10/29/1001065/kimi-antonelli-mercedes-formula-1-_1440x810.webp?v=1",
+          "body": "En vísperas al inicio a las activiades en el Autódromo Hermanos Rodríguez donde puede consagrarse campeón de la Fórmula 1, el joven piloto italiano fue baja en las actividades de este jueves por un estado viral que pone en duda su presencia para las prácticas libres del viernes.\n\nKimi Antonelli sufrió un cortatiempo en la antesala del Gran Premio de México de la Fórmula 1. (Kym Illman/Getty Images) + Seguinos en Kimi Antonelli puede consagarse campeón del campeonato de pilotos de la Fórmula 1 en este inminente Gran Premio de México , aunque el fin de semana en el Distrito Federal inició con un contratiempo para el joven italiano que le obligó a perderse el \"media day\" y pone en duda su presencia para las sesiones de prácticas libres de este viernes.\n\n\"Kimi se siente indispuesto hoy mientras se recupera de una enfermedad viral. Como precaución, la FIA lo ha eximido de sus obligaciones mediáticas obligatorias para darle la oportunidad de descansar antes del fin de semana. Esperamos que regrese mañana\" , dio a conocer la escudería alemana para dar a conocer el motivo detrás de la ausencia del corredor de 20 años en las charlas con la prensa obligatorias antes de cada Gran Premio.\n\nEste fin de semana puede ser uno histórico para la categoría reina del automovilismo a nivel mundial, ya que si Antonelli logra coronarse en México se transformará en el piloto más joven en consagrarse campeón , superando la marca que impuso Sebastian Vettel en 2010 al obtener el primero de sus cuatro títulos consecutivos con Red Bull.\n\nEl piloto de Mercedes suma 365 puntos y aventaja por 123 a su compañero de equipo , quien finalizó octavo en Austin y ocupa el segundo lugar con 242. Con 125 unidades aún en juego, a falta de cinco fechas para que concluya el Campeonato, Antonelli tendrá la oportu",
+          "language": "es",
+          "publishedAt": "2026-10-29T22:33:00.000Z",
+          "addedAt": "2026-10-29T23:26:50.398Z",
+          "category": "general",
+          "tag": "F1"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-la-frustracion-de-colapinto-tras-terminar-decimo-en-la-clasificacion-de-las-vegas-estaba",
+          "title": "La frustración de Colapinto tras terminar décimo en la clasificación de Las Vegas: \"Estábamos para mucho más\"",
+          "summary": "El piloto argentino no se quedó conforme con su rendimiento en la instancia previa a la carrera en Estados Unidos. La temperatura de los neumáticos, un factor que conspiró en su contra.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/la-frustracion-de-colapinto-tras-terminar-decimo-en-la-clasificacion-de-las-vegas-estabamos-para-mucho-mas-id772468.html",
+          "image": "https://media.tycsports.com/files/2026/11/21/1006421/colapinto-qualy-las-vegas_1440x810.webp",
+          "body": "El piloto argentino no se quedó conforme con su rendimiento en la instancia previa a la carrera en Estados Unidos. La temperatura de los neumáticos, un factor que conspiró en su contra.\n\nColapinto tras su clasificación en Las Vegas (Getty Images). + Seguinos en El final del año se acerca y la vara sube para Franco Colapinto en la Fórmula 1 . Tanto que un décimo puesto en la clasificación de Las Vegas, en otro contexto un resultado más que destacado, fue objeto de la frustración del piloto argentino de Alpine. Y del deseo de ir por más en la carrera, que se disputará este domingo a la 1.00.\n\n\"Conforme no estoy, obviamente, porque estábamos para mucho más. Es una pena haber quedado tan atrás en la Q3 porque estábamos competitivos, pero siento que en ningún momento de la clasificación pusimos el auto a punto\" , analizó el oriundo de Pilar, cuya actuación estuvo condicionada por una puesta a punto deficitaria de los neumáticos.\n\nEn relación a este inconvienente, Colapinto disparó: \"Las gomas, muy frías, no entraban en temperatura. Es un desastre. Una pena porque el potencial estaba, pero habrá que avanzar en la carrera\" . La declaración de Franco deja en claro que un correcto estado de las cuatro lo podría haber llevado a luchar mucho más arriba.\n\nSin embargo, también reflexionó positivamente sobre el rendimiento del A526 en las curvas: \"Tenemos buena velocidad en las rectas, lo cual es positivo. Hay que intentar poner todo junto y vamos a hacer una buena carrera, sobre todo si tenemos una buena largada\".",
+          "language": "es",
+          "publishedAt": "2026-11-21T10:54:58.000Z",
+          "addedAt": "2026-11-21T16:16:58.904Z",
+          "category": "argentino",
+          "tag": "Franco"
         },
         {
           "id": "www-tycsports-com-automovilismo-la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272-ht",
@@ -3827,7 +3842,13 @@
           "addedAt": "2026-11-02T05:51:30.838Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-11-29T02:39:08.007Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-como-hizo-franco-colapinto-para-enterarse-resultado-superclasico-pleno-gp-de-mexico-id76",
           "title": "Cómo hizo Franco Colapinto para enterarse del resultado del Superclásico en pleno GP de México",
@@ -3842,13 +3863,7 @@
           "addedAt": "2026-11-02T05:51:30.787Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-11-28T21:41:19.550Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-por-que-colapinto-gano-un-puesto-antes-de-la-largada-en-el-gp-de-mexico-id769714-html",
           "title": "Por qué Colapinto ganó un puesto antes de la largada en el GP de México",
@@ -4101,21 +4116,6 @@
           "language": "es",
           "publishedAt": "2026-11-20T12:01:16.000Z",
           "addedAt": "2026-11-20T11:23:01.594Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-franaco-colapinto-carrera-las-vegas-f1-boca-final-sudamericana-id772110-html",
-          "title": "La confesión bostera de Colapinto entre el GP de Las Vegas y la final de la Sudamericana",
-          "summary": "El piloto argentino contó como verá el partido de Boca en medio de sus preparaciones para correr en Estados Unidos. Además, repasó cómo vivió el Superclásico y la consagración del Xeneize en la Tabla Anual.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/franaco-colapinto-carrera-las-vegas-f1-boca-final-sudamericana-id772110.html",
-          "image": "https://media.tycsports.com/files/2026/11/19/1005989/franco-colapinto_1440x810.webp?v=1",
-          "body": "El piloto argentino contó como verá el partido de Boca en medio de sus preparaciones para correr en Estados Unidos. Además, repasó cómo vivió el Superclásico y la consagración del Xeneize en la Tabla Anual.\n\nFranco Colapinto se encuentra en el puesto número 12 del Campeonato de Pilotos de la Fórmula 1. (Mark Thompson/Getty Images) + Seguinos en Franco Colapinto tendrá un fin de semana especial: mientras se prepara para correr el Gran Premio de Las Vegas de Fórmula 1, también estará pendiente de Boca, que este sábado disputará la final de la Copa Sudamericana ante Atlético Mineiro.\n\nEl piloto argentino contó cómo vivió los últimos partidos del Xeneize durante sus compromisos en la máxima categoría y anticipó que volverá a seguirlo a la distancia. “Este fin de semana habrá que bancar de vuelta, de la misma manera. Cuando me baje del auto, vamos a estar ahí bien pendientes” , expresó. Colapinto también recordó el Superclásico que Boca ganó 1-0 en La Bombonera , mientras él competía en el Gran Premio de México. “En la bandera roja, cuando paramos ahí en México, me iban diciendo el resultado: ‘Ganó Boca’, me actualizaban. Me subí al auto motivado” , mencionó.\n\nAdemás, relató cómo siguió junto a Bizarrap , hincha de Vélez, el partido ante Defensa y Justicia en Brasil, que terminó con triunfo del Xeneize y la consagración en la Tabla Anual 2026 . “Estuvo ahí con Boca a full. Quería que gane el campeonato, así que estuvo haciendo fuerza también” , agregó. Ahora, el equipo de la Ribera buscará otro título , esta vez internacional, frente a Atlético Mineiro. La final se jugará este sábado 21 de noviembre, a las 19.30, en Barranquilla, mientras que Colapinto afrontará la carrera de Las Vegas el domingo a la 1 de la madrugada argentina.",
-          "language": "es",
-          "publishedAt": "2026-11-19T12:58:00.000Z",
-          "addedAt": "2026-11-19T13:38:57.999Z",
           "category": "argentino",
           "tag": "Franco"
         }
