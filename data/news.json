@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T02:54:23.120Z",
-  "checkedAt": "2026-12-16T02:54:23.120Z",
+  "updatedAt": "2026-12-16T14:11:08.047Z",
+  "checkedAt": "2026-12-16T14:11:08.047Z",
   "pageSize": 18,
   "sources": [
     {
@@ -40,21 +40,6 @@
   },
   "backlog": [
     {
-      "id": "campeones-com-ar-el-campeon-de-turismo-carretera-nos-visito-en-campeones-media",
-      "title": "El Campeón de Turismo Carretera nos visitó en Campeones Media | Campeones",
-      "summary": "Julián Santero en el estudio de Campeones Media repasó el Campeonato de TC y diversa situaciones que vivió en el deporte motor.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/el-campeon-de-turismo-carretera-nos-visito-en-campeones-media/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SANTERO-EN-CAMPEONES.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-15T14:22:22.000Z",
-      "addedAt": "2026-12-16T02:54:25.328Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-cambio-historico-en-la-f1-vuelven-los-v8-id774806-html",
       "title": "Cambio histórico en la F1: el regreso de los V8 ya tiene fecha",
       "summary": "El Consejo Mundial del Deporte Motor de la FIA ratificó la propuesta para que la Máxima adopte este cambio en las unidades de potencia a partir de 2030.",
@@ -85,21 +70,6 @@
       "tag": "Carrera"
     },
     {
-      "id": "campeones-com-ar-revista-campeones-con-santero-campeon-de-tc-y-las-definiciones-de-tn-y-tc2000",
-      "title": "Revista Campeones con Santero campeón de TC y las definiciones de TN y TC2000",
-      "summary": "El mendocino logró su segundo título en el Turismo Carretera y le dio el primer Campeonato a una marca 'no tradicional': BMW.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/revista-campeones-con-santero-campeon-de-tc-y-las-definiciones-de-tn-y-tc2000/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Revista-Campeones-789-Edicion-Digital_00003.png",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-15T22:37:43.000Z",
-      "addedAt": "2026-12-16T02:54:26.289Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
       "id": "campeones-com-ar-el-auto-que-fue-al-museo-y-el-que-usara-santero-para-defender-el-titulo-de-tc",
       "title": "El auto que fue al museo y el que usará Santero para defender el título de TC",
       "summary": "Del intenso cierre de temporada hasta las categorías que piensa hacer Julián Santero en el 2027 dentro del automovilismo argentino.",
@@ -128,6 +98,21 @@
       "addedAt": "2026-12-13T21:21:11.140Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi",
+      "title": "Colapinto completó más de 600 Km durante el test de F1 en Abu Dhabi",
+      "summary": "Con los Alpine, el piloto argentino y el italiano Gabriele Minì integraron el Top10 que encabezó McLaren, probando los neumáticos que se usarán en 2027.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261208-F1-Colapinto-test-Abu-Dhabi.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-08T13:46:07.000Z",
+      "addedAt": "2026-12-16T14:11:14.536Z",
+      "category": "argentino",
+      "tag": "Franco"
     },
     {
       "id": "campeones-com-ar-verstappen-se-recupero-y-gano-en-el-gp-de-abu-dhabi-colapinto-termino-11-en-formula-1",
@@ -171,6 +156,21 @@
       "language": "es",
       "publishedAt": "2026-12-03T14:26:00.000Z",
       "addedAt": "2026-12-04T08:16:15.666Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-revista-campeones-con-santero-campeon-de-tc-y-las-definiciones-de-tn-y-tc2000",
+      "title": "Revista Campeones con Santero campeón de TC y las definiciones de TN y TC2000",
+      "summary": "El mendocino logró su segundo título en el Turismo Carretera y le dio el primer Campeonato a una marca 'no tradicional': BMW.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/revista-campeones-con-santero-campeon-de-tc-y-las-definiciones-de-tn-y-tc2000/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Revista-Campeones-789-Edicion-Digital_00003.png",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-15T22:37:43.000Z",
+      "addedAt": "2026-12-16T02:54:26.289Z",
       "category": "argentino",
       "tag": "Argentino"
     },
@@ -295,6 +295,21 @@
       "tag": "Argentino"
     },
     {
+      "id": "campeones-com-ar-colapinto-destaco-la-importancia-de-conocer-los-neumaticos-del-2027",
+      "title": "Colapinto destacó la importancia de conocer los neumáticos del 2027",
+      "summary": "Acumuló tantos kilómetros como el equivalente a dos carreras de Fórmula 1 y valoró el día de trabajo sobre el Alpine.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/colapinto-destaco-la-importancia-de-conocer-los-neumaticos-del-2027/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Franco-Colapinto-piloto.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-08T16:29:50.000Z",
+      "addedAt": "2026-12-16T14:11:14.690Z",
+      "category": "argentino",
+      "tag": "Franco"
+    },
+    {
       "id": "campeones-com-ar-la-desazon-de-colapinto-por-la-dificultad-en-la-largada-de-abu-dhabi-que-le-impidio-sumar",
       "title": "La desazón de Colapinto por la dificultad en la largada de Abu Dhabi que le impidió sumar",
       "summary": "Al concluir la última ronda del campeonato 2026 de Fórmula 1, el piloto argentino se lamentó por la reacción del Alpine cuando se apagaron los semáforos de Yas Marina, en donde probará en la semana.",
@@ -383,36 +398,6 @@
       "addedAt": "2026-11-30T10:04:15.228Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-los-meses-de-gestion-hasta-que-bmw-permitio-el-ingreso-al-turismo-carretera",
-      "title": "Los meses de gestión hasta que BMW permitió el ingreso al Turismo Carretera",
-      "summary": "De cómo un apasionado del TC como Sergio Trepat llevó el proyecto a Alemania luego de conocerse del ingreso de un rival histórico de BMW.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-meses-de-gestion-hasta-que-bmw-permitio-el-ingreso-al-turismo-carretera/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/TREPAT-BOX-BMW.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-15T22:07:28.000Z",
-      "addedAt": "2026-12-16T02:54:26.287Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-en-el-arranque-nos-visito-bautista-damiani-el-campeon-de-tc-pista",
-      "title": "En \"El Arranque\" nos visitó Bautista Damiani, el campeón de TC Pista",
-      "summary": "Quien consiguió el título en la segunda división de la ACTC estuvo en los estudios Campeones Media repasando su temporada y contando cómo será su actividad internacional en Europa.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/en-el-arranque-nos-visito-bautista-damiani-el-campeon-de-tc-pista/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261215-TCP-Bautista-Damiani.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-15T16:20:57.000Z",
-      "addedAt": "2026-12-16T02:54:26.540Z",
-      "category": "general",
-      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-nicolas-jaime-el-dueno-del-titulo-en-el-tc-mouras",
@@ -921,6 +906,36 @@
       "language": "es",
       "publishedAt": "2026-11-21T02:00:15.000Z",
       "addedAt": "2026-11-21T08:12:15.170Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-los-meses-de-gestion-hasta-que-bmw-permitio-el-ingreso-al-turismo-carretera",
+      "title": "Los meses de gestión hasta que BMW permitió el ingreso al Turismo Carretera",
+      "summary": "De cómo un apasionado del TC como Sergio Trepat llevó el proyecto a Alemania luego de conocerse del ingreso de un rival histórico de BMW.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-meses-de-gestion-hasta-que-bmw-permitio-el-ingreso-al-turismo-carretera/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/TREPAT-BOX-BMW.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-15T22:07:28.000Z",
+      "addedAt": "2026-12-16T02:54:26.287Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-en-el-arranque-nos-visito-bautista-damiani-el-campeon-de-tc-pista",
+      "title": "En \"El Arranque\" nos visitó Bautista Damiani, el campeón de TC Pista",
+      "summary": "Quien consiguió el título en la segunda división de la ACTC estuvo en los estudios Campeones Media repasando su temporada y contando cómo será su actividad internacional en Europa.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/en-el-arranque-nos-visito-bautista-damiani-el-campeon-de-tc-pista/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261215-TCP-Bautista-Damiani.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-15T16:20:57.000Z",
+      "addedAt": "2026-12-16T02:54:26.540Z",
       "category": "general",
       "tag": "F1"
     },
@@ -1450,36 +1465,6 @@
       "tag": "F1"
     },
     {
-      "id": "campeones-com-ar-la-grilla-de-largada-de-tc2000-en-cordoba",
-      "title": "La grilla de largada de TC2000 en Córdoba",
-      "summary": "El juninense Ponce de León estará encabezando la última formación de la temporada 2026, escoltado por Ciarrocchi y Rodríguez.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/la-grilla-de-largada-de-tc2000-en-cordoba/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261212-TC2000-Boxes-Cabalen.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-13T13:58:15.000Z",
-      "addedAt": "2026-12-13T21:21:13.852Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-con-suelo-humedo-el-campeon-rossi-fue-el-referente-de-los-tanques-llenos-en-tc2000",
-      "title": "Con suelo húmedo, el campeón Rossi fue el referente de los tanques llenos en TC2000",
-      "summary": "A bordo del Toyota, lideró la sesión desarrollada en el autódromo \"Oscar Cabalén\", la cual tuvo una interrupción con bandera roja.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/con-suelo-humedo-el-campeon-rossi-fue-el-referente-de-los-tanques-llenos-en-tc2000/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261212-TC2000-Matias-Rossi.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-13T13:13:02.000Z",
-      "addedAt": "2026-12-13T21:21:13.857Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-como-sera-el-nuevo-orden-en-los-boxes-de-la-f1-y-cuantos-puestos-avanzo-alpine-id774610-",
       "title": "Cómo será el nuevo orden en los boxes de la F1 y cuántos puestos avanzó Alpine",
       "summary": "Tras una campaña donde lograron dejar atrás la mala imagen del 2025 y avanzaron en el Mundial de Constructores, la escudería francesa contará con una posición mucho más privilegiada.",
@@ -1551,6 +1536,36 @@
       "language": "es",
       "publishedAt": "2026-11-19T15:18:51.000Z",
       "addedAt": "2026-11-19T21:49:49.126Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-la-grilla-de-largada-de-tc2000-en-cordoba",
+      "title": "La grilla de largada de TC2000 en Córdoba",
+      "summary": "El juninense Ponce de León estará encabezando la última formación de la temporada 2026, escoltado por Ciarrocchi y Rodríguez.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/la-grilla-de-largada-de-tc2000-en-cordoba/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261212-TC2000-Boxes-Cabalen.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-13T13:58:15.000Z",
+      "addedAt": "2026-12-13T21:21:13.852Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-con-suelo-humedo-el-campeon-rossi-fue-el-referente-de-los-tanques-llenos-en-tc2000",
+      "title": "Con suelo húmedo, el campeón Rossi fue el referente de los tanques llenos en TC2000",
+      "summary": "A bordo del Toyota, lideró la sesión desarrollada en el autódromo \"Oscar Cabalén\", la cual tuvo una interrupción con bandera roja.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/con-suelo-humedo-el-campeon-rossi-fue-el-referente-de-los-tanques-llenos-en-tc2000/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261212-TC2000-Matias-Rossi.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-13T13:13:02.000Z",
+      "addedAt": "2026-12-13T21:21:13.857Z",
       "category": "general",
       "tag": "F1"
     },
@@ -1898,21 +1913,6 @@
       "addedAt": "2026-12-04T23:59:35.649Z",
       "category": "general",
       "tag": "F1"
-    },
-    {
-      "id": "www-tycsports-com-automovilismo-haas-confirmo-que-piloto-volvera-a-reemplazar-a-ocon-en-el-gp-de-las-vegas-f1-formula-1-",
-      "title": "Haas confirmó qué piloto volverá a reemplazar a Ocon en la próxima carrera de F1",
-      "summary": "La escudería informó que el brasileño volverá a compartir equipo con Oliver Bearman, mientras que Ryō Hirakawa participará de la primera práctica libre.",
-      "source": "TyC Sports",
-      "sourceLabel": "TyC Sports",
-      "url": "https://www.tycsports.com/automovilismo/haas-confirmo-que-piloto-volvera-a-reemplazar-a-ocon-en-el-gp-de-las-vegas-f1-formula-1-id771693.html",
-      "image": "https://media.tycsports.com/files/2026/11/16/1005225/haas_862x485.webp?v=1",
-      "body": "La escudería informó que el brasileño volverá a compartir equipo con Oliver Bearman, mientras que Ryō Hirakawa participará de la primera práctica libre.\n\nHaas confirmó a su próximo piloto + Seguinos en Haas confirmó que Rafael Câmara volverá a reemplazar a Esteban Ocon en el Gran Premio de Las Vegas de Fórmula 1. El brasileño compartirá equipo con Oliver Bearman y tendrá una nueva oportunidad de subirse al monoplaza de la escudería estadounidense, luego de su debut en la categoría durante la última carrera en Brasil.\n\nCâmara ya había ocupado el lugar de Ocon en el Gran Premio de Brasil, tras la salida del piloto francés. Su primera participación dejó buenas sensaciones en el equipo, que decidió mantenerlo como sustituto para la próxima fecha del calendario.\n\nAyao Komatsu, director de Haas, destacó el rendimiento del brasileño en su primera experiencia en la Fórmula 1 y recordó que será parte de la estructura a partir de 2027. \"En Brasil, nuestro fichaje de 2027, Rafa Câmara, debutó en condiciones extremadamente difíciles y nos demostró, tanto a nosotros como al mundo, por qué lo fichamos para 2027\" , expresó. Por su parte, el joven piloto se mostró entusiasmado con la posibilidad de volver a competir y reconoció que tendrá un nuevo desafío en un circuito que todavía no conoce. \"Tengo muchas ganas de volver a subirme al coche en Las Vegas. Brasil fue una buena experiencia de aprendizaje, y ahora el objetivo es seguir mejorando, progresando paso a paso y aprovechando al máximo cada sesión\" , manifestó.\n\nAdemás, Câmara señaló que buscará aprovechar cada salida a pista para continuar adaptándose al monoplaza y sumar experiencia en la categoría. \"Es un circuito nuevo para mí, así que hay mucho que aprender, pero haré todo lo posible por seguir progresando durante el fin de s",
-      "language": "es",
-      "publishedAt": "2026-11-16T11:14:27.000Z",
-      "addedAt": "2026-11-16T16:11:46.887Z",
-      "category": "general",
-      "tag": "Carrera"
     },
     {
       "id": "campeones-com-ar-cambio-de-equipo-confirmado-para-la-proxima-temporada-de-tc",
@@ -2743,7 +2743,7 @@
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-16T02:54:31.280Z",
+      "createdAt": "2026-12-16T14:11:21.759Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-despidio-ano-sede-alpine-con-homenaje-mono-punch-id775438-html",
@@ -2757,21 +2757,6 @@
           "language": "es",
           "publishedAt": "2026-12-15T23:42:54.000Z",
           "addedAt": "2026-12-16T02:54:24.013Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-alpine-valoro-impacto-road-show-franco-colapinto-buenos-aires-parte-importante-temporada",
-          "title": "Alpine valoró el impacto del Road Show de Franco Colapinto en Buenos Aires: \"Una parte importante de la temporada\"",
-          "summary": "Guy Martin, director de marketing de la escudería de Fórmula 1, remarcó la importancia de la multitud que acompañó al argentino en la exhibición de abril: \"La oportunidad de mostrar el potencial sin explotar del público latinoamericano\".",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/alpine-valoro-impacto-road-show-franco-colapinto-buenos-aires-parte-importante-temporada-id775343.html",
-          "image": "https://media.tycsports.com/files/2026/12/15/1011611/colapinto-buenos-aires_1440x810.webp",
-          "body": "Guy Martin, director de marketing de la escudería de Fórmula 1, remarcó la importancia de la multitud que acompañó al argentino en la exhibición de abril: \"La oportunidad de mostrar el potencial sin explotar del público latinoamericano\".\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto demostró que Buenos Aires tiene una gran plaza de público paa el regreso de la F1 (Alpine). Con la temporada 2026 terminada, es hora de balances en la Fórmula 1 y para Franco Colapinto hay más buenas que malas tras su primer año completo en la Máxima. Ahora, desde Alpine le reconocieron la impresionante masa de público que fue capaz de mover en Buenos Aires en su Road Show de abril como una muestra de la potencial plaza de aficionados tanto al equipo como a la categoría.\n\nQuien se refirió al suceso fue Guy Martin, director de marketing global de la firma, quien no pudo soslayar las 600 mil personas presentes en el evento. “Los aficionados argentinos se volcaron con el equipo, Franco y la Fórmula 1 y fue fantástico ver tanto apoyo y pasión por este deporte en un país que no ha albergado una carrera en casi 30 años” , le dijo a la revista Sector. “Me di cuenta de lo verdaderamente global que es este deporte y del potencial que tiene en diferentes regiones donde ya existen bases de aficionados\" , remarcó, destacando que por estas latitudes el producto ya está presentado y ampliamente aceptado: \"No hace falta decir ‘¿qué es la Fórmula 1?, ¿quiénes son Alpine y Franco Colapinto?’; el amor y la pasión están ahí, esperando ser recompensados”.\n\nTambién, el directivo elogió la buena voluntad del equipo y los patrocinadores para hacer posible el espectáculo aprovechando el parate por la postergación de la carrera de Baréin y la suspensión de la de Arabia Saudita: “En lugar de tener q",
-          "language": "es",
-          "publishedAt": "2026-12-15T03:07:47.000Z",
-          "addedAt": "2026-12-15T07:05:48.056Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2817,6 +2802,21 @@
           "language": "es",
           "publishedAt": "2026-11-21T02:46:39.000Z",
           "addedAt": "2026-11-21T08:12:15.021Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-alpine-valoro-impacto-road-show-franco-colapinto-buenos-aires-parte-importante-temporada",
+          "title": "Alpine valoró el impacto del Road Show de Franco Colapinto en Buenos Aires: \"Una parte importante de la temporada\"",
+          "summary": "Guy Martin, director de marketing de la escudería de Fórmula 1, remarcó la importancia de la multitud que acompañó al argentino en la exhibición de abril: \"La oportunidad de mostrar el potencial sin explotar del público latinoamericano\".",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/alpine-valoro-impacto-road-show-franco-colapinto-buenos-aires-parte-importante-temporada-id775343.html",
+          "image": "https://media.tycsports.com/files/2026/12/15/1011611/colapinto-buenos-aires_1440x810.webp",
+          "body": "Guy Martin, director de marketing de la escudería de Fórmula 1, remarcó la importancia de la multitud que acompañó al argentino en la exhibición de abril: \"La oportunidad de mostrar el potencial sin explotar del público latinoamericano\".\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto demostró que Buenos Aires tiene una gran plaza de público paa el regreso de la F1 (Alpine). Con la temporada 2026 terminada, es hora de balances en la Fórmula 1 y para Franco Colapinto hay más buenas que malas tras su primer año completo en la Máxima. Ahora, desde Alpine le reconocieron la impresionante masa de público que fue capaz de mover en Buenos Aires en su Road Show de abril como una muestra de la potencial plaza de aficionados tanto al equipo como a la categoría.\n\nQuien se refirió al suceso fue Guy Martin, director de marketing global de la firma, quien no pudo soslayar las 600 mil personas presentes en el evento. “Los aficionados argentinos se volcaron con el equipo, Franco y la Fórmula 1 y fue fantástico ver tanto apoyo y pasión por este deporte en un país que no ha albergado una carrera en casi 30 años” , le dijo a la revista Sector. “Me di cuenta de lo verdaderamente global que es este deporte y del potencial que tiene en diferentes regiones donde ya existen bases de aficionados\" , remarcó, destacando que por estas latitudes el producto ya está presentado y ampliamente aceptado: \"No hace falta decir ‘¿qué es la Fórmula 1?, ¿quiénes son Alpine y Franco Colapinto?’; el amor y la pasión están ahí, esperando ser recompensados”.\n\nTambién, el directivo elogió la buena voluntad del equipo y los patrocinadores para hacer posible el espectáculo aprovechando el parate por la postergación de la carrera de Baréin y la suspensión de la de Arabia Saudita: “En lugar de tener q",
+          "language": "es",
+          "publishedAt": "2026-12-15T03:07:47.000Z",
+          "addedAt": "2026-12-15T07:05:48.056Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3019,7 +3019,7 @@
     },
     {
       "page": 2,
-      "createdAt": "2026-12-16T02:54:31.280Z",
+      "createdAt": "2026-12-16T14:11:21.759Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-el-elogio-de-briatore-para-colapinto-por-el-sexto-puesto-en-las-vegas-id772568-html",
@@ -3295,8 +3295,23 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-16T02:54:31.280Z",
+      "createdAt": "2026-12-16T14:11:21.759Z",
       "items": [
+        {
+          "id": "campeones-com-ar-avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras",
+          "title": "Avanzan las unificaciones de TC Pick Up y TC Mouras",
+          "summary": "La ACTC eliminaría las \"teloneras\" para dejar divisionales mayores y fuertes, en un año con bajo parque automotor en la mayoría de las mismas.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-foto-actc-la-plata.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-16T13:42:46.000Z",
+          "addedAt": "2026-12-16T14:11:10.251Z",
+          "category": "general",
+          "tag": "F1"
+        },
         {
           "id": "www-tycsports-com-automovilismo-la-historia-del-gp-de-dallas-1984-la-carrera-mas-insolita-de-la-f1-id774641-html",
           "title": "Un piloto en pijama y el asfalto que se deshacía: la carrera más insólita de la F1",
@@ -3551,7 +3566,13 @@
           "addedAt": "2026-10-23T12:10:31.357Z",
           "category": "general",
           "tag": "F1"
-        },
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "createdAt": "2026-12-16T14:11:21.759Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-clay-regazzoni-subcampeon-del-mundo-f1-paraplejico-dakar-muerte-choque-tragico-op-id7673",
           "title": "Fue subcampeón del mundo de la F1, se reinventó en el Dakar tras quedar parapléjico y murió trágicamente",
@@ -3566,13 +3587,7 @@
           "addedAt": "2026-10-22T11:40:44.470Z",
           "category": "general",
           "tag": "Carrera"
-        }
-      ]
-    },
-    {
-      "page": 4,
-      "createdAt": "2026-12-16T02:54:31.280Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-alerta-en-la-formula-1-aseguran-que-la-escuderia-cadillac-podria-ser-vendida-tras-su-pri",
           "title": "Alerta en la Fórmula 1: aseguran que la escudería Cadillac podría ser vendida tras su primera temporada",
@@ -3645,21 +3660,6 @@
           "language": "es",
           "publishedAt": "2026-11-15T18:44:07.000Z",
           "addedAt": "2026-11-15T19:52:36.686Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
-          "id": "campeones-com-ar-tc-en-rio-cuarto-asi-se-largan-las-series-de-la-anteultima-fecha",
-          "title": "TC en Río Cuarto: así se largan las series de la anteúltima fecha",
-          "summary": "A partir de los recargos al “poleman” Jonatan Castellano (Dodge Challenger), por una maniobra en la Final de Rosario, y a José Manuel Urcera (Mercedes-Benz CLE 53), por cambio de motor, la grilla de las baterías de la 4ª y anteúltima fecha de la Copa de Oro 2026 tendrá cambios sustanciales respecto de la clasificación.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/tc-en-rio-cuarto-asi-se-largan-las-series-de-la-anteultima-fecha/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/11/TC-Boxes-Rio-Cuarto-2026.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-11-14T21:31:30.000Z",
-          "addedAt": "2026-11-14T23:51:11.879Z",
           "category": "general",
           "tag": "F1"
         },
@@ -3847,23 +3847,8 @@
     },
     {
       "page": 5,
-      "createdAt": "2026-12-16T02:54:31.280Z",
+      "createdAt": "2026-12-16T14:11:21.759Z",
       "items": [
-        {
-          "id": "campeones-com-ar-tc-pick-up-en-la-plata-werner-no-se-rinde-y-se-impone-en-la-serie",
-          "title": "TC Pick Up en La Plata: Werner fue recargado y Santero se llevó la serie",
-          "summary": "El piloto oficial Foton había doblegado a Agustín Canapino (Chevrolet S10) en la largada pero resultó penalizado con 4 puestos y el mendocino heredó la victoria con la Ford Ranger del DBG Motorsport. El “Titán” finalmente terminó 2º.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/tc-pick-up-en-la-plata-werner-no-se-rinde-y-se-impone-en-la-serie/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Santero-TCPK-2026.jpeg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-13T13:55:52.000Z",
-          "addedAt": "2026-12-13T21:21:14.738Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
         {
           "id": "www-tycsports-com-automovilismo-colapinto-volvio-a-las-pistas-en-abu-dabi-id774586-html",
           "title": "Franco Colapinto volvió a las pistas en Abu Dabi: sexto puesto y más de 600 kilómetros",
@@ -4015,6 +4000,36 @@
           "tag": "Franco"
         },
         {
+          "id": "campeones-com-ar-el-campeon-de-turismo-carretera-nos-visito-en-campeones-media",
+          "title": "El Campeón de Turismo Carretera nos visitó en Campeones Media | Campeones",
+          "summary": "Julián Santero en el estudio de Campeones Media repasó el Campeonato de TC y diversa situaciones que vivió en el deporte motor.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/el-campeon-de-turismo-carretera-nos-visito-en-campeones-media/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SANTERO-EN-CAMPEONES.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-15T14:22:22.000Z",
+          "addedAt": "2026-12-16T02:54:25.328Z",
+          "category": "argentino",
+          "tag": "Argentino"
+        },
+        {
+          "id": "campeones-com-ar-tc-pick-up-en-la-plata-werner-no-se-rinde-y-se-impone-en-la-serie",
+          "title": "TC Pick Up en La Plata: Werner fue recargado y Santero se llevó la serie",
+          "summary": "El piloto oficial Foton había doblegado a Agustín Canapino (Chevrolet S10) en la largada pero resultó penalizado con 4 puestos y el mendocino heredó la victoria con la Ford Ranger del DBG Motorsport. El “Titán” finalmente terminó 2º.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/tc-pick-up-en-la-plata-werner-no-se-rinde-y-se-impone-en-la-serie/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Santero-TCPK-2026.jpeg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-13T13:55:52.000Z",
+          "addedAt": "2026-12-13T21:21:14.738Z",
+          "category": "argentino",
+          "tag": "Argentino"
+        },
+        {
           "id": "campeones-com-ar-lamentable-situacion-de-sabotaje-en-la-final-del-campeonato-argentino-de-karting",
           "title": "Lamentable situación de sabotaje en la final del Campeonato Argentino de Karting | Campeones",
           "summary": "Ricardo Mattar, del Zaffaroni Racing Team, se quedó detenido en la largada y al revisar la unidad, se determinó que tanto el motor como el tanque de nafta, tenían una gran cantidad de agua.",
@@ -4101,21 +4116,6 @@
           "language": "es",
           "publishedAt": "2026-12-13T16:28:41.000Z",
           "addedAt": "2026-12-13T21:21:09.730Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
-          "id": "campeones-com-ar-rally-argentino-villagra-se-corono-en-san-luis-tierra-del-ganador-baldoni",
-          "title": "Rally Argentino: Villagra se coronó en San Luis, tierra del ganador Baldoni",
-          "summary": "El puntano se quedó con el triunfo como local en tanto que el cordobés terminó tercero y con ello mantuvo la ventaja de puntos para volver a ser campeón, luego de casi una década.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/rally-argentino-villagra-se-corono-en-san-luis-tierra-del-ganador-baldoni/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261213-RallyArg-Villagra.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-13T20:24:33.000Z",
-          "addedAt": "2026-12-13T21:21:10.672Z",
           "category": "argentino",
           "tag": "Argentino"
         }
