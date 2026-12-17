@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T02:36:58.014Z",
-  "checkedAt": "2026-12-17T02:36:58.014Z",
+  "updatedAt": "2026-12-17T08:54:22.670Z",
+  "checkedAt": "2026-12-17T08:54:22.670Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,36 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-el-canning-arma-un-mercedes-benz-de-tc",
-      "title": "El Canning Motorsports arma un Mercedes-Benz de TC | Campeones",
-      "summary": "La estructura bonaerense incorpora a Marcos Quijada y reconfigura una estructura Torino en otra de la marca alemana.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/el-canning-arma-un-mercedes-benz-de-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/05/Canning-Motorsport.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-16T15:19:07.000Z",
-      "addedAt": "2026-12-16T22:15:26.455Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-el-auto-que-fue-al-museo-y-el-que-usara-santero-para-defender-el-titulo-de-tc",
-      "title": "El auto que fue al museo y el que usará Santero para defender el título de TC",
-      "summary": "Del intenso cierre de temporada hasta las categorías que piensa hacer Julián Santero en el 2027 dentro del automovilismo argentino.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/el-auto-que-fue-al-museo-y-el-que-usara-santero-para-defender-el-titulo-de-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Santero-Campeon-Auto-Trofeo-TC-2026-v2.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-14T19:25:09.000Z",
-      "addedAt": "2026-12-15T07:05:49.225Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
     {
       "id": "campeones-com-ar-colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi",
       "title": "Colapinto completó más de 600 Km durante el test de F1 en Abu Dhabi",
@@ -143,6 +113,21 @@
       "addedAt": "2026-12-04T08:16:15.666Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-el-canning-arma-un-mercedes-benz-de-tc",
+      "title": "El Canning Motorsports arma un Mercedes-Benz de TC | Campeones",
+      "summary": "La estructura bonaerense incorpora a Marcos Quijada y reconfigura una estructura Torino en otra de la marca alemana.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/el-canning-arma-un-mercedes-benz-de-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/05/Canning-Motorsport.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-16T15:19:07.000Z",
+      "addedAt": "2026-12-16T22:15:26.455Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-sebastian-salse-se-corono-en-una-dramatica-definicion-del-turismo-4000-argentino",
@@ -353,21 +338,6 @@
       "addedAt": "2026-11-30T10:04:15.228Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-alex-dunne-llega-a-la-indycar",
-      "title": "Alex Dunne llega a la IndyCar",
-      "summary": "El piloto irlandés estará junto al equipo Dale Coyne Racing y estará al volante de un Honda, luego del título conseguido en la FIA Fórmula 2.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/alex-dunne-llega-a-la-indycar/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/alex-dunne-rodin-motorsport.jpg",
-      "body": "El Turismo 4000 Argentino tiene la intención de compartir un par de fechas con cada una de estas especialidades. Los detalles, en la siguiente nota.",
-      "language": "es",
-      "publishedAt": "2026-12-16T17:42:23.000Z",
-      "addedAt": "2026-12-16T22:15:26.791Z",
-      "category": "general",
-      "tag": "Reglamento"
     },
     {
       "id": "campeones-com-ar-revista-campeones-con-santero-campeon-de-tc-y-las-definiciones-de-tn-y-tc2000",
@@ -833,6 +803,21 @@
       "addedAt": "2026-11-21T08:12:15.170Z",
       "category": "general",
       "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-alex-dunne-llega-a-la-indycar",
+      "title": "Alex Dunne llega a la IndyCar",
+      "summary": "El piloto irlandés estará junto al equipo Dale Coyne Racing y estará al volante de un Honda, luego del título conseguido en la FIA Fórmula 2.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/alex-dunne-llega-a-la-indycar/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/alex-dunne-rodin-motorsport.jpg",
+      "body": "El Turismo 4000 Argentino tiene la intención de compartir un par de fechas con cada una de estas especialidades. Los detalles, en la siguiente nota.",
+      "language": "es",
+      "publishedAt": "2026-12-16T17:42:23.000Z",
+      "addedAt": "2026-12-16T22:15:26.791Z",
+      "category": "general",
+      "tag": "Reglamento"
     },
     {
       "id": "campeones-com-ar-nuevos-horarios-de-motogp-en-2027-incluyendo-al-gp-de-la-ciudad-de-buenos-aires",
@@ -2738,13 +2723,43 @@
       "addedAt": "2026-12-17T02:37:03.158Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-en-montmelo-tiago-pernia-quedo-13-en-la-clasificacion-de-tcr-europa",
+      "title": "En Montmeló, Tiago Pernía quedó 13.° en la clasificación de TCR Europa",
+      "summary": "Junto a él varios de los candidatos al título, incluido el líder Marco Butti, tuvieron una buena sesión y deberán remontar posiciones en la primera carrera que se disputa a la hora 12:15 de Argentina.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/en-montmelo-tiago-pernia-quedo-13-en-la-clasificacion-de-tcr-europa/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/10/261024-TCR-T-Pernia.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-10-24T10:21:02.000Z",
+      "addedAt": "2026-12-17T08:54:28.754Z",
+      "category": "argentino",
+      "tag": "Argentino"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-17T02:37:05.827Z",
+      "createdAt": "2026-12-17T08:54:31.172Z",
       "items": [
+        {
+          "id": "www-tycsports-com-automovilismo-mas-reconocimiento-formula-1-para-franco-colapinto-llamo-maestro-de-las-salvadas-id77555",
+          "title": "El video de la Fórmula 1 llamando \"maestro\" a Franco Colapinto",
+          "summary": "Repasando los mejores momentos de la temporada, la cuenta oficial de la Máxima volvió a rendirse ante el talento del argentino.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/mas-reconocimiento-formula-1-para-franco-colapinto-llamo-maestro-de-las-salvadas-id775552.html",
+          "image": "https://media.tycsports.com/files/2026/11/05/1003067/franco-colapinto_1440x810.webp",
+          "body": "Repasando los mejores momentos de la temporada, la cuenta oficial de la Máxima volvió a rendirse ante el talento del argentino.\n\nAgregar a TyC Sports como fuente preferida en Google El video de la F1 llamando \"maestro\" a Franco Colapinto Más allá de las vicisitudes con su Alpine, Franco Colapinto pudo cerrar en lo personal un gran 2026, en el que por fin pudo completar una temporada entera en la Fórmula 1 y continuar demostrando su talento también con resultados.\n\nEste miércoles, la cuenta oficial de La Máxima recopiló algunos de sus mejores momentos en un posteo dedicado exclusivamente a él. \"¿El nuevo maestro de las salvadas\", se preguntó, antes de exponer fragmentos en los que logró dominar el auto como nadie. \"Algunas paradas épicas y un gran control del coche por parte de Franco Colapinto esta temporada\", completó la F1 con un emoji de aplauso como muestra de admiración, en un posteo que celebraron los fanáticos.\n\nEntre las maniobras seleccionadas, no podía faltar cuando esquivó a puro reflejo a Liam Lawson en la largada de Australia, evitando también chocar contra el muro metiendo el auto en un lugar imposible, justo en el inicio de una temporada llena de cuestionamientos a los nuevos coches y reglamento. Un accidente allí habría sido un desastre a varios niveles, teniendo en cuenta además que Lawson se quedó detenido por un problema de batería.\n\nAdemás, la poca fiabilidad del Alpine, en donde los problemas de agarre fueron una constante en todo el año, tuvo como contrapartida que el argentino pudiera lucir su muñeca a la hora de encauzarlo. Así, se lo vio corrigiendo con maestría en España, Brasil y Estados Unidos bajo la lluvia, evitando despistes e impactos contra muros.",
+          "language": "es",
+          "publishedAt": "2026-12-17T03:07:04.000Z",
+          "addedAt": "2026-12-17T08:54:23.576Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
         {
           "id": "www-tycsports-com-automovilismo-el-insolito-pedido-que-recibio-colapinto-y-que-tuvo-que-rechazar-le-dije-que-no-id775524",
           "title": "El insólito pedido que recibió Colapinto y que tuvo que rechazar: \"Le dije que no\"",
@@ -2999,7 +3014,13 @@
           "addedAt": "2026-11-29T19:09:08.298Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "createdAt": "2026-12-17T08:54:31.172Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074-html",
           "title": "Colapinto reveló por qué se subió al avión con el casco de F1 en la mano",
@@ -3014,13 +3035,7 @@
           "addedAt": "2026-11-26T23:20:15.605Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "createdAt": "2026-12-17T02:37:05.827Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-el-elogio-de-briatore-para-colapinto-por-el-sexto-puesto-en-las-vegas-id772568-html",
           "title": "El elogio de Briatore para Colapinto por el sexto puesto en Las Vegas en la F1",
@@ -3275,27 +3290,12 @@
           "addedAt": "2026-11-21T16:16:58.904Z",
           "category": "argentino",
           "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272-ht",
-          "title": "La salvada bajo la lluvia de Colapinto en el inicio del Gran Premio de Las Vegas",
-          "summary": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272.html",
-          "image": "https://media.tycsports.com/files/2026/11/19/1006118/franco-colapinto-alpine-salvada_862x485.webp?v=1",
-          "body": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.\n\nLa salvada de Franco Colapinto en la práctica libre 1 del Gran Premio de Las Vegas de la Fórmula 1. + Seguinos en La primera práctica libre del Gran Premio de Las Vegas de la Fórmula 1 tuvo a la lluvia como su protagonista , un diluvio en el desierto de Nevada que generó condiciones complejas en pista sobre las cuales Franco Colapinto tuvo una gran salvada para evitar un accidente cuando el reloj marcó el final de la sesión.\n\nPese a ser uno de los lugares más áridos en todo Estados Unidos, precipitaciones estuvieron presentes para el comienzo de las acciones del antepenúltimo fin de semana de la categoría reina del automovilismo en la temporada 2026. El trazado se vio afectado de gran manera y ninguno de los 22 pilotos logró marcar un tiempo de vuelta .\n\nYa sin chances de anotar un registro, los dos Alpine salieron a pista y vivieron en carne propia las complejidades en el inicio de las acciones , con Colapinto llevándose todas las miradas con su maniobra para evitar un accidente al sufrir \"aquaplaning\"; cuando los neumáticos pierden adherencia con el asfalto producto del agua.\n\nEn medio de la recta opuesta del circuito previa el argentino se vio obligado a meter un oportuno volantazo para evitar que su monoplaza se estrelle contra la barrera de protección al perder el control de sus ruedas traseras y encontrarse perpendicular a la pared.",
-          "language": "es",
-          "publishedAt": "2026-11-20T02:28:07.000Z",
-          "addedAt": "2026-11-20T03:01:29.459Z",
-          "category": "argentino",
-          "tag": "Franco"
         }
       ]
     },
     {
       "page": 3,
-      "createdAt": "2026-12-17T02:37:05.827Z",
+      "createdAt": "2026-12-17T08:54:31.172Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-cambio-historico-en-la-f1-vuelven-los-v8-id774806-html",
@@ -3401,21 +3401,6 @@
           "addedAt": "2026-12-12T15:47:10.950Z",
           "category": "general",
           "tag": "F1"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-todo-lo-que-queda-en-juego-en-la-f1-id771819-html",
-          "title": "A tres carreras del final, todo lo que queda en juego en la Fórmula 1",
-          "summary": "La Máxima cerrará su temporada con las citas en Las Vegas, Catar y Abu Dabi. Con Antonelli campeón en Pilotos y Mercedes en Constructores, aún restan varias cosas por definirse en la recta final.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/todo-lo-que-queda-en-juego-en-la-f1-id771819.html",
-          "image": "https://media.tycsports.com/files/2026/11/16/1005419/autos_1440x810.webp?v=1",
-          "body": "La Máxima cerrará su temporada con las citas en Las Vegas, Catar y Abu Dabi. Con Antonelli campeón en Pilotos y Mercedes en Constructores, aún restan varias cosas por definirse en la recta final.\n\nLa Fórmula 1 ingresa en la recta final de su temporada 2026. (Photo by Clive Rose/Getty Images) + Seguinos en La Fórmula 1 se acerca al ocaso de su temporada 2026. Este fin de semana en Las Vegas , el siguiente en Catar y el último en Abu Dabi, serán las últimas tres carreras del año. Si bien Kimi Antonelli se consagró como el campeón más joven de la historia y Mercedes se quedó con el Campeonato de Constructores, aún quedan varias cosas en juego en la Máxima.\n\nAunque el piloto italiano de 20 años levantó su primer título en el Gran Premio de México, la lucha por el subcampeonato está al rojo vivo. Actualmente, el tetracampeón de la categoría Max Verstappen marcha segundo con 279 puntos con su Red Bull. Sin embargo, al neerlandés lo siguen muy de cerca: George Russell (Mercedes) con 262 unidades, Lewis Hamilton (Ferrari) con 261, Charles Leclerc (Ferrari) con 249 y Lando Norris (McLaren) con 246.\n\nCon 75 puntos aún en juego, los cinco son aspirantes a quedarse con la medalla de plata y tener el privilegio de asistir a la gala de fin de temporada de la FIA como integrantes del podio, aunque no todos los pilotos parecen estar interesados.\n\nMientras el jefe de equipo de Mercedes, Toto Wolff, dejó en claro que la prioridad de la escudería alemana es asegurar el 1-2 en el campeonato de pilotos, Hamilton y Verstappen se pararon en la vereda opuesta.",
-          "language": "es",
-          "publishedAt": "2026-11-17T02:50:55.000Z",
-          "addedAt": "2026-11-17T08:12:46.039Z",
-          "category": "general",
-          "tag": "Carrera"
         },
         {
           "id": "www-tycsports-com-automovilismo-cadillac-bottas-checo-perez-pilotos-temporada-2027-grilla-id772061-html",
@@ -3566,13 +3551,7 @@
           "addedAt": "2026-10-27T02:27:21.510Z",
           "category": "general",
           "tag": "F1"
-        }
-      ]
-    },
-    {
-      "page": 4,
-      "createdAt": "2026-12-17T02:37:05.827Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-leclerc-esta-por-ser-padre-y-revelo-que-hara-si-su-hijo-nace-durante-un-gran-premio-de-f",
           "title": "Leclerc está por ser padre y reveló qué hará si su hijo nace durante un Gran Premio de F1: \"No creo...\"",
@@ -3587,7 +3566,13 @@
           "addedAt": "2026-10-24T21:13:08.981Z",
           "category": "general",
           "tag": "F1"
-        },
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "createdAt": "2026-12-17T08:54:31.172Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-f1-en-vivo-como-ver-el-gp-de-estados-unidos-por-tv-y-online-id767515-html",
           "title": "F1, EN VIVO: cómo ver las prácticas libres del GP de Estados Unidos por TV y ONLINE",
@@ -3615,6 +3600,21 @@
           "language": "es",
           "publishedAt": "2026-10-22T10:19:16.000Z",
           "addedAt": "2026-10-22T11:40:44.470Z",
+          "category": "general",
+          "tag": "Carrera"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-todo-lo-que-queda-en-juego-en-la-f1-id771819-html",
+          "title": "A tres carreras del final, todo lo que queda en juego en la Fórmula 1",
+          "summary": "La Máxima cerrará su temporada con las citas en Las Vegas, Catar y Abu Dabi. Con Antonelli campeón en Pilotos y Mercedes en Constructores, aún restan varias cosas por definirse en la recta final.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/todo-lo-que-queda-en-juego-en-la-f1-id771819.html",
+          "image": "https://media.tycsports.com/files/2026/11/16/1005419/autos_1440x810.webp?v=1",
+          "body": "La Máxima cerrará su temporada con las citas en Las Vegas, Catar y Abu Dabi. Con Antonelli campeón en Pilotos y Mercedes en Constructores, aún restan varias cosas por definirse en la recta final.\n\nLa Fórmula 1 ingresa en la recta final de su temporada 2026. (Photo by Clive Rose/Getty Images) + Seguinos en La Fórmula 1 se acerca al ocaso de su temporada 2026. Este fin de semana en Las Vegas , el siguiente en Catar y el último en Abu Dabi, serán las últimas tres carreras del año. Si bien Kimi Antonelli se consagró como el campeón más joven de la historia y Mercedes se quedó con el Campeonato de Constructores, aún quedan varias cosas en juego en la Máxima.\n\nAunque el piloto italiano de 20 años levantó su primer título en el Gran Premio de México, la lucha por el subcampeonato está al rojo vivo. Actualmente, el tetracampeón de la categoría Max Verstappen marcha segundo con 279 puntos con su Red Bull. Sin embargo, al neerlandés lo siguen muy de cerca: George Russell (Mercedes) con 262 unidades, Lewis Hamilton (Ferrari) con 261, Charles Leclerc (Ferrari) con 249 y Lando Norris (McLaren) con 246.\n\nCon 75 puntos aún en juego, los cinco son aspirantes a quedarse con la medalla de plata y tener el privilegio de asistir a la gala de fin de temporada de la FIA como integrantes del podio, aunque no todos los pilotos parecen estar interesados.\n\nMientras el jefe de equipo de Mercedes, Toto Wolff, dejó en claro que la prioridad de la escudería alemana es asegurar el 1-2 en el campeonato de pilotos, Hamilton y Verstappen se pararon en la vereda opuesta.",
+          "language": "es",
+          "publishedAt": "2026-11-17T02:50:55.000Z",
+          "addedAt": "2026-11-17T08:12:46.039Z",
           "category": "general",
           "tag": "Carrera"
         },
@@ -3662,6 +3662,21 @@
           "addedAt": "2026-11-13T21:40:15.847Z",
           "category": "general",
           "tag": "Reglamento"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272-ht",
+          "title": "La salvada bajo la lluvia de Colapinto en el inicio del Gran Premio de Las Vegas",
+          "summary": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272.html",
+          "image": "https://media.tycsports.com/files/2026/11/19/1006118/franco-colapinto-alpine-salvada_862x485.webp?v=1",
+          "body": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.\n\nLa salvada de Franco Colapinto en la práctica libre 1 del Gran Premio de Las Vegas de la Fórmula 1. + Seguinos en La primera práctica libre del Gran Premio de Las Vegas de la Fórmula 1 tuvo a la lluvia como su protagonista , un diluvio en el desierto de Nevada que generó condiciones complejas en pista sobre las cuales Franco Colapinto tuvo una gran salvada para evitar un accidente cuando el reloj marcó el final de la sesión.\n\nPese a ser uno de los lugares más áridos en todo Estados Unidos, precipitaciones estuvieron presentes para el comienzo de las acciones del antepenúltimo fin de semana de la categoría reina del automovilismo en la temporada 2026. El trazado se vio afectado de gran manera y ninguno de los 22 pilotos logró marcar un tiempo de vuelta .\n\nYa sin chances de anotar un registro, los dos Alpine salieron a pista y vivieron en carne propia las complejidades en el inicio de las acciones , con Colapinto llevándose todas las miradas con su maniobra para evitar un accidente al sufrir \"aquaplaning\"; cuando los neumáticos pierden adherencia con el asfalto producto del agua.\n\nEn medio de la recta opuesta del circuito previa el argentino se vio obligado a meter un oportuno volantazo para evitar que su monoplaza se estrelle contra la barrera de protección al perder el control de sus ruedas traseras y encontrarse perpendicular a la pared.",
+          "language": "es",
+          "publishedAt": "2026-11-20T02:28:07.000Z",
+          "addedAt": "2026-11-20T03:01:29.459Z",
+          "category": "argentino",
+          "tag": "Franco"
         },
         {
           "id": "www-tycsports-com-automovilismo-la-prediccion-de-la-ia-sobre-el-resultado-de-franco-colapinto-en-el-gp-de-las-vegas-de-l",
@@ -3769,21 +3784,6 @@
           "tag": "Franco"
         },
         {
-          "id": "campeones-com-ar-la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno",
-          "title": "La Pick Up campeona de Canapino ya tiene nuevo dueño",
-          "summary": "Walter Pérez, uno de los titulares del Canning Motorsport, confirmó que la unidad ya está en el equipo de Christian Pereyra, donde desembarcará el arrecifeño desde 2027.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Canapino-TCPK-2026.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-16T17:26:37.000Z",
-          "addedAt": "2026-12-16T22:15:26.458Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-la-formula-1-planea-un-historico-cambio-que-podria-afectar-a-alpine-id772633-html",
           "title": "La Fórmula 1 planea un histórico cambio que podría afectar a Alpine",
           "summary": "En las última horas trascendió que la categoría reina del automovilismo a nivel mundial se plantea poner un límite a los fabricantes de motores desde la temporada 2030, situación que podría obligar al equipo de Franco Colapinto a dejar su alianza con Mercedes.",
@@ -3847,7 +3847,7 @@
     },
     {
       "page": 5,
-      "createdAt": "2026-12-17T02:37:05.827Z",
+      "createdAt": "2026-12-17T08:54:31.172Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-sin-filtro-tras-el-gp-de-abu-dabi-fue-la-peor-largada-del-ano-y-su-balance-de-",
@@ -3985,6 +3985,21 @@
           "tag": "Franco"
         },
         {
+          "id": "campeones-com-ar-la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno",
+          "title": "La Pick Up campeona de Canapino ya tiene nuevo dueño",
+          "summary": "Walter Pérez, uno de los titulares del Canning Motorsport, confirmó que la unidad ya está en el equipo de Christian Pereyra, donde desembarcará el arrecifeño desde 2027.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Canapino-TCPK-2026.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-16T17:26:37.000Z",
+          "addedAt": "2026-12-16T22:15:26.458Z",
+          "category": "argentino",
+          "tag": "Argentino"
+        },
+        {
           "id": "campeones-com-ar-tc-pick-up-en-la-plata-werner-no-se-rinde-y-se-impone-en-la-serie",
           "title": "TC Pick Up en La Plata: Werner fue recargado y Santero se llevó la serie",
           "summary": "El piloto oficial Foton había doblegado a Agustín Canapino (Chevrolet S10) en la largada pero resultó penalizado con 4 puestos y el mendocino heredó la victoria con la Ford Ranger del DBG Motorsport. El “Titán” finalmente terminó 2º.",
@@ -4103,21 +4118,6 @@
           "addedAt": "2026-12-10T01:46:23.564Z",
           "category": "argentino",
           "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-sirvio-a-la-patria-y-lleva-la-bandera-argentina-con-su-otra-pasion-a-las-carreras-mas-variadas",
-          "title": "Sirvió a la patria y lleva la bandera argentina con su otra pasión a las carreras más variadas",
-          "summary": "A los 66 años José Luis Tolosa sigue armando cuidadosas agendas de viaje para estar presente en sitios históricos del deporte motor.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/sirvio-a-la-patria-y-lleva-la-bandera-argentina-con-su-otra-pasion-a-las-carreras-mas-variadas/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Citroen-Tolosa-01.jpeg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-09T15:00:57.000Z",
-          "addedAt": "2026-12-10T01:46:26.065Z",
-          "category": "argentino",
-          "tag": "Argentino"
         }
       ]
     }
