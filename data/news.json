@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T20:00:00.450Z",
-  "checkedAt": "2026-12-17T20:00:00.450Z",
+  "updatedAt": "2026-12-17T23:32:39.176Z",
+  "checkedAt": "2026-12-17T23:32:39.176Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,21 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-puma-energy-rally-team-experiencia-con-un-campeon-mundial-en-argentina",
-      "title": "Puma Energy Rally Team: Experiencia con un campeón mundial en Argentina",
-      "summary": "El Rally Dakar 2027 está cada vez más cerca y se prepara Jeremías González Ferioli dando el salto a la clase Challenger.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/puma-energy-rally-team-experiencia-con-un-campeon-mundial-en-argentina/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Puma-Energy-Lucas-Smart-y-Jeremias-Gonzalez-Ferioli.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-17T15:57:49.000Z",
-      "addedAt": "2026-12-17T20:00:03.013Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
     {
       "id": "campeones-com-ar-colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi",
       "title": "Colapinto completó más de 600 Km durante el test de F1 en Abu Dhabi",
@@ -190,36 +175,6 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-novedades-del-4000-argentino-para-el-cierre-del-ano-y-lo-que-viene-en-2027",
-      "title": "Novedades del 4000 Argentino para el cierre del año y lo que viene en 2027",
-      "summary": "José Luis López, presidente de la categoría, contó en Campeones la intención de la categoría de viajar al interior del país junto a especialidades nacionales. Los detalles en la nota.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/novedades-del-4000-argentino-para-el-cierre-del-ano-y-lo-que-viene-en-2027/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/04/TURISMO-4000-ARGENTINO.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-10T21:05:50.000Z",
-      "addedAt": "2026-12-11T08:00:25.423Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-en-san-luis-se-aguarda-por-el-cierre-del-campeonato-2026-de-rally-argentino",
-      "title": "En San Luis se aguarda por el cierre del campeonato 2026 de Rally Argentino",
-      "summary": "La competencia definirá los títulos de campeón en las cinco divisionales, en RC2, Federico Villagra supera al local Miguel Baldoni por 36.5 puntos.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/en-san-luis-se-aguarda-por-el-cierre-del-campeonato-2026-de-rally-argentino/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261201-Rally-Argentino.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-10T20:17:15.000Z",
-      "addedAt": "2026-12-11T08:00:25.894Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
       "id": "campeones-com-ar-colapinto-destaco-la-importancia-de-conocer-los-neumaticos-del-2027",
       "title": "Colapinto destacó la importancia de conocer los neumáticos del 2027",
       "summary": "Acumuló tantos kilómetros como el equivalente a dos carreras de Fórmula 1 y valoró el día de trabajo sobre el Alpine.",
@@ -280,17 +235,17 @@
       "tag": "Franco"
     },
     {
-      "id": "campeones-com-ar-mucha-actividad-de-turismo-carretera-en-la-plata",
-      "title": "Mucha actividad de Turismo Carretera en La Plata",
-      "summary": "Últimas pruebas y \"Sponsor Day\" ocupan a los equipos de Turismo Carretera, que ya se mueven de cara al 2027 y aprovechan diciembre para las últimas actividades en pista.",
+      "id": "campeones-com-ar-especial-panel-de-lujo-y-repaso-de-la-temporada-2026-de-la-formula-1",
+      "title": "ESPECIAL: Panel de lujo y repaso de la temporada 2026 de la Fórmula 1",
+      "summary": "En el especial de Fórmula 1 transmitido por Campeones, Jorge Legnani, “Lonchi” Legnani, Alberto Juárez, Pablo Vignone y Adrián Puente analizaron lo que dejó el año de la \"Máxima\".",
       "source": "Campeones",
       "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/mucha-actividad-de-turismo-carretera-en-la-plata/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/la-plata-autodromo.jpg",
+      "url": "https://campeones.com.ar/especial-panel-de-lujo-y-repaso-de-la-temporada-2026-de-la-formula-1/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/maxresdefault.webp",
       "body": "",
       "language": "es",
-      "publishedAt": "2026-12-17T17:00:50.000Z",
-      "addedAt": "2026-12-17T20:00:02.610Z",
+      "publishedAt": "2026-12-17T21:25:25.000Z",
+      "addedAt": "2026-12-17T23:32:41.340Z",
       "category": "general",
       "tag": "F1"
     },
@@ -353,6 +308,21 @@
       "addedAt": "2026-11-30T10:04:15.228Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-mucha-actividad-de-turismo-carretera-en-la-plata",
+      "title": "Mucha actividad de Turismo Carretera en La Plata",
+      "summary": "Últimas pruebas y \"Sponsor Day\" ocupan a los equipos de Turismo Carretera, que ya se mueven de cara al 2027 y aprovechan diciembre para las últimas actividades en pista.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/mucha-actividad-de-turismo-carretera-en-la-plata/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/la-plata-autodromo.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-17T17:00:50.000Z",
+      "addedAt": "2026-12-17T20:00:02.610Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-primeros-giros-de-chapur-con-el-mustang-de-tc",
@@ -1026,6 +996,36 @@
       "language": "es",
       "publishedAt": "2026-12-03T14:41:52.000Z",
       "addedAt": "2026-12-04T08:16:17.135Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-novedades-del-4000-argentino-para-el-cierre-del-ano-y-lo-que-viene-en-2027",
+      "title": "Novedades del 4000 Argentino para el cierre del año y lo que viene en 2027",
+      "summary": "José Luis López, presidente de la categoría, contó en Campeones la intención de la categoría de viajar al interior del país junto a especialidades nacionales. Los detalles en la nota.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/novedades-del-4000-argentino-para-el-cierre-del-ano-y-lo-que-viene-en-2027/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/04/TURISMO-4000-ARGENTINO.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-10T21:05:50.000Z",
+      "addedAt": "2026-12-11T08:00:25.423Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-en-san-luis-se-aguarda-por-el-cierre-del-campeonato-2026-de-rally-argentino",
+      "title": "En San Luis se aguarda por el cierre del campeonato 2026 de Rally Argentino",
+      "summary": "La competencia definirá los títulos de campeón en las cinco divisionales, en RC2, Federico Villagra supera al local Miguel Baldoni por 36.5 puntos.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/en-san-luis-se-aguarda-por-el-cierre-del-campeonato-2026-de-rally-argentino/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261201-Rally-Argentino.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-10T20:17:15.000Z",
+      "addedAt": "2026-12-11T08:00:25.894Z",
       "category": "argentino",
       "tag": "Argentino"
     },
@@ -2545,21 +2545,6 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-esta-noche-grandes-campeones-69",
-      "title": "Esta noche: Grandes Campeones",
-      "summary": "Martes a las 22 hs: Osvaldo «Cocho» López, Ángel Guerra, Gabriel Raies y José Luis Di Palma por El Garage TV y en simultáneo por nuestra web.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/esta-noche-grandes-campeones-69/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2025/02/GRANDES-CAMPEONES-2025-GUERRA-COCHO-LOPEZ-RAIES-DI-PALMA.jpeg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-17T20:50:58.000Z",
-      "addedAt": "2026-11-17T23:58:22.724Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-agustin-canapino-gano-la-final-del-turismo-carretera-en-neuquen-en-una-carrera-accidenta",
       "title": "Agustín Canapino ganó la final del Turismo Carretera en Neuquén en una carrera accidentada",
       "summary": "El Titán de Arrecifes aprovechó el problema que tuvo Matías Rossi y se convirtió en el primer piloto en ganar dos veces en ese autódromo.",
@@ -2738,12 +2723,27 @@
       "addedAt": "2026-12-10T15:59:52.888Z",
       "category": "general",
       "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-los-cambios-aerodinamicos-del-turismo-carretera-2000-para-la-temporada-2027",
+      "title": "Los cambios aerodinámicos del Turismo Carretera 2000 para la temporada 2027",
+      "summary": "Se aprobó la configuración técnica que tendrán los vehículos y oficializó las primeras novedades reglamentarias.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-cambios-aerodinamicos-del-turismo-carretera-2000-para-la-temporada-2027/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/TURCAR2000-TURISMO-CARRETERA-2000-AERODINAMICA-KIT.jpeg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-02T12:16:29.000Z",
+      "addedAt": "2026-12-17T23:32:46.244Z",
+      "category": "general",
+      "tag": "F1"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-17T20:00:11.462Z",
+      "createdAt": "2026-12-17T23:32:46.575Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402-html",
@@ -2772,21 +2772,6 @@
           "language": "es",
           "publishedAt": "2026-12-17T03:07:04.000Z",
           "addedAt": "2026-12-17T08:54:23.576Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-el-insolito-pedido-que-recibio-colapinto-y-que-tuvo-que-rechazar-le-dije-que-no-id775524",
-          "title": "El insólito pedido que recibió Colapinto y que tuvo que rechazar: \"Le dije que no\"",
-          "summary": "Una fanática le pidió al piloto argentino de Alpine &iexcl;que le firme la cara! El joven pilarense rechazó la petición.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/el-insolito-pedido-que-recibio-colapinto-y-que-tuvo-que-rechazar-le-dije-que-no-id775524.html",
-          "image": "https://media.tycsports.com/files/2026/12/16/1011925/el-insolito-pedido-que-recibio-colapinto-y-que-tuvo-que-rechazar-le-dije-que-no-1_416x234.webp",
-          "body": "Una fanática le pidió al piloto argentino de Alpine ¡que le firme la cara! El joven pilarense rechazó la petición.\n\nAgregar a TyC Sports como fuente preferida en Google El insólito pedido que recibió Colapinto y que tuvo que rechazar: \"Le dije que no\" Franco Colapinto ya disfruta de sus vacaciones tras su tercera temporada en la Fórmula 1. Y, en un encuentro con fanáticos, recibió un insólito pedido, que finalmente rechazó...\n\nEl piloto argentino de Alpine participó de un evento junto a Pierre Gasly, su compañero de equipo. Allí, firmaron camisetas y distintos objetos que les acercaron. En ese momento, una fanática sorprendió a Franco Colapinto con un pedido más que llamativo: quería que el joven pilarense ¡le firme la cara!\n\n\"Le dije que no\", expresó el piloto argentino de Alpine. Por su parte, Pierre Gasly, dejó en claro que no tenía problemas en acceder: \"A mí no me importa\". En ese encuentro con fanáticos, al francés le acercaron una guitarra, mientras que a Colapinto le dieron una camiseta de la Selección Argentina con el número 43, su dorsal en la Fórmula 1.\n\nEl pilarense ya disfruta sus vacaciones y deberá esperar algunos meses hasta retomar la actividad oficial en la Fórmula 1: la próxima temporada iniciará el fin del 14 de marzo de 2027, con el Gran Premio de Bahréin.",
-          "language": "es",
-          "publishedAt": "2026-12-16T20:27:53.000Z",
-          "addedAt": "2026-12-16T22:15:24.782Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2832,6 +2817,21 @@
           "language": "es",
           "publishedAt": "2026-11-21T02:46:39.000Z",
           "addedAt": "2026-11-21T08:12:15.021Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-el-insolito-pedido-que-recibio-colapinto-y-que-tuvo-que-rechazar-le-dije-que-no-id775524",
+          "title": "El insólito pedido que recibió Colapinto y que tuvo que rechazar: \"Le dije que no\"",
+          "summary": "Una fanática le pidió al piloto argentino de Alpine &iexcl;que le firme la cara! El joven pilarense rechazó la petición.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/el-insolito-pedido-que-recibio-colapinto-y-que-tuvo-que-rechazar-le-dije-que-no-id775524.html",
+          "image": "https://media.tycsports.com/files/2026/12/16/1011925/el-insolito-pedido-que-recibio-colapinto-y-que-tuvo-que-rechazar-le-dije-que-no-1_416x234.webp",
+          "body": "Una fanática le pidió al piloto argentino de Alpine ¡que le firme la cara! El joven pilarense rechazó la petición.\n\nAgregar a TyC Sports como fuente preferida en Google El insólito pedido que recibió Colapinto y que tuvo que rechazar: \"Le dije que no\" Franco Colapinto ya disfruta de sus vacaciones tras su tercera temporada en la Fórmula 1. Y, en un encuentro con fanáticos, recibió un insólito pedido, que finalmente rechazó...\n\nEl piloto argentino de Alpine participó de un evento junto a Pierre Gasly, su compañero de equipo. Allí, firmaron camisetas y distintos objetos que les acercaron. En ese momento, una fanática sorprendió a Franco Colapinto con un pedido más que llamativo: quería que el joven pilarense ¡le firme la cara!\n\n\"Le dije que no\", expresó el piloto argentino de Alpine. Por su parte, Pierre Gasly, dejó en claro que no tenía problemas en acceder: \"A mí no me importa\". En ese encuentro con fanáticos, al francés le acercaron una guitarra, mientras que a Colapinto le dieron una camiseta de la Selección Argentina con el número 43, su dorsal en la Fórmula 1.\n\nEl pilarense ya disfruta sus vacaciones y deberá esperar algunos meses hasta retomar la actividad oficial en la Fórmula 1: la próxima temporada iniciará el fin del 14 de marzo de 2027, con el Gran Premio de Bahréin.",
+          "language": "es",
+          "publishedAt": "2026-12-16T20:27:53.000Z",
+          "addedAt": "2026-12-16T22:15:24.782Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2892,21 +2892,6 @@
           "language": "es",
           "publishedAt": "2026-12-11T14:36:00.000Z",
           "addedAt": "2026-12-12T01:25:07.493Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-importante-estadistica-formula-1-que-pone-franco-colapinto-entre-tres-mejores-ano-id7748",
-          "title": "La importante estadística de la Fórmula 1 que pone a Franco Colapinto entre los tres mejores del año",
-          "summary": "Un relevamiento comparó los ingresos estimados de los competidores con sus resultados deportivos y ubicó al argentino en el podio de la efectividad.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/importante-estadistica-formula-1-que-pone-franco-colapinto-entre-tres-mejores-ano-id774832.html",
-          "image": "https://media.tycsports.com/files/2026/11/19/1006062/franco-colapinto_416x234.webp?v=1",
-          "body": "Un relevamiento comparó los ingresos estimados de los competidores con sus resultados deportivos y ubicó al argentino en el podio de la efectividad.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto. Un ranking que puso bajo la lupa la relación entre los ingresos y el rendimiento deportivo en la Fórmula 1 dejó a Franco Colapinto en una posición nada despreciable. El piloto argentino de Alpine terminó tercero entre los competidores más eficientes de la temporada 2026, con un costo estimado de 21 mil dólares por cada punto conseguido.\n\nLa clasificación fue elaborada a partir de los ingresos de cada competidor, incluidos salarios y bonificaciones, en relación con las unidades obtenidas durante el campeonato. La metodología, atribuida a Forbes, permite medir cuánto dinero representó cada punto sumado. Cuanto menor es la cifra, más favorable resulta la relación costo-beneficio. El primer lugar quedó en manos de Liam Lawson, de Racing Bulls, con apenas 11 mil dólares por unidad, luego de conseguir 91 puntos. Su compañero de equipo, Arvid Lindblad, ocupó el segundo escalón con 20 mil por punto y 38 unidades acumuladas. Con 35 puntos y un costo de 21 mil dólares por cada uno, el argentino completó el podio y se metió entre los tres pilotos con mejores números de toda la grilla bajo este criterio.\n\nDetrás del representante de Alpine aparecen Isack Hadjar, con 38 mil dólares, y Oliver Bearman, con 42 mil. También integran los primeros puestos Kimi Antonelli (66 mil), Oscar Piastri (85 mil), George Russell (100 mil), Charles Leclerc (120 mil) y Gabriel Bortoleto (133 mil).\n\nMás atrás figuran nombres de peso como Lando Norris, Max Verstappen y Pierre Gasly , compañero del pilarense, cuyos costos por unidad se ubicaron entre los 157 mil y los 231 mil dólares.",
-          "language": "es",
-          "publishedAt": "2026-12-10T21:07:15.000Z",
-          "addedAt": "2026-12-11T08:00:23.384Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3014,13 +2999,7 @@
           "addedAt": "2026-11-29T19:09:08.298Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "createdAt": "2026-12-17T20:00:11.462Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074-html",
           "title": "Colapinto reveló por qué se subió al avión con el casco de F1 en la mano",
@@ -3035,7 +3014,13 @@
           "addedAt": "2026-11-26T23:20:15.605Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "createdAt": "2026-12-17T23:32:46.575Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-el-elogio-de-briatore-para-colapinto-por-el-sexto-puesto-en-las-vegas-id772568-html",
           "title": "El elogio de Briatore para Colapinto por el sexto puesto en Las Vegas en la F1",
@@ -3108,21 +3093,6 @@
           "language": "es",
           "publishedAt": "2026-11-19T23:42:45.000Z",
           "addedAt": "2026-11-20T03:01:29.705Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-formula-1-alpine-mejora-motor-franco-colapinto-gran-premio-de-las-vegas-id771939-html",
-          "title": "Alpine prepara una especial mejora de motor para Colapinto en Las Vegas",
-          "summary": "La actualización llegará este fin de semana gracias al desarrollo de Mercedes y podrá ser utilizada por los dos pilotos de la escudería francesa sin recibir penalizaciones en la grilla.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/formula-1-alpine-mejora-motor-franco-colapinto-gran-premio-de-las-vegas-id771939.html",
-          "image": "https://media.tycsports.com/files/2026/11/11/1004163/franco-colapinto_1440x810.webp",
-          "body": "La actualización llegará este fin de semana gracias al desarrollo de Mercedes y podrá ser utilizada por los dos pilotos de la escudería francesa sin recibir penalizaciones en la grilla.\n\nFranco Colapinto, piloto de Alpine. (Clive Mason/Getty Images) + Seguinos en Alpine tendrá una novedad importante en sus dos monoplazas para el Gran Premio de Las Vegas de Fórmula 1. Franco Colapinto y Pierre Gasly contarán con una evolución del motor Mercedes que se estrenará este fin de semana y que representa una oportunidad para mejorar el rendimiento de los A526 en el tramo final de la temporada.\n\nLa actualización forma parte del programa ADUO (Unidad de Desarrollo Adicional), implementado por la FIA para reducir las diferencias de rendimiento entre los fabricantes de motores. Después de analizar las unidades de potencia de los cinco proveedores de la categoría, el organismo habilitó a Mercedes a desarrollar dos evoluciones adicionales, una para 2026 y otra para 2027.\n\nEn la última evaluación, el impulsor de Red Bull Powertrains-Ford fue identificado como el más potente en su motor de combustión interna. Por su parte, Mercedes quedó entre un 2% y un 4% por debajo de la referencia , una diferencia que le permitió acceder a nuevas oportunidades de desarrollo.\n\nSegún informó Infobae, la primera actualización estará disponible en Las Vegas y contempla una mejora en el turbocompresor . Sin embargo, Mercedes decidió implementarla solamente en el auto de Kimi Antonelli, mientras que George Russell continuará con la especificación anterior para evitar una penalización de cinco puestos en la grilla de largada.",
-          "language": "es",
-          "publishedAt": "2026-11-17T23:06:10.000Z",
-          "addedAt": "2026-11-17T23:58:21.640Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3290,28 +3260,43 @@
           "addedAt": "2026-11-22T08:52:26.643Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-la-frustracion-de-colapinto-tras-terminar-decimo-en-la-clasificacion-de-las-vegas-estaba",
+          "title": "La frustración de Colapinto tras terminar décimo en la clasificación de Las Vegas: \"Estábamos para mucho más\"",
+          "summary": "El piloto argentino no se quedó conforme con su rendimiento en la instancia previa a la carrera en Estados Unidos. La temperatura de los neumáticos, un factor que conspiró en su contra.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/la-frustracion-de-colapinto-tras-terminar-decimo-en-la-clasificacion-de-las-vegas-estabamos-para-mucho-mas-id772468.html",
+          "image": "https://media.tycsports.com/files/2026/11/21/1006421/colapinto-qualy-las-vegas_1440x810.webp",
+          "body": "El piloto argentino no se quedó conforme con su rendimiento en la instancia previa a la carrera en Estados Unidos. La temperatura de los neumáticos, un factor que conspiró en su contra.\n\nColapinto tras su clasificación en Las Vegas (Getty Images). + Seguinos en El final del año se acerca y la vara sube para Franco Colapinto en la Fórmula 1 . Tanto que un décimo puesto en la clasificación de Las Vegas, en otro contexto un resultado más que destacado, fue objeto de la frustración del piloto argentino de Alpine. Y del deseo de ir por más en la carrera, que se disputará este domingo a la 1.00.\n\n\"Conforme no estoy, obviamente, porque estábamos para mucho más. Es una pena haber quedado tan atrás en la Q3 porque estábamos competitivos, pero siento que en ningún momento de la clasificación pusimos el auto a punto\" , analizó el oriundo de Pilar, cuya actuación estuvo condicionada por una puesta a punto deficitaria de los neumáticos.\n\nEn relación a este inconvienente, Colapinto disparó: \"Las gomas, muy frías, no entraban en temperatura. Es un desastre. Una pena porque el potencial estaba, pero habrá que avanzar en la carrera\" . La declaración de Franco deja en claro que un correcto estado de las cuatro lo podría haber llevado a luchar mucho más arriba.\n\nSin embargo, también reflexionó positivamente sobre el rendimiento del A526 en las curvas: \"Tenemos buena velocidad en las rectas, lo cual es positivo. Hay que intentar poner todo junto y vamos a hacer una buena carrera, sobre todo si tenemos una buena largada\".",
+          "language": "es",
+          "publishedAt": "2026-11-21T10:54:58.000Z",
+          "addedAt": "2026-11-21T16:16:58.904Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272-ht",
+          "title": "La salvada bajo la lluvia de Colapinto en el inicio del Gran Premio de Las Vegas",
+          "summary": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272.html",
+          "image": "https://media.tycsports.com/files/2026/11/19/1006118/franco-colapinto-alpine-salvada_862x485.webp?v=1",
+          "body": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.\n\nLa salvada de Franco Colapinto en la práctica libre 1 del Gran Premio de Las Vegas de la Fórmula 1. + Seguinos en La primera práctica libre del Gran Premio de Las Vegas de la Fórmula 1 tuvo a la lluvia como su protagonista , un diluvio en el desierto de Nevada que generó condiciones complejas en pista sobre las cuales Franco Colapinto tuvo una gran salvada para evitar un accidente cuando el reloj marcó el final de la sesión.\n\nPese a ser uno de los lugares más áridos en todo Estados Unidos, precipitaciones estuvieron presentes para el comienzo de las acciones del antepenúltimo fin de semana de la categoría reina del automovilismo en la temporada 2026. El trazado se vio afectado de gran manera y ninguno de los 22 pilotos logró marcar un tiempo de vuelta .\n\nYa sin chances de anotar un registro, los dos Alpine salieron a pista y vivieron en carne propia las complejidades en el inicio de las acciones , con Colapinto llevándose todas las miradas con su maniobra para evitar un accidente al sufrir \"aquaplaning\"; cuando los neumáticos pierden adherencia con el asfalto producto del agua.\n\nEn medio de la recta opuesta del circuito previa el argentino se vio obligado a meter un oportuno volantazo para evitar que su monoplaza se estrelle contra la barrera de protección al perder el control de sus ruedas traseras y encontrarse perpendicular a la pared.",
+          "language": "es",
+          "publishedAt": "2026-11-20T02:28:07.000Z",
+          "addedAt": "2026-11-20T03:01:29.459Z",
+          "category": "argentino",
+          "tag": "Franco"
         }
       ]
     },
     {
       "page": 3,
-      "createdAt": "2026-12-17T20:00:11.462Z",
+      "createdAt": "2026-12-17T23:32:46.575Z",
       "items": [
-        {
-          "id": "www-tycsports-com-automovilismo-checo-perez-anticipo-la-fecha-en-la-que-se-retirara-de-la-formula-1-id774837-html",
-          "title": "El histórico de la F1 que le puso fecha a su retiro",
-          "summary": "El piloto mexicano dio a conocer el momento en el cual imagina poner punto final a su ilustre carrera en la categoría reina del automovilismo a nivel mundial.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/checo-perez-anticipo-la-fecha-en-la-que-se-retirara-de-la-formula-1-id774837.html",
-          "image": "https://media.tycsports.com/files/2026/12/10/1010817/sergio-checo-perez-lewis-hamilton-_1440x810.webp?v=1",
-          "body": "El piloto mexicano dio a conocer el momento en el cual imagina poner punto final a su ilustre carrera en la categoría reina del automovilismo a nivel mundial.\n\nAgregar a TyC Sports como fuente preferida en Google Sergio \"Checo\" Pérez, junto a Lewis Hamilton durante la temporada 2026 de la Fórmula 1. (Minas Panagiotakis/Getty Images) Sergio \"Checo\" Pérez le puso fecha a su retiro de la Fórmula 1 . El histórico piloto mexicano renovó su contrato con Cadillac y afirmó que dejará la categoría reina una vez que el mismo llegue a su fin al finalizar la temporada 2029, a casi veinte años de su debut.\n\n\"Este es mi último capítulo en la Fórmula 1\" , inició en diálogo con RacingNews365 antes de entrar en detalles sobre lo que motivo a esta fuerte decisión: \"Ojalá pudiera, pero no dispongo de ese tiempo, porque para mí, mi familia y mis hijos son la prioridad número uno. Al igual que Fernando (Alonso), podría quedarme fácilmente, ya que es mi pasión; es lo que me encanta. Es algo fantástico, pero estoy llegando a una edad en la que ya no valdrá la pena\" , remarcó el oriundo de Guadalajara, que el próximo 26 de enero cumplirá 37 años .\n\n\"Prefiero poder pasar más tiempo con mis hijos, porque esos años no volverán jamás; así que, para mí, está claro. Esta es mi última etapa. Estaré tres años más. Es mucho tiempo, si lo piensas bien. Es un periodo largo. A estas alturas, cada año se siente como si fueran cinco\" , se sinceró.\n\nDesde su inicio en la F1 como piloto de Sauber en la temporada 2011 , el mexicano no tardó en volverse una de las caras principales de la categoría con 308 grandes premios, en los que logró seis victorias, tres pole position y 39 podios .",
-          "language": "es",
-          "publishedAt": "2026-12-10T22:16:19.000Z",
-          "addedAt": "2026-12-11T08:00:23.129Z",
-          "category": "general",
-          "tag": "Carrera"
-        },
         {
           "id": "www-tycsports-com-automovilismo-checo-perez-sancion-formula-1-gp-de-qatar-id772575-html",
           "title": "Un piloto de F1 recibió una sanción y perderá cinco lugares en el próximo GP de Qatar",
@@ -3386,6 +3371,21 @@
           "addedAt": "2026-12-11T08:00:23.748Z",
           "category": "general",
           "tag": "Reglamento"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-checo-perez-anticipo-la-fecha-en-la-que-se-retirara-de-la-formula-1-id774837-html",
+          "title": "El histórico de la F1 que le puso fecha a su retiro",
+          "summary": "El piloto mexicano dio a conocer el momento en el cual imagina poner punto final a su ilustre carrera en la categoría reina del automovilismo a nivel mundial.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/checo-perez-anticipo-la-fecha-en-la-que-se-retirara-de-la-formula-1-id774837.html",
+          "image": "https://media.tycsports.com/files/2026/12/10/1010817/sergio-checo-perez-lewis-hamilton-_1440x810.webp?v=1",
+          "body": "El piloto mexicano dio a conocer el momento en el cual imagina poner punto final a su ilustre carrera en la categoría reina del automovilismo a nivel mundial.\n\nAgregar a TyC Sports como fuente preferida en Google Sergio \"Checo\" Pérez, junto a Lewis Hamilton durante la temporada 2026 de la Fórmula 1. (Minas Panagiotakis/Getty Images) Sergio \"Checo\" Pérez le puso fecha a su retiro de la Fórmula 1 . El histórico piloto mexicano renovó su contrato con Cadillac y afirmó que dejará la categoría reina una vez que el mismo llegue a su fin al finalizar la temporada 2029, a casi veinte años de su debut.\n\n\"Este es mi último capítulo en la Fórmula 1\" , inició en diálogo con RacingNews365 antes de entrar en detalles sobre lo que motivo a esta fuerte decisión: \"Ojalá pudiera, pero no dispongo de ese tiempo, porque para mí, mi familia y mis hijos son la prioridad número uno. Al igual que Fernando (Alonso), podría quedarme fácilmente, ya que es mi pasión; es lo que me encanta. Es algo fantástico, pero estoy llegando a una edad en la que ya no valdrá la pena\" , remarcó el oriundo de Guadalajara, que el próximo 26 de enero cumplirá 37 años .\n\n\"Prefiero poder pasar más tiempo con mis hijos, porque esos años no volverán jamás; así que, para mí, está claro. Esta es mi última etapa. Estaré tres años más. Es mucho tiempo, si lo piensas bien. Es un periodo largo. A estas alturas, cada año se siente como si fueran cinco\" , se sinceró.\n\nDesde su inicio en la F1 como piloto de Sauber en la temporada 2011 , el mexicano no tardó en volverse una de las caras principales de la categoría con 308 grandes premios, en los que logró seis victorias, tres pole position y 39 podios .",
+          "language": "es",
+          "publishedAt": "2026-12-10T22:16:19.000Z",
+          "addedAt": "2026-12-11T08:00:23.129Z",
+          "category": "general",
+          "tag": "Carrera"
         },
         {
           "id": "www-tycsports-com-automovilismo-la-historia-del-gp-de-dallas-1984-la-carrera-mas-insolita-de-la-f1-id774641-html",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-17T20:00:11.462Z",
+      "createdAt": "2026-12-17T23:32:46.575Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-clay-regazzoni-subcampeon-del-mundo-f1-paraplejico-dakar-muerte-choque-tragico-op-id7673",
@@ -3664,36 +3664,6 @@
           "tag": "Reglamento"
         },
         {
-          "id": "www-tycsports-com-automovilismo-la-frustracion-de-colapinto-tras-terminar-decimo-en-la-clasificacion-de-las-vegas-estaba",
-          "title": "La frustración de Colapinto tras terminar décimo en la clasificación de Las Vegas: \"Estábamos para mucho más\"",
-          "summary": "El piloto argentino no se quedó conforme con su rendimiento en la instancia previa a la carrera en Estados Unidos. La temperatura de los neumáticos, un factor que conspiró en su contra.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/la-frustracion-de-colapinto-tras-terminar-decimo-en-la-clasificacion-de-las-vegas-estabamos-para-mucho-mas-id772468.html",
-          "image": "https://media.tycsports.com/files/2026/11/21/1006421/colapinto-qualy-las-vegas_1440x810.webp",
-          "body": "El piloto argentino no se quedó conforme con su rendimiento en la instancia previa a la carrera en Estados Unidos. La temperatura de los neumáticos, un factor que conspiró en su contra.\n\nColapinto tras su clasificación en Las Vegas (Getty Images). + Seguinos en El final del año se acerca y la vara sube para Franco Colapinto en la Fórmula 1 . Tanto que un décimo puesto en la clasificación de Las Vegas, en otro contexto un resultado más que destacado, fue objeto de la frustración del piloto argentino de Alpine. Y del deseo de ir por más en la carrera, que se disputará este domingo a la 1.00.\n\n\"Conforme no estoy, obviamente, porque estábamos para mucho más. Es una pena haber quedado tan atrás en la Q3 porque estábamos competitivos, pero siento que en ningún momento de la clasificación pusimos el auto a punto\" , analizó el oriundo de Pilar, cuya actuación estuvo condicionada por una puesta a punto deficitaria de los neumáticos.\n\nEn relación a este inconvienente, Colapinto disparó: \"Las gomas, muy frías, no entraban en temperatura. Es un desastre. Una pena porque el potencial estaba, pero habrá que avanzar en la carrera\" . La declaración de Franco deja en claro que un correcto estado de las cuatro lo podría haber llevado a luchar mucho más arriba.\n\nSin embargo, también reflexionó positivamente sobre el rendimiento del A526 en las curvas: \"Tenemos buena velocidad en las rectas, lo cual es positivo. Hay que intentar poner todo junto y vamos a hacer una buena carrera, sobre todo si tenemos una buena largada\".",
-          "language": "es",
-          "publishedAt": "2026-11-21T10:54:58.000Z",
-          "addedAt": "2026-11-21T16:16:58.904Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272-ht",
-          "title": "La salvada bajo la lluvia de Colapinto en el inicio del Gran Premio de Las Vegas",
-          "summary": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272.html",
-          "image": "https://media.tycsports.com/files/2026/11/19/1006118/franco-colapinto-alpine-salvada_862x485.webp?v=1",
-          "body": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.\n\nLa salvada de Franco Colapinto en la práctica libre 1 del Gran Premio de Las Vegas de la Fórmula 1. + Seguinos en La primera práctica libre del Gran Premio de Las Vegas de la Fórmula 1 tuvo a la lluvia como su protagonista , un diluvio en el desierto de Nevada que generó condiciones complejas en pista sobre las cuales Franco Colapinto tuvo una gran salvada para evitar un accidente cuando el reloj marcó el final de la sesión.\n\nPese a ser uno de los lugares más áridos en todo Estados Unidos, precipitaciones estuvieron presentes para el comienzo de las acciones del antepenúltimo fin de semana de la categoría reina del automovilismo en la temporada 2026. El trazado se vio afectado de gran manera y ninguno de los 22 pilotos logró marcar un tiempo de vuelta .\n\nYa sin chances de anotar un registro, los dos Alpine salieron a pista y vivieron en carne propia las complejidades en el inicio de las acciones , con Colapinto llevándose todas las miradas con su maniobra para evitar un accidente al sufrir \"aquaplaning\"; cuando los neumáticos pierden adherencia con el asfalto producto del agua.\n\nEn medio de la recta opuesta del circuito previa el argentino se vio obligado a meter un oportuno volantazo para evitar que su monoplaza se estrelle contra la barrera de protección al perder el control de sus ruedas traseras y encontrarse perpendicular a la pared.",
-          "language": "es",
-          "publishedAt": "2026-11-20T02:28:07.000Z",
-          "addedAt": "2026-11-20T03:01:29.459Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-la-prediccion-de-la-ia-sobre-el-resultado-de-franco-colapinto-en-el-gp-de-las-vegas-de-l",
           "title": "La predicción de la IA sobre el resultado de Franco Colapinto en el GP de Las Vegas de la Fórmula 1",
           "summary": "El piloto argentino tiene por delante una nueva fecha en la máxima y buscará cortar una racha de seis carreras sin sumar puntos.",
@@ -3722,21 +3692,6 @@
           "addedAt": "2026-12-15T07:05:47.964Z",
           "category": "argentino",
           "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo",
-          "title": "RVM Argentina correrá el Dakar 2027 con el piloto que entrena \"con Messi y Ronaldo\"",
-          "summary": "Cuando era pequeño vio el Dakar en su provincia y desde allí trabajó para cumplir el sueño junto a la marca argentina RVM Motos.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/RVM-Motos-Baltazar-Frezze-Pissoni-1.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-17T19:48:14.000Z",
-          "addedAt": "2026-12-17T20:00:02.406Z",
-          "category": "argentino",
-          "tag": "Argentino"
         },
         {
           "id": "www-tycsports-com-automovilismo-sensaciones-encontradas-franco-colapinto-tras-probar-neumaticos-2027-vas-patinando-mas-i",
@@ -3842,13 +3797,7 @@
           "addedAt": "2026-11-23T12:15:49.612Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-17T20:00:11.462Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-nicolas-varrone-seguira-en-corvette-y-disputara-el-imsa-en-2027-id773840-html",
           "title": "Nico Varrone confirmó su futuro tras su salida de la F2",
@@ -3863,6 +3812,57 @@
           "addedAt": "2026-12-03T12:54:20.997Z",
           "category": "argentino",
           "tag": "Argentino"
+        },
+        {
+          "id": "campeones-com-ar-rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo",
+          "title": "RVM Argentina correrá el Dakar 2027 con el piloto que entrena \"con Messi y Ronaldo\"",
+          "summary": "Cuando era pequeño vio el Dakar en su provincia y desde allí trabajó para cumplir el sueño junto a la marca argentina RVM Motos.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/RVM-Motos-Baltazar-Frezze-Pissoni-1.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-17T19:48:14.000Z",
+          "addedAt": "2026-12-17T20:00:02.406Z",
+          "category": "argentino",
+          "tag": "Argentino"
+        },
+        {
+          "id": "campeones-com-ar-puma-energy-rally-team-experiencia-con-un-campeon-mundial-en-argentina",
+          "title": "Puma Energy Rally Team: Experiencia con un campeón mundial en Argentina",
+          "summary": "El Rally Dakar 2027 está cada vez más cerca y se prepara Jeremías González Ferioli dando el salto a la clase Challenger.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/puma-energy-rally-team-experiencia-con-un-campeon-mundial-en-argentina/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Puma-Energy-Lucas-Smart-y-Jeremias-Gonzalez-Ferioli.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-17T15:57:49.000Z",
+          "addedAt": "2026-12-17T20:00:03.013Z",
+          "category": "argentino",
+          "tag": "Argentino"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-17T23:32:46.575Z",
+      "items": [
+        {
+          "id": "www-tycsports-com-automovilismo-importante-estadistica-formula-1-que-pone-franco-colapinto-entre-tres-mejores-ano-id7748",
+          "title": "La importante estadística de la Fórmula 1 que pone a Franco Colapinto entre los tres mejores del año",
+          "summary": "Un relevamiento comparó los ingresos estimados de los competidores con sus resultados deportivos y ubicó al argentino en el podio de la efectividad.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/importante-estadistica-formula-1-que-pone-franco-colapinto-entre-tres-mejores-ano-id774832.html",
+          "image": "https://media.tycsports.com/files/2026/11/19/1006062/franco-colapinto_416x234.webp?v=1",
+          "body": "Un relevamiento comparó los ingresos estimados de los competidores con sus resultados deportivos y ubicó al argentino en el podio de la efectividad.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto. Un ranking que puso bajo la lupa la relación entre los ingresos y el rendimiento deportivo en la Fórmula 1 dejó a Franco Colapinto en una posición nada despreciable. El piloto argentino de Alpine terminó tercero entre los competidores más eficientes de la temporada 2026, con un costo estimado de 21 mil dólares por cada punto conseguido.\n\nLa clasificación fue elaborada a partir de los ingresos de cada competidor, incluidos salarios y bonificaciones, en relación con las unidades obtenidas durante el campeonato. La metodología, atribuida a Forbes, permite medir cuánto dinero representó cada punto sumado. Cuanto menor es la cifra, más favorable resulta la relación costo-beneficio. El primer lugar quedó en manos de Liam Lawson, de Racing Bulls, con apenas 11 mil dólares por unidad, luego de conseguir 91 puntos. Su compañero de equipo, Arvid Lindblad, ocupó el segundo escalón con 20 mil por punto y 38 unidades acumuladas. Con 35 puntos y un costo de 21 mil dólares por cada uno, el argentino completó el podio y se metió entre los tres pilotos con mejores números de toda la grilla bajo este criterio.\n\nDetrás del representante de Alpine aparecen Isack Hadjar, con 38 mil dólares, y Oliver Bearman, con 42 mil. También integran los primeros puestos Kimi Antonelli (66 mil), Oscar Piastri (85 mil), George Russell (100 mil), Charles Leclerc (120 mil) y Gabriel Bortoleto (133 mil).\n\nMás atrás figuran nombres de peso como Lando Norris, Max Verstappen y Pierre Gasly , compañero del pilarense, cuyos costos por unidad se ubicaron entre los 157 mil y los 231 mil dólares.",
+          "language": "es",
+          "publishedAt": "2026-12-10T21:07:15.000Z",
+          "addedAt": "2026-12-11T08:00:23.384Z",
+          "category": "argentino",
+          "tag": "Franco"
         },
         {
           "id": "www-tycsports-com-automovilismo-formula-1-pierre-gasly-destaco-sintonia-franco-colapinto-2027-en-la-misma-direccion-id77",
