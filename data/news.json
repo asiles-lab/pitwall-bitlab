@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T15:44:52.945Z",
-  "checkedAt": "2026-12-17T15:44:52.945Z",
+  "updatedAt": "2026-12-17T20:00:00.450Z",
+  "checkedAt": "2026-12-17T20:00:00.450Z",
   "pageSize": 18,
   "sources": [
     {
@@ -40,6 +40,21 @@
   },
   "backlog": [
     {
+      "id": "campeones-com-ar-puma-energy-rally-team-experiencia-con-un-campeon-mundial-en-argentina",
+      "title": "Puma Energy Rally Team: Experiencia con un campeón mundial en Argentina",
+      "summary": "El Rally Dakar 2027 está cada vez más cerca y se prepara Jeremías González Ferioli dando el salto a la clase Challenger.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/puma-energy-rally-team-experiencia-con-un-campeon-mundial-en-argentina/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Puma-Energy-Lucas-Smart-y-Jeremias-Gonzalez-Ferioli.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-17T15:57:49.000Z",
+      "addedAt": "2026-12-17T20:00:03.013Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
       "id": "campeones-com-ar-colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi",
       "title": "Colapinto completó más de 600 Km durante el test de F1 en Abu Dhabi",
       "summary": "Con los Alpine, el piloto argentino y el italiano Gabriele Minì integraron el Top10 que encabezó McLaren, probando los neumáticos que se usarán en 2027.",
@@ -68,21 +83,6 @@
       "addedAt": "2026-12-14T09:35:00.052Z",
       "category": "argentino",
       "tag": "Franco"
-    },
-    {
-      "id": "campeones-com-ar-que-equipos-seran-los-primeros-en-mostrar-sus-modelos-de-f1-27",
-      "title": "Qué equipos serán los primeros en mostrar sus modelos de F1 '27",
-      "summary": "Williams y Ferrari han indicado que será en febrero cuando muestren sus nuevos coches con los que afrontarán la temporada venidera del campeonato mundial.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/que-equipos-seran-los-primeros-en-mostrar-sus-modelos-de-f1-27/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261217-F1-Grid.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-17T15:04:04.000Z",
-      "addedAt": "2026-12-17T15:44:59.022Z",
-      "category": "general",
-      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-canapino-campeon-tcpk-2026",
@@ -280,17 +280,32 @@
       "tag": "Franco"
     },
     {
-      "id": "campeones-com-ar-primeros-giros-de-chapur-con-el-mustang-de-tc",
-      "title": "Primeros giros de Chapur con el Mustang de TC | Campeones",
-      "summary": "El cordobés ya se subió al auto del TCM Racing con el cual competirá en 2027. El equipo cumple con un día de pruebas en La Plata.",
+      "id": "campeones-com-ar-mucha-actividad-de-turismo-carretera-en-la-plata",
+      "title": "Mucha actividad de Turismo Carretera en La Plata",
+      "summary": "Últimas pruebas y \"Sponsor Day\" ocupan a los equipos de Turismo Carretera, que ya se mueven de cara al 2027 y aprovechan diciembre para las últimas actividades en pista.",
       "source": "Campeones",
       "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/primeros-giros-de-chapur-con-el-mustang-de-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/IMG_1270.jpeg",
+      "url": "https://campeones.com.ar/mucha-actividad-de-turismo-carretera-en-la-plata/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/la-plata-autodromo.jpg",
       "body": "",
       "language": "es",
-      "publishedAt": "2026-12-17T13:49:16.000Z",
-      "addedAt": "2026-12-17T15:44:58.654Z",
+      "publishedAt": "2026-12-17T17:00:50.000Z",
+      "addedAt": "2026-12-17T20:00:02.610Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-que-equipos-seran-los-primeros-en-mostrar-sus-modelos-de-f1-27",
+      "title": "Qué equipos serán los primeros en mostrar sus modelos de F1 '27",
+      "summary": "Williams y Ferrari han indicado que será en febrero cuando muestren sus nuevos coches con los que afrontarán la temporada venidera del campeonato mundial.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/que-equipos-seran-los-primeros-en-mostrar-sus-modelos-de-f1-27/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261217-F1-Grid.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-17T15:04:04.000Z",
+      "addedAt": "2026-12-17T15:44:59.022Z",
       "category": "general",
       "tag": "F1"
     },
@@ -338,6 +353,21 @@
       "addedAt": "2026-11-30T10:04:15.228Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-primeros-giros-de-chapur-con-el-mustang-de-tc",
+      "title": "Primeros giros de Chapur con el Mustang de TC | Campeones",
+      "summary": "El cordobés ya se subió al auto del TCM Racing con el cual competirá en 2027. El equipo cumple con un día de pruebas en La Plata.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/primeros-giros-de-chapur-con-el-mustang-de-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/IMG_1270.jpeg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-17T13:49:16.000Z",
+      "addedAt": "2026-12-17T15:44:58.654Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-el-canning-arma-un-mercedes-benz-de-tc",
@@ -473,21 +503,6 @@
       "addedAt": "2026-11-28T21:41:10.844Z",
       "category": "argentino",
       "tag": "Franco"
-    },
-    {
-      "id": "campeones-com-ar-tc2000-vuelven-los-200-km-de-buenos-aires-en-el-renovado-oscar-y-juan-galvez",
-      "title": "TC2000: ¿Vuelven los 200 Km de Buenos Aires en el renovado autódromo 'Oscar y Juan Gálvez'?",
-      "summary": "La fecha tentativa para el regreso del TC2000 al 'coliseo porteño' y la idea que tiene la categoría para la icónica carrera de duplas.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/tc2000-vuelven-los-200-km-de-buenos-aires-en-el-renovado-oscar-y-juan-galvez/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Autodromo-Buenos-Aires-Asfalto.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-14T17:45:55.000Z",
-      "addedAt": "2026-12-15T07:05:50.129Z",
-      "category": "general",
-      "tag": "Carrera"
     },
     {
       "id": "campeones-com-ar-nicolas-jaime-el-dueno-del-titulo-en-el-tc-mouras",
@@ -790,19 +805,19 @@
       "tag": "F1"
     },
     {
-      "id": "campeones-com-ar-alex-dunne-llega-a-la-indycar",
-      "title": "Alex Dunne llega a la IndyCar",
-      "summary": "El piloto irlandés estará junto al equipo Dale Coyne Racing y estará al volante de un Honda, luego del título conseguido en la FIA Fórmula 2.",
+      "id": "campeones-com-ar-tc2000-vuelven-los-200-km-de-buenos-aires-en-el-renovado-oscar-y-juan-galvez",
+      "title": "TC2000: ¿Vuelven los 200 Km de Buenos Aires en el renovado autódromo 'Oscar y Juan Gálvez'?",
+      "summary": "La fecha tentativa para el regreso del TC2000 al 'coliseo porteño' y la idea que tiene la categoría para la icónica carrera de duplas.",
       "source": "Campeones",
       "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/alex-dunne-llega-a-la-indycar/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/alex-dunne-rodin-motorsport.jpg",
-      "body": "El Turismo 4000 Argentino tiene la intención de compartir un par de fechas con cada una de estas especialidades. Los detalles, en la siguiente nota.",
+      "url": "https://campeones.com.ar/tc2000-vuelven-los-200-km-de-buenos-aires-en-el-renovado-oscar-y-juan-galvez/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Autodromo-Buenos-Aires-Asfalto.jpg",
+      "body": "",
       "language": "es",
-      "publishedAt": "2026-12-16T17:42:23.000Z",
-      "addedAt": "2026-12-16T22:15:26.791Z",
+      "publishedAt": "2026-12-14T17:45:55.000Z",
+      "addedAt": "2026-12-15T07:05:50.129Z",
       "category": "general",
-      "tag": "Reglamento"
+      "tag": "Carrera"
     },
     {
       "id": "campeones-com-ar-nuevos-horarios-de-motogp-en-2027-incluyendo-al-gp-de-la-ciudad-de-buenos-aires",
@@ -940,21 +955,6 @@
       "tag": "F1"
     },
     {
-      "id": "www-tycsports-com-automovilismo-el-novedoso-cambio-de-reglamento-que-podria-transformar-las-carreras-de-la-formula-1-id7",
-      "title": "El novedoso cambio de reglamento que podría transformar las carreras de la Fórmula 1",
-      "summary": "Algunos autos de la parrilla está pidiendo modificaciones en el límite de velocidad para que se puedan hacer más adelantamientos durante las carreras.",
-      "source": "TyC Sports",
-      "sourceLabel": "TyC Sports",
-      "url": "https://www.tycsports.com/automovilismo/el-novedoso-cambio-de-reglamento-que-podria-transformar-las-carreras-de-la-formula-1-id771914.html",
-      "image": "https://media.tycsports.com/files/2026/11/17/1005567/formula-1_1440x810.webp?v=1",
-      "body": "Algunos autos de la parrilla está pidiendo modificaciones en el límite de velocidad para que se puedan hacer más adelantamientos durante las carreras.\n\nGran Premio de México de la F1 (Getty Images) + Seguinos en Luego de varios pedidos para que se modifique el reglamento de la Fórmula 1, la FIA debatirá con los equipos novedosos cambios para la próxima temporada que podrían transformar por completo las carreras de la máxima categoría del automovilismo mundial.\n\nEn el último Gran Premio de México, Lewis Hamilton , uno de los pilotos con más peso de la parrilla, cuestionó el límite de velocidad que reduce la energía disponible cerca de los 350 km/h y hace más difícil adelantar durante las carreras.\n\nEste pedido fue por la poca cantidad de adelantamientos que hubieron en el circuito de México . El Gran Premio de Mónaco fue el que tuvo menos sobrepasos , con cuatro.\n\nEn el Autódromo Hermanos Rodríguez, Hamilton no pudo presionar a Max Verstappen para arrebatarle el liderazgo ya que la potencia de su monoplaza comenzó a disminuir mientras aprovechaba el rebufo. Tras la carrera, el heptacampeón expresó: “ Es lo más absurdo cuando estás detrás y tienes un poco más de potencia con el rebufo. Deberías poder superar ese límite para tener una oportunidad de adelantar”.",
-      "language": "es",
-      "publishedAt": "2026-11-17T18:41:55.000Z",
-      "addedAt": "2026-11-17T23:58:21.608Z",
-      "category": "general",
-      "tag": "Carrera"
-    },
-    {
       "id": "carburando-com-ar-blog-colapinto-no-es-el-unico-dos-pilotos-mas-suman-sanciones-en-la-parrilla",
       "title": "Colapinto no es el único: dos pilotos más suman sanciones en la parrilla de Austin",
       "summary": "Además de Franco Colapinto, otros dos pilotos de Fórmula 1 recibirán penalizaciones en la grilla del GP de Estados Unidos. Repasamos el reglamento técnico…",
@@ -1028,21 +1028,6 @@
       "addedAt": "2026-12-04T08:16:17.135Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-varios-podios-con-alpine-en-la-f1-es-el-ambicioso-objetivo-de-flavio-briatore-para-2027",
-      "title": "\"Varios podios\" con Alpine en la F1 es el ambicioso objetivo de Flavio Briatore para 2027",
-      "summary": "Se mostró satisfecho con la evolución pero quiere otro avance: \"Para que yo esté contento, tenemos que conseguir varios podios en 2027\".",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/varios-podios-con-alpine-en-la-f1-es-el-ambicioso-objetivo-de-flavio-briatore-para-2027/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Alpine-Briatore-Colapinto-Gasly.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-14T18:50:08.000Z",
-      "addedAt": "2026-12-15T07:05:49.227Z",
-      "category": "general",
-      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-leonel-pernia-una-corona-mas-en-tcr-y-el-seguir-peleando-cosas-importantes",
@@ -1345,6 +1330,21 @@
       "tag": "Argentino"
     },
     {
+      "id": "campeones-com-ar-alex-dunne-llega-a-la-indycar",
+      "title": "Alex Dunne llega a la IndyCar",
+      "summary": "El piloto irlandés estará junto al equipo Dale Coyne Racing y estará al volante de un Honda, luego del título conseguido en la FIA Fórmula 2.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/alex-dunne-llega-a-la-indycar/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/alex-dunne-rodin-motorsport.jpg",
+      "body": "El Turismo 4000 Argentino tiene la intención de compartir un par de fechas con cada una de estas especialidades. Los detalles, en la siguiente nota.",
+      "language": "es",
+      "publishedAt": "2026-12-16T17:42:23.000Z",
+      "addedAt": "2026-12-16T22:15:26.791Z",
+      "category": "general",
+      "tag": "Reglamento"
+    },
+    {
       "id": "campeones-com-ar-los-meses-de-gestion-hasta-que-bmw-permitio-el-ingreso-al-turismo-carretera",
       "title": "Los meses de gestión hasta que BMW permitió el ingreso al Turismo Carretera",
       "summary": "De cómo un apasionado del TC como Sergio Trepat llevó el proyecto a Alemania luego de conocerse del ingreso de un rival histórico de BMW.",
@@ -1375,17 +1375,17 @@
       "tag": "F1"
     },
     {
-      "id": "campeones-com-ar-calendario-2027-de-turismo-carretera-y-categorias-fiscalizadas-por-actc",
-      "title": "Calendario 2027 de Turismo Carretera y categorías fiscalizadas por ACTC",
-      "summary": "En la sede de la entidad se realizó el lanzamiento que reveló las fechas de las competencias y algunos autódromos que se visitará.",
+      "id": "campeones-com-ar-varios-podios-con-alpine-en-la-f1-es-el-ambicioso-objetivo-de-flavio-briatore-para-2027",
+      "title": "\"Varios podios\" con Alpine en la F1 es el ambicioso objetivo de Flavio Briatore para 2027",
+      "summary": "Se mostró satisfecho con la evolución pero quiere otro avance: \"Para que yo esté contento, tenemos que conseguir varios podios en 2027\".",
       "source": "Campeones",
       "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/calendario-2027-de-turismo-carretera-y-categorias-fiscalizadas-por-actc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/ACTC-Sede-2026.jpg",
+      "url": "https://campeones.com.ar/varios-podios-con-alpine-en-la-f1-es-el-ambicioso-objetivo-de-flavio-briatore-para-2027/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Alpine-Briatore-Colapinto-Gasly.jpg",
       "body": "",
       "language": "es",
-      "publishedAt": "2026-12-14T17:28:25.000Z",
-      "addedAt": "2026-12-15T07:05:50.127Z",
+      "publishedAt": "2026-12-14T18:50:08.000Z",
+      "addedAt": "2026-12-15T07:05:49.227Z",
       "category": "general",
       "tag": "F1"
     },
@@ -1476,6 +1476,21 @@
       "language": "es",
       "publishedAt": "2026-11-19T15:18:51.000Z",
       "addedAt": "2026-11-19T21:49:49.126Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-calendario-2027-de-turismo-carretera-y-categorias-fiscalizadas-por-actc",
+      "title": "Calendario 2027 de Turismo Carretera y categorías fiscalizadas por ACTC",
+      "summary": "En la sede de la entidad se realizó el lanzamiento que reveló las fechas de las competencias y algunos autódromos que se visitará.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/calendario-2027-de-turismo-carretera-y-categorias-fiscalizadas-por-actc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/ACTC-Sede-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-14T17:28:25.000Z",
+      "addedAt": "2026-12-15T07:05:50.127Z",
       "category": "general",
       "tag": "F1"
     },
@@ -1598,21 +1613,6 @@
       "addedAt": "2026-12-11T08:00:24.092Z",
       "category": "general",
       "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-los-nuevos-fabricantes-y-modelos-en-el-listado-de-inscriptos-del-fia-wec-en-2027",
-      "title": "Los nuevos fabricantes y modelos en el listado de inscriptos del FIA WEC en 2027",
-      "summary": "La temporada del Mundial de Resistencia arranca con el listado de inscriptos para una batalla emocionante en las categorías Hypercar y LMGT3.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-nuevos-fabricantes-y-modelos-en-el-listado-de-inscriptos-del-fia-wec-en-2027/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/WEC-2027-2.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-10T19:00:45.000Z",
-      "addedAt": "2026-12-12T01:25:18.377Z",
-      "category": "general",
-      "tag": "Reglamento"
     },
     {
       "id": "campeones-com-ar-briatore-evaluo-el-decepcionante-fin-de-semana-de-colapinto-y-gasly-en-interlagos",
@@ -2560,21 +2560,6 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-acuerdo-en-formula-1-aprueba-volver-a-usar-motores-v8",
-      "title": "Acuerdo en Fórmula 1 aprueba volver a usar motores V8",
-      "summary": "Tras la reunión que se llevó a cabo en Londres entre la FIA, FOM y fabricantes coincidieron en las nuevas regulaciones a partir de 2030.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/acuerdo-en-formula-1-aprueba-volver-a-usar-motores-v8/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/261117-F1-Motor-V8-Honda.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-17T18:35:09.000Z",
-      "addedAt": "2026-11-17T23:58:23.059Z",
-      "category": "general",
-      "tag": "Reglamento"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-agustin-canapino-gano-la-final-del-turismo-carretera-en-neuquen-en-una-carrera-accidenta",
       "title": "Agustín Canapino ganó la final del Turismo Carretera en Neuquén en una carrera accidentada",
       "summary": "El Titán de Arrecifes aprovechó el problema que tuvo Matías Rossi y se convirtió en el primer piloto en ganar dos veces en ese autódromo.",
@@ -2725,6 +2710,21 @@
       "tag": "Franco"
     },
     {
+      "id": "campeones-com-ar-los-nuevos-fabricantes-y-modelos-en-el-listado-de-inscriptos-del-fia-wec-en-2027",
+      "title": "Los nuevos fabricantes y modelos en el listado de inscriptos del FIA WEC en 2027",
+      "summary": "La temporada del Mundial de Resistencia arranca con el listado de inscriptos para una batalla emocionante en las categorías Hypercar y LMGT3.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-nuevos-fabricantes-y-modelos-en-el-listado-de-inscriptos-del-fia-wec-en-2027/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/WEC-2027-2.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-10T19:00:45.000Z",
+      "addedAt": "2026-12-12T01:25:18.377Z",
+      "category": "general",
+      "tag": "Reglamento"
+    },
+    {
       "id": "campeones-com-ar-tc2000-en-el-autodromo-oscar-cabalen-una-historia-con-varios-capitulos",
       "title": "TC2000 en el autódromo \"Oscar Cabalén\", una historia con varios capítulos",
       "summary": "Con medio centenar de competencias, el trazado cordobés es uno que tiene mayor presencia en el historial de la categoría, utilizando tres variantes, durante cuatro décadas.",
@@ -2743,7 +2743,7 @@
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-17T15:45:10.641Z",
+      "createdAt": "2026-12-17T20:00:11.462Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402-html",
@@ -2941,21 +2941,6 @@
           "tag": "Franco"
         },
         {
-          "id": "www-tycsports-com-automovilismo-briatore-gasly-colapinto-alpine-temporada-2027-id775313-html",
-          "title": "Briatore le metió presión a Gasly y Colapinto: qué tendrá que hacer Alpine para estar \"contento\" en 2027",
-          "summary": "El italiano cerró el año con un mensaje en sus redes sociales y le puso la vara alta a Colapinto y Gasly para la temporada que viene de la F1.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/briatore-gasly-colapinto-alpine-temporada-2027--id775313.html",
-          "image": "https://media.tycsports.com/files/2026/12/03/1009389/flavio-briatore-franco-colapinto-y-pierre-gasly_862x485.webp?v=1",
-          "body": "El italiano cerró el año con un mensaje en sus redes sociales y le puso la vara alta a Colapinto y Gasly para la temporada que viene de la F1.\n\nAgregar a TyC Sports como fuente preferida en Google Flavio Briatore, en una charla con Franco Colapinto y Pierre Gasly, sus pilotos en Alpine. Flavio Briatore cerró el año con un mensaje en sus redes sociales y dejó un ambicioso deseo de cara a la temporada 2027 de Alpine , que volverá a tener como pilotos al argentino Franco Colapinto y al francés Pierre Gasly.\n\nEl italiano reconoció que este 2026 para Alpine fue “muy, muy, muy difícil” , aunque destacó como positivo que “si fijas la vista en el paso que hemos dado del año pasado a este, podrás ver cuánto hemos avanzado”.\n\n“Ahora lo que esperamos del futuro es dar en 2027 el mismo paso que dimos en 2026. Ya lo tenemos todo para ser competitivos y luchar con los equipos de primer nivel\" , afirmó Briatore.\n\nDespués de quedar décimo en 2025, Alpine finalizó este año en la sexta posición del Campeonato de Constructores por detrás de los cuatro más poderosos (Mercedes, Red Bull, Ferrari y McLaren) y Racing Bulls, la revelación de la temporada.",
-          "language": "es",
-          "publishedAt": "2026-12-14T19:51:09.000Z",
-          "addedAt": "2026-12-15T07:05:47.964Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-carrera-de-colapinto-en-el-gp-de-abu-dabi-id774161-html",
           "title": "F1: Franco Colapinto cerró el 2026 con un 11° puesto en el GP de Abu Dabi que ganó Max Verstappen",
           "summary": "El argentino no pudo recuperarse de una mala largada y culminó la temporada al borde de la zona de puntos. Por su parte, el piloto de Red Bull brilló en la última carrera del año y se quedó con la victoria.",
@@ -3014,13 +2999,7 @@
           "addedAt": "2026-11-29T19:09:08.385Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "createdAt": "2026-12-17T15:45:10.641Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-carrera-de-colapinto-en-el-gp-de-qatar-id773104-html",
           "title": "F1: Franco Colapinto terminó 13° en un GP de Qatar que fue para Kimi Antonelli",
@@ -3035,7 +3014,13 @@
           "addedAt": "2026-11-29T19:09:08.298Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "createdAt": "2026-12-17T20:00:11.462Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074-html",
           "title": "Colapinto reveló por qué se subió al avión con el casco de F1 en la mano",
@@ -3140,6 +3125,21 @@
           "addedAt": "2026-11-17T23:58:21.640Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-el-campeonato-de-rally-argentino-delineo-la-mitad-de-sus-carreras-en-2027",
+          "title": "El campeonato de Rally Argentino delineó la mitad de sus carreras en 2027",
+          "summary": "La categoría afrontará su 48.ª temporada y ya cuenta con cinco de las 9 fechas confirmada; su apertura será con la competencia que será válida por certamen sudamericano y test para el futuro Rally de Argentina.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/el-campeonato-de-rally-argentino-delineo-la-mitad-de-sus-carreras-en-2027/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261217-Rally-Argentino.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-17T15:45:30.000Z",
+          "addedAt": "2026-12-17T20:00:02.582Z",
+          "category": "argentino",
+          "tag": "Argentino"
         },
         {
           "id": "www-tycsports-com-automovilismo-el-idolo-de-chevrolet-y-campeon-del-tc-que-se-retiro-tras-29-temporadas-id775122-html",
@@ -3295,23 +3295,8 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-17T15:45:10.641Z",
+      "createdAt": "2026-12-17T20:00:11.462Z",
       "items": [
-        {
-          "id": "www-tycsports-com-automovilismo-cambio-historico-en-la-f1-vuelven-los-v8-id774806-html",
-          "title": "Cambio histórico en la F1: el regreso de los V8 ya tiene fecha",
-          "summary": "El Consejo Mundial del Deporte Motor de la FIA ratificó la propuesta para que la Máxima adopte este cambio en las unidades de potencia a partir de 2030.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/cambio-historico-en-la-f1-vuelven-los-v8-id774806.html",
-          "image": "https://media.tycsports.com/files/2026/12/10/1010747/f1_1440x810.webp?v=1",
-          "body": "El Consejo Mundial del Deporte Motor de la FIA ratificó la propuesta para que la Máxima adopte este cambio en las unidades de potencia a partir de 2030.\n\nAgregar a TyC Sports como fuente preferida en Google La Fórmula 1 confirmó el regreso de los motores V8 para 2030. (Photo by Mark Thompson/Getty Images) El regreso de los motores V8 a la Fórmula 1 es una realidad. El Consejo Mundial del Deporte Motor de la Federación Internacional del Automóvil (FIA) ratificó este jueves en Shanghái la propuesta para que la Máxima adopte este cambio a partir de 2030.\n\nSegún explicó la FIA en un comunicado oficial, la nueva normativa contempla que las unidades de potencia estarán compuestas por un motor V8 turboalimentado de 2,1 litros que funcionará con combustible sostenible avanzado , con un peso mínimo de 150 kg. Además, ofrecerá aproximadamente 100 kW de potencia eléctrica, a los que se añadirán otros 100 kW mediante un modo específico de adelantamiento.\n\n\"La ambición es clara: ofrecer carreras emocionantes con coches más ligeros, rápidos y ágiles, y restablecer el equilibrio entre tecnología y habilidad del piloto, devolviendo al piloto el protagonismo en el deporte. Al mismo tiempo, la Fórmula 1 seguirá siendo tecnológicamente relevante y sostenible para el futuro\", indicó la FIA en el comunicado.\n\nConfirmed â Formula 1 is returning to V8's from 2030. #FIA #F1 https://t.co/iHsDHtWKRy",
-          "language": "es",
-          "publishedAt": "2026-12-10T17:41:40.000Z",
-          "addedAt": "2026-12-11T08:00:23.748Z",
-          "category": "general",
-          "tag": "Reglamento"
-        },
         {
           "id": "www-tycsports-com-automovilismo-checo-perez-anticipo-la-fecha-en-la-que-se-retirara-de-la-formula-1-id774837-html",
           "title": "El histórico de la F1 que le puso fecha a su retiro",
@@ -3341,6 +3326,21 @@
           "addedAt": "2026-11-22T17:03:17.168Z",
           "category": "general",
           "tag": "Carrera"
+        },
+        {
+          "id": "campeones-com-ar-avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras",
+          "title": "Avanzan las unificaciones de TC Pick Up y TC Mouras",
+          "summary": "La ACTC eliminaría las \"teloneras\" para dejar divisionales mayores y fuertes, en un año con bajo parque automotor en la mayoría de las mismas.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-foto-actc-la-plata.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-17T02:42:46.000Z",
+          "addedAt": "2026-12-16T14:11:10.251Z",
+          "category": "general",
+          "tag": "F1"
         },
         {
           "id": "www-tycsports-com-automovilismo-polemica-f1-equipo-se-asocio-fabricante-de-armas-id775206-html",
@@ -3373,19 +3373,19 @@
           "tag": "F1"
         },
         {
-          "id": "campeones-com-ar-avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras",
-          "title": "Avanzan las unificaciones de TC Pick Up y TC Mouras",
-          "summary": "La ACTC eliminaría las \"teloneras\" para dejar divisionales mayores y fuertes, en un año con bajo parque automotor en la mayoría de las mismas.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-foto-actc-la-plata.jpg",
-          "body": "",
+          "id": "www-tycsports-com-automovilismo-cambio-historico-en-la-f1-vuelven-los-v8-id774806-html",
+          "title": "Cambio histórico en la F1: el regreso de los V8 ya tiene fecha",
+          "summary": "El Consejo Mundial del Deporte Motor de la FIA ratificó la propuesta para que la Máxima adopte este cambio en las unidades de potencia a partir de 2030.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/cambio-historico-en-la-f1-vuelven-los-v8-id774806.html",
+          "image": "https://media.tycsports.com/files/2026/12/10/1010747/f1_1440x810.webp?v=1",
+          "body": "El Consejo Mundial del Deporte Motor de la FIA ratificó la propuesta para que la Máxima adopte este cambio en las unidades de potencia a partir de 2030.\n\nAgregar a TyC Sports como fuente preferida en Google La Fórmula 1 confirmó el regreso de los motores V8 para 2030. (Photo by Mark Thompson/Getty Images) El regreso de los motores V8 a la Fórmula 1 es una realidad. El Consejo Mundial del Deporte Motor de la Federación Internacional del Automóvil (FIA) ratificó este jueves en Shanghái la propuesta para que la Máxima adopte este cambio a partir de 2030.\n\nSegún explicó la FIA en un comunicado oficial, la nueva normativa contempla que las unidades de potencia estarán compuestas por un motor V8 turboalimentado de 2,1 litros que funcionará con combustible sostenible avanzado , con un peso mínimo de 150 kg. Además, ofrecerá aproximadamente 100 kW de potencia eléctrica, a los que se añadirán otros 100 kW mediante un modo específico de adelantamiento.\n\n\"La ambición es clara: ofrecer carreras emocionantes con coches más ligeros, rápidos y ágiles, y restablecer el equilibrio entre tecnología y habilidad del piloto, devolviendo al piloto el protagonismo en el deporte. Al mismo tiempo, la Fórmula 1 seguirá siendo tecnológicamente relevante y sostenible para el futuro\", indicó la FIA en el comunicado.\n\nConfirmed â Formula 1 is returning to V8's from 2030. #FIA #F1 https://t.co/iHsDHtWKRy",
           "language": "es",
-          "publishedAt": "2026-12-16T13:42:46.000Z",
-          "addedAt": "2026-12-16T14:11:10.251Z",
+          "publishedAt": "2026-12-10T17:41:40.000Z",
+          "addedAt": "2026-12-11T08:00:23.748Z",
           "category": "general",
-          "tag": "F1"
+          "tag": "Reglamento"
         },
         {
           "id": "www-tycsports-com-automovilismo-la-historia-del-gp-de-dallas-1984-la-carrera-mas-insolita-de-la-f1-id774641-html",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-17T15:45:10.641Z",
+      "createdAt": "2026-12-17T20:00:11.462Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-clay-regazzoni-subcampeon-del-mundo-f1-paraplejico-dakar-muerte-choque-tragico-op-id7673",
@@ -3709,6 +3709,36 @@
           "tag": "Franco"
         },
         {
+          "id": "www-tycsports-com-automovilismo-briatore-gasly-colapinto-alpine-temporada-2027-id775313-html",
+          "title": "Briatore le metió presión a Gasly y Colapinto: qué tendrá que hacer Alpine para estar \"contento\" en 2027",
+          "summary": "El italiano cerró el año con un mensaje en sus redes sociales y le puso la vara alta a Colapinto y Gasly para la temporada que viene de la F1.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/briatore-gasly-colapinto-alpine-temporada-2027--id775313.html",
+          "image": "https://media.tycsports.com/files/2026/12/03/1009389/flavio-briatore-franco-colapinto-y-pierre-gasly_862x485.webp?v=1",
+          "body": "El italiano cerró el año con un mensaje en sus redes sociales y le puso la vara alta a Colapinto y Gasly para la temporada que viene de la F1.\n\nAgregar a TyC Sports como fuente preferida en Google Flavio Briatore, en una charla con Franco Colapinto y Pierre Gasly, sus pilotos en Alpine. Flavio Briatore cerró el año con un mensaje en sus redes sociales y dejó un ambicioso deseo de cara a la temporada 2027 de Alpine , que volverá a tener como pilotos al argentino Franco Colapinto y al francés Pierre Gasly.\n\nEl italiano reconoció que este 2026 para Alpine fue “muy, muy, muy difícil” , aunque destacó como positivo que “si fijas la vista en el paso que hemos dado del año pasado a este, podrás ver cuánto hemos avanzado”.\n\n“Ahora lo que esperamos del futuro es dar en 2027 el mismo paso que dimos en 2026. Ya lo tenemos todo para ser competitivos y luchar con los equipos de primer nivel\" , afirmó Briatore.\n\nDespués de quedar décimo en 2025, Alpine finalizó este año en la sexta posición del Campeonato de Constructores por detrás de los cuatro más poderosos (Mercedes, Red Bull, Ferrari y McLaren) y Racing Bulls, la revelación de la temporada.",
+          "language": "es",
+          "publishedAt": "2026-12-14T19:51:09.000Z",
+          "addedAt": "2026-12-15T07:05:47.964Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo",
+          "title": "RVM Argentina correrá el Dakar 2027 con el piloto que entrena \"con Messi y Ronaldo\"",
+          "summary": "Cuando era pequeño vio el Dakar en su provincia y desde allí trabajó para cumplir el sueño junto a la marca argentina RVM Motos.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/RVM-Motos-Baltazar-Frezze-Pissoni-1.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-17T19:48:14.000Z",
+          "addedAt": "2026-12-17T20:00:02.406Z",
+          "category": "argentino",
+          "tag": "Argentino"
+        },
+        {
           "id": "www-tycsports-com-automovilismo-sensaciones-encontradas-franco-colapinto-tras-probar-neumaticos-2027-vas-patinando-mas-i",
           "title": "F1: Colapinto dio detalles de los nuevos desafíos que tendrán con los neumáticos para 2027",
           "summary": "Si bien el argentino se mostró muy contento por haber terminado su trabajo del año, anticipó su parecer sobre los compuestos que usará la Fórmula 1 el año que viene con apreciaciones no tan positivas.",
@@ -3812,7 +3842,13 @@
           "addedAt": "2026-11-23T12:15:49.612Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-17T20:00:11.462Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-nicolas-varrone-seguira-en-corvette-y-disputara-el-imsa-en-2027-id773840-html",
           "title": "Nico Varrone confirmó su futuro tras su salida de la F2",
@@ -3842,13 +3878,7 @@
           "addedAt": "2026-12-10T01:46:23.538Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-17T15:45:10.641Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-colapinto-volvio-a-las-pistas-en-abu-dabi-id774586-html",
           "title": "Franco Colapinto volvió a las pistas en Abu Dabi: sexto puesto y más de 600 kilómetros",
@@ -4000,21 +4030,6 @@
           "tag": "Franco"
         },
         {
-          "id": "campeones-com-ar-la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno",
-          "title": "La Pick Up campeona de Canapino ya tiene nuevo dueño",
-          "summary": "Walter Pérez, uno de los titulares del Canning Motorsport, confirmó que la unidad ya está en el equipo de Christian Pereyra, donde desembarcará el arrecifeño desde 2027.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Canapino-TCPK-2026.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-16T17:26:37.000Z",
-          "addedAt": "2026-12-16T22:15:26.458Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
           "id": "campeones-com-ar-tc-pick-up-en-la-plata-werner-no-se-rinde-y-se-impone-en-la-serie",
           "title": "TC Pick Up en La Plata: Werner fue recargado y Santero se llevó la serie",
           "summary": "El piloto oficial Foton había doblegado a Agustín Canapino (Chevrolet S10) en la largada pero resultó penalizado con 4 puestos y el mendocino heredó la victoria con la Ford Ranger del DBG Motorsport. El “Titán” finalmente terminó 2º.",
@@ -4026,21 +4041,6 @@
           "language": "es",
           "publishedAt": "2026-12-13T13:55:52.000Z",
           "addedAt": "2026-12-13T21:21:14.738Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
-          "id": "campeones-com-ar-lamentable-situacion-de-sabotaje-en-la-final-del-campeonato-argentino-de-karting",
-          "title": "Lamentable situación de sabotaje en la final del Campeonato Argentino de Karting | Campeones",
-          "summary": "Ricardo Mattar, del Zaffaroni Racing Team, se quedó detenido en la largada y al revisar la unidad, se determinó que tanto el motor como el tanque de nafta, tenían una gran cantidad de agua.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/lamentable-situacion-de-sabotaje-en-la-final-del-campeonato-argentino-de-karting/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/IMG_1104.jpeg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-10T16:35:24.000Z",
-          "addedAt": "2026-12-11T08:00:26.790Z",
           "category": "argentino",
           "tag": "Argentino"
         },
@@ -4058,21 +4058,6 @@
           "addedAt": "2026-11-28T21:41:18.039Z",
           "category": "argentino",
           "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-los-hermanos-sean-unidos-santino-y-bautista-panetta-con-el-automovilismo-en-las-venas",
-          "title": "Los hermanos sean unidos: Santino y Bautista Panetta, con el automovilismo en las venas",
-          "summary": "Los hermanos oriundos de Campana pasaron por Campeones y dieron detalles de su año deportivo, el futuro en Europa y cómo se ven uno con el otro.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/los-hermanos-sean-unidos-santino-y-bautista-panetta-con-el-automovilismo-en-las-venas/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_946951964_18098139362660967_7884262734443078538_n.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-17T15:29:58.000Z",
-          "addedAt": "2026-12-17T15:44:58.952Z",
-          "category": "argentino",
-          "tag": "Argentino"
         },
         {
           "id": "campeones-com-ar-bordeu-el-ultimo-campeon-de-tc-en-lograrlo-con-una-cupecita",
@@ -4118,6 +4103,21 @@
           "addedAt": "2026-12-08T13:29:33.784Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-los-hermanos-sean-unidos-santino-y-bautista-panetta-con-el-automovilismo-en-las-venas",
+          "title": "Los hermanos sean unidos: Santino y Bautista Panetta, con el automovilismo en las venas",
+          "summary": "Los hermanos oriundos de Campana pasaron por Campeones y dieron detalles de su año deportivo, el futuro en Europa y cómo se ven uno con el otro.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/los-hermanos-sean-unidos-santino-y-bautista-panetta-con-el-automovilismo-en-las-venas/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_946951964_18098139362660967_7884262734443078538_n.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-17T15:29:58.000Z",
+          "addedAt": "2026-12-17T15:44:58.952Z",
+          "category": "argentino",
+          "tag": "Argentino"
         }
       ]
     }
