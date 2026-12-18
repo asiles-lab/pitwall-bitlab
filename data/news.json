@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T23:32:39.176Z",
-  "checkedAt": "2026-12-17T23:32:39.176Z",
+  "updatedAt": "2026-12-18T02:45:48.561Z",
+  "checkedAt": "2026-12-18T02:45:48.561Z",
   "pageSize": 18,
   "sources": [
     {
@@ -235,21 +235,6 @@
       "tag": "Franco"
     },
     {
-      "id": "campeones-com-ar-especial-panel-de-lujo-y-repaso-de-la-temporada-2026-de-la-formula-1",
-      "title": "ESPECIAL: Panel de lujo y repaso de la temporada 2026 de la Fórmula 1",
-      "summary": "En el especial de Fórmula 1 transmitido por Campeones, Jorge Legnani, “Lonchi” Legnani, Alberto Juárez, Pablo Vignone y Adrián Puente analizaron lo que dejó el año de la \"Máxima\".",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/especial-panel-de-lujo-y-repaso-de-la-temporada-2026-de-la-formula-1/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/maxresdefault.webp",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-17T21:25:25.000Z",
-      "addedAt": "2026-12-17T23:32:41.340Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
       "id": "campeones-com-ar-que-equipos-seran-los-primeros-en-mostrar-sus-modelos-de-f1-27",
       "title": "Qué equipos serán los primeros en mostrar sus modelos de F1 '27",
       "summary": "Williams y Ferrari han indicado que será en febrero cuando muestren sus nuevos coches con los que afrontarán la temporada venidera del campeonato mundial.",
@@ -310,6 +295,21 @@
       "tag": "Argentino"
     },
     {
+      "id": "campeones-com-ar-especial-panel-de-lujo-y-repaso-de-la-temporada-2026-de-la-formula-1",
+      "title": "ESPECIAL: Panel de lujo y repaso de la temporada 2026 de la Fórmula 1",
+      "summary": "En el especial de Fórmula 1 transmitido por Campeones, Jorge Legnani, “Lonchi” Legnani, Alberto Juárez, Pablo Vignone y Adrián Puente analizaron lo que dejó el año de la \"Máxima\".",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/especial-panel-de-lujo-y-repaso-de-la-temporada-2026-de-la-formula-1/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/maxresdefault.webp",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-17T21:25:25.000Z",
+      "addedAt": "2026-12-17T23:32:41.340Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
       "id": "campeones-com-ar-mucha-actividad-de-turismo-carretera-en-la-plata",
       "title": "Mucha actividad de Turismo Carretera en La Plata",
       "summary": "Últimas pruebas y \"Sponsor Day\" ocupan a los equipos de Turismo Carretera, que ya se mueven de cara al 2027 y aprovechan diciembre para las últimas actividades en pista.",
@@ -321,21 +321,6 @@
       "language": "es",
       "publishedAt": "2026-12-17T17:00:50.000Z",
       "addedAt": "2026-12-17T20:00:02.610Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-primeros-giros-de-chapur-con-el-mustang-de-tc",
-      "title": "Primeros giros de Chapur con el Mustang de TC | Campeones",
-      "summary": "El cordobés ya se subió al auto del TCM Racing con el cual competirá en 2027. El equipo cumple con un día de pruebas en La Plata.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/primeros-giros-de-chapur-con-el-mustang-de-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/IMG_1270.jpeg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-17T13:49:16.000Z",
-      "addedAt": "2026-12-17T15:44:58.654Z",
       "category": "general",
       "tag": "F1"
     },
@@ -771,6 +756,21 @@
       "language": "es",
       "publishedAt": "2026-11-21T02:00:15.000Z",
       "addedAt": "2026-11-21T08:12:15.170Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-primeros-giros-de-chapur-con-el-mustang-de-tc",
+      "title": "Primeros giros de Chapur con el Mustang de TC | Campeones",
+      "summary": "El cordobés ya se subió al auto del TCM Racing con el cual competirá en 2027. El equipo cumple con un día de pruebas en La Plata.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/primeros-giros-de-chapur-con-el-mustang-de-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/IMG_1270.jpeg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-17T13:49:16.000Z",
+      "addedAt": "2026-12-17T15:44:58.654Z",
       "category": "general",
       "tag": "F1"
     },
@@ -1596,21 +1596,6 @@
       "language": "es",
       "publishedAt": "2026-12-11T20:32:21.000Z",
       "addedAt": "2026-12-12T01:25:10.393Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-el-nuevo-equipo-de-facundo-chapur-y-la-autorizacion-de-la-actc",
-      "title": "El nuevo equipo de Facundo Chapur y la autorización de la ACTC",
-      "summary": "Desde el año próximo correrá con un Ford Mustang del TCM Racing Team, para lo cual fue autorizado por la fizcalización del Turismo Carretera.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/el-nuevo-equipo-de-facundo-chapur-y-la-autorizacion-de-la-actc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Facundo-Chapur-Torino-Trotta-Racing-2.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-11T02:21:54.000Z",
-      "addedAt": "2026-12-11T08:00:24.092Z",
       "category": "general",
       "tag": "F1"
     },
@@ -2695,6 +2680,21 @@
       "tag": "Franco"
     },
     {
+      "id": "campeones-com-ar-el-nuevo-equipo-de-facundo-chapur-y-la-autorizacion-de-la-actc",
+      "title": "El nuevo equipo de Facundo Chapur y la autorización de la ACTC",
+      "summary": "Desde el año próximo correrá con un Ford Mustang del TCM Racing Team, para lo cual fue autorizado por la fizcalización del Turismo Carretera.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/el-nuevo-equipo-de-facundo-chapur-y-la-autorizacion-de-la-actc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Facundo-Chapur-Torino-Trotta-Racing-2.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-11T02:21:54.000Z",
+      "addedAt": "2026-12-11T08:00:24.092Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
       "id": "campeones-com-ar-los-nuevos-fabricantes-y-modelos-en-el-listado-de-inscriptos-del-fia-wec-en-2027",
       "title": "Los nuevos fabricantes y modelos en el listado de inscriptos del FIA WEC en 2027",
       "summary": "La temporada del Mundial de Resistencia arranca con el listado de inscriptos para una batalla emocionante en las categorías Hypercar y LMGT3.",
@@ -2743,8 +2743,23 @@
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-17T23:32:46.575Z",
+      "createdAt": "2026-12-18T02:45:58.635Z",
       "items": [
+        {
+          "id": "www-tycsports-com-automovilismo-franco-colapinto-ya-esta-argentina-empezo-su-cargada-agenda-bicicleta-por-buenos-aires-i",
+          "title": "Franco Colapinto ya está en Argentina: empezó su cargada agenda en bicicleta por Buenos Aires",
+          "summary": "Tras terminar el año en la Fórmula 1, el pilarense ya se reencontró con sus seres queridos y piensa aprovechar al máximo sus días en casa.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/franco-colapinto-ya-esta-argentina-empezo-su-cargada-agenda-bicicleta-por-buenos-aires-id775733.html",
+          "image": "https://media.tycsports.com/files/2026/12/17/1012125/franco-colapinto_1440x810.webp",
+          "body": "Tras terminar el año en la Fórmula 1, el pilarense ya se reencontró con sus seres queridos y piensa aprovechar al máximo sus días en casa.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto ya disfruta del verano porteño (IG @specialized_arg). Franco Colapinto pisó la Argentina en las últimas horas, después de un intenso pero positivo año en la Fórmula 1 . El pilarense finalizó todos sus compromisos en Europa y pudo reencontrarse con su familia a pleno y disponerse a pasar unos días también movidos.\n\nPor ejemplo, ya se mostró disfrutando de otra de sus pasiones, andar en bicicleta, en un entrenamiento junto al ciclista Alejandro Lito Oviedo en lo que sería en Parque Sarmiento de la ciudad de Buenos Aires. También agradeció a quienes le proveyeron el rodado: \"Ya tengo bici para volverme loco todo el verano, uoooo\".\n\nOviedo, cordobés especializado en ruta y pista, también supo meterse en el automovilismo junto a José Manuel Urcera: el piloto se entrena con él y el ciclista lo acompaña desde boxes en el Turismo Carretera y Nacional.\n\nEste domingo, Colapinto será una de las atracciones del partido despedida de Carlos Tevez en La Bombonera, mientras que el lunes lo esperan en la entrega de los premios Olimpia, aunque aún no confirmó su presencia en el evento. Según Carburando, el hombre de Alpine pasará tanto Navidad como Año Nuevo en el país y luego tendrá unos días de vacaciones en Uruguay, donde se cruzará con sus representantes y amigos María Catarineu y Jamie Campbell-Walter.",
+          "language": "es",
+          "publishedAt": "2026-12-18T00:40:01.000Z",
+          "addedAt": "2026-12-18T02:45:49.711Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
         {
           "id": "www-tycsports-com-automovilismo-tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402-html",
           "title": "Tiene 15 años, correrá en Italia y sigue los pasos de Colapinto",
@@ -2999,7 +3014,13 @@
           "addedAt": "2026-11-29T19:09:08.298Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "createdAt": "2026-12-18T02:45:58.635Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074-html",
           "title": "Colapinto reveló por qué se subió al avión con el casco de F1 en la mano",
@@ -3014,13 +3035,7 @@
           "addedAt": "2026-11-26T23:20:15.605Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "createdAt": "2026-12-17T23:32:46.575Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-el-elogio-de-briatore-para-colapinto-por-el-sexto-puesto-en-las-vegas-id772568-html",
           "title": "El elogio de Briatore para Colapinto por el sexto puesto en Las Vegas en la F1",
@@ -3275,27 +3290,12 @@
           "addedAt": "2026-11-21T16:16:58.904Z",
           "category": "argentino",
           "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272-ht",
-          "title": "La salvada bajo la lluvia de Colapinto en el inicio del Gran Premio de Las Vegas",
-          "summary": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272.html",
-          "image": "https://media.tycsports.com/files/2026/11/19/1006118/franco-colapinto-alpine-salvada_862x485.webp?v=1",
-          "body": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.\n\nLa salvada de Franco Colapinto en la práctica libre 1 del Gran Premio de Las Vegas de la Fórmula 1. + Seguinos en La primera práctica libre del Gran Premio de Las Vegas de la Fórmula 1 tuvo a la lluvia como su protagonista , un diluvio en el desierto de Nevada que generó condiciones complejas en pista sobre las cuales Franco Colapinto tuvo una gran salvada para evitar un accidente cuando el reloj marcó el final de la sesión.\n\nPese a ser uno de los lugares más áridos en todo Estados Unidos, precipitaciones estuvieron presentes para el comienzo de las acciones del antepenúltimo fin de semana de la categoría reina del automovilismo en la temporada 2026. El trazado se vio afectado de gran manera y ninguno de los 22 pilotos logró marcar un tiempo de vuelta .\n\nYa sin chances de anotar un registro, los dos Alpine salieron a pista y vivieron en carne propia las complejidades en el inicio de las acciones , con Colapinto llevándose todas las miradas con su maniobra para evitar un accidente al sufrir \"aquaplaning\"; cuando los neumáticos pierden adherencia con el asfalto producto del agua.\n\nEn medio de la recta opuesta del circuito previa el argentino se vio obligado a meter un oportuno volantazo para evitar que su monoplaza se estrelle contra la barrera de protección al perder el control de sus ruedas traseras y encontrarse perpendicular a la pared.",
-          "language": "es",
-          "publishedAt": "2026-11-20T02:28:07.000Z",
-          "addedAt": "2026-11-20T03:01:29.459Z",
-          "category": "argentino",
-          "tag": "Franco"
         }
       ]
     },
     {
       "page": 3,
-      "createdAt": "2026-12-17T23:32:46.575Z",
+      "createdAt": "2026-12-18T02:45:58.635Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-checo-perez-sancion-formula-1-gp-de-qatar-id772575-html",
@@ -3311,21 +3311,6 @@
           "addedAt": "2026-11-22T17:03:17.168Z",
           "category": "general",
           "tag": "Carrera"
-        },
-        {
-          "id": "campeones-com-ar-avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras",
-          "title": "Avanzan las unificaciones de TC Pick Up y TC Mouras",
-          "summary": "La ACTC eliminaría las \"teloneras\" para dejar divisionales mayores y fuertes, en un año con bajo parque automotor en la mayoría de las mismas.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-foto-actc-la-plata.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-17T02:42:46.000Z",
-          "addedAt": "2026-12-16T14:11:10.251Z",
-          "category": "general",
-          "tag": "F1"
         },
         {
           "id": "www-tycsports-com-automovilismo-polemica-f1-equipo-se-asocio-fabricante-de-armas-id775206-html",
@@ -3354,6 +3339,21 @@
           "language": "es",
           "publishedAt": "2026-12-12T15:11:26.000Z",
           "addedAt": "2026-12-12T15:47:10.950Z",
+          "category": "general",
+          "tag": "F1"
+        },
+        {
+          "id": "campeones-com-ar-avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras",
+          "title": "Avanzan las unificaciones de TC Pick Up y TC Mouras",
+          "summary": "La ACTC eliminaría las \"teloneras\" para dejar divisionales mayores y fuertes, en un año con bajo parque automotor en la mayoría de las mismas.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-foto-actc-la-plata.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-17T02:42:46.000Z",
+          "addedAt": "2026-12-16T14:11:10.251Z",
           "category": "general",
           "tag": "F1"
         },
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-17T23:32:46.575Z",
+      "createdAt": "2026-12-18T02:45:58.635Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-clay-regazzoni-subcampeon-del-mundo-f1-paraplejico-dakar-muerte-choque-tragico-op-id7673",
@@ -3662,6 +3662,21 @@
           "addedAt": "2026-11-13T21:40:15.847Z",
           "category": "general",
           "tag": "Reglamento"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272-ht",
+          "title": "La salvada bajo la lluvia de Colapinto en el inicio del Gran Premio de Las Vegas",
+          "summary": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272.html",
+          "image": "https://media.tycsports.com/files/2026/11/19/1006118/franco-colapinto-alpine-salvada_862x485.webp?v=1",
+          "body": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.\n\nLa salvada de Franco Colapinto en la práctica libre 1 del Gran Premio de Las Vegas de la Fórmula 1. + Seguinos en La primera práctica libre del Gran Premio de Las Vegas de la Fórmula 1 tuvo a la lluvia como su protagonista , un diluvio en el desierto de Nevada que generó condiciones complejas en pista sobre las cuales Franco Colapinto tuvo una gran salvada para evitar un accidente cuando el reloj marcó el final de la sesión.\n\nPese a ser uno de los lugares más áridos en todo Estados Unidos, precipitaciones estuvieron presentes para el comienzo de las acciones del antepenúltimo fin de semana de la categoría reina del automovilismo en la temporada 2026. El trazado se vio afectado de gran manera y ninguno de los 22 pilotos logró marcar un tiempo de vuelta .\n\nYa sin chances de anotar un registro, los dos Alpine salieron a pista y vivieron en carne propia las complejidades en el inicio de las acciones , con Colapinto llevándose todas las miradas con su maniobra para evitar un accidente al sufrir \"aquaplaning\"; cuando los neumáticos pierden adherencia con el asfalto producto del agua.\n\nEn medio de la recta opuesta del circuito previa el argentino se vio obligado a meter un oportuno volantazo para evitar que su monoplaza se estrelle contra la barrera de protección al perder el control de sus ruedas traseras y encontrarse perpendicular a la pared.",
+          "language": "es",
+          "publishedAt": "2026-11-20T02:28:07.000Z",
+          "addedAt": "2026-11-20T03:01:29.459Z",
+          "category": "argentino",
+          "tag": "Franco"
         },
         {
           "id": "www-tycsports-com-automovilismo-la-prediccion-de-la-ia-sobre-el-resultado-de-franco-colapinto-en-el-gp-de-las-vegas-de-l",
@@ -3827,7 +3842,13 @@
           "addedAt": "2026-12-17T20:00:02.406Z",
           "category": "argentino",
           "tag": "Argentino"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-18T02:45:58.635Z",
+      "items": [
         {
           "id": "campeones-com-ar-puma-energy-rally-team-experiencia-con-un-campeon-mundial-en-argentina",
           "title": "Puma Energy Rally Team: Experiencia con un campeón mundial en Argentina",
@@ -3842,13 +3863,7 @@
           "addedAt": "2026-12-17T20:00:03.013Z",
           "category": "argentino",
           "tag": "Argentino"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-17T23:32:46.575Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-importante-estadistica-formula-1-que-pone-franco-colapinto-entre-tres-mejores-ano-id7748",
           "title": "La importante estadística de la Fórmula 1 que pone a Franco Colapinto entre los tres mejores del año",
@@ -4103,21 +4118,6 @@
           "addedAt": "2026-12-08T13:29:33.784Z",
           "category": "argentino",
           "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-los-hermanos-sean-unidos-santino-y-bautista-panetta-con-el-automovilismo-en-las-venas",
-          "title": "Los hermanos sean unidos: Santino y Bautista Panetta, con el automovilismo en las venas",
-          "summary": "Los hermanos oriundos de Campana pasaron por Campeones y dieron detalles de su año deportivo, el futuro en Europa y cómo se ven uno con el otro.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/los-hermanos-sean-unidos-santino-y-bautista-panetta-con-el-automovilismo-en-las-venas/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_946951964_18098139362660967_7884262734443078538_n.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-17T15:29:58.000Z",
-          "addedAt": "2026-12-17T15:44:58.952Z",
-          "category": "argentino",
-          "tag": "Argentino"
         }
       ]
     }
