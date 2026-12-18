@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T08:51:42.628Z",
-  "checkedAt": "2026-12-18T08:51:42.628Z",
+  "updatedAt": "2026-12-18T15:42:03.892Z",
+  "checkedAt": "2026-12-18T15:42:03.892Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,6 +39,51 @@
     "fallbackPerRun": 1
   },
   "backlog": [
+    {
+      "id": "campeones-com-ar-mariano-werner-y-el-fin-de-una-racha-de-16-anos-en-el-tc",
+      "title": "Mariano Werner y el fin de una racha de 16 años en el TC",
+      "summary": "El entrerriano terminó una temporada de Turismo Carretera sin haber logrado al menos una “pole position” por primera vez desde 2009. Cómo le fue a los pilotos de Ford en clasificación en 2026.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/mariano-werner-y-el-fin-de-una-racha-de-16-anos-en-el-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Werner-TC-2026-e1797596979295.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-18T12:24:44.000Z",
+      "addedAt": "2026-12-18T15:42:07.641Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno",
+      "title": "La Pick Up campeona de Canapino ya tiene nuevo dueño",
+      "summary": "Walter Pérez, uno de los titulares del Canning Motorsport, confirmó que la unidad ya está en el equipo de Christian Pereyra, donde desembarcará el arrecifeño desde 2027.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Canapino-TCPK-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-16T17:26:37.000Z",
+      "addedAt": "2026-12-18T15:42:16.876Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi",
+      "title": "Colapinto completó más de 600 Km durante el test de F1 en Abu Dhabi",
+      "summary": "Con los Alpine, el piloto argentino y el italiano Gabriele Minì integraron el Top10 que encabezó McLaren, probando los neumáticos que se usarán en 2027.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261208-F1-Colapinto-test-Abu-Dhabi.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-08T13:46:07.000Z",
+      "addedAt": "2026-12-18T15:42:12.389Z",
+      "category": "argentino",
+      "tag": "Franco"
+    },
     {
       "id": "campeones-com-ar-verstappen-se-recupero-y-gano-en-el-gp-de-abu-dhabi-colapinto-termino-11-en-formula-1",
       "title": "Verstappen se recuperó y ganó en el GP de Abu Dhabi; Colapinto terminó 11.° en F1",
@@ -81,21 +126,6 @@
       "language": "es",
       "publishedAt": "2026-12-03T14:26:00.000Z",
       "addedAt": "2026-12-04T08:16:15.666Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-los-hermanos-sean-unidos-santino-y-bautista-panetta-con-el-automovilismo-en-las-venas",
-      "title": "Los hermanos sean unidos: Santino y Bautista Panetta, con el automovilismo en las venas",
-      "summary": "Los hermanos oriundos de Campana pasaron por Campeones y dieron detalles de su año deportivo, el futuro en Europa y cómo se ven uno con el otro.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-hermanos-sean-unidos-santino-y-bautista-panetta-con-el-automovilismo-en-las-venas/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_946951964_18098139362660967_7884262734443078538_n.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-17T15:29:58.000Z",
-      "addedAt": "2026-12-18T08:51:46.674Z",
       "category": "argentino",
       "tag": "Argentino"
     },
@@ -280,19 +310,19 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-especial-panel-de-lujo-y-repaso-de-la-temporada-2026-de-la-formula-1",
-      "title": "ESPECIAL: Panel de lujo y repaso de la temporada 2026 de la Fórmula 1",
-      "summary": "En el especial de Fórmula 1 transmitido por Campeones, Jorge Legnani, “Lonchi” Legnani, Alberto Juárez, Pablo Vignone y Adrián Puente analizaron lo que dejó el año de la \"Máxima\".",
+      "id": "campeones-com-ar-los-hermanos-sean-unidos-santino-y-bautista-panetta-con-el-automovilismo-en-las-venas",
+      "title": "Los hermanos sean unidos: Santino y Bautista Panetta, con el automovilismo en las venas",
+      "summary": "Los hermanos oriundos de Campana pasaron por Campeones y dieron detalles de su año deportivo, el futuro en Europa y cómo se ven uno con el otro.",
       "source": "Campeones",
       "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/especial-panel-de-lujo-y-repaso-de-la-temporada-2026-de-la-formula-1/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/maxresdefault.webp",
+      "url": "https://campeones.com.ar/los-hermanos-sean-unidos-santino-y-bautista-panetta-con-el-automovilismo-en-las-venas/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_946951964_18098139362660967_7884262734443078538_n.jpg",
       "body": "",
       "language": "es",
-      "publishedAt": "2026-12-17T21:25:25.000Z",
-      "addedAt": "2026-12-17T23:32:41.340Z",
-      "category": "general",
-      "tag": "F1"
+      "publishedAt": "2026-12-17T15:29:58.000Z",
+      "addedAt": "2026-12-18T08:51:46.674Z",
+      "category": "argentino",
+      "tag": "Argentino"
     },
     {
       "id": "campeones-com-ar-el-canning-arma-un-mercedes-benz-de-tc",
@@ -323,21 +353,6 @@
       "addedAt": "2026-12-16T02:54:26.289Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "www-tycsports-com-automovilismo-el-insolito-motivo-que-podria-dejar-a-ocon-afuera-de-la-formula-1-id774980-html",
-      "title": "El insólito motivo que podría dejar a Ocon afuera de la Fórmula 1",
-      "summary": "Luego de su polémica salida de Haas, se esperaba que el francés se incorpore como piloto de reserva de Aston Martin pero su altura le impediría ser parte nuevamente del equipo con base en Silverstone.",
-      "source": "TyC Sports",
-      "sourceLabel": "TyC Sports",
-      "url": "https://www.tycsports.com/automovilismo/el-insolito-motivo-que-podria-dejar-a-ocon-afuera-de-la-formula-1-id774980.html",
-      "image": "https://media.tycsports.com/files/2026/10/31/1001594/esteban-ocon_1440x810.webp",
-      "body": "Luego de su polémica salida de Haas, se esperaba que el francés se incorpore como piloto de reserva de Aston Martin pero su altura le impediría ser parte nuevamente del equipo con base en Silverstone.\n\nAgregar a TyC Sports como fuente preferida en Google Ocon fue despedido por Haas en medio del GP de México y su altura lo podría dejar sin chances de Aston Martin. (Getty Images) Esteban Ocon protagonizó una de las mayores polémicas de la temporada 2026 de la Fórmula 1, al se r removido de Haas tras participar en la sesión de entrenamientos libres del Gran Premio de México por una fuerte discusión con el equipo . Tras el escándalo, se esperaba que sea parte de Aston Martin como piloto de reserva pero una insólita situación daría lugar a que pueda quedarse sin ese lugar .\n\nSegún Motorsport Italia , se esperaba que el francés pilote el monoplaza en las pruebas de fin de temporada en Abu Dabi pero finalmente no pudo ser parte. ¿El motivo? Ocon es demasiado alto para el monoplaza. Insólito pero real, los 187 centímetros de altura del francés representaron un impedimento, ya que el chasis diseñado por Adrian Newey no contemplaba un piloto tan alto (Fernando Alonso mide 173 centímetros mientras que Lance Stroll tiene 182 centímetros de alto) y corría riesgo de sobresalir la línea del halo de seguridad con su casco puesto.\n\nFrente a ese panorama se tomó la determinación de no contar con Ocon para esa prueba, alegando cuestiones de seguridad y se optó por los jóvenes pilotos Mari Boya (1.82) y Jak Crawford (1.83) , que al acercarse a a la altura de Stroll no corrieron el riesgo que si podría tener Ocon.\n\nEl chasis del AMR27 ya fue diseñado e incluso homologado con las dimensiones mínimas permitidas por la normativa , las cuales para pilotos de estatura como la de Alonso e incluso",
-      "language": "es",
-      "publishedAt": "2026-12-11T14:25:02.000Z",
-      "addedAt": "2026-12-12T01:25:07.582Z",
-      "category": "general",
-      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-moto3-morelli-culmino-6-y-perrone-16-en-la-clausura-en-valencia",
@@ -428,21 +443,6 @@
       "addedAt": "2026-11-28T21:41:10.844Z",
       "category": "argentino",
       "tag": "Franco"
-    },
-    {
-      "id": "campeones-com-ar-que-equipos-seran-los-primeros-en-mostrar-sus-modelos-de-f1-27",
-      "title": "Qué equipos serán los primeros en mostrar sus modelos de F1 '27",
-      "summary": "Williams y Ferrari han indicado que será en febrero cuando muestren sus nuevos coches con los que afrontarán la temporada venidera del campeonato mundial.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/que-equipos-seran-los-primeros-en-mostrar-sus-modelos-de-f1-27/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261217-F1-Grid.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-17T15:04:04.000Z",
-      "addedAt": "2026-12-17T15:44:59.022Z",
-      "category": "general",
-      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-nicolas-jaime-el-dueno-del-titulo-en-el-tc-mouras",
@@ -576,36 +576,6 @@
       "language": "es",
       "publishedAt": "2026-12-12T14:35:38.000Z",
       "addedAt": "2026-12-12T15:47:13.658Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-bernardo-llaver-se-suma-a-la-ultima-cita-de-tc-pick-up",
-      "title": "Bernardo Llaver se suma a la última cita de TC Pick Up | Campeones",
-      "summary": "El mendocino fue habilitado a competir con una Amarok del DBG Competición, por lo que será compañero de Julián Santero.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/bernardo-llaver-se-suma-a-la-ultima-cita-de-tc-pick-up/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_924609805_18653653531035444_6946446490210783978_n-e1797003297334.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-11T15:30:31.000Z",
-      "addedAt": "2026-12-12T01:25:17.042Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-el-ambrogio-racing-y-la-costumbre-de-festejar-ahora-en-el-tc",
-      "title": "El Ambrogio Racing y la costumbre de festejar, ahora en el TC",
-      "summary": "De la mano de Julián Santero, consiguió el título en su primera temporada completa en el Turismo Carretera. El equipo cordobés lleva 6 años consecutivos logrando al menos un campeonato y ya suma 14 coronas en 20 años de existencia.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/el-ambrogio-racing-y-la-costumbre-de-festejar-ahora-en-el-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Ambrogio-TC-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-11T12:49:45.000Z",
-      "addedAt": "2026-12-12T01:25:09.219Z",
       "category": "argentino",
       "tag": "Argentino"
     },
@@ -745,6 +715,21 @@
       "tag": "F1"
     },
     {
+      "id": "campeones-com-ar-especial-panel-de-lujo-y-repaso-de-la-temporada-2026-de-la-formula-1",
+      "title": "ESPECIAL: Panel de lujo y repaso de la temporada 2026 de la Fórmula 1",
+      "summary": "En el especial de Fórmula 1 transmitido por Campeones, Jorge Legnani, “Lonchi” Legnani, Alberto Juárez, Pablo Vignone y Adrián Puente analizaron lo que dejó el año de la \"Máxima\".",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/especial-panel-de-lujo-y-repaso-de-la-temporada-2026-de-la-formula-1/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/maxresdefault.webp",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-17T21:25:25.000Z",
+      "addedAt": "2026-12-17T23:32:41.340Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
       "id": "campeones-com-ar-mucha-actividad-de-turismo-carretera-en-la-plata",
       "title": "Mucha actividad de Turismo Carretera en La Plata",
       "summary": "Últimas pruebas y \"Sponsor Day\" ocupan a los equipos de Turismo Carretera, que ya se mueven de cara al 2027 y aprovechan diciembre para las últimas actividades en pista.",
@@ -760,21 +745,6 @@
       "tag": "F1"
     },
     {
-      "id": "campeones-com-ar-primeros-giros-de-chapur-con-el-mustang-de-tc",
-      "title": "Primeros giros de Chapur con el Mustang de TC | Campeones",
-      "summary": "El cordobés ya se subió al auto del TCM Racing con el cual competirá en 2027. El equipo cumple con un día de pruebas en La Plata.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/primeros-giros-de-chapur-con-el-mustang-de-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/IMG_1270.jpeg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-17T13:49:16.000Z",
-      "addedAt": "2026-12-17T15:44:58.654Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
       "id": "campeones-com-ar-tc2000-vuelven-los-200-km-de-buenos-aires-en-el-renovado-oscar-y-juan-galvez",
       "title": "TC2000: ¿Vuelven los 200 Km de Buenos Aires en el renovado autódromo 'Oscar y Juan Gálvez'?",
       "summary": "La fecha tentativa para el regreso del TC2000 al 'coliseo porteño' y la idea que tiene la categoría para la icónica carrera de duplas.",
@@ -786,21 +756,6 @@
       "language": "es",
       "publishedAt": "2026-12-14T17:45:55.000Z",
       "addedAt": "2026-12-15T07:05:50.129Z",
-      "category": "general",
-      "tag": "Carrera"
-    },
-    {
-      "id": "campeones-com-ar-nuevos-horarios-de-motogp-en-2027-incluyendo-al-gp-de-la-ciudad-de-buenos-aires",
-      "title": "Nuevos horarios de MotoGP en 2027 incluyendo al GP de la Ciudad de Buenos Aires",
-      "summary": "La carrera Sprint del sábado comenzará a las 15 horas mientras que la competencia de Gran Premio el domingo largará a las 16 horas.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/nuevos-horarios-de-motogp-en-2027-incluyendo-al-gp-de-la-ciudad-de-buenos-aires/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/MotoGP-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-11T11:41:02.000Z",
-      "addedAt": "2026-12-12T01:25:09.532Z",
       "category": "general",
       "tag": "Carrera"
     },
@@ -998,6 +953,21 @@
       "addedAt": "2026-12-04T08:16:17.135Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-que-equipos-seran-los-primeros-en-mostrar-sus-modelos-de-f1-27",
+      "title": "Qué equipos serán los primeros en mostrar sus modelos de F1 '27",
+      "summary": "Williams y Ferrari han indicado que será en febrero cuando muestren sus nuevos coches con los que afrontarán la temporada venidera del campeonato mundial.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/que-equipos-seran-los-primeros-en-mostrar-sus-modelos-de-f1-27/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261217-F1-Grid.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-17T15:04:04.000Z",
+      "addedAt": "2026-12-17T15:44:59.022Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-novedades-del-4000-argentino-para-el-cierre-del-ano-y-lo-que-viene-en-2027",
@@ -1315,19 +1285,19 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-nacho-fain-anuncio-que-deja-el-trotta-racing",
-      "title": "\"Nacho\" Fain anunció que deja el Trotta Racing | Campeones",
-      "summary": "El de Villa Minetti no seguirá formando parte de la estructura con sede en Chacabuco, algo que se venía comentando desde la carrera en Río Cuarto.",
+      "id": "campeones-com-ar-primeros-giros-de-chapur-con-el-mustang-de-tc",
+      "title": "Primeros giros de Chapur con el Mustang de TC | Campeones",
+      "summary": "El cordobés ya se subió al auto del TCM Racing con el cual competirá en 2027. El equipo cumple con un día de pruebas en La Plata.",
       "source": "Campeones",
       "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/nacho-fain-anuncio-que-deja-el-trotta-racing/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/SaveClip.App_836571177_18469702723140148_5516655084561381431_n-e1795005796257.jpg",
+      "url": "https://campeones.com.ar/primeros-giros-de-chapur-con-el-mustang-de-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/IMG_1270.jpeg",
       "body": "",
       "language": "es",
-      "publishedAt": "2026-11-18T12:43:34.000Z",
-      "addedAt": "2026-11-19T21:49:52.833Z",
-      "category": "argentino",
-      "tag": "Argentino"
+      "publishedAt": "2026-12-17T13:49:16.000Z",
+      "addedAt": "2026-12-17T15:44:58.654Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-alex-dunne-llega-a-la-indycar",
@@ -1630,6 +1600,21 @@
       "tag": "Franco"
     },
     {
+      "id": "www-tycsports-com-automovilismo-el-insolito-motivo-que-podria-dejar-a-ocon-afuera-de-la-formula-1-id774980-html",
+      "title": "El insólito motivo que podría dejar a Ocon afuera de la Fórmula 1",
+      "summary": "Luego de su polémica salida de Haas, se esperaba que el francés se incorpore como piloto de reserva de Aston Martin pero su altura le impediría ser parte nuevamente del equipo con base en Silverstone.",
+      "source": "TyC Sports",
+      "sourceLabel": "TyC Sports",
+      "url": "https://www.tycsports.com/automovilismo/el-insolito-motivo-que-podria-dejar-a-ocon-afuera-de-la-formula-1-id774980.html",
+      "image": "https://media.tycsports.com/files/2026/10/31/1001594/esteban-ocon_1440x810.webp",
+      "body": "Luego de su polémica salida de Haas, se esperaba que el francés se incorpore como piloto de reserva de Aston Martin pero su altura le impediría ser parte nuevamente del equipo con base en Silverstone.\n\nAgregar a TyC Sports como fuente preferida en Google Ocon fue despedido por Haas en medio del GP de México y su altura lo podría dejar sin chances de Aston Martin. (Getty Images) Esteban Ocon protagonizó una de las mayores polémicas de la temporada 2026 de la Fórmula 1, al se r removido de Haas tras participar en la sesión de entrenamientos libres del Gran Premio de México por una fuerte discusión con el equipo . Tras el escándalo, se esperaba que sea parte de Aston Martin como piloto de reserva pero una insólita situación daría lugar a que pueda quedarse sin ese lugar .\n\nSegún Motorsport Italia , se esperaba que el francés pilote el monoplaza en las pruebas de fin de temporada en Abu Dabi pero finalmente no pudo ser parte. ¿El motivo? Ocon es demasiado alto para el monoplaza. Insólito pero real, los 187 centímetros de altura del francés representaron un impedimento, ya que el chasis diseñado por Adrian Newey no contemplaba un piloto tan alto (Fernando Alonso mide 173 centímetros mientras que Lance Stroll tiene 182 centímetros de alto) y corría riesgo de sobresalir la línea del halo de seguridad con su casco puesto.\n\nFrente a ese panorama se tomó la determinación de no contar con Ocon para esa prueba, alegando cuestiones de seguridad y se optó por los jóvenes pilotos Mari Boya (1.82) y Jak Crawford (1.83) , que al acercarse a a la altura de Stroll no corrieron el riesgo que si podría tener Ocon.\n\nEl chasis del AMR27 ya fue diseñado e incluso homologado con las dimensiones mínimas permitidas por la normativa , las cuales para pilotos de estatura como la de Alonso e incluso",
+      "language": "es",
+      "publishedAt": "2026-12-11T14:25:02.000Z",
+      "addedAt": "2026-12-12T01:25:07.582Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
       "id": "www-tycsports-com-automovilismo-briatore-ambicioso-objetivo-alpine-2027-id774479-html",
       "title": "El ambicioso objetivo que planteó Flavio Briatore para Alpine en 2027",
       "summary": "Tras el sexto puesto de la escudería francesa en el Campeonato de Constructores, el asesor ejecutivo planea recortar la brecha con los cuatro equipos de punta de cara a la próxima temporada.",
@@ -1778,6 +1763,36 @@
       "addedAt": "2026-12-04T23:59:35.649Z",
       "category": "general",
       "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-bernardo-llaver-se-suma-a-la-ultima-cita-de-tc-pick-up",
+      "title": "Bernardo Llaver se suma a la última cita de TC Pick Up | Campeones",
+      "summary": "El mendocino fue habilitado a competir con una Amarok del DBG Competición, por lo que será compañero de Julián Santero.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/bernardo-llaver-se-suma-a-la-ultima-cita-de-tc-pick-up/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_924609805_18653653531035444_6946446490210783978_n-e1797003297334.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-11T15:30:31.000Z",
+      "addedAt": "2026-12-12T01:25:17.042Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-el-ambrogio-racing-y-la-costumbre-de-festejar-ahora-en-el-tc",
+      "title": "El Ambrogio Racing y la costumbre de festejar, ahora en el TC",
+      "summary": "De la mano de Julián Santero, consiguió el título en su primera temporada completa en el Turismo Carretera. El equipo cordobés lleva 6 años consecutivos logrando al menos un campeonato y ya suma 14 coronas en 20 años de existencia.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/el-ambrogio-racing-y-la-costumbre-de-festejar-ahora-en-el-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Ambrogio-TC-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-11T12:49:45.000Z",
+      "addedAt": "2026-12-12T01:25:09.219Z",
+      "category": "argentino",
+      "tag": "Argentino"
     },
     {
       "id": "campeones-com-ar-santero-tiene-un-talento-impresionante",
@@ -2545,6 +2560,21 @@
       "tag": "Argentino"
     },
     {
+      "id": "campeones-com-ar-nuevos-horarios-de-motogp-en-2027-incluyendo-al-gp-de-la-ciudad-de-buenos-aires",
+      "title": "Nuevos horarios de MotoGP en 2027 incluyendo al GP de la Ciudad de Buenos Aires",
+      "summary": "La carrera Sprint del sábado comenzará a las 15 horas mientras que la competencia de Gran Premio el domingo largará a las 16 horas.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/nuevos-horarios-de-motogp-en-2027-incluyendo-al-gp-de-la-ciudad-de-buenos-aires/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/MotoGP-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-11T11:41:02.000Z",
+      "addedAt": "2026-12-12T01:25:09.532Z",
+      "category": "general",
+      "tag": "Carrera"
+    },
+    {
       "id": "campeones-com-ar-fritzler-explico-su-estrategia-en-la-final-de-tc-corri-para-tratar-de-ser-campeon",
       "title": "Fritzler explicó su estrategia en la Final de TC: \"Corrí para tratar de ser campeón\"",
       "summary": "Lideró una carrera tan lenta que generó múltiples soprepasos a sus espaldas, como parte de un plan para complicar a los rivales.",
@@ -2650,21 +2680,6 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-newey-apela-a-cambios-en-la-suspension-del-nuevo-aston-martin-de-f1",
-      "title": "Newey apela a cambios en la suspensión del nuevo Aston Martin de F1",
-      "summary": "El exitoso ingeniero inglés y actualmente accionista del equipo que pertenece a Lawrence Stroll, utilizará el sistema \"Pull -rod\" como lo hizo en su etapa de Red Bull.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/newey-apela-a-cambios-en-la-suspension-del-nuevo-aston-martin-de-f1/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261210-F1-Newey-Aston-Martin.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-11T13:00:06.000Z",
-      "addedAt": "2026-12-17T15:44:59.025Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
       "id": "carburando-com-ar-blog-por-que-gasly-culpo-a-colapinto-por-perder-la-vuelta-mas-rapida-en-baku",
       "title": "Por qué Gasly culpó a Colapinto por perder la vuelta más rápida en Bakú",
       "summary": "El incidente entre Pierre Gasly y Franco Colapinto en el GP de Azerbaiyán generó polémica. Analizamos desde la perspectiva técnica y reglamentaria qué…",
@@ -2723,28 +2738,28 @@
       "addedAt": "2026-12-10T15:59:52.888Z",
       "category": "general",
       "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-los-cambios-aerodinamicos-del-turismo-carretera-2000-para-la-temporada-2027",
-      "title": "Los cambios aerodinámicos del Turismo Carretera 2000 para la temporada 2027",
-      "summary": "Se aprobó la configuración técnica que tendrán los vehículos y oficializó las primeras novedades reglamentarias.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-cambios-aerodinamicos-del-turismo-carretera-2000-para-la-temporada-2027/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/TURCAR2000-TURISMO-CARRETERA-2000-AERODINAMICA-KIT.jpeg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-02T12:16:29.000Z",
-      "addedAt": "2026-12-17T23:32:46.244Z",
-      "category": "general",
-      "tag": "F1"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-18T08:51:53.164Z",
+      "createdAt": "2026-12-18T15:42:20.331Z",
       "items": [
+        {
+          "id": "www-tycsports-com-automovilismo-fue-campeon-de-la-formula-2-correra-en-indycar-y-suena-con-ser-companero-de-colapinto-id",
+          "title": "Fue campeón de la Fórmula 2, correrá en IndyCar y sueña con ser compañero de Colapinto",
+          "summary": "Alex Dunne alcanzó la gloria pero no el boleto a la Fórmula 1. Su futuro inmediato estará en los Estados Unidos, pero su cabeza de joven prodigio no pierde la esperanza de llegar a la Máxima de la mano de Alpine.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/fue-campeon-de-la-formula-2-correra-en-indycar-y-suena-con-ser-companero-de-colapinto-id775564.html",
+          "image": "https://media.tycsports.com/files/2026/12/06/1009834/alex-dunne_1440x810.webp",
+          "body": "Alex Dunne alcanzó la gloria pero no el boleto a la Fórmula 1. Su futuro inmediato estará en los Estados Unidos, pero su cabeza de joven prodigio no pierde la esperanza de llegar a la Máxima de la mano de Alpine.\n\nAgregar a TyC Sports como fuente preferida en Google El irlandés Alex Dunne es campeón de Fórmula 2. (Clive Mason/Getty Images) Alex Dunne tiene 21 años y un sueño: ser piloto de la Fórmula 1 . Cada paso caminado por el irlandés ha sido parte de ese proceso: dominador en suelos británico e italiano en la F4 y talento descollante en la F3, su unión con McLaren en 2023 lo impulsó a subirse al MCL139 hegemónico en la Máxima edición 2025 . Solo fue por dos prácticas. Quiso más y huyó hacia Alpine, que en sus filas ya tenía a Franco Colapinto . Un año después fue campeón de la Fórmula 2. Pero la puerta no se abrió y deberá hacer escalas en el IndyCar. En Estados Unidos, seguirá cultivando su ambición .\n\nA Dale Coyne Racing , equipo intermedio en el motorsport estadounidense con sede en Illinois, lo sedujo su acotada aunque ya muy laureada trayectoria. Y a Dunne, sin espacio entre los mejores veintidós del mundo y sus estructuras, el cambio a \"un estilo de carrera distinto, circuitos nuevos y la oportunidad de competir en algunas de las pruebas más importantes del automovilismo, incluida la Indy 500\" . También el apoyo de Kingspan, multinacional irlandesa de materiales de construcción.\n\nSi Lando Norris y Oscar Piastri ejercieron como barricadas en Woking, el binomio Pierre Gasly-Colapinto no le permitió a Dunne seguir su ascenso escalado . Es el cuarto piloto en los últimos cinco años que sufre de esta malaria a pesar de integrar una academia de F1 : Felipe Drugovich en 2022, Theo Pourchaire en 2023 y Leonardo Fornaroli en 2025 forman parte del taponamiento del tale",
+          "language": "es",
+          "publishedAt": "2026-12-18T14:10:23.000Z",
+          "addedAt": "2026-12-18T15:42:04.739Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
         {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-ya-esta-argentina-empezo-su-cargada-agenda-bicicleta-por-buenos-aires-i",
           "title": "Franco Colapinto ya está en Argentina: empezó su cargada agenda en bicicleta por Buenos Aires",
@@ -2757,21 +2772,6 @@
           "language": "es",
           "publishedAt": "2026-12-18T00:40:01.000Z",
           "addedAt": "2026-12-18T02:45:49.711Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402-html",
-          "title": "Tiene 15 años, correrá en Italia y sigue los pasos de Colapinto",
-          "summary": "José Bautista Delich es cordobés y una gran promesa del automovilismo argentino. Su próximo paso estará en la Fórmula 4, categoría en la que despuntó el hoy embajador argentino en la Fórmula 1.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402.html",
-          "image": "https://media.tycsports.com/files/2026/12/15/1011702/jose-bautista-delich_1440x810.webp",
-          "body": "José Bautista Delich es cordobés y una gran promesa del automovilismo argentino. Su próximo paso estará en la Fórmula 4, categoría en la que despuntó el hoy embajador argentino en la Fórmula 1.\n\nAgregar a TyC Sports como fuente preferida en Google José Bautista Delich, joven promesa del automovilismo argentino que correrá en F4 italiana. El automovilismo nacional vive tiempos de proyección y de exposición internacional gracias a Franco Colapinto. José Bautista Delich, joven piloto cordobés de 15 años, es un hijo más de este contexto virtuoso : flamante refuerzo del equipo Alpha 54 Racing, competirá en la Fórmula 4 italiana en 2027 . Colapinto no corrió en Italia, pero sí en España. La misma categoría vio nacer al gran piloto argentino y acogerá a un proyecto al que vale la pena seguirle la pista.\n\nEl kárting —también potenciado por el \"efecto Colapinto\"— fue, es y será cuna de grandes. Delich se inició en los circuitos a los diez años, durante el pandémico 2021 y bajo el paraguas de una familia dedicada a la producción agropecuaria en La Calera. Dos años más tarde, ya estaba en Europa : disputó la LeCont Trophy 2023 en Valencia, ciudad española en la que se destacó en la categoría Mini primero y en la Junior después con la estructura Kali-Kart . No fue su última gesta valenciana.\n\nLos aceleramientos llegaron en 2024 y 2025: las IAME World Finals, principal evento del campeonato internacional de karting organizado por IAME Motorsport, vieron a Delich representando a la Argentina y entre los mejores trece entre cien competidores ; en la Winter Cup de Valencia fue top diez.\n\nEl Campeonato Argentino de Kárting, un triunfo y dos podios mediante, lo hizo conocido en su tierra. Y la FIA Karting Academy Trophy, certamen organizado por la máxima entidad del automovilismo mundial",
-          "language": "es",
-          "publishedAt": "2026-12-17T10:09:24.000Z",
-          "addedAt": "2026-12-17T15:44:54.068Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2817,6 +2817,21 @@
           "language": "es",
           "publishedAt": "2026-11-21T02:46:39.000Z",
           "addedAt": "2026-11-21T08:12:15.021Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402-html",
+          "title": "Tiene 15 años, correrá en Italia y sigue los pasos de Colapinto",
+          "summary": "José Bautista Delich es cordobés y una gran promesa del automovilismo argentino. Su próximo paso estará en la Fórmula 4, categoría en la que despuntó el hoy embajador argentino en la Fórmula 1.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402.html",
+          "image": "https://media.tycsports.com/files/2026/12/15/1011702/jose-bautista-delich_1440x810.webp",
+          "body": "José Bautista Delich es cordobés y una gran promesa del automovilismo argentino. Su próximo paso estará en la Fórmula 4, categoría en la que despuntó el hoy embajador argentino en la Fórmula 1.\n\nAgregar a TyC Sports como fuente preferida en Google José Bautista Delich, joven promesa del automovilismo argentino que correrá en F4 italiana. El automovilismo nacional vive tiempos de proyección y de exposición internacional gracias a Franco Colapinto. José Bautista Delich, joven piloto cordobés de 15 años, es un hijo más de este contexto virtuoso : flamante refuerzo del equipo Alpha 54 Racing, competirá en la Fórmula 4 italiana en 2027 . Colapinto no corrió en Italia, pero sí en España. La misma categoría vio nacer al gran piloto argentino y acogerá a un proyecto al que vale la pena seguirle la pista.\n\nEl kárting —también potenciado por el \"efecto Colapinto\"— fue, es y será cuna de grandes. Delich se inició en los circuitos a los diez años, durante el pandémico 2021 y bajo el paraguas de una familia dedicada a la producción agropecuaria en La Calera. Dos años más tarde, ya estaba en Europa : disputó la LeCont Trophy 2023 en Valencia, ciudad española en la que se destacó en la categoría Mini primero y en la Junior después con la estructura Kali-Kart . No fue su última gesta valenciana.\n\nLos aceleramientos llegaron en 2024 y 2025: las IAME World Finals, principal evento del campeonato internacional de karting organizado por IAME Motorsport, vieron a Delich representando a la Argentina y entre los mejores trece entre cien competidores ; en la Winter Cup de Valencia fue top diez.\n\nEl Campeonato Argentino de Kárting, un triunfo y dos podios mediante, lo hizo conocido en su tierra. Y la FIA Karting Academy Trophy, certamen organizado por la máxima entidad del automovilismo mundial",
+          "language": "es",
+          "publishedAt": "2026-12-17T10:09:24.000Z",
+          "addedAt": "2026-12-17T15:44:54.068Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2892,21 +2907,6 @@
           "language": "es",
           "publishedAt": "2026-12-14T19:50:29.000Z",
           "addedAt": "2026-12-15T07:05:47.678Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-mattia-colnaghi-el-europibe-que-sigue-los-pasos-de-franco-colapinto-en-2027-quiero-ser-c",
-          "title": "Mattia Colnaghi, el \"europibe\" que sigue los pasos de Franco Colapinto: \"En 2027 quiero ser campeón\"",
-          "summary": "Después de su primer año en la Fórmula 3, el piloto ítalo-argentino de 18 años estará representado por la misma agencia que el pilarense y correrá para Campos Racing, equipo líder en las categorías formativas europeas. Sus expectativas, en exclusiva con TyCSports.com.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/mattia-colnaghi-el-europibe-que-sigue-los-pasos-de-franco-colapinto-en-2027-quiero-ser-campeon-id774919.html",
-          "image": "https://media.tycsports.com/files/2026/12/10/1010843/mattia-colnaghi_1440x810.webp?v=1",
-          "body": "Después de su primer año en la Fórmula 3, el piloto ítalo-argentino de 18 años estará representado por la misma agencia que el pilarense y correrá para Campos Racing, equipo líder en las categorías formativas europeas. Sus expectativas, en exclusiva con TyCSports.com.\n\nAgregar a TyC Sports como fuente preferida en Google Mattia Colnaghi, piloto argentino de F3, en exclusiva con TyCSports.com. En la sede de la Asociación Argentina de Volantes (AAV), rincón fronterizo y coqueto entre Palermo y Almagro, Juan María Traverso es Superman: no pocos de los 48 cuadros que llenan las paredes blancas de la sala corresponden al Flaco . Un busto de la leyenda descansa elevado, justo a la derecha de Mattia Colnaghi —18 años, \"europibe\" criado en Italia y bajo el paraguas de Red Bull pero \"hecho argentino\" —. En la pista, Colnaghi (que se define como un \"piloto calculador\", que \"prefiere las curvas medio veloces\") hace valer su fanatismo por Kimi Räikkönen, Hombre de Hielo; en el escenario, la timidez lo lleva a preguntar si puede darse alas con una lata de bebida energizante. El pleno del auditorio agobiaría a cualquiera.\n\nAntes de charlar con TyCSports.com , Colnaghi responde preguntas y escucha una cita de Juan Manuel Fangio: \"Siempre hay que tratar de ser el mejor, pero nunca creerse el mejor\" . El pibe-piloto, que en su cuenta de Instagram cierra su biografía con la consigna \"#stayhumble\" , asiente y adhiere. A la viveza criolla le incorpora el método europeo. Y respeta el legado. \"En casa somos todos muy fanáticos, así que mi padre me enseñó la cultura y la historia del deporte\" , reconoce, en receso después del fin de su primer año en la Fórmula 3 y de su etapa en MP Motorsport. Y antes del debut en Campos Racing, verdadero salto de calidad con acento español que despierta su a",
-          "language": "es",
-          "publishedAt": "2026-12-11T14:36:00.000Z",
-          "addedAt": "2026-12-12T01:25:07.493Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3019,7 +3019,7 @@
     },
     {
       "page": 2,
-      "createdAt": "2026-12-18T08:51:53.164Z",
+      "createdAt": "2026-12-18T15:42:20.331Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074-html",
@@ -3295,8 +3295,23 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-18T08:51:53.164Z",
+      "createdAt": "2026-12-18T15:42:20.331Z",
       "items": [
+        {
+          "id": "campeones-com-ar-facundo-chapur-con-motorista-confirmado-para-el-mustang-de-tc",
+          "title": "Facundo Chapur, con motorista confirmado para el Mustang de TC",
+          "summary": "Daniel Berra será el encargado de atender la planta impulsora del Ford del TMC Racing, tal cual lo hacia con Ricardo \"Caito\" Risatti.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/facundo-chapur-con-motorista-confirmado-para-el-mustang-de-tc/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/daniel-berra-facundo-chapur-tcm-racing-e1797603859873.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-18T14:26:12.000Z",
+          "addedAt": "2026-12-18T15:42:08.634Z",
+          "category": "general",
+          "tag": "F1"
+        },
         {
           "id": "www-tycsports-com-automovilismo-checo-perez-sancion-formula-1-gp-de-qatar-id772575-html",
           "title": "Un piloto de F1 recibió una sanción y perderá cinco lugares en el próximo GP de Qatar",
@@ -3551,7 +3566,13 @@
           "addedAt": "2026-10-24T21:13:08.981Z",
           "category": "general",
           "tag": "F1"
-        },
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "createdAt": "2026-12-18T15:42:20.331Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-f1-en-vivo-como-ver-el-gp-de-estados-unidos-por-tv-y-online-id767515-html",
           "title": "F1, EN VIVO: cómo ver las prácticas libres del GP de Estados Unidos por TV y ONLINE",
@@ -3566,13 +3587,7 @@
           "addedAt": "2026-10-23T12:10:31.357Z",
           "category": "general",
           "tag": "F1"
-        }
-      ]
-    },
-    {
-      "page": 4,
-      "createdAt": "2026-12-18T08:51:53.164Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-clay-regazzoni-subcampeon-del-mundo-f1-paraplejico-dakar-muerte-choque-tragico-op-id7673",
           "title": "Fue subcampeón del mundo de la F1, se reinventó en el Dakar tras quedar parapléjico y murió trágicamente",
@@ -3647,21 +3662,6 @@
           "addedAt": "2026-11-17T17:43:02.719Z",
           "category": "general",
           "tag": "F1"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-periodista-suspendido-de-la-formula-1-f1-por-insultar-a-charles-leclerc-id771499-html",
-          "title": "\"Pequeño bastardo traicionero\": la drástica decisión de la FIA hacia un periodista por insultar a un piloto de la F1",
-          "summary": "Jonathan McEvoy, corresponsal del Daily Mail, no podrá cubrir los últimos tres Grandes Premios de 2026 tras publicar una columna con fuertes críticas al piloto de Ferrari. La medida generó rechazo y abrió el debate sobre la libertad de prensa.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/periodista-suspendido-de-la-formula-1-f1-por-insultar-a-charles-leclerc-id771499.html",
-          "image": "https://media.tycsports.com/files/2026/11/13/1004769/mohammed-ben-sulayem_1440x810.webp?v=1",
-          "body": "Jonathan McEvoy, corresponsal del Daily Mail, no podrá cubrir los últimos tres Grandes Premios de 2026 tras publicar una columna con fuertes críticas al piloto de Ferrari. La medida generó rechazo y abrió el debate sobre la libertad de prensa.\n\nMohammed Ben Sulayem es el presidente de la FIA desde 2021. (Kym Illman/Getty Images) + Seguinos en La Fórmula 1 quedó envuelta en una inesperada polémica luego de que la Federación Internacional del Automóvil (FIA) le retirara la acreditación a Jonathan McEvoy , periodista del diario británico Daily Mail, por un artículo en el que utilizó un fuerte insulto para referirse a Charles Leclerc. Como consecuencia, no podrá ingresar a los últimos tres Grandes Premios de la temporada.\n\nEl conflicto comenzó después del Gran Premio de México, disputado el 1° de noviembre, cuando el piloto de Ferrari protagonizó un incidente con su compañero Lewis Hamilton durante la primera vuelta. En ese contexto, McEvoy publicó una columna de opinión en la que calificó al monegasco como un \"pequeño bastardo traicionero\" , una expresión que generó controversia.\n\nLa respuesta de la FIA llegó mediante una comunicación firmada por su director general, Alberto Villarreal. La entidad consideró que el artículo no cumplía con los estándares de profesionalismo exigidos a los representantes de los medios acreditados para cubrir el Campeonato Mundial de Fórmula 1 y resolvió retirarle el permiso de manera inmediata hasta el final de la temporada.\n\nDe esta manera, el periodista de extensa trayectoria no podrá cubrir presencialmente los Grandes Premios de Las Vegas, Qatar y Abu Dhabi. La determinación provocó el rechazo del Daily Mail: Chris Dean, responsable de Deportes del periódico, calificó la medida como un ataque \"sin precedentes y escandaloso\" contra la libert",
-          "language": "es",
-          "publishedAt": "2026-11-13T21:39:50.000Z",
-          "addedAt": "2026-11-13T21:40:15.847Z",
-          "category": "general",
-          "tag": "Reglamento"
         },
         {
           "id": "www-tycsports-com-automovilismo-la-prediccion-de-la-ia-sobre-el-resultado-de-franco-colapinto-en-el-gp-de-las-vegas-de-l",
@@ -3829,6 +3829,27 @@
           "tag": "Argentino"
         },
         {
+          "id": "www-tycsports-com-automovilismo-mattia-colnaghi-el-europibe-que-sigue-los-pasos-de-franco-colapinto-en-2027-quiero-ser-c",
+          "title": "Mattia Colnaghi, el \"europibe\" que sigue los pasos de Franco Colapinto: \"En 2027 quiero ser campeón\"",
+          "summary": "Después de su primer año en la Fórmula 3, el piloto ítalo-argentino de 18 años estará representado por la misma agencia que el pilarense y correrá para Campos Racing, equipo líder en las categorías formativas europeas. Sus expectativas, en exclusiva con TyCSports.com.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/mattia-colnaghi-el-europibe-que-sigue-los-pasos-de-franco-colapinto-en-2027-quiero-ser-campeon-id774919.html",
+          "image": "https://media.tycsports.com/files/2026/12/10/1010843/mattia-colnaghi_1440x810.webp?v=1",
+          "body": "Después de su primer año en la Fórmula 3, el piloto ítalo-argentino de 18 años estará representado por la misma agencia que el pilarense y correrá para Campos Racing, equipo líder en las categorías formativas europeas. Sus expectativas, en exclusiva con TyCSports.com.\n\nAgregar a TyC Sports como fuente preferida en Google Mattia Colnaghi, piloto argentino de F3, en exclusiva con TyCSports.com. En la sede de la Asociación Argentina de Volantes (AAV), rincón fronterizo y coqueto entre Palermo y Almagro, Juan María Traverso es Superman: no pocos de los 48 cuadros que llenan las paredes blancas de la sala corresponden al Flaco . Un busto de la leyenda descansa elevado, justo a la derecha de Mattia Colnaghi —18 años, \"europibe\" criado en Italia y bajo el paraguas de Red Bull pero \"hecho argentino\" —. En la pista, Colnaghi (que se define como un \"piloto calculador\", que \"prefiere las curvas medio veloces\") hace valer su fanatismo por Kimi Räikkönen, Hombre de Hielo; en el escenario, la timidez lo lleva a preguntar si puede darse alas con una lata de bebida energizante. El pleno del auditorio agobiaría a cualquiera.\n\nAntes de charlar con TyCSports.com , Colnaghi responde preguntas y escucha una cita de Juan Manuel Fangio: \"Siempre hay que tratar de ser el mejor, pero nunca creerse el mejor\" . El pibe-piloto, que en su cuenta de Instagram cierra su biografía con la consigna \"#stayhumble\" , asiente y adhiere. A la viveza criolla le incorpora el método europeo. Y respeta el legado. \"En casa somos todos muy fanáticos, así que mi padre me enseñó la cultura y la historia del deporte\" , reconoce, en receso después del fin de su primer año en la Fórmula 3 y de su etapa en MP Motorsport. Y antes del debut en Campos Racing, verdadero salto de calidad con acento español que despierta su a",
+          "language": "es",
+          "publishedAt": "2026-12-11T14:36:00.000Z",
+          "addedAt": "2026-12-12T01:25:07.493Z",
+          "category": "argentino",
+          "tag": "Franco"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-18T15:42:20.331Z",
+      "items": [
+        {
           "id": "www-tycsports-com-automovilismo-importante-estadistica-formula-1-que-pone-franco-colapinto-entre-tres-mejores-ano-id7748",
           "title": "La importante estadística de la Fórmula 1 que pone a Franco Colapinto entre los tres mejores del año",
           "summary": "Un relevamiento comparó los ingresos estimados de los competidores con sus resultados deportivos y ubicó al argentino en el podio de la efectividad.",
@@ -3842,13 +3863,7 @@
           "addedAt": "2026-12-11T08:00:23.384Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-18T08:51:53.164Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-formula-1-pierre-gasly-destaco-sintonia-franco-colapinto-2027-en-la-misma-direccion-id77",
           "title": "Gasly destacó su sintonía con Colapinto y auguró un 2027 \"en la misma dirección\"",
@@ -4101,21 +4116,6 @@
           "language": "es",
           "publishedAt": "2026-12-05T16:08:08.000Z",
           "addedAt": "2026-12-05T16:36:44.226Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-como-quedo-el-mapa-de-pilotos-de-la-f1-para-2027-con-colapinto-id774423-html",
-          "title": "Cómo quedó el mapa de pilotos de la F1 para 2027, con Colapinto",
-          "summary": "Ya finalizada la temporada del Campeonato del Mundo de la Fórmula 1, conocé cómo quedaron las escuderías con los 22 pilotos para el año próximo.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/como-quedo-el-mapa-de-pilotos-de-la-f1-para-2027-con-colapinto-id774423.html",
-          "image": "https://media.tycsports.com/files/2026/12/07/1010061/largada_1440x810.webp?v=1",
-          "body": "Ya finalizada la temporada del Campeonato del Mundo de la Fórmula 1, conocé cómo quedaron las escuderías con los 22 pilotos para el año próximo.\n\nAgregar a TyC Sports como fuente preferida en Google La parrilla de largada del GP de Abu Dhabi, la última carrera del año en la F1 (Kym Illman/Getty Images) El último domingo finalizó la temporada 2027 de la Fórmula 1 tras la disputa del Gran Premio de Abu Dabi , donde el neerlandés Max Verstappen (Red Bull) se llevó la victoria. Mercedes se llevó el año con la obtención del Campeonato de Constructores con comodidad, mientras que el italiano Kimi Antonelli, de Mercedes, se coronó campeón cuatro fechas antes del final. Con el fin de la temporada, quedó definido el mapa de pilotos para 2027 . Acá un repaso por cómo estarán conformados los equipos .\n\nEn relación a lo que más le importa a los argentinos, hay que mencionar que el pilarense Franco Colapinto continuará un año más como segundo piloto de la escuderia francesa Alpine , con Pierre Gasly como compañero del equipo que tiene su base en Enstone. El argentino viene de cerrar su mejor año en la categoría, en la que finalizó en el puesto 12 del campeonato con 35 puntos .\n\nA su vez, el mapa de pilotos quedó conformado luego de que a fines de noviembre Haas confirmara la continuidad de Oliver Bearman como piloto principal. El británico tendrá como compañero al brasileño Rafael Camara, una de las caras nuevas para la temporada. El asiento que se quedó el nacido en Recife fue ocupado el año pasado por Esteban Ocon, quien dejó el equipo a principios de noviembre tras el Gran Premio de México. En primer lugar, Ryo Hirakawa lo suplantó y desde el Gran Premio de San Pablo entró Camara, quien aseguró su continuidad en 2027 .\n\nEn las escuderías protagonistas, no hubo modificaciones para",
-          "language": "es",
-          "publishedAt": "2026-12-08T10:33:06.000Z",
-          "addedAt": "2026-12-08T13:29:33.784Z",
           "category": "argentino",
           "tag": "Franco"
         }
