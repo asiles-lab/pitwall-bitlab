@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T02:45:48.561Z",
-  "checkedAt": "2026-12-18T02:45:48.561Z",
+  "updatedAt": "2026-12-18T08:51:42.628Z",
+  "checkedAt": "2026-12-18T08:51:42.628Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,21 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi",
-      "title": "Colapinto completó más de 600 Km durante el test de F1 en Abu Dhabi",
-      "summary": "Con los Alpine, el piloto argentino y el italiano Gabriele Minì integraron el Top10 que encabezó McLaren, probando los neumáticos que se usarán en 2027.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261208-F1-Colapinto-test-Abu-Dhabi.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-08T13:46:07.000Z",
-      "addedAt": "2026-12-16T14:11:14.536Z",
-      "category": "argentino",
-      "tag": "Franco"
-    },
     {
       "id": "campeones-com-ar-verstappen-se-recupero-y-gano-en-el-gp-de-abu-dhabi-colapinto-termino-11-en-formula-1",
       "title": "Verstappen se recuperó y ganó en el GP de Abu Dhabi; Colapinto terminó 11.° en F1",
@@ -96,6 +81,21 @@
       "language": "es",
       "publishedAt": "2026-12-03T14:26:00.000Z",
       "addedAt": "2026-12-04T08:16:15.666Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-los-hermanos-sean-unidos-santino-y-bautista-panetta-con-el-automovilismo-en-las-venas",
+      "title": "Los hermanos sean unidos: Santino y Bautista Panetta, con el automovilismo en las venas",
+      "summary": "Los hermanos oriundos de Campana pasaron por Campeones y dieron detalles de su año deportivo, el futuro en Europa y cómo se ven uno con el otro.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-hermanos-sean-unidos-santino-y-bautista-panetta-con-el-automovilismo-en-las-venas/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_946951964_18098139362660967_7884262734443078538_n.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-17T15:29:58.000Z",
+      "addedAt": "2026-12-18T08:51:46.674Z",
       "category": "argentino",
       "tag": "Argentino"
     },
@@ -235,21 +235,6 @@
       "tag": "Franco"
     },
     {
-      "id": "campeones-com-ar-que-equipos-seran-los-primeros-en-mostrar-sus-modelos-de-f1-27",
-      "title": "Qué equipos serán los primeros en mostrar sus modelos de F1 '27",
-      "summary": "Williams y Ferrari han indicado que será en febrero cuando muestren sus nuevos coches con los que afrontarán la temporada venidera del campeonato mundial.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/que-equipos-seran-los-primeros-en-mostrar-sus-modelos-de-f1-27/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261217-F1-Grid.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-17T15:04:04.000Z",
-      "addedAt": "2026-12-17T15:44:59.022Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-la-fia-ratifico-los-cinco-segundos-de-sancion-a-norris-y-mclaren-cayo-al-cuarto-puesto-d",
       "title": "La FIA ratificó los cinco segundos de sanción a Norris y McLaren cayó al cuarto puesto de Constructores de la F1",
       "summary": "Los comisarios rechazaron el reclamo de la escudería británica por la defensa del piloto sobre George Russell, el equipo perdió el tercer puesto y quedó un punto detrás de Red Bull.",
@@ -306,21 +291,6 @@
       "language": "es",
       "publishedAt": "2026-12-17T21:25:25.000Z",
       "addedAt": "2026-12-17T23:32:41.340Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-mucha-actividad-de-turismo-carretera-en-la-plata",
-      "title": "Mucha actividad de Turismo Carretera en La Plata",
-      "summary": "Últimas pruebas y \"Sponsor Day\" ocupan a los equipos de Turismo Carretera, que ya se mueven de cara al 2027 y aprovechan diciembre para las últimas actividades en pista.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/mucha-actividad-de-turismo-carretera-en-la-plata/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/la-plata-autodromo.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-17T17:00:50.000Z",
-      "addedAt": "2026-12-17T20:00:02.610Z",
       "category": "general",
       "tag": "F1"
     },
@@ -458,6 +428,21 @@
       "addedAt": "2026-11-28T21:41:10.844Z",
       "category": "argentino",
       "tag": "Franco"
+    },
+    {
+      "id": "campeones-com-ar-que-equipos-seran-los-primeros-en-mostrar-sus-modelos-de-f1-27",
+      "title": "Qué equipos serán los primeros en mostrar sus modelos de F1 '27",
+      "summary": "Williams y Ferrari han indicado que será en febrero cuando muestren sus nuevos coches con los que afrontarán la temporada venidera del campeonato mundial.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/que-equipos-seran-los-primeros-en-mostrar-sus-modelos-de-f1-27/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261217-F1-Grid.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-17T15:04:04.000Z",
+      "addedAt": "2026-12-17T15:44:59.022Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-nicolas-jaime-el-dueno-del-titulo-en-el-tc-mouras",
@@ -756,6 +741,21 @@
       "language": "es",
       "publishedAt": "2026-11-21T02:00:15.000Z",
       "addedAt": "2026-11-21T08:12:15.170Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-mucha-actividad-de-turismo-carretera-en-la-plata",
+      "title": "Mucha actividad de Turismo Carretera en La Plata",
+      "summary": "Últimas pruebas y \"Sponsor Day\" ocupan a los equipos de Turismo Carretera, que ya se mueven de cara al 2027 y aprovechan diciembre para las últimas actividades en pista.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/mucha-actividad-de-turismo-carretera-en-la-plata/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/la-plata-autodromo.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-17T17:00:50.000Z",
+      "addedAt": "2026-12-17T20:00:02.610Z",
       "category": "general",
       "tag": "F1"
     },
@@ -2743,7 +2743,7 @@
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-18T02:45:58.635Z",
+      "createdAt": "2026-12-18T08:51:53.164Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-ya-esta-argentina-empezo-su-cargada-agenda-bicicleta-por-buenos-aires-i",
@@ -2772,21 +2772,6 @@
           "language": "es",
           "publishedAt": "2026-12-17T10:09:24.000Z",
           "addedAt": "2026-12-17T15:44:54.068Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-mas-reconocimiento-formula-1-para-franco-colapinto-llamo-maestro-de-las-salvadas-id77555",
-          "title": "El video de la Fórmula 1 llamando \"maestro\" a Franco Colapinto",
-          "summary": "Repasando los mejores momentos de la temporada, la cuenta oficial de la Máxima volvió a rendirse ante el talento del argentino.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/mas-reconocimiento-formula-1-para-franco-colapinto-llamo-maestro-de-las-salvadas-id775552.html",
-          "image": "https://media.tycsports.com/files/2026/11/05/1003067/franco-colapinto_1440x810.webp",
-          "body": "Repasando los mejores momentos de la temporada, la cuenta oficial de la Máxima volvió a rendirse ante el talento del argentino.\n\nAgregar a TyC Sports como fuente preferida en Google El video de la F1 llamando \"maestro\" a Franco Colapinto Más allá de las vicisitudes con su Alpine, Franco Colapinto pudo cerrar en lo personal un gran 2026, en el que por fin pudo completar una temporada entera en la Fórmula 1 y continuar demostrando su talento también con resultados.\n\nEste miércoles, la cuenta oficial de La Máxima recopiló algunos de sus mejores momentos en un posteo dedicado exclusivamente a él. \"¿El nuevo maestro de las salvadas\", se preguntó, antes de exponer fragmentos en los que logró dominar el auto como nadie. \"Algunas paradas épicas y un gran control del coche por parte de Franco Colapinto esta temporada\", completó la F1 con un emoji de aplauso como muestra de admiración, en un posteo que celebraron los fanáticos.\n\nEntre las maniobras seleccionadas, no podía faltar cuando esquivó a puro reflejo a Liam Lawson en la largada de Australia, evitando también chocar contra el muro metiendo el auto en un lugar imposible, justo en el inicio de una temporada llena de cuestionamientos a los nuevos coches y reglamento. Un accidente allí habría sido un desastre a varios niveles, teniendo en cuenta además que Lawson se quedó detenido por un problema de batería.\n\nAdemás, la poca fiabilidad del Alpine, en donde los problemas de agarre fueron una constante en todo el año, tuvo como contrapartida que el argentino pudiera lucir su muñeca a la hora de encauzarlo. Así, se lo vio corrigiendo con maestría en España, Brasil y Estados Unidos bajo la lluvia, evitando despistes e impactos contra muros.",
-          "language": "es",
-          "publishedAt": "2026-12-17T03:07:04.000Z",
-          "addedAt": "2026-12-17T08:54:23.576Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2832,6 +2817,21 @@
           "language": "es",
           "publishedAt": "2026-11-21T02:46:39.000Z",
           "addedAt": "2026-11-21T08:12:15.021Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-mas-reconocimiento-formula-1-para-franco-colapinto-llamo-maestro-de-las-salvadas-id77555",
+          "title": "El video de la Fórmula 1 llamando \"maestro\" a Franco Colapinto",
+          "summary": "Repasando los mejores momentos de la temporada, la cuenta oficial de la Máxima volvió a rendirse ante el talento del argentino.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/mas-reconocimiento-formula-1-para-franco-colapinto-llamo-maestro-de-las-salvadas-id775552.html",
+          "image": "https://media.tycsports.com/files/2026/11/05/1003067/franco-colapinto_1440x810.webp",
+          "body": "Repasando los mejores momentos de la temporada, la cuenta oficial de la Máxima volvió a rendirse ante el talento del argentino.\n\nAgregar a TyC Sports como fuente preferida en Google El video de la F1 llamando \"maestro\" a Franco Colapinto Más allá de las vicisitudes con su Alpine, Franco Colapinto pudo cerrar en lo personal un gran 2026, en el que por fin pudo completar una temporada entera en la Fórmula 1 y continuar demostrando su talento también con resultados.\n\nEste miércoles, la cuenta oficial de La Máxima recopiló algunos de sus mejores momentos en un posteo dedicado exclusivamente a él. \"¿El nuevo maestro de las salvadas\", se preguntó, antes de exponer fragmentos en los que logró dominar el auto como nadie. \"Algunas paradas épicas y un gran control del coche por parte de Franco Colapinto esta temporada\", completó la F1 con un emoji de aplauso como muestra de admiración, en un posteo que celebraron los fanáticos.\n\nEntre las maniobras seleccionadas, no podía faltar cuando esquivó a puro reflejo a Liam Lawson en la largada de Australia, evitando también chocar contra el muro metiendo el auto en un lugar imposible, justo en el inicio de una temporada llena de cuestionamientos a los nuevos coches y reglamento. Un accidente allí habría sido un desastre a varios niveles, teniendo en cuenta además que Lawson se quedó detenido por un problema de batería.\n\nAdemás, la poca fiabilidad del Alpine, en donde los problemas de agarre fueron una constante en todo el año, tuvo como contrapartida que el argentino pudiera lucir su muñeca a la hora de encauzarlo. Así, se lo vio corrigiendo con maestría en España, Brasil y Estados Unidos bajo la lluvia, evitando despistes e impactos contra muros.",
+          "language": "es",
+          "publishedAt": "2026-12-17T03:07:04.000Z",
+          "addedAt": "2026-12-17T08:54:23.576Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3019,7 +3019,7 @@
     },
     {
       "page": 2,
-      "createdAt": "2026-12-18T02:45:58.635Z",
+      "createdAt": "2026-12-18T08:51:53.164Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074-html",
@@ -3110,21 +3110,6 @@
           "addedAt": "2026-11-20T03:01:29.705Z",
           "category": "argentino",
           "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-el-campeonato-de-rally-argentino-delineo-la-mitad-de-sus-carreras-en-2027",
-          "title": "El campeonato de Rally Argentino delineó la mitad de sus carreras en 2027",
-          "summary": "La categoría afrontará su 48.ª temporada y ya cuenta con cinco de las 9 fechas confirmada; su apertura será con la competencia que será válida por certamen sudamericano y test para el futuro Rally de Argentina.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/el-campeonato-de-rally-argentino-delineo-la-mitad-de-sus-carreras-en-2027/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261217-Rally-Argentino.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-17T15:45:30.000Z",
-          "addedAt": "2026-12-17T20:00:02.582Z",
-          "category": "argentino",
-          "tag": "Argentino"
         },
         {
           "id": "www-tycsports-com-automovilismo-el-idolo-de-chevrolet-y-campeon-del-tc-que-se-retiro-tras-29-temporadas-id775122-html",
@@ -3290,12 +3275,27 @@
           "addedAt": "2026-11-21T16:16:58.904Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272-ht",
+          "title": "La salvada bajo la lluvia de Colapinto en el inicio del Gran Premio de Las Vegas",
+          "summary": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272.html",
+          "image": "https://media.tycsports.com/files/2026/11/19/1006118/franco-colapinto-alpine-salvada_862x485.webp?v=1",
+          "body": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.\n\nLa salvada de Franco Colapinto en la práctica libre 1 del Gran Premio de Las Vegas de la Fórmula 1. + Seguinos en La primera práctica libre del Gran Premio de Las Vegas de la Fórmula 1 tuvo a la lluvia como su protagonista , un diluvio en el desierto de Nevada que generó condiciones complejas en pista sobre las cuales Franco Colapinto tuvo una gran salvada para evitar un accidente cuando el reloj marcó el final de la sesión.\n\nPese a ser uno de los lugares más áridos en todo Estados Unidos, precipitaciones estuvieron presentes para el comienzo de las acciones del antepenúltimo fin de semana de la categoría reina del automovilismo en la temporada 2026. El trazado se vio afectado de gran manera y ninguno de los 22 pilotos logró marcar un tiempo de vuelta .\n\nYa sin chances de anotar un registro, los dos Alpine salieron a pista y vivieron en carne propia las complejidades en el inicio de las acciones , con Colapinto llevándose todas las miradas con su maniobra para evitar un accidente al sufrir \"aquaplaning\"; cuando los neumáticos pierden adherencia con el asfalto producto del agua.\n\nEn medio de la recta opuesta del circuito previa el argentino se vio obligado a meter un oportuno volantazo para evitar que su monoplaza se estrelle contra la barrera de protección al perder el control de sus ruedas traseras y encontrarse perpendicular a la pared.",
+          "language": "es",
+          "publishedAt": "2026-11-20T02:28:07.000Z",
+          "addedAt": "2026-11-20T03:01:29.459Z",
+          "category": "argentino",
+          "tag": "Franco"
         }
       ]
     },
     {
       "page": 3,
-      "createdAt": "2026-12-18T02:45:58.635Z",
+      "createdAt": "2026-12-18T08:51:53.164Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-checo-perez-sancion-formula-1-gp-de-qatar-id772575-html",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-18T02:45:58.635Z",
+      "createdAt": "2026-12-18T08:51:53.164Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-clay-regazzoni-subcampeon-del-mundo-f1-paraplejico-dakar-muerte-choque-tragico-op-id7673",
@@ -3664,21 +3664,6 @@
           "tag": "Reglamento"
         },
         {
-          "id": "www-tycsports-com-automovilismo-la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272-ht",
-          "title": "La salvada bajo la lluvia de Colapinto en el inicio del Gran Premio de Las Vegas",
-          "summary": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272.html",
-          "image": "https://media.tycsports.com/files/2026/11/19/1006118/franco-colapinto-alpine-salvada_862x485.webp?v=1",
-          "body": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.\n\nLa salvada de Franco Colapinto en la práctica libre 1 del Gran Premio de Las Vegas de la Fórmula 1. + Seguinos en La primera práctica libre del Gran Premio de Las Vegas de la Fórmula 1 tuvo a la lluvia como su protagonista , un diluvio en el desierto de Nevada que generó condiciones complejas en pista sobre las cuales Franco Colapinto tuvo una gran salvada para evitar un accidente cuando el reloj marcó el final de la sesión.\n\nPese a ser uno de los lugares más áridos en todo Estados Unidos, precipitaciones estuvieron presentes para el comienzo de las acciones del antepenúltimo fin de semana de la categoría reina del automovilismo en la temporada 2026. El trazado se vio afectado de gran manera y ninguno de los 22 pilotos logró marcar un tiempo de vuelta .\n\nYa sin chances de anotar un registro, los dos Alpine salieron a pista y vivieron en carne propia las complejidades en el inicio de las acciones , con Colapinto llevándose todas las miradas con su maniobra para evitar un accidente al sufrir \"aquaplaning\"; cuando los neumáticos pierden adherencia con el asfalto producto del agua.\n\nEn medio de la recta opuesta del circuito previa el argentino se vio obligado a meter un oportuno volantazo para evitar que su monoplaza se estrelle contra la barrera de protección al perder el control de sus ruedas traseras y encontrarse perpendicular a la pared.",
-          "language": "es",
-          "publishedAt": "2026-11-20T02:28:07.000Z",
-          "addedAt": "2026-11-20T03:01:29.459Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-la-prediccion-de-la-ia-sobre-el-resultado-de-franco-colapinto-en-el-gp-de-las-vegas-de-l",
           "title": "La predicción de la IA sobre el resultado de Franco Colapinto en el GP de Las Vegas de la Fórmula 1",
           "summary": "El piloto argentino tiene por delante una nueva fecha en la máxima y buscará cortar una racha de seis carreras sin sumar puntos.",
@@ -3707,6 +3692,21 @@
           "addedAt": "2026-12-15T07:05:47.964Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-el-campeonato-de-rally-argentino-delineo-la-mitad-de-sus-carreras-en-2027",
+          "title": "El campeonato de Rally Argentino delineó la mitad de sus carreras en 2027",
+          "summary": "La categoría afrontará su 48.ª temporada y ya cuenta con cinco de las 9 fechas confirmada; su apertura será con la competencia que será válida por certamen sudamericano y test para el futuro Rally de Argentina.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/el-campeonato-de-rally-argentino-delineo-la-mitad-de-sus-carreras-en-2027/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261217-Rally-Argentino.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-17T15:45:30.000Z",
+          "addedAt": "2026-12-17T20:00:02.582Z",
+          "category": "argentino",
+          "tag": "Argentino"
         },
         {
           "id": "www-tycsports-com-automovilismo-sensaciones-encontradas-franco-colapinto-tras-probar-neumaticos-2027-vas-patinando-mas-i",
@@ -3829,42 +3829,6 @@
           "tag": "Argentino"
         },
         {
-          "id": "campeones-com-ar-rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo",
-          "title": "RVM Argentina correrá el Dakar 2027 con el piloto que entrena \"con Messi y Ronaldo\"",
-          "summary": "Cuando era pequeño vio el Dakar en su provincia y desde allí trabajó para cumplir el sueño junto a la marca argentina RVM Motos.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/RVM-Motos-Baltazar-Frezze-Pissoni-1.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-17T19:48:14.000Z",
-          "addedAt": "2026-12-17T20:00:02.406Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-18T02:45:58.635Z",
-      "items": [
-        {
-          "id": "campeones-com-ar-puma-energy-rally-team-experiencia-con-un-campeon-mundial-en-argentina",
-          "title": "Puma Energy Rally Team: Experiencia con un campeón mundial en Argentina",
-          "summary": "El Rally Dakar 2027 está cada vez más cerca y se prepara Jeremías González Ferioli dando el salto a la clase Challenger.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/puma-energy-rally-team-experiencia-con-un-campeon-mundial-en-argentina/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Puma-Energy-Lucas-Smart-y-Jeremias-Gonzalez-Ferioli.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-17T15:57:49.000Z",
-          "addedAt": "2026-12-17T20:00:03.013Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-importante-estadistica-formula-1-que-pone-franco-colapinto-entre-tres-mejores-ano-id7748",
           "title": "La importante estadística de la Fórmula 1 que pone a Franco Colapinto entre los tres mejores del año",
           "summary": "Un relevamiento comparó los ingresos estimados de los competidores con sus resultados deportivos y ubicó al argentino en el podio de la efectividad.",
@@ -3878,7 +3842,13 @@
           "addedAt": "2026-12-11T08:00:23.384Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-18T08:51:53.164Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-formula-1-pierre-gasly-destaco-sintonia-franco-colapinto-2027-en-la-misma-direccion-id77",
           "title": "Gasly destacó su sintonía con Colapinto y auguró un 2027 \"en la misma dirección\"",
@@ -4073,6 +4043,36 @@
           "addedAt": "2026-11-28T21:41:18.039Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo",
+          "title": "RVM Argentina correrá el Dakar 2027 con el piloto que entrena \"con Messi y Ronaldo\"",
+          "summary": "Cuando era pequeño vio el Dakar en su provincia y desde allí trabajó para cumplir el sueño junto a la marca argentina RVM Motos.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/RVM-Motos-Baltazar-Frezze-Pissoni-1.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-17T19:48:14.000Z",
+          "addedAt": "2026-12-17T20:00:02.406Z",
+          "category": "argentino",
+          "tag": "Argentino"
+        },
+        {
+          "id": "campeones-com-ar-puma-energy-rally-team-experiencia-con-un-campeon-mundial-en-argentina",
+          "title": "Puma Energy Rally Team: Experiencia con un campeón mundial en Argentina",
+          "summary": "El Rally Dakar 2027 está cada vez más cerca y se prepara Jeremías González Ferioli dando el salto a la clase Challenger.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/puma-energy-rally-team-experiencia-con-un-campeon-mundial-en-argentina/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Puma-Energy-Lucas-Smart-y-Jeremias-Gonzalez-Ferioli.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-17T15:57:49.000Z",
+          "addedAt": "2026-12-17T20:00:03.013Z",
+          "category": "argentino",
+          "tag": "Argentino"
         },
         {
           "id": "campeones-com-ar-bordeu-el-ultimo-campeon-de-tc-en-lograrlo-con-una-cupecita",
