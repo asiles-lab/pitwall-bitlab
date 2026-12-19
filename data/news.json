@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T02:42:20.233Z",
-  "checkedAt": "2026-12-19T02:42:20.233Z",
+  "updatedAt": "2026-12-19T08:39:02.241Z",
+  "checkedAt": "2026-12-19T08:39:02.241Z",
   "pageSize": 18,
   "sources": [
     {
@@ -218,21 +218,6 @@
       "addedAt": "2026-11-30T10:04:15.228Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-los-movimientos-confirmados-dentro-del-turismo-carreteta",
-      "title": "Los movimientos confirmados dentro del Turismo Carretera | Campeones",
-      "summary": "Ya hay ocho cambios de equipo y de marca, de cara al 2027. Aún resta por definirse la situación de muchos pilotos que no tienen escuadra confirmada.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-movimientos-confirmados-dentro-del-turismo-carreteta/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/10/Boxes-TC-San-Nicolas-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-18T15:36:39.000Z",
-      "addedAt": "2026-12-19T02:42:21.747Z",
-      "category": "general",
-      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-los-hermanos-sean-unidos-santino-y-bautista-panetta-con-el-automovilismo-en-las-venas",
@@ -636,6 +621,21 @@
       "language": "es",
       "publishedAt": "2026-11-21T02:00:15.000Z",
       "addedAt": "2026-11-21T08:12:15.170Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-los-movimientos-confirmados-dentro-del-turismo-carreteta",
+      "title": "Los movimientos confirmados dentro del Turismo Carretera | Campeones",
+      "summary": "Ya hay ocho cambios de equipo y de marca, de cara al 2027. Aún resta por definirse la situación de muchos pilotos que no tienen escuadra confirmada.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-movimientos-confirmados-dentro-del-turismo-carreteta/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/10/Boxes-TC-San-Nicolas-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-18T15:36:39.000Z",
+      "addedAt": "2026-12-19T02:42:21.747Z",
       "category": "general",
       "tag": "F1"
     },
@@ -2743,7 +2743,7 @@
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-19T02:42:33.663Z",
+      "createdAt": "2026-12-19T08:39:08.447Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-tevez-despedida-messi-bombonera-id775784-html",
@@ -3019,7 +3019,7 @@
     },
     {
       "page": 2,
-      "createdAt": "2026-12-19T02:42:33.663Z",
+      "createdAt": "2026-12-19T08:39:08.447Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-el-elogio-de-briatore-para-colapinto-por-el-sexto-puesto-en-las-vegas-id772568-html",
@@ -3295,7 +3295,7 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-19T02:42:33.663Z",
+      "createdAt": "2026-12-19T08:39:08.447Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-condenaron-a-un-piloto-amigo-de-mick-schumacher-por-abuso-sexual-contra-una-enfermera-qu",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-19T02:42:33.663Z",
+      "createdAt": "2026-12-19T08:39:08.447Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-f1-en-vivo-como-ver-el-gp-de-estados-unidos-por-tv-y-online-id767515-html",
@@ -3847,7 +3847,7 @@
     },
     {
       "page": 5,
-      "createdAt": "2026-12-19T02:42:33.663Z",
+      "createdAt": "2026-12-19T08:39:08.447Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-volvio-a-las-pistas-en-abu-dabi-id774586-html",
@@ -4045,6 +4045,21 @@
           "tag": "Franco"
         },
         {
+          "id": "campeones-com-ar-el-chasis-fa-alonso-kart-llega-a-las-pistas-argentinas",
+          "title": "El chasis FA Alonso Kart llega a las pistas argentinas",
+          "summary": "A través del equipo Noac Performance de Martín Rodríguez se presentó la marca FA Alonso Kart en nuestro país, con la presencia de Aarón García López, campeón mundial IWF en 2025.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/el-chasis-fa-alonso-kart-llega-a-las-pistas-argentinas/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261218-Karting-Noac-FA-Alonso-Kart.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-18T13:43:08.000Z",
+          "addedAt": "2026-12-19T08:39:05.451Z",
+          "category": "argentino",
+          "tag": "Argentino"
+        },
+        {
           "id": "campeones-com-ar-colapinto-era-muy-dificil-pasar-al-ultimo-corte-clasificatorio",
           "title": "Colapinto: «Era muy difícil pasar al último corte clasificatorio»",
           "summary": "Tras concluir su labor sabatina en el Gran Premio de Abu Dhabi, el piloto argentino se refirió a los inconvenientes que le impidieron tener una mejor clasificación con el Alpine.",
@@ -4101,21 +4116,6 @@
           "language": "es",
           "publishedAt": "2026-12-17T19:48:14.000Z",
           "addedAt": "2026-12-17T20:00:02.406Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
-          "id": "campeones-com-ar-puma-energy-rally-team-experiencia-con-un-campeon-mundial-en-argentina",
-          "title": "Puma Energy Rally Team: Experiencia con un campeón mundial en Argentina",
-          "summary": "El Rally Dakar 2027 está cada vez más cerca y se prepara Jeremías González Ferioli dando el salto a la clase Challenger.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/puma-energy-rally-team-experiencia-con-un-campeon-mundial-en-argentina/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Puma-Energy-Lucas-Smart-y-Jeremias-Gonzalez-Ferioli.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-17T15:57:49.000Z",
-          "addedAt": "2026-12-17T20:00:03.013Z",
           "category": "argentino",
           "tag": "Argentino"
         }
