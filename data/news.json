@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T23:36:55.364Z",
-  "checkedAt": "2026-12-18T23:36:55.364Z",
+  "updatedAt": "2026-12-19T02:42:20.233Z",
+  "checkedAt": "2026-12-19T02:42:20.233Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,51 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-mariano-werner-y-el-fin-de-una-racha-de-16-anos-en-el-tc",
-      "title": "Mariano Werner y el fin de una racha de 16 años en el TC",
-      "summary": "El entrerriano terminó una temporada de Turismo Carretera sin haber logrado al menos una “pole position” por primera vez desde 2009. Cómo le fue a los pilotos de Ford en clasificación en 2026.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/mariano-werner-y-el-fin-de-una-racha-de-16-anos-en-el-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Werner-TC-2026-e1797596979295.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-18T12:24:44.000Z",
-      "addedAt": "2026-12-18T15:42:07.641Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno",
-      "title": "La Pick Up campeona de Canapino ya tiene nuevo dueño",
-      "summary": "Walter Pérez, uno de los titulares del Canning Motorsport, confirmó que la unidad ya está en el equipo de Christian Pereyra, donde desembarcará el arrecifeño desde 2027.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Canapino-TCPK-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-16T17:26:37.000Z",
-      "addedAt": "2026-12-18T15:42:16.876Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi",
-      "title": "Colapinto completó más de 600 Km durante el test de F1 en Abu Dhabi",
-      "summary": "Con los Alpine, el piloto argentino y el italiano Gabriele Minì integraron el Top10 que encabezó McLaren, probando los neumáticos que se usarán en 2027.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261208-F1-Colapinto-test-Abu-Dhabi.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-08T13:46:07.000Z",
-      "addedAt": "2026-12-18T15:42:12.389Z",
-      "category": "argentino",
-      "tag": "Franco"
-    },
     {
       "id": "campeones-com-ar-verstappen-se-recupero-y-gano-en-el-gp-de-abu-dhabi-colapinto-termino-11-en-formula-1",
       "title": "Verstappen se recuperó y ganó en el GP de Abu Dhabi; Colapinto terminó 11.° en F1",
@@ -126,6 +81,21 @@
       "language": "es",
       "publishedAt": "2026-12-03T14:26:00.000Z",
       "addedAt": "2026-12-04T08:16:15.666Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-mariano-werner-y-el-fin-de-una-racha-de-16-anos-en-el-tc",
+      "title": "Mariano Werner y el fin de una racha de 16 años en el TC",
+      "summary": "El entrerriano terminó una temporada de Turismo Carretera sin haber logrado al menos una “pole position” por primera vez desde 2009. Cómo le fue a los pilotos de Ford en clasificación en 2026.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/mariano-werner-y-el-fin-de-una-racha-de-16-anos-en-el-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Werner-TC-2026-e1797596979295.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-18T12:24:44.000Z",
+      "addedAt": "2026-12-18T15:42:07.641Z",
       "category": "argentino",
       "tag": "Argentino"
     },
@@ -248,6 +218,21 @@
       "addedAt": "2026-11-30T10:04:15.228Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-los-movimientos-confirmados-dentro-del-turismo-carreteta",
+      "title": "Los movimientos confirmados dentro del Turismo Carretera | Campeones",
+      "summary": "Ya hay ocho cambios de equipo y de marca, de cara al 2027. Aún resta por definirse la situación de muchos pilotos que no tienen escuadra confirmada.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-movimientos-confirmados-dentro-del-turismo-carreteta/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/10/Boxes-TC-San-Nicolas-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-18T15:36:39.000Z",
+      "addedAt": "2026-12-19T02:42:21.747Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-los-hermanos-sean-unidos-santino-y-bautista-panetta-con-el-automovilismo-en-las-venas",
@@ -2738,12 +2723,27 @@
       "addedAt": "2026-12-18T23:37:03.542Z",
       "category": "general",
       "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-mario-valle-el-lider-de-la-tarde-rafaelina-en-el-turismo-carretera-2000",
+      "title": "Mario Valle, el líder de la tarde rafaelina en el Turismo Carretera 2000 | Campeones",
+      "summary": "La categoría entrenó por duplicado en el \"Óvalo\" con las tres chicanas, donde se presenta por primera vez.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/mario-valle-el-lider-de-la-tarde-rafaelina-en-el-turismo-carretera-2000/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/IMG_0784.jpeg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-20T21:06:31.000Z",
+      "addedAt": "2026-12-19T02:42:32.820Z",
+      "category": "general",
+      "tag": "F1"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-18T23:37:04.560Z",
+      "createdAt": "2026-12-19T02:42:33.663Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-tevez-despedida-messi-bombonera-id775784-html",
@@ -2757,36 +2757,6 @@
           "language": "es",
           "publishedAt": "2026-12-18T18:04:46.000Z",
           "addedAt": "2026-12-18T23:36:56.024Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-franco-colapinto-ya-esta-argentina-empezo-su-cargada-agenda-bicicleta-por-buenos-aires-i",
-          "title": "Franco Colapinto ya está en Argentina: empezó su cargada agenda en bicicleta por Buenos Aires",
-          "summary": "Tras terminar el año en la Fórmula 1, el pilarense ya se reencontró con sus seres queridos y piensa aprovechar al máximo sus días en casa.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/franco-colapinto-ya-esta-argentina-empezo-su-cargada-agenda-bicicleta-por-buenos-aires-id775733.html",
-          "image": "https://media.tycsports.com/files/2026/12/17/1012125/franco-colapinto_1440x810.webp",
-          "body": "Tras terminar el año en la Fórmula 1, el pilarense ya se reencontró con sus seres queridos y piensa aprovechar al máximo sus días en casa.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto ya disfruta del verano porteño (IG @specialized_arg). Franco Colapinto pisó la Argentina en las últimas horas, después de un intenso pero positivo año en la Fórmula 1 . El pilarense finalizó todos sus compromisos en Europa y pudo reencontrarse con su familia a pleno y disponerse a pasar unos días también movidos.\n\nPor ejemplo, ya se mostró disfrutando de otra de sus pasiones, andar en bicicleta, en un entrenamiento junto al ciclista Alejandro Lito Oviedo en lo que sería en Parque Sarmiento de la ciudad de Buenos Aires. También agradeció a quienes le proveyeron el rodado: \"Ya tengo bici para volverme loco todo el verano, uoooo\".\n\nOviedo, cordobés especializado en ruta y pista, también supo meterse en el automovilismo junto a José Manuel Urcera: el piloto se entrena con él y el ciclista lo acompaña desde boxes en el Turismo Carretera y Nacional.\n\nEste domingo, Colapinto será una de las atracciones del partido despedida de Carlos Tevez en La Bombonera, mientras que el lunes lo esperan en la entrega de los premios Olimpia, aunque aún no confirmó su presencia en el evento. Según Carburando, el hombre de Alpine pasará tanto Navidad como Año Nuevo en el país y luego tendrá unos días de vacaciones en Uruguay, donde se cruzará con sus representantes y amigos María Catarineu y Jamie Campbell-Walter.",
-          "language": "es",
-          "publishedAt": "2026-12-18T00:40:01.000Z",
-          "addedAt": "2026-12-18T02:45:49.711Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-fue-campeon-de-la-formula-2-correra-en-indycar-y-suena-con-ser-companero-de-colapinto-id",
-          "title": "Fue campeón de la Fórmula 2, correrá en IndyCar y sueña con ser compañero de Colapinto",
-          "summary": "Alex Dunne alcanzó la gloria pero no el boleto a la Fórmula 1. Su futuro inmediato estará en los Estados Unidos, pero su cabeza de joven prodigio no pierde la esperanza de llegar a la Máxima de la mano de Alpine.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/fue-campeon-de-la-formula-2-correra-en-indycar-y-suena-con-ser-companero-de-colapinto-id775564.html",
-          "image": "https://media.tycsports.com/files/2026/12/06/1009834/alex-dunne_1440x810.webp",
-          "body": "Alex Dunne alcanzó la gloria pero no el boleto a la Fórmula 1. Su futuro inmediato estará en los Estados Unidos, pero su cabeza de joven prodigio no pierde la esperanza de llegar a la Máxima de la mano de Alpine.\n\nAgregar a TyC Sports como fuente preferida en Google El irlandés Alex Dunne es campeón de Fórmula 2. (Clive Mason/Getty Images) Alex Dunne tiene 21 años y un sueño: ser piloto de la Fórmula 1 . Cada paso caminado por el irlandés ha sido parte de ese proceso: dominador en suelos británico e italiano en la F4 y talento descollante en la F3, su unión con McLaren en 2023 lo impulsó a subirse al MCL139 hegemónico en la Máxima edición 2025 . Solo fue por dos prácticas. Quiso más y huyó hacia Alpine, que en sus filas ya tenía a Franco Colapinto . Un año después fue campeón de la Fórmula 2. Pero la puerta no se abrió y deberá hacer escalas en el IndyCar. En Estados Unidos, seguirá cultivando su ambición .\n\nA Dale Coyne Racing , equipo intermedio en el motorsport estadounidense con sede en Illinois, lo sedujo su acotada aunque ya muy laureada trayectoria. Y a Dunne, sin espacio entre los mejores veintidós del mundo y sus estructuras, el cambio a \"un estilo de carrera distinto, circuitos nuevos y la oportunidad de competir en algunas de las pruebas más importantes del automovilismo, incluida la Indy 500\" . También el apoyo de Kingspan, multinacional irlandesa de materiales de construcción.\n\nSi Lando Norris y Oscar Piastri ejercieron como barricadas en Woking, el binomio Pierre Gasly-Colapinto no le permitió a Dunne seguir su ascenso escalado . Es el cuarto piloto en los últimos cinco años que sufre de esta malaria a pesar de integrar una academia de F1 : Felipe Drugovich en 2022, Theo Pourchaire en 2023 y Leonardo Fornaroli en 2025 forman parte del taponamiento del tale",
-          "language": "es",
-          "publishedAt": "2026-12-18T14:10:23.000Z",
-          "addedAt": "2026-12-18T15:42:04.739Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2817,6 +2787,21 @@
           "language": "es",
           "publishedAt": "2026-11-21T02:46:39.000Z",
           "addedAt": "2026-11-21T08:12:15.021Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-franco-colapinto-ya-esta-argentina-empezo-su-cargada-agenda-bicicleta-por-buenos-aires-i",
+          "title": "Franco Colapinto ya está en Argentina: empezó su cargada agenda en bicicleta por Buenos Aires",
+          "summary": "Tras terminar el año en la Fórmula 1, el pilarense ya se reencontró con sus seres queridos y piensa aprovechar al máximo sus días en casa.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/franco-colapinto-ya-esta-argentina-empezo-su-cargada-agenda-bicicleta-por-buenos-aires-id775733.html",
+          "image": "https://media.tycsports.com/files/2026/12/17/1012125/franco-colapinto_1440x810.webp",
+          "body": "Tras terminar el año en la Fórmula 1, el pilarense ya se reencontró con sus seres queridos y piensa aprovechar al máximo sus días en casa.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto ya disfruta del verano porteño (IG @specialized_arg). Franco Colapinto pisó la Argentina en las últimas horas, después de un intenso pero positivo año en la Fórmula 1 . El pilarense finalizó todos sus compromisos en Europa y pudo reencontrarse con su familia a pleno y disponerse a pasar unos días también movidos.\n\nPor ejemplo, ya se mostró disfrutando de otra de sus pasiones, andar en bicicleta, en un entrenamiento junto al ciclista Alejandro Lito Oviedo en lo que sería en Parque Sarmiento de la ciudad de Buenos Aires. También agradeció a quienes le proveyeron el rodado: \"Ya tengo bici para volverme loco todo el verano, uoooo\".\n\nOviedo, cordobés especializado en ruta y pista, también supo meterse en el automovilismo junto a José Manuel Urcera: el piloto se entrena con él y el ciclista lo acompaña desde boxes en el Turismo Carretera y Nacional.\n\nEste domingo, Colapinto será una de las atracciones del partido despedida de Carlos Tevez en La Bombonera, mientras que el lunes lo esperan en la entrega de los premios Olimpia, aunque aún no confirmó su presencia en el evento. Según Carburando, el hombre de Alpine pasará tanto Navidad como Año Nuevo en el país y luego tendrá unos días de vacaciones en Uruguay, donde se cruzará con sus representantes y amigos María Catarineu y Jamie Campbell-Walter.",
+          "language": "es",
+          "publishedAt": "2026-12-18T00:40:01.000Z",
+          "addedAt": "2026-12-18T02:45:49.711Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2862,6 +2847,21 @@
           "language": "es",
           "publishedAt": "2026-12-16T20:27:53.000Z",
           "addedAt": "2026-12-16T22:15:24.782Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-fue-campeon-de-la-formula-2-correra-en-indycar-y-suena-con-ser-companero-de-colapinto-id",
+          "title": "Fue campeón de la Fórmula 2, correrá en IndyCar y sueña con ser compañero de Colapinto",
+          "summary": "Alex Dunne alcanzó la gloria pero no el boleto a la Fórmula 1. Su futuro inmediato estará en los Estados Unidos, pero su cabeza de joven prodigio no pierde la esperanza de llegar a la Máxima de la mano de Alpine.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/fue-campeon-de-la-formula-2-correra-en-indycar-y-suena-con-ser-companero-de-colapinto-id775564.html",
+          "image": "https://media.tycsports.com/files/2026/12/06/1009834/alex-dunne_1440x810.webp",
+          "body": "Alex Dunne alcanzó la gloria pero no el boleto a la Fórmula 1. Su futuro inmediato estará en los Estados Unidos, pero su cabeza de joven prodigio no pierde la esperanza de llegar a la Máxima de la mano de Alpine.\n\nAgregar a TyC Sports como fuente preferida en Google El irlandés Alex Dunne es campeón de Fórmula 2. (Clive Mason/Getty Images) Alex Dunne tiene 21 años y un sueño: ser piloto de la Fórmula 1 . Cada paso caminado por el irlandés ha sido parte de ese proceso: dominador en suelos británico e italiano en la F4 y talento descollante en la F3, su unión con McLaren en 2023 lo impulsó a subirse al MCL139 hegemónico en la Máxima edición 2025 . Solo fue por dos prácticas. Quiso más y huyó hacia Alpine, que en sus filas ya tenía a Franco Colapinto . Un año después fue campeón de la Fórmula 2. Pero la puerta no se abrió y deberá hacer escalas en el IndyCar. En Estados Unidos, seguirá cultivando su ambición .\n\nA Dale Coyne Racing , equipo intermedio en el motorsport estadounidense con sede en Illinois, lo sedujo su acotada aunque ya muy laureada trayectoria. Y a Dunne, sin espacio entre los mejores veintidós del mundo y sus estructuras, el cambio a \"un estilo de carrera distinto, circuitos nuevos y la oportunidad de competir en algunas de las pruebas más importantes del automovilismo, incluida la Indy 500\" . También el apoyo de Kingspan, multinacional irlandesa de materiales de construcción.\n\nSi Lando Norris y Oscar Piastri ejercieron como barricadas en Woking, el binomio Pierre Gasly-Colapinto no le permitió a Dunne seguir su ascenso escalado . Es el cuarto piloto en los últimos cinco años que sufre de esta malaria a pesar de integrar una academia de F1 : Felipe Drugovich en 2022, Theo Pourchaire en 2023 y Leonardo Fornaroli en 2025 forman parte del taponamiento del tale",
+          "language": "es",
+          "publishedAt": "2026-12-18T14:10:23.000Z",
+          "addedAt": "2026-12-18T15:42:04.739Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3019,7 +3019,7 @@
     },
     {
       "page": 2,
-      "createdAt": "2026-12-18T23:37:04.560Z",
+      "createdAt": "2026-12-19T02:42:33.663Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-el-elogio-de-briatore-para-colapinto-por-el-sexto-puesto-en-las-vegas-id772568-html",
@@ -3295,7 +3295,7 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-18T23:37:04.560Z",
+      "createdAt": "2026-12-19T02:42:33.663Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-condenaron-a-un-piloto-amigo-de-mick-schumacher-por-abuso-sexual-contra-una-enfermera-qu",
@@ -3313,21 +3313,6 @@
           "tag": "F1"
         },
         {
-          "id": "campeones-com-ar-facundo-chapur-con-motorista-confirmado-para-el-mustang-de-tc",
-          "title": "Facundo Chapur, con motorista confirmado para el Mustang de TC",
-          "summary": "Daniel Berra será el encargado de atender la planta impulsora del Ford del TMC Racing, tal cual lo hacia con Ricardo \"Caito\" Risatti.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/facundo-chapur-con-motorista-confirmado-para-el-mustang-de-tc/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/daniel-berra-facundo-chapur-tcm-racing-e1797603859873.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-18T14:26:12.000Z",
-          "addedAt": "2026-12-18T15:42:08.634Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-checo-perez-sancion-formula-1-gp-de-qatar-id772575-html",
           "title": "Un piloto de F1 recibió una sanción y perderá cinco lugares en el próximo GP de Qatar",
           "summary": "El mexicano recibió una penalización tras provocar un choque durante la carrera de Las Vegas y tendrá que cumplir el castigo en la próxima fecha del campeonato.",
@@ -3341,6 +3326,21 @@
           "addedAt": "2026-11-22T17:03:17.168Z",
           "category": "general",
           "tag": "Carrera"
+        },
+        {
+          "id": "campeones-com-ar-facundo-chapur-con-motorista-confirmado-para-el-mustang-de-tc",
+          "title": "Facundo Chapur, con motorista confirmado para el Mustang de TC",
+          "summary": "Daniel Berra será el encargado de atender la planta impulsora del Ford del TMC Racing, tal cual lo hacia con Ricardo \"Caito\" Risatti.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/facundo-chapur-con-motorista-confirmado-para-el-mustang-de-tc/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/daniel-berra-facundo-chapur-tcm-racing-e1797603859873.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-18T14:26:12.000Z",
+          "addedAt": "2026-12-18T15:42:08.634Z",
+          "category": "general",
+          "tag": "F1"
         },
         {
           "id": "www-tycsports-com-automovilismo-polemica-f1-equipo-se-asocio-fabricante-de-armas-id775206-html",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-18T23:37:04.560Z",
+      "createdAt": "2026-12-19T02:42:33.663Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-f1-en-vivo-como-ver-el-gp-de-estados-unidos-por-tv-y-online-id767515-html",
@@ -3847,7 +3847,7 @@
     },
     {
       "page": 5,
-      "createdAt": "2026-12-18T23:37:04.560Z",
+      "createdAt": "2026-12-19T02:42:33.663Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-volvio-a-las-pistas-en-abu-dabi-id774586-html",
@@ -4060,6 +4060,21 @@
           "tag": "Franco"
         },
         {
+          "id": "campeones-com-ar-la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno",
+          "title": "La Pick Up campeona de Canapino ya tiene nuevo dueño",
+          "summary": "Walter Pérez, uno de los titulares del Canning Motorsport, confirmó que la unidad ya está en el equipo de Christian Pereyra, donde desembarcará el arrecifeño desde 2027.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Canapino-TCPK-2026.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-16T17:26:37.000Z",
+          "addedAt": "2026-12-18T15:42:16.876Z",
+          "category": "argentino",
+          "tag": "Argentino"
+        },
+        {
           "id": "www-tycsports-com-automovilismo-sancion-piastri-f1gp-las-vegas-id772009-html",
           "title": "Atento, Colapinto: la grilla del GP de Las Vegas de la F1 tendrá un cambio por una penalización",
           "summary": "McLaren informó que montará un quinto motor de combustión interna en el auto del australiano, quien deberá retroceder 10 lugares en la grilla de partida de la carrera en suelo estadounidense por exceder el límite permitido.",
@@ -4103,21 +4118,6 @@
           "addedAt": "2026-12-17T20:00:03.013Z",
           "category": "argentino",
           "tag": "Argentino"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-la-prediccion-de-la-ia-sobre-el-resultado-de-franco-colapinto-en-el-gp-de-las-vegas-de-l",
-          "title": "La predicción de la IA sobre el resultado de Franco Colapinto en el GP de Las Vegas de la Fórmula 1",
-          "summary": "El piloto argentino tiene por delante una nueva fecha en la máxima y buscará cortar una racha de seis carreras sin sumar puntos.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/la-prediccion-de-la-ia-sobre-el-resultado-de-franco-colapinto-en-el-gp-de-las-vegas-de-la-formula-1-id772063.html",
-          "image": "https://media.tycsports.com/files/2026/11/05/1003067/franco-colapinto_1440x810.webp",
-          "body": "El piloto argentino tiene por delante una nueva fecha en la máxima y buscará cortar una racha de seis carreras sin sumar puntos.\n\nFranco Colapinto tiene por delante el GP de Las Vegas + Seguinos en Franco Colapinto tiene por delante la vigesimotercera fecha de la temporada 2026 de la Fórmula 1. El piloto argentino correrá con Alpine en el Gran Premio de Las Vegas y la inteligencia artificial pronosticó el resultado del pilarense en Estados Unidos.\n\nSegún ChatGPT, Colapinto finalizará entre los puestos 11 y 14 en el circuito callejero, con el 12° lugar como resultado más probable. El piloto argentino afrontará una nueva jornada en la máxima, donde buscará cortar una racha de seis carreras consecutivas sin sumar puntos. En su última presentación, finalizó 13° en Brasil.\n\nEl trazado de Las Vegas presenta características particulares que pueden influir en el rendimiento de la escudería. Con 6.201 metros de extensión, 17 curvas y tres largas rectas , la pista exige un buen equilibrio aerodinámico para alcanzar velocidades competitivas sin perder estabilidad en las zonas de frenada. Uno de los principales desafíos para Colapinto será conseguir que los neumáticos alcancen su temperatura ideal de funcionamiento. Las bajas temperaturas durante las sesiones nocturnas pueden dificultar ese proceso y condicionar el rendimiento del auto, especialmente en la clasificación. Para esta competencia, Pirelli seleccionó los compuestos C3, C4 y C5.\n\nEs la tercera vez que el argentino disputará este trazado: en 2024, cuando corría para Williams, terminó en el 14° puesto, mientras que en 2025, en su primera temporada con Alpine, finalizó 15°. Ahora tendrá una nueva oportunidad para mejorar esos resultados y acercarse a la zona de puntos.",
-          "language": "es",
-          "publishedAt": "2026-11-18T21:56:19.000Z",
-          "addedAt": "2026-11-18T23:09:20.651Z",
-          "category": "argentino",
-          "tag": "Franco"
         }
       ]
     }
