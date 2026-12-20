@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T16:15:37.026Z",
-  "checkedAt": "2026-12-20T16:15:37.026Z",
+  "updatedAt": "2026-12-20T20:12:28.695Z",
+  "checkedAt": "2026-12-20T20:12:28.695Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,36 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno",
-      "title": "La Pick Up campeona de Canapino ya tiene nuevo dueño",
-      "summary": "Walter Pérez, uno de los titulares del Canning Motorsport, confirmó que la unidad ya está en el equipo de Christian Pereyra, donde desembarcará el arrecifeño desde 2027.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Canapino-TCPK-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-16T17:26:37.000Z",
-      "addedAt": "2026-12-19T22:00:37.489Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-canapino-campeon-tcpk-2026",
-      "title": "¡Agustín Canapino retiene la corona del TC Pick Up y logra su 20º título!",
-      "summary": "El arrecifeño terminó 2º con la Chevrolet S10 del Canning Motorsports en el Premio Coronación disputado en La Plata y superó por 9,5 puntos a Otto Fritzler (Ford Ranger), quien logró su 2ª victoria de la temporada. El arrecifeño es el segundo bicampeón en la historia de la categoría.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/canapino_campeon_tcpk_2026/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Canapino-Victoria-TCPK-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-13T16:28:41.000Z",
-      "addedAt": "2026-12-17T02:37:04.091Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
     {
       "id": "www-tycsports-com-automovilismo-nicolas-bianco-el-mecanico-argentino-que-entro-a-la-formula-1-por-linkedin-y-hoy-tiene-s",
       "title": "El mecánico argentino que entró a la F1 por LinkedIn y hoy tiene su propio equipo",
@@ -158,6 +128,36 @@
       "addedAt": "2026-12-04T08:16:16.241Z",
       "category": "argentino",
       "tag": "Franco"
+    },
+    {
+      "id": "campeones-com-ar-di-meglio-y-la-necesidad-de-encontrar-pilotos-para-el-2027-de-tc",
+      "title": "Di Meglio y la necesidad de encontrar pilotos para el 2027 de TC | Campeones",
+      "summary": "El histórico preparador pasó por Campeones y contó la difícil situación en la que se encuentra, sin pilotos confirmados de cara a la próxima temporada y con dos autos parados.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/di-meglio-y-la-necesidad-de-encontrar-pilotos-para-el-2027-de-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/260821-Di-Meglio-2-780x470-1.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-20T17:13:00.000Z",
+      "addedAt": "2026-12-20T20:12:31.645Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-tc-pick-up-en-la-plata-werner-no-se-rinde-y-se-impone-en-la-serie",
+      "title": "TC Pick Up en La Plata: Werner fue recargado y Santero se llevó la serie",
+      "summary": "El piloto oficial Foton había doblegado a Agustín Canapino (Chevrolet S10) en la largada pero resultó penalizado con 4 puestos y el mendocino heredó la victoria con la Ford Ranger del DBG Motorsport. El “Titán” finalmente terminó 2º.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/tc-pick-up-en-la-plata-werner-no-se-rinde-y-se-impone-en-la-serie/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Santero-TCPK-2026.jpeg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-13T13:55:52.000Z",
+      "addedAt": "2026-12-20T20:12:41.163Z",
+      "category": "argentino",
+      "tag": "Argentino"
     },
     {
       "id": "campeones-com-ar-el-ano-de-werner-mas-victorias-y-menos-abandonos-pero-lejos-en-los-puntos",
@@ -336,21 +336,6 @@
       "language": "es",
       "publishedAt": "2026-12-15T22:37:43.000Z",
       "addedAt": "2026-12-16T02:54:26.289Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-nicolas-jaime-el-dueno-del-titulo-en-el-tc-mouras",
-      "title": "Nicolás Jaime, el dueño del título en el TC Mouras",
-      "summary": "El bonaerense de 19 años coronó una gran temporada con su 11º podio en 12 fechas al mando del Dodge del Galarza Racing. Santiago Arrigoni (Dodge) cerró un fin de semana perfecto con su 2ª victoria del año.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/nicolas-jaime-el-dueno-del-titulo-en-el-tc-mouras/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Nico-Jaime-Victoria-TCM-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-13T18:11:05.000Z",
-      "addedAt": "2026-12-13T21:21:11.007Z",
       "category": "argentino",
       "tag": "Argentino"
     },
@@ -651,6 +636,21 @@
       "language": "es",
       "publishedAt": "2026-11-24T21:15:40.000Z",
       "addedAt": "2026-11-26T04:30:59.062Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-canapino-campeon-tcpk-2026",
+      "title": "¡Agustín Canapino retiene la corona del TC Pick Up y logra su 20º título!",
+      "summary": "El arrecifeño terminó 2º con la Chevrolet S10 del Canning Motorsports en el Premio Coronación disputado en La Plata y superó por 9,5 puntos a Otto Fritzler (Ford Ranger), quien logró su 2ª victoria de la temporada. El arrecifeño es el segundo bicampeón en la historia de la categoría.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/canapino_campeon_tcpk_2026/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Canapino-Victoria-TCPK-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-13T16:28:41.000Z",
+      "addedAt": "2026-12-17T02:37:04.091Z",
       "category": "argentino",
       "tag": "Argentino"
     },
@@ -1090,21 +1090,6 @@
       "tag": "F1"
     },
     {
-      "id": "campeones-com-ar-mucha-actividad-de-turismo-carretera-en-la-plata",
-      "title": "Mucha actividad de Turismo Carretera en La Plata",
-      "summary": "Últimas pruebas y \"Sponsor Day\" ocupan a los equipos de Turismo Carretera, que ya se mueven de cara al 2027 y aprovechan diciembre para las últimas actividades en pista.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/mucha-actividad-de-turismo-carretera-en-la-plata/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/la-plata-autodromo.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-17T17:00:50.000Z",
-      "addedAt": "2026-12-17T20:00:02.610Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
       "id": "campeones-com-ar-que-equipos-seran-los-primeros-en-mostrar-sus-modelos-de-f1-27",
       "title": "Qué equipos serán los primeros en mostrar sus modelos de F1 '27",
       "summary": "Williams y Ferrari han indicado que será en febrero cuando muestren sus nuevos coches con los que afrontarán la temporada venidera del campeonato mundial.",
@@ -1236,6 +1221,21 @@
       "language": "es",
       "publishedAt": "2026-11-21T06:26:18.000Z",
       "addedAt": "2026-11-21T08:12:15.060Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-mucha-actividad-de-turismo-carretera-en-la-plata",
+      "title": "Mucha actividad de Turismo Carretera en La Plata",
+      "summary": "Últimas pruebas y \"Sponsor Day\" ocupan a los equipos de Turismo Carretera, que ya se mueven de cara al 2027 y aprovechan diciembre para las últimas actividades en pista.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/mucha-actividad-de-turismo-carretera-en-la-plata/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/la-plata-autodromo.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-17T17:00:50.000Z",
+      "addedAt": "2026-12-17T20:00:02.610Z",
       "category": "general",
       "tag": "F1"
     },
@@ -1508,6 +1508,21 @@
       "addedAt": "2026-12-04T23:59:35.649Z",
       "category": "general",
       "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-nicolas-jaime-el-dueno-del-titulo-en-el-tc-mouras",
+      "title": "Nicolás Jaime, el dueño del título en el TC Mouras",
+      "summary": "El bonaerense de 19 años coronó una gran temporada con su 11º podio en 12 fechas al mando del Dodge del Galarza Racing. Santiago Arrigoni (Dodge) cerró un fin de semana perfecto con su 2ª victoria del año.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/nicolas-jaime-el-dueno-del-titulo-en-el-tc-mouras/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Nico-Jaime-Victoria-TCM-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-13T18:11:05.000Z",
+      "addedAt": "2026-12-13T21:21:11.007Z",
+      "category": "argentino",
+      "tag": "Argentino"
     },
     {
       "id": "campeones-com-ar-tomas-pellandino-es-el-nuevo-campeon-de-tc-pista-pick-up",
@@ -2335,21 +2350,6 @@
       "tag": "F1"
     },
     {
-      "id": "campeones-com-ar-matias-canapino-busca-darle-mas-estrellas-al-apellido",
-      "title": "Matías Canapino busca darle más estrellas al apellido",
-      "summary": "El arrecifeño va por la consagración en el Turismo Pista Clase 3, que este fin de semana correrá en Rafaela, y en renovar su continuidad en Turismo Carretera.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/matias-canapino-busca-darle-mas-estrellas-al-apellido/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/261120-TP3-Canapino.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-20T20:00:06.000Z",
-      "addedAt": "2026-11-21T00:52:56.328Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-agustin-canapino-gano-la-final-del-turismo-carretera-en-neuquen-en-una-carrera-accidenta",
       "title": "Agustín Canapino ganó la final del Turismo Carretera en Neuquén en una carrera accidentada",
       "summary": "El Titán de Arrecifes aprovechó el problema que tuvo Matías Rossi y se convirtió en el primer piloto en ganar dos veces en ese autódromo.",
@@ -2665,6 +2665,21 @@
       "tag": "F1"
     },
     {
+      "id": "campeones-com-ar-fabio-quartararo-con-honda-fue-el-mas-rapido-del-test-con-las-nuevas-motogp",
+      "title": "Fabio Quartararo con Honda fue el más rápido del Test con las nuevas MotoGP",
+      "summary": "El día en que se vieron muchas de las nuevas caras de MotoGP, con un mercado de pases convulsionado, comenzó la era de los 850cc.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/fabio-quartararo-con-honda-fue-el-mas-rapido-del-test-con-las-nuevas-motogp/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/MotoGP-Fabio-Quartararo-Honda-Valencia-Test-2026-2027.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-01T21:20:14.000Z",
+      "addedAt": "2026-12-20T20:12:41.315Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
       "id": "campeones-com-ar-mario-valle-el-lider-de-la-tarde-rafaelina-en-el-turismo-carretera-2000",
       "title": "Mario Valle, el líder de la tarde rafaelina en el Turismo Carretera 2000 | Campeones",
       "summary": "La categoría entrenó por duplicado en el \"Óvalo\" con las tres chicanas, donde se presenta por primera vez.",
@@ -2723,27 +2738,12 @@
       "addedAt": "2026-12-20T05:43:25.656Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "carburando-com-ar-blog-la-mentalidad-de-ignacio-fain-estas-cinco-carreras-uno-las-encara-a-todo",
-      "title": "La mentalidad de Ignacio Faín: “Estas cinco carreras uno las encara a todo o nada”",
-      "summary": "El piloto de Junín debuta en la Copa de Oro del Turismo Carretera y explica cómo cambia el chip cuando llega la fase decisiva del campeonato. Análisis…",
-      "source": "Carburando",
-      "sourceLabel": "Carburando",
-      "url": "https://carburando.com.ar/blog/la-mentalidad-de-ignacio-fain-estas-cinco-carreras-uno-las-encara-a-todo",
-      "image": "https://carburando.com.ar/covers/22/la-mentalidad-de-ignacio-fain-estas-cinco-carreras-uno-las-e-23080.webp",
-      "body": "El piloto de Junín debuta en la Copa de Oro del Turismo Carretera y explica cómo cambia el chip cuando llega la fase decisiva del campeonato. Análisis de su preparación y objetivos para las cinco finales.\n\nIgnacio Faín encara su primera Copa de Oro del Turismo Carretera con la convicción de que las cinco carreras finales se disputan de manera distinta al resto del año. “Estas cinco carreras uno las encara a todo o nada”, afirma el piloto de Junín, que clasificó a la instancia decisiva tras una temporada regular sólida con el Chevrolet del equipo de José Savino.\n\nEn el TC, la Copa de Oro representa el momento donde el campeonato se reinicia con un nuevo formato. Los doce clasificados llegan con el puntaje reseteado y solo cuentan los puntos que se sumen en las cinco fechas restantes. Esa particularidad obliga a cambiar la mentalidad: ya no alcanza con sumar de a poco, hay que ir por las victorias o al menos por podios consistentes si se quiere pelear el título.\n\nFaín llega con experiencia acumulada en la categoría, pero reconoce que debutar en la Copa implica un salto. Durante la fase regular se prioriza la regularidad, evitar abandonos y acumular la mayor cantidad de puntos posible para entrar entre los doce. Una vez adentro, el enfoque pasa a ser más agresivo. “Hay que tener el auto para pelear adelante todas las fechas y no cometer errores”, explica.\n\nDesde el punto de vista técnico, su equipo trabajó en la puesta a punto pensando en circuitos que se vienen: mezcla de autódromos rápidos y semipermanentes donde el grip y la confiabilidad del motor V8 serán claves. El Chevrolet ya demostró velocidad en varias carreras, pero ahora la exigencia es mantener ese nivel sin fisuras durante las cinco finales.",
-      "language": "es",
-      "publishedAt": "2026-09-11T20:50:23.000Z",
-      "addedAt": "2026-12-20T11:12:17.859Z",
-      "category": "argentino",
-      "tag": "Argentino"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-20T16:15:46.721Z",
+      "createdAt": "2026-12-20T20:12:41.332Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-la-sorprendente-maniobra-de-colapinto-que-la-formula-1-eligio-como-la-mejor-del-ano-id77",
@@ -2757,21 +2757,6 @@
           "language": "es",
           "publishedAt": "2026-12-20T16:02:19.000Z",
           "addedAt": "2026-12-20T16:15:37.700Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-uno-de-mis-idolos-mas-grandes-el-elogio-de-franco-colapinto-a-fernando-belasteguin-antes",
-          "title": "\"Es uno de mis ídolos más grandes\": la emotiva declaración de Colapinto sobre una leyenda del deporte argentino",
-          "summary": "El piloto de Alpine asistió al estreno del documental sobre el exnúmero uno del pádel, que lo acompaña en su preparación desde 2025. Este domingo compartirá la despedida del Apache en La Bombonera.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/uno-de-mis-idolos-mas-grandes-el-elogio-de-franco-colapinto-a-fernando-belasteguin-antes-de-la-despedida-de-tevez-id775869.html",
-          "image": "https://media.tycsports.com/files/2026/11/19/1005964/franco-colapinto_1440x810.webp",
-          "body": "El piloto de Alpine asistió al estreno del documental sobre el exnúmero uno del pádel, que lo acompaña en su preparación desde 2025. Este domingo compartirá la despedida del Apache en La Bombonera.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto palpitó el GP de Las Vegas de la Fórmula 1. (Kym Illman/Getty Images) Franco Colapinto volvió a la Argentina después de completar su primera temporada íntegra en la Fórmula 1 y eligió una aparición pública a su estilo. Llegó al estreno del documental sobre Fernando Belasteguín con un bóxer que tenía estampado el rostro del exnúmero uno del pádel , que enseguida se puso uno igual para posar juntos en la alfombra roja. La escena resume una relación que mezcla amistad y trabajo y que tendrá un nuevo capítulo este domingo, cuando los dos sean invitados especiales en la despedida de Carlos Tevez en La Bombonera, donde el piloto de Alpine compartirá cancha con Lionel Messi.\n\nLejos de las bromas, Colapinto explicó en diálogo con ESPN qué significa Belasteguín para él . \"Para mí es un orgullo. Yo lo dije hace mucho tiempo, pero él es uno de mis ídolos más grandes en el deporte y una de las personas que yo seguí desde chiquito antes de conocerlo. Después tuve la gran suerte de conocerlo y soy un privilegiado y un afortunado que él me abrió las puertas de su casa, de su familia. Me trató muy bien y me hizo crecer mucho como deportista\", afirmó, con el propio Bela a su lado. El pilarense destacó lo que aprendió del pádel en estos dos años: \"Esa experiencia de haber sido el número uno tantos años y haber sido un ejemplo en el deporte mundial. Creo yo, una de las leyendas del deporte en general\" . También encontró puntos en común: \"Haber llegado a lo que llegó, pero basado en muchísimo esfuerzo, en muchísimo empuje día",
-          "language": "es",
-          "publishedAt": "2026-12-19T20:00:56.000Z",
-          "addedAt": "2026-12-19T22:00:21.996Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2802,6 +2787,21 @@
           "language": "es",
           "publishedAt": "2026-11-21T02:46:39.000Z",
           "addedAt": "2026-11-21T08:12:15.021Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-uno-de-mis-idolos-mas-grandes-el-elogio-de-franco-colapinto-a-fernando-belasteguin-antes",
+          "title": "\"Es uno de mis ídolos más grandes\": la emotiva declaración de Colapinto sobre una leyenda del deporte argentino",
+          "summary": "El piloto de Alpine asistió al estreno del documental sobre el exnúmero uno del pádel, que lo acompaña en su preparación desde 2025. Este domingo compartirá la despedida del Apache en La Bombonera.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/uno-de-mis-idolos-mas-grandes-el-elogio-de-franco-colapinto-a-fernando-belasteguin-antes-de-la-despedida-de-tevez-id775869.html",
+          "image": "https://media.tycsports.com/files/2026/11/19/1005964/franco-colapinto_1440x810.webp",
+          "body": "El piloto de Alpine asistió al estreno del documental sobre el exnúmero uno del pádel, que lo acompaña en su preparación desde 2025. Este domingo compartirá la despedida del Apache en La Bombonera.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto palpitó el GP de Las Vegas de la Fórmula 1. (Kym Illman/Getty Images) Franco Colapinto volvió a la Argentina después de completar su primera temporada íntegra en la Fórmula 1 y eligió una aparición pública a su estilo. Llegó al estreno del documental sobre Fernando Belasteguín con un bóxer que tenía estampado el rostro del exnúmero uno del pádel , que enseguida se puso uno igual para posar juntos en la alfombra roja. La escena resume una relación que mezcla amistad y trabajo y que tendrá un nuevo capítulo este domingo, cuando los dos sean invitados especiales en la despedida de Carlos Tevez en La Bombonera, donde el piloto de Alpine compartirá cancha con Lionel Messi.\n\nLejos de las bromas, Colapinto explicó en diálogo con ESPN qué significa Belasteguín para él . \"Para mí es un orgullo. Yo lo dije hace mucho tiempo, pero él es uno de mis ídolos más grandes en el deporte y una de las personas que yo seguí desde chiquito antes de conocerlo. Después tuve la gran suerte de conocerlo y soy un privilegiado y un afortunado que él me abrió las puertas de su casa, de su familia. Me trató muy bien y me hizo crecer mucho como deportista\", afirmó, con el propio Bela a su lado. El pilarense destacó lo que aprendió del pádel en estos dos años: \"Esa experiencia de haber sido el número uno tantos años y haber sido un ejemplo en el deporte mundial. Creo yo, una de las leyendas del deporte en general\" . También encontró puntos en común: \"Haber llegado a lo que llegó, pero basado en muchísimo esfuerzo, en muchísimo empuje día",
+          "language": "es",
+          "publishedAt": "2026-12-19T20:00:56.000Z",
+          "addedAt": "2026-12-19T22:00:21.996Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3019,7 +3019,7 @@
     },
     {
       "page": 2,
-      "createdAt": "2026-12-20T16:15:46.721Z",
+      "createdAt": "2026-12-20T20:12:41.332Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074-html",
@@ -3295,7 +3295,7 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-20T16:15:46.721Z",
+      "createdAt": "2026-12-20T20:12:41.332Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-adrian-sutil-de-piloto-de-f1-a-juicio-por-fraude-en-alemania-con-hulkenberg-y-zverev-com",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-20T16:15:46.721Z",
+      "createdAt": "2026-12-20T20:12:41.332Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-la-confesion-de-russell-sobre-su-fallida-lucha-con-antonelli-por-ser-campeon-de-la-f1-mi",
@@ -3806,7 +3806,7 @@
           "sourceLabel": "Campeones",
           "url": "https://campeones.com.ar/ricardo-juncos-deja-su-equipo-de-indycar-en-manos-de-brad-hollinger/",
           "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Ricardo-Juncos-Hollinger.png",
-          "body": "El experimentado preparador santafesino confesó que “molestan un poquito todas estas movidas reglamentarias” en la Clase 3. Además, anticipó que en 2027 le brindará motores a Germán Todino y contó cómo sigue el vínculo con Mariano Werner en el TC.",
+          "body": "José “Pepe” Martos contó en Campeones cuáles son las novedades que se produjeron luego de la presentación del calendario en la sede de la ACTC y explicó cuáles son las razones por las cuales no es posible una eventual carrera inmediata en el “Juan Manuel Fangio” bonaerense.",
           "language": "es",
           "publishedAt": "2026-12-19T15:40:35.000Z",
           "addedAt": "2026-12-19T18:52:33.739Z",
@@ -3847,7 +3847,7 @@
     },
     {
       "page": 5,
-      "createdAt": "2026-12-20T16:15:46.721Z",
+      "createdAt": "2026-12-20T20:12:41.332Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-formula-1-pierre-gasly-destaco-sintonia-franco-colapinto-2027-en-la-misma-direccion-id77",
@@ -4045,21 +4045,6 @@
           "tag": "Argentino"
         },
         {
-          "id": "campeones-com-ar-fallecio-luis-landriscina-el-gran-narrador-de-cuentos-y-costumbres-argentinas",
-          "title": "Falleció Luis Landriscina, el gran narrador de cuentos y costumbres argentinas",
-          "summary": "El deceso del reconocido artista coincidió con el día de su nacimiento hace 91 años; además de los escenarios también se animó a la velocidad en pista y rally.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/fallecio-luis-landriscina-el-gran-narrador-de-cuentos-y-costumbres-argentinas/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2022/05/220517-TRSeries-Landriscina.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-19T18:10:47.000Z",
-          "addedAt": "2026-12-19T18:52:33.579Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
           "id": "campeones-com-ar-el-campeonato-de-rally-argentino-delineo-la-mitad-de-sus-carreras-en-2027",
           "title": "El campeonato de Rally Argentino delineó la mitad de sus carreras en 2027",
           "summary": "La categoría afrontará su 48.ª temporada y ya cuenta con cinco de las 9 fechas confirmada; su apertura será con la competencia que será válida por certamen sudamericano y test para el futuro Rally de Argentina.",
@@ -4105,19 +4090,34 @@
           "tag": "Argentino"
         },
         {
-          "id": "campeones-com-ar-rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo",
-          "title": "RVM Argentina correrá el Dakar 2027 con el piloto que entrena \"con Messi y Ronaldo\"",
-          "summary": "Cuando era pequeño vio el Dakar en su provincia y desde allí trabajó para cumplir el sueño junto a la marca argentina RVM Motos.",
+          "id": "campeones-com-ar-fallecio-luis-landriscina-el-gran-narrador-de-cuentos-y-costumbres-argentinas",
+          "title": "Falleció Luis Landriscina, el gran narrador de cuentos y costumbres argentinas",
+          "summary": "El deceso del reconocido artista coincidió con el día de su nacimiento hace 91 años; además de los escenarios también se animó a la velocidad en pista y rally.",
           "source": "Campeones",
           "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/RVM-Motos-Baltazar-Frezze-Pissoni-1.jpg",
+          "url": "https://campeones.com.ar/fallecio-luis-landriscina-el-gran-narrador-de-cuentos-y-costumbres-argentinas/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2022/05/220517-TRSeries-Landriscina.jpg",
           "body": "",
           "language": "es",
-          "publishedAt": "2026-12-17T19:48:14.000Z",
-          "addedAt": "2026-12-20T05:43:27.373Z",
+          "publishedAt": "2026-12-19T18:10:47.000Z",
+          "addedAt": "2026-12-19T18:52:33.579Z",
           "category": "argentino",
           "tag": "Argentino"
+        },
+        {
+          "id": "campeones-com-ar-colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi",
+          "title": "Colapinto completó más de 600 Km durante el test de F1 en Abu Dhabi",
+          "summary": "Con los Alpine, el piloto argentino y el italiano Gabriele Minì integraron el Top10 que encabezó McLaren, probando los neumáticos que se usarán en 2027.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261208-F1-Colapinto-test-Abu-Dhabi.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-08T13:46:07.000Z",
+          "addedAt": "2026-12-20T20:12:32.613Z",
+          "category": "argentino",
+          "tag": "Franco"
         }
       ]
     }
