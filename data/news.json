@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T00:48:43.020Z",
-  "checkedAt": "2026-12-20T00:48:43.020Z",
+  "updatedAt": "2026-12-20T05:43:24.427Z",
+  "checkedAt": "2026-12-20T05:43:24.427Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,21 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-puma-energy-rally-team-experiencia-con-un-campeon-mundial-en-argentina",
-      "title": "Puma Energy Rally Team: Experiencia con un campeón mundial en Argentina",
-      "summary": "El Rally Dakar 2027 está cada vez más cerca y se prepara Jeremías González Ferioli dando el salto a la clase Challenger.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/puma-energy-rally-team-experiencia-con-un-campeon-mundial-en-argentina/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Puma-Energy-Lucas-Smart-y-Jeremias-Gonzalez-Ferioli.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-17T15:57:49.000Z",
-      "addedAt": "2026-12-19T14:42:20.044Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
     {
       "id": "campeones-com-ar-colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi",
       "title": "Colapinto completó más de 600 Km durante el test de F1 en Abu Dhabi",
@@ -2738,12 +2723,27 @@
       "addedAt": "2026-12-20T00:48:54.381Z",
       "category": "general",
       "tag": "F1"
+    },
+    {
+      "id": "carburando-com-ar-blog-el-plan-de-juan-angel-rosso-para-afianzarse-en-el-tcr-south-america",
+      "title": "El plan de Juan Ángel Rosso para afianzarse en el TCR South America",
+      "summary": "El piloto argentino detalla cómo busca consolidar su vínculo con la marca y escalar en la categoría sudamericana de turismos. Un proyecto técnico…",
+      "source": "Carburando",
+      "sourceLabel": "Carburando",
+      "url": "https://carburando.com.ar/blog/el-plan-de-juan-angel-rosso-para-afianzarse-en-el-tcr-south-america",
+      "image": "https://carburando.com.ar/covers/22/el-plan-de-juan-angel-rosso-para-afianzarse-en-el-tcr-south-23087.webp",
+      "body": "El piloto argentino detalla cómo busca consolidar su vínculo con la marca y escalar en la categoría sudamericana de turismos. Un proyecto técnico y estratégico que apunta a crecer de forma sostenida.\n\nJuan Ángel Rosso encara la temporada 2026 del TCR South America con un objetivo claro: afianzarse definitivamente con la marca que representa y transformar su presencia en la categoría en un proyecto sólido y a largo plazo.\n\nEl cordobés, que ya acumula experiencia en diferentes categorías del automovilismo nacional e internacional, entiende que el TCR es un escalón clave para proyectarse. \"Estamos tratando de afianzarnos con la marca\", explica con la franqueza que lo caracteriza. Esa frase resume una estrategia que va más allá de correr una o dos fechas: se trata de construir una relación técnica y comercial duradera con el equipo y el fabricante.\n\nEn el TCR South America los autos compiten bajo un reglamento técnico basado en el TCR International, con motores turbo de 2.0 litros, tracción delantera y un peso mínimo que ronda los 1.280 kilos según la balanza de performance. Esto obliga a los pilotos y equipos a trabajar muy cerca del fabricante para lograr el setup ideal en cada circuito. Rosso sabe que solo con continuidad se pueden extraer los datos necesarios para evolucionar el paquete.\n\nEl plan pasa por varias patas. Primero, la parte técnica: lograr que el auto se adapte mejor a los trazados sudamericanos, que tienen características muy distintas a los europeos. Segundo, la deportiva: sumar kilómetros y resultados consistentes que permitan pelear por podios y victorias de manera regular. Y tercero, la comercial: fortalecer la imagen de la marca en el mercado argentino y regional, algo que los sponsors valoran especialmente en un contexto económico complejo.",
+      "language": "es",
+      "publishedAt": "2026-09-11T21:20:22.000Z",
+      "addedAt": "2026-12-20T05:43:25.656Z",
+      "category": "argentino",
+      "tag": "Argentino"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-20T00:48:55.873Z",
+      "createdAt": "2026-12-20T05:43:33.697Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-uno-de-mis-idolos-mas-grandes-el-elogio-de-franco-colapinto-a-fernando-belasteguin-antes",
@@ -2757,21 +2757,6 @@
           "language": "es",
           "publishedAt": "2026-12-19T20:00:56.000Z",
           "addedAt": "2026-12-19T22:00:21.996Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-el-nuevo-destino-de-jack-doohan-el-piloto-al-que-franco-colapinto-reemplazo-en-alpine-id",
-          "title": "El nuevo destino de Jack Doohan, el piloto al que Franco Colapinto reemplazó en Alpine",
-          "summary": "El australiano, que durante 2026 fue reserva de Haas, llegó a un acuerdo con Toyota para volver a competir a tiempo completo en Japón.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/el-nuevo-destino-de-jack-doohan-el-piloto-al-que-franco-colapinto-reemplazo-en-alpine-id775851.html",
-          "image": "https://media.tycsports.com/files/2026/12/19/1012319/jack-doohan_1440x810.webp",
-          "body": "El australiano, que durante 2026 fue reserva de Haas, llegó a un acuerdo con Toyota para volver a competir a tiempo completo en Japón.\n\nAgregar a TyC Sports como fuente preferida en Google Jack Doohan fue piloto de reserva de Haas y correrá el campeonato japonés de Super GT. (Clive Mason/Getty Images) Después de una temporada sin un lugar asegurado en la grilla de la Fórmula 1, Jack Doohan tendrá una nueva oportunidad como piloto titular en 2027. El australiano, que perdió su butaca en Alpine a manos de Franco Colapinto, fue confirmado por Toyota para disputar el campeonato japonés de Super GT.\n\nA los 23 años, se incorporará al TR Team SARD para competir en la división GT500, la más importante del certamen. Estará al volante del Toyota GR Supra número 39 y compartirá el vehículo con Yuhi Sekiguchi, quien se consagró campeón de la categoría en 2021. \"Estoy feliz y orgulloso de formar parte del programa de Toyota\", manifestó tras el anuncio de la compañía. El desembarco en territorio asiático le permitirá afrontar una temporada completa por primera vez desde su salida de la máxima categoría del automovilismo.\n\nDoohan había conseguido su ascenso a la Fórmula 1 tras integrar la academia de la escudería francesa y debutar en el cierre de 2024. Sin embargo, apenas disputó seis Grandes Premios en 2025 antes de que la estructura decidiera reemplazarlo por el argentino, quien había llegado desde Williams. Si bien inicialmente el cambio se anunció por cinco fechas, a partir del GP de Emilia-Romaña, Colapinto se mantuvo como compañero de Pierre Gasly durante el resto del campeonato. En enero de 2026, el australiano oficializó su desvinculación de Alpine y posteriormente se incorporó a Haas como reserva.\n\nEn paralelo a sus obligaciones con la escudería estadounidense, el expiloto d",
-          "language": "es",
-          "publishedAt": "2026-12-19T14:31:15.000Z",
-          "addedAt": "2026-12-19T14:42:18.611Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2847,6 +2832,21 @@
           "language": "es",
           "publishedAt": "2026-12-17T10:09:24.000Z",
           "addedAt": "2026-12-17T15:44:54.068Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-el-nuevo-destino-de-jack-doohan-el-piloto-al-que-franco-colapinto-reemplazo-en-alpine-id",
+          "title": "El nuevo destino de Jack Doohan, el piloto al que Franco Colapinto reemplazó en Alpine",
+          "summary": "El australiano, que durante 2026 fue reserva de Haas, llegó a un acuerdo con Toyota para volver a competir a tiempo completo en Japón.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/el-nuevo-destino-de-jack-doohan-el-piloto-al-que-franco-colapinto-reemplazo-en-alpine-id775851.html",
+          "image": "https://media.tycsports.com/files/2026/12/19/1012319/jack-doohan_1440x810.webp",
+          "body": "El australiano, que durante 2026 fue reserva de Haas, llegó a un acuerdo con Toyota para volver a competir a tiempo completo en Japón.\n\nAgregar a TyC Sports como fuente preferida en Google Jack Doohan fue piloto de reserva de Haas y correrá el campeonato japonés de Super GT. (Clive Mason/Getty Images) Después de una temporada sin un lugar asegurado en la grilla de la Fórmula 1, Jack Doohan tendrá una nueva oportunidad como piloto titular en 2027. El australiano, que perdió su butaca en Alpine a manos de Franco Colapinto, fue confirmado por Toyota para disputar el campeonato japonés de Super GT.\n\nA los 23 años, se incorporará al TR Team SARD para competir en la división GT500, la más importante del certamen. Estará al volante del Toyota GR Supra número 39 y compartirá el vehículo con Yuhi Sekiguchi, quien se consagró campeón de la categoría en 2021. \"Estoy feliz y orgulloso de formar parte del programa de Toyota\", manifestó tras el anuncio de la compañía. El desembarco en territorio asiático le permitirá afrontar una temporada completa por primera vez desde su salida de la máxima categoría del automovilismo.\n\nDoohan había conseguido su ascenso a la Fórmula 1 tras integrar la academia de la escudería francesa y debutar en el cierre de 2024. Sin embargo, apenas disputó seis Grandes Premios en 2025 antes de que la estructura decidiera reemplazarlo por el argentino, quien había llegado desde Williams. Si bien inicialmente el cambio se anunció por cinco fechas, a partir del GP de Emilia-Romaña, Colapinto se mantuvo como compañero de Pierre Gasly durante el resto del campeonato. En enero de 2026, el australiano oficializó su desvinculación de Alpine y posteriormente se incorporó a Haas como reserva.\n\nEn paralelo a sus obligaciones con la escudería estadounidense, el expiloto d",
+          "language": "es",
+          "publishedAt": "2026-12-19T14:31:15.000Z",
+          "addedAt": "2026-12-19T14:42:18.611Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3019,7 +3019,7 @@
     },
     {
       "page": 2,
-      "createdAt": "2026-12-20T00:48:55.873Z",
+      "createdAt": "2026-12-20T05:43:33.697Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074-html",
@@ -3095,21 +3095,6 @@
           "addedAt": "2026-11-18T16:37:28.055Z",
           "category": "argentino",
           "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-ricardo-juncos-deja-su-equipo-de-indycar-en-manos-de-brad-hollinger",
-          "title": "Ricardo Juncos deja su equipo de IndyCar en manos de Brad Hollinger",
-          "summary": "El empresario estadounidense asume la propiedad total de la escuadra que el argentino creó en 2003 y que ahora pasará a llamarse Hollinger Motorsport. “Ya compartiré a su debido tiempo lo que viene para mí”, señaló Juncos.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/ricardo-juncos-deja-su-equipo-de-indycar-en-manos-de-brad-hollinger/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Ricardo-Juncos-Hollinger.png",
-          "body": "De acuerdo al relevamiento del equipo Campeones, presente en las principales competencias de la actividad nacional, el TC sigue siendo la categoría con mayor afluencia y que duplica a TN y TC2000.",
-          "language": "es",
-          "publishedAt": "2026-12-19T15:40:35.000Z",
-          "addedAt": "2026-12-19T18:52:33.739Z",
-          "category": "argentino",
-          "tag": "Argentino"
         },
         {
           "id": "www-tycsports-com-automovilismo-fue-campeon-de-la-formula-2-correra-en-indycar-y-suena-con-ser-companero-de-colapinto-id",
@@ -3290,12 +3275,27 @@
           "addedAt": "2026-11-21T16:16:58.904Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-briatore-gasly-colapinto-alpine-temporada-2027-id775313-html",
+          "title": "Briatore le metió presión a Gasly y Colapinto: qué tendrá que hacer Alpine para estar \"contento\" en 2027",
+          "summary": "El italiano cerró el año con un mensaje en sus redes sociales y le puso la vara alta a Colapinto y Gasly para la temporada que viene de la F1.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/briatore-gasly-colapinto-alpine-temporada-2027--id775313.html",
+          "image": "https://media.tycsports.com/files/2026/12/03/1009389/flavio-briatore-franco-colapinto-y-pierre-gasly_862x485.webp?v=1",
+          "body": "El italiano cerró el año con un mensaje en sus redes sociales y le puso la vara alta a Colapinto y Gasly para la temporada que viene de la F1.\n\nAgregar a TyC Sports como fuente preferida en Google Flavio Briatore, en una charla con Franco Colapinto y Pierre Gasly, sus pilotos en Alpine. Flavio Briatore cerró el año con un mensaje en sus redes sociales y dejó un ambicioso deseo de cara a la temporada 2027 de Alpine , que volverá a tener como pilotos al argentino Franco Colapinto y al francés Pierre Gasly.\n\nEl italiano reconoció que este 2026 para Alpine fue “muy, muy, muy difícil” , aunque destacó como positivo que “si fijas la vista en el paso que hemos dado del año pasado a este, podrás ver cuánto hemos avanzado”.\n\n“Ahora lo que esperamos del futuro es dar en 2027 el mismo paso que dimos en 2026. Ya lo tenemos todo para ser competitivos y luchar con los equipos de primer nivel\" , afirmó Briatore.\n\nDespués de quedar décimo en 2025, Alpine finalizó este año en la sexta posición del Campeonato de Constructores por detrás de los cuatro más poderosos (Mercedes, Red Bull, Ferrari y McLaren) y Racing Bulls, la revelación de la temporada.",
+          "language": "es",
+          "publishedAt": "2026-12-14T19:51:09.000Z",
+          "addedAt": "2026-12-15T07:05:47.964Z",
+          "category": "argentino",
+          "tag": "Franco"
         }
       ]
     },
     {
       "page": 3,
-      "createdAt": "2026-12-20T00:48:55.873Z",
+      "createdAt": "2026-12-20T05:43:33.697Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-adrian-sutil-de-piloto-de-f1-a-juicio-por-fraude-en-alemania-con-hulkenberg-y-zverev-com",
@@ -3388,21 +3388,6 @@
           "tag": "F1"
         },
         {
-          "id": "campeones-com-ar-avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras",
-          "title": "Avanzan las unificaciones de TC Pick Up y TC Mouras",
-          "summary": "La ACTC eliminaría las \"teloneras\" para dejar divisionales mayores y fuertes, en un año con bajo parque automotor en la mayoría de las mismas.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-foto-actc-la-plata.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-17T02:42:46.000Z",
-          "addedAt": "2026-12-16T14:11:10.251Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-cambio-historico-en-la-f1-vuelven-los-v8-id774806-html",
           "title": "Cambio histórico en la F1: el regreso de los V8 ya tiene fecha",
           "summary": "El Consejo Mundial del Deporte Motor de la FIA ratificó la propuesta para que la Máxima adopte este cambio en las unidades de potencia a partir de 2030.",
@@ -3416,6 +3401,21 @@
           "addedAt": "2026-12-11T08:00:23.748Z",
           "category": "general",
           "tag": "Reglamento"
+        },
+        {
+          "id": "campeones-com-ar-avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras",
+          "title": "Avanzan las unificaciones de TC Pick Up y TC Mouras",
+          "summary": "La ACTC eliminaría las \"teloneras\" para dejar divisionales mayores y fuertes, en un año con bajo parque automotor en la mayoría de las mismas.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-foto-actc-la-plata.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-17T02:42:46.000Z",
+          "addedAt": "2026-12-16T14:11:10.251Z",
+          "category": "general",
+          "tag": "F1"
         },
         {
           "id": "www-tycsports-com-automovilismo-checo-perez-anticipo-la-fecha-en-la-que-se-retirara-de-la-formula-1-id774837-html",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-20T00:48:55.873Z",
+      "createdAt": "2026-12-20T05:43:33.697Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-la-confesion-de-russell-sobre-su-fallida-lucha-con-antonelli-por-ser-campeon-de-la-f1-mi",
@@ -3664,47 +3664,17 @@
           "tag": "Carrera"
         },
         {
-          "id": "www-tycsports-com-automovilismo-la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272-ht",
-          "title": "La salvada bajo la lluvia de Colapinto en el inicio del Gran Premio de Las Vegas",
-          "summary": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/la-salvada-de-colapinto-bajo-la-lluvia-en-el-gp-de-las-vegas-de-la-formula-1-id772272.html",
-          "image": "https://media.tycsports.com/files/2026/11/19/1006118/franco-colapinto-alpine-salvada_862x485.webp?v=1",
-          "body": "En una sesión de prácticas libres donde ningún piloto marcó un tiempo de vuelta por las malas condiciones de pista, el argentino probó el estado del circuito y logró evitar un duro accidente.\n\nLa salvada de Franco Colapinto en la práctica libre 1 del Gran Premio de Las Vegas de la Fórmula 1. + Seguinos en La primera práctica libre del Gran Premio de Las Vegas de la Fórmula 1 tuvo a la lluvia como su protagonista , un diluvio en el desierto de Nevada que generó condiciones complejas en pista sobre las cuales Franco Colapinto tuvo una gran salvada para evitar un accidente cuando el reloj marcó el final de la sesión.\n\nPese a ser uno de los lugares más áridos en todo Estados Unidos, precipitaciones estuvieron presentes para el comienzo de las acciones del antepenúltimo fin de semana de la categoría reina del automovilismo en la temporada 2026. El trazado se vio afectado de gran manera y ninguno de los 22 pilotos logró marcar un tiempo de vuelta .\n\nYa sin chances de anotar un registro, los dos Alpine salieron a pista y vivieron en carne propia las complejidades en el inicio de las acciones , con Colapinto llevándose todas las miradas con su maniobra para evitar un accidente al sufrir \"aquaplaning\"; cuando los neumáticos pierden adherencia con el asfalto producto del agua.\n\nEn medio de la recta opuesta del circuito previa el argentino se vio obligado a meter un oportuno volantazo para evitar que su monoplaza se estrelle contra la barrera de protección al perder el control de sus ruedas traseras y encontrarse perpendicular a la pared.",
-          "language": "es",
-          "publishedAt": "2026-11-20T02:28:07.000Z",
-          "addedAt": "2026-11-20T03:01:29.459Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-briatore-gasly-colapinto-alpine-temporada-2027-id775313-html",
-          "title": "Briatore le metió presión a Gasly y Colapinto: qué tendrá que hacer Alpine para estar \"contento\" en 2027",
-          "summary": "El italiano cerró el año con un mensaje en sus redes sociales y le puso la vara alta a Colapinto y Gasly para la temporada que viene de la F1.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/briatore-gasly-colapinto-alpine-temporada-2027--id775313.html",
-          "image": "https://media.tycsports.com/files/2026/12/03/1009389/flavio-briatore-franco-colapinto-y-pierre-gasly_862x485.webp?v=1",
-          "body": "El italiano cerró el año con un mensaje en sus redes sociales y le puso la vara alta a Colapinto y Gasly para la temporada que viene de la F1.\n\nAgregar a TyC Sports como fuente preferida en Google Flavio Briatore, en una charla con Franco Colapinto y Pierre Gasly, sus pilotos en Alpine. Flavio Briatore cerró el año con un mensaje en sus redes sociales y dejó un ambicioso deseo de cara a la temporada 2027 de Alpine , que volverá a tener como pilotos al argentino Franco Colapinto y al francés Pierre Gasly.\n\nEl italiano reconoció que este 2026 para Alpine fue “muy, muy, muy difícil” , aunque destacó como positivo que “si fijas la vista en el paso que hemos dado del año pasado a este, podrás ver cuánto hemos avanzado”.\n\n“Ahora lo que esperamos del futuro es dar en 2027 el mismo paso que dimos en 2026. Ya lo tenemos todo para ser competitivos y luchar con los equipos de primer nivel\" , afirmó Briatore.\n\nDespués de quedar décimo en 2025, Alpine finalizó este año en la sexta posición del Campeonato de Constructores por detrás de los cuatro más poderosos (Mercedes, Red Bull, Ferrari y McLaren) y Racing Bulls, la revelación de la temporada.",
-          "language": "es",
-          "publishedAt": "2026-12-14T19:51:09.000Z",
-          "addedAt": "2026-12-15T07:05:47.964Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-mas-de-medio-millon-de-personas-siguio-al-automovilismo-argentino-en-2026",
-          "title": "Más de medio millón de personas siguió al automovilismo argentino en 2026",
-          "summary": "De acuerdo al relevamiento del equipo Campeones, presente en las principales competencias de la actividad nacional, el TC sigue siendo la categoría con mayor afluencia y que duplica a TN y TC2000.",
+          "id": "campeones-com-ar-ricardo-juncos-deja-su-equipo-de-indycar-en-manos-de-brad-hollinger",
+          "title": "Ricardo Juncos deja su equipo de IndyCar en manos de Brad Hollinger",
+          "summary": "El empresario estadounidense asume la propiedad total de la escuadra que el argentino creó en 2003 y que ahora pasará a llamarse Hollinger Motorsport. “Ya compartiré a su debido tiempo lo que viene para mí”, señaló Juncos.",
           "source": "Campeones",
           "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/mas-de-medio-millon-de-personas-siguio-al-automovilismo-argentino-en-2026/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261219-TC-Publico.jpg",
-          "body": "",
+          "url": "https://campeones.com.ar/ricardo-juncos-deja-su-equipo-de-indycar-en-manos-de-brad-hollinger/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Ricardo-Juncos-Hollinger.png",
+          "body": "De acuerdo al relevamiento del equipo Campeones, presente en las principales competencias de la actividad nacional, el TC sigue siendo la categoría con mayor afluencia y que duplica a TN y TC2000.",
           "language": "es",
-          "publishedAt": "2026-12-20T00:31:57.000Z",
-          "addedAt": "2026-12-20T00:48:45.416Z",
+          "publishedAt": "2026-12-19T15:40:35.000Z",
+          "addedAt": "2026-12-19T18:52:33.739Z",
           "category": "argentino",
           "tag": "Argentino"
         },
@@ -3829,6 +3799,21 @@
           "tag": "Argentino"
         },
         {
+          "id": "campeones-com-ar-mas-de-medio-millon-de-personas-siguio-al-automovilismo-argentino-en-2026",
+          "title": "Más de medio millón de personas siguió al automovilismo argentino en 2026",
+          "summary": "De acuerdo al relevamiento del equipo Campeones, presente en las principales competencias de la actividad nacional, el TC sigue siendo la categoría con mayor afluencia y que duplica a TN y TC2000.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/mas-de-medio-millon-de-personas-siguio-al-automovilismo-argentino-en-2026/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261219-TC-Publico.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-20T00:31:57.000Z",
+          "addedAt": "2026-12-20T00:48:45.416Z",
+          "category": "argentino",
+          "tag": "Argentino"
+        },
+        {
           "id": "campeones-com-ar-fallecio-luis-landriscina-el-gran-narrador-de-cuentos-y-costumbres-argentinas",
           "title": "Falleció Luis Landriscina, el gran narrador de cuentos y costumbres argentinas",
           "summary": "El deceso del reconocido artista coincidió con el día de su nacimiento hace 91 años; además de los escenarios también se animó a la velocidad en pista y rally.",
@@ -3842,13 +3827,7 @@
           "addedAt": "2026-12-19T18:52:33.579Z",
           "category": "argentino",
           "tag": "Argentino"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-20T00:48:55.873Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-mattia-colnaghi-el-europibe-que-sigue-los-pasos-de-franco-colapinto-en-2027-quiero-ser-c",
           "title": "Mattia Colnaghi, el \"europibe\" que sigue los pasos de Franco Colapinto: \"En 2027 quiero ser campeón\"",
@@ -3863,7 +3842,13 @@
           "addedAt": "2026-12-12T01:25:07.493Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-20T05:43:33.697Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-importante-estadistica-formula-1-que-pone-franco-colapinto-entre-tres-mejores-ano-id7748",
           "title": "La importante estadística de la Fórmula 1 que pone a Franco Colapinto entre los tres mejores del año",
@@ -4116,6 +4101,21 @@
           "language": "es",
           "publishedAt": "2026-12-12T19:08:47.000Z",
           "addedAt": "2026-12-13T06:06:16.894Z",
+          "category": "argentino",
+          "tag": "Argentino"
+        },
+        {
+          "id": "campeones-com-ar-rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo",
+          "title": "RVM Argentina correrá el Dakar 2027 con el piloto que entrena \"con Messi y Ronaldo\"",
+          "summary": "Cuando era pequeño vio el Dakar en su provincia y desde allí trabajó para cumplir el sueño junto a la marca argentina RVM Motos.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/RVM-Motos-Baltazar-Frezze-Pissoni-1.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-17T19:48:14.000Z",
+          "addedAt": "2026-12-20T05:43:27.373Z",
           "category": "argentino",
           "tag": "Argentino"
         }
