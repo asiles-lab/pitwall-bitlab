@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T05:43:24.427Z",
-  "checkedAt": "2026-12-20T05:43:24.427Z",
+  "updatedAt": "2026-12-20T11:12:16.739Z",
+  "checkedAt": "2026-12-20T11:12:16.739Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,36 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi",
-      "title": "Colapinto completó más de 600 Km durante el test de F1 en Abu Dhabi",
-      "summary": "Con los Alpine, el piloto argentino y el italiano Gabriele Minì integraron el Top10 que encabezó McLaren, probando los neumáticos que se usarán en 2027.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261208-F1-Colapinto-test-Abu-Dhabi.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-08T13:46:07.000Z",
-      "addedAt": "2026-12-19T14:42:20.198Z",
-      "category": "argentino",
-      "tag": "Franco"
-    },
-    {
-      "id": "campeones-com-ar-verstappen-se-recupero-y-gano-en-el-gp-de-abu-dhabi-colapinto-termino-11-en-formula-1",
-      "title": "Verstappen se recuperó y ganó en el GP de Abu Dhabi; Colapinto terminó 11.° en F1",
-      "summary": "El neerlandés consiguió prevalecer sobre el último tramo con el Red Bull, ante los McLaren y Mercedes. Con el Alpine, el argentino cerró su labor sin poder sumar.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/verstappen-se-recupero-y-gano-en-el-gp-de-abu-dhabi-colapinto-termino-11-en-formula-1/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261206-F1-Verstappen.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-06T16:33:45.000Z",
-      "addedAt": "2026-12-14T09:35:00.052Z",
-      "category": "argentino",
-      "tag": "Franco"
-    },
     {
       "id": "campeones-com-ar-la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno",
       "title": "La Pick Up campeona de Canapino ya tiene nuevo dueño",
@@ -203,21 +173,6 @@
       "addedAt": "2026-11-30T10:04:15.228Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-tc-a-50-anos-del-tricampeonato-de-hector-luis-gradassi",
-      "title": "TC: a 50 años del tricampeonato de Héctor Luis Gradassi",
-      "summary": "El cordobés conquistaba su cuarta y última corona y se convertía en el tercer tricampeón en años consecutivos en la historia del Turismo Carretera en una temporada signada por el dominio del “7 de Oro” de Roberto Mouras hasta que un trágico accidente lo cambió todo.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/tc-a-50-anos-del-tricampeonato-de-hector-luis-gradassi/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Gradassi-TC-1976.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-19T21:30:43.000Z",
-      "addedAt": "2026-12-19T22:00:27.162Z",
-      "category": "general",
-      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-mariano-werner-y-el-fin-de-una-racha-de-16-anos-en-el-tc",
@@ -531,6 +486,21 @@
       "language": "es",
       "publishedAt": "2026-11-21T02:00:15.000Z",
       "addedAt": "2026-11-21T08:12:15.170Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-tc-a-50-anos-del-tricampeonato-de-hector-luis-gradassi",
+      "title": "TC: a 50 años del tricampeonato de Héctor Luis Gradassi",
+      "summary": "El cordobés conquistaba su cuarta y última corona y se convertía en el tercer tricampeón en años consecutivos en la historia del Turismo Carretera en una temporada signada por el dominio del “7 de Oro” de Roberto Mouras hasta que un trágico accidente lo cambió todo.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/tc-a-50-anos-del-tricampeonato-de-hector-luis-gradassi/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Gradassi-TC-1976.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-19T21:30:43.000Z",
+      "addedAt": "2026-12-19T22:00:27.162Z",
       "category": "general",
       "tag": "F1"
     },
@@ -1116,21 +1086,6 @@
       "language": "es",
       "publishedAt": "2026-11-22T16:14:21.000Z",
       "addedAt": "2026-11-22T17:03:17.598Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-girolami-clasifico-5-en-macao-donde-urrutia-marco-la-pole-del-tcr-world-tour",
-      "title": "Girolami clasificó 5.° en Macao donde Urrutia marcó la 'pole' del TCR World Tour",
-      "summary": "Santiago Urrutia se impuso en la clasificación del TCR World Tour en el Circuito da Guia, donde el argentino Néstor Girolami acabó 5to.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/girolami-clasifico-5-en-macao-donde-urrutia-marco-la-pole-del-tcr-world-tour/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/Girolami-Macao-Clasificacion-2026-WSC-Paddocker.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-20T10:02:11.000Z",
-      "addedAt": "2026-11-20T11:23:03.662Z",
       "category": "argentino",
       "tag": "Argentino"
     },
@@ -2725,6 +2680,21 @@
       "tag": "F1"
     },
     {
+      "id": "campeones-com-ar-girolami-clasifico-5-en-macao-donde-urrutia-marco-la-pole-del-tcr-world-tour",
+      "title": "Girolami clasificó 5.° en Macao donde Urrutia marcó la 'pole' del TCR World Tour",
+      "summary": "Santiago Urrutia se impuso en la clasificación del TCR World Tour en el Circuito da Guia, donde el argentino Néstor Girolami acabó 5to.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/girolami-clasifico-5-en-macao-donde-urrutia-marco-la-pole-del-tcr-world-tour/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/Girolami-Macao-Clasificacion-2026-WSC-Paddocker.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-20T10:02:11.000Z",
+      "addedAt": "2026-11-20T11:23:03.662Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
       "id": "carburando-com-ar-blog-el-plan-de-juan-angel-rosso-para-afianzarse-en-el-tcr-south-america",
       "title": "El plan de Juan Ángel Rosso para afianzarse en el TCR South America",
       "summary": "El piloto argentino detalla cómo busca consolidar su vínculo con la marca y escalar en la categoría sudamericana de turismos. Un proyecto técnico…",
@@ -2738,12 +2708,42 @@
       "addedAt": "2026-12-20T05:43:25.656Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "carburando-com-ar-blog-la-mentalidad-de-ignacio-fain-estas-cinco-carreras-uno-las-encara-a-todo",
+      "title": "La mentalidad de Ignacio Faín: “Estas cinco carreras uno las encara a todo o nada”",
+      "summary": "El piloto de Junín debuta en la Copa de Oro del Turismo Carretera y explica cómo cambia el chip cuando llega la fase decisiva del campeonato. Análisis…",
+      "source": "Carburando",
+      "sourceLabel": "Carburando",
+      "url": "https://carburando.com.ar/blog/la-mentalidad-de-ignacio-fain-estas-cinco-carreras-uno-las-encara-a-todo",
+      "image": "https://carburando.com.ar/covers/22/la-mentalidad-de-ignacio-fain-estas-cinco-carreras-uno-las-e-23080.webp",
+      "body": "El piloto de Junín debuta en la Copa de Oro del Turismo Carretera y explica cómo cambia el chip cuando llega la fase decisiva del campeonato. Análisis de su preparación y objetivos para las cinco finales.\n\nIgnacio Faín encara su primera Copa de Oro del Turismo Carretera con la convicción de que las cinco carreras finales se disputan de manera distinta al resto del año. “Estas cinco carreras uno las encara a todo o nada”, afirma el piloto de Junín, que clasificó a la instancia decisiva tras una temporada regular sólida con el Chevrolet del equipo de José Savino.\n\nEn el TC, la Copa de Oro representa el momento donde el campeonato se reinicia con un nuevo formato. Los doce clasificados llegan con el puntaje reseteado y solo cuentan los puntos que se sumen en las cinco fechas restantes. Esa particularidad obliga a cambiar la mentalidad: ya no alcanza con sumar de a poco, hay que ir por las victorias o al menos por podios consistentes si se quiere pelear el título.\n\nFaín llega con experiencia acumulada en la categoría, pero reconoce que debutar en la Copa implica un salto. Durante la fase regular se prioriza la regularidad, evitar abandonos y acumular la mayor cantidad de puntos posible para entrar entre los doce. Una vez adentro, el enfoque pasa a ser más agresivo. “Hay que tener el auto para pelear adelante todas las fechas y no cometer errores”, explica.\n\nDesde el punto de vista técnico, su equipo trabajó en la puesta a punto pensando en circuitos que se vienen: mezcla de autódromos rápidos y semipermanentes donde el grip y la confiabilidad del motor V8 serán claves. El Chevrolet ya demostró velocidad en varias carreras, pero ahora la exigencia es mantener ese nivel sin fisuras durante las cinco finales.",
+      "language": "es",
+      "publishedAt": "2026-09-11T20:50:23.000Z",
+      "addedAt": "2026-12-20T11:12:17.859Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "carburando-com-ar-blog-turismo-carretera-la-copa-de-oro-arranca-en-san-luis-con-12-pilotos",
+      "title": "Turismo Carretera 2026. Santero ganó la Copa de Oro y Fritzler la final",
+      "summary": "Los puntos finales de la Copa de Oro del TC, el podio de La Plata y cómo cambió el torneo desde la primera fecha en San Luis.",
+      "source": "Carburando",
+      "sourceLabel": "Carburando",
+      "url": "https://carburando.com.ar/blog/turismo-carretera-la-copa-de-oro-arranca-en-san-luis-con-12-pilotos",
+      "image": "https://carburando.com.ar/covers/22/turismo-carretera-la-copa-de-oro-arranca-en-san-luis-con-12-22662.webp",
+      "body": "Los puntos finales de la Copa de Oro del TC, el podio de La Plata y cómo cambió el torneo desde la primera fecha en San Luis.\n\nPublicado el 8 de septiembre de 2026, 22:00 hs · Información vigente al 12 de diciembre de 2026\n\nJulián Santero ganó la Copa de Oro 2026 del Turismo Carretera con 207,5 puntos , 14,5 más que Agustín Canapino. Otto Fritzler se impuso en la última carrera, el Gran Premio Coronación de La Plata, y terminó tercero en el campeonato.\n\nLa clasificación de la ACTC del 7 de diciembre incluye a 16 pilotos. La última columna muestra cuántos puntos separaron a cada uno del campeón. Es un cálculo de la redacción a partir de los totales del organizador.\n\nEl domingo 6 de diciembre, Fritzler ganó con Mercedes-Benz. Santero llegó segundo con BMW y Matías Rossi completó el podio con Toyota. La crónica del Gran Premio Coronación de la ACTC destaca dos hitos. Fue el primer título de BMW en la categoría y el primero de un piloto que llegó a la pelea por el campeonato mediante el sistema de último minuto.",
+      "language": "es",
+      "publishedAt": "2026-09-09T01:00:25.000Z",
+      "addedAt": "2026-12-20T11:12:17.446Z",
+      "category": "argentino",
+      "tag": "Argentino"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-20T05:43:33.697Z",
+      "createdAt": "2026-12-20T11:12:27.275Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-uno-de-mis-idolos-mas-grandes-el-elogio-de-franco-colapinto-a-fernando-belasteguin-antes",
@@ -2821,21 +2821,6 @@
           "tag": "Franco"
         },
         {
-          "id": "www-tycsports-com-automovilismo-tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402-html",
-          "title": "Tiene 15 años, correrá en Italia y sigue los pasos de Colapinto",
-          "summary": "José Bautista Delich es cordobés y una gran promesa del automovilismo argentino. Su próximo paso estará en la Fórmula 4, categoría en la que despuntó el hoy embajador argentino en la Fórmula 1.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402.html",
-          "image": "https://media.tycsports.com/files/2026/12/15/1011702/jose-bautista-delich_1440x810.webp",
-          "body": "José Bautista Delich es cordobés y una gran promesa del automovilismo argentino. Su próximo paso estará en la Fórmula 4, categoría en la que despuntó el hoy embajador argentino en la Fórmula 1.\n\nAgregar a TyC Sports como fuente preferida en Google José Bautista Delich, joven promesa del automovilismo argentino que correrá en F4 italiana. El automovilismo nacional vive tiempos de proyección y de exposición internacional gracias a Franco Colapinto. José Bautista Delich, joven piloto cordobés de 15 años, es un hijo más de este contexto virtuoso : flamante refuerzo del equipo Alpha 54 Racing, competirá en la Fórmula 4 italiana en 2027 . Colapinto no corrió en Italia, pero sí en España. La misma categoría vio nacer al gran piloto argentino y acogerá a un proyecto al que vale la pena seguirle la pista.\n\nEl kárting —también potenciado por el \"efecto Colapinto\"— fue, es y será cuna de grandes. Delich se inició en los circuitos a los diez años, durante el pandémico 2021 y bajo el paraguas de una familia dedicada a la producción agropecuaria en La Calera. Dos años más tarde, ya estaba en Europa : disputó la LeCont Trophy 2023 en Valencia, ciudad española en la que se destacó en la categoría Mini primero y en la Junior después con la estructura Kali-Kart . No fue su última gesta valenciana.\n\nLos aceleramientos llegaron en 2024 y 2025: las IAME World Finals, principal evento del campeonato internacional de karting organizado por IAME Motorsport, vieron a Delich representando a la Argentina y entre los mejores trece entre cien competidores ; en la Winter Cup de Valencia fue top diez.\n\nEl Campeonato Argentino de Kárting, un triunfo y dos podios mediante, lo hizo conocido en su tierra. Y la FIA Karting Academy Trophy, certamen organizado por la máxima entidad del automovilismo mundial",
-          "language": "es",
-          "publishedAt": "2026-12-17T10:09:24.000Z",
-          "addedAt": "2026-12-17T15:44:54.068Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-el-nuevo-destino-de-jack-doohan-el-piloto-al-que-franco-colapinto-reemplazo-en-alpine-id",
           "title": "El nuevo destino de Jack Doohan, el piloto al que Franco Colapinto reemplazó en Alpine",
           "summary": "El australiano, que durante 2026 fue reserva de Haas, llegó a un acuerdo con Toyota para volver a competir a tiempo completo en Japón.",
@@ -2847,6 +2832,21 @@
           "language": "es",
           "publishedAt": "2026-12-19T14:31:15.000Z",
           "addedAt": "2026-12-19T14:42:18.611Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402-html",
+          "title": "Tiene 15 años, correrá en Italia y sigue los pasos de Colapinto",
+          "summary": "José Bautista Delich es cordobés y una gran promesa del automovilismo argentino. Su próximo paso estará en la Fórmula 4, categoría en la que despuntó el hoy embajador argentino en la Fórmula 1.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402.html",
+          "image": "https://media.tycsports.com/files/2026/12/15/1011702/jose-bautista-delich_1440x810.webp",
+          "body": "José Bautista Delich es cordobés y una gran promesa del automovilismo argentino. Su próximo paso estará en la Fórmula 4, categoría en la que despuntó el hoy embajador argentino en la Fórmula 1.\n\nAgregar a TyC Sports como fuente preferida en Google José Bautista Delich, joven promesa del automovilismo argentino que correrá en F4 italiana. El automovilismo nacional vive tiempos de proyección y de exposición internacional gracias a Franco Colapinto. José Bautista Delich, joven piloto cordobés de 15 años, es un hijo más de este contexto virtuoso : flamante refuerzo del equipo Alpha 54 Racing, competirá en la Fórmula 4 italiana en 2027 . Colapinto no corrió en Italia, pero sí en España. La misma categoría vio nacer al gran piloto argentino y acogerá a un proyecto al que vale la pena seguirle la pista.\n\nEl kárting —también potenciado por el \"efecto Colapinto\"— fue, es y será cuna de grandes. Delich se inició en los circuitos a los diez años, durante el pandémico 2021 y bajo el paraguas de una familia dedicada a la producción agropecuaria en La Calera. Dos años más tarde, ya estaba en Europa : disputó la LeCont Trophy 2023 en Valencia, ciudad española en la que se destacó en la categoría Mini primero y en la Junior después con la estructura Kali-Kart . No fue su última gesta valenciana.\n\nLos aceleramientos llegaron en 2024 y 2025: las IAME World Finals, principal evento del campeonato internacional de karting organizado por IAME Motorsport, vieron a Delich representando a la Argentina y entre los mejores trece entre cien competidores ; en la Winter Cup de Valencia fue top diez.\n\nEl Campeonato Argentino de Kárting, un triunfo y dos podios mediante, lo hizo conocido en su tierra. Y la FIA Karting Academy Trophy, certamen organizado por la máxima entidad del automovilismo mundial",
+          "language": "es",
+          "publishedAt": "2026-12-17T10:09:24.000Z",
+          "addedAt": "2026-12-17T15:44:54.068Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3019,7 +3019,7 @@
     },
     {
       "page": 2,
-      "createdAt": "2026-12-20T05:43:33.697Z",
+      "createdAt": "2026-12-20T11:12:27.275Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074-html",
@@ -3295,7 +3295,7 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-20T05:43:33.697Z",
+      "createdAt": "2026-12-20T11:12:27.275Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-adrian-sutil-de-piloto-de-f1-a-juicio-por-fraude-en-alemania-con-hulkenberg-y-zverev-com",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-20T05:43:33.697Z",
+      "createdAt": "2026-12-20T11:12:27.275Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-la-confesion-de-russell-sobre-su-fallida-lucha-con-antonelli-por-ser-campeon-de-la-f1-mi",
@@ -3814,21 +3814,6 @@
           "tag": "Argentino"
         },
         {
-          "id": "campeones-com-ar-fallecio-luis-landriscina-el-gran-narrador-de-cuentos-y-costumbres-argentinas",
-          "title": "Falleció Luis Landriscina, el gran narrador de cuentos y costumbres argentinas",
-          "summary": "El deceso del reconocido artista coincidió con el día de su nacimiento hace 91 años; además de los escenarios también se animó a la velocidad en pista y rally.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/fallecio-luis-landriscina-el-gran-narrador-de-cuentos-y-costumbres-argentinas/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2022/05/220517-TRSeries-Landriscina.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-19T18:10:47.000Z",
-          "addedAt": "2026-12-19T18:52:33.579Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-mattia-colnaghi-el-europibe-que-sigue-los-pasos-de-franco-colapinto-en-2027-quiero-ser-c",
           "title": "Mattia Colnaghi, el \"europibe\" que sigue los pasos de Franco Colapinto: \"En 2027 quiero ser campeón\"",
           "summary": "Después de su primer año en la Fórmula 3, el piloto ítalo-argentino de 18 años estará representado por la misma agencia que el pilarense y correrá para Campos Racing, equipo líder en las categorías formativas europeas. Sus expectativas, en exclusiva con TyCSports.com.",
@@ -3842,13 +3827,7 @@
           "addedAt": "2026-12-12T01:25:07.493Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-20T05:43:33.697Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-importante-estadistica-formula-1-que-pone-franco-colapinto-entre-tres-mejores-ano-id7748",
           "title": "La importante estadística de la Fórmula 1 que pone a Franco Colapinto entre los tres mejores del año",
@@ -3863,7 +3842,13 @@
           "addedAt": "2026-12-11T08:00:23.384Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-20T11:12:27.275Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-formula-1-pierre-gasly-destaco-sintonia-franco-colapinto-2027-en-la-misma-direccion-id77",
           "title": "Gasly destacó su sintonía con Colapinto y auguró un 2027 \"en la misma dirección\"",
@@ -4073,6 +4058,21 @@
           "addedAt": "2026-11-28T21:41:18.039Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-fallecio-luis-landriscina-el-gran-narrador-de-cuentos-y-costumbres-argentinas",
+          "title": "Falleció Luis Landriscina, el gran narrador de cuentos y costumbres argentinas",
+          "summary": "El deceso del reconocido artista coincidió con el día de su nacimiento hace 91 años; además de los escenarios también se animó a la velocidad en pista y rally.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/fallecio-luis-landriscina-el-gran-narrador-de-cuentos-y-costumbres-argentinas/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2022/05/220517-TRSeries-Landriscina.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-19T18:10:47.000Z",
+          "addedAt": "2026-12-19T18:52:33.579Z",
+          "category": "argentino",
+          "tag": "Argentino"
         },
         {
           "id": "campeones-com-ar-colapinto-era-muy-dificil-pasar-al-ultimo-corte-clasificatorio",
