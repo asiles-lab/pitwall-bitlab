@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T02:42:32.881Z",
-  "checkedAt": "2026-12-21T02:42:32.881Z",
+  "updatedAt": "2026-12-21T09:43:35.557Z",
+  "checkedAt": "2026-12-21T09:43:35.557Z",
   "pageSize": 18,
   "sources": [
     {
@@ -143,21 +143,6 @@
       "addedAt": "2026-11-30T10:04:15.228Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-di-meglio-y-la-necesidad-de-encontrar-pilotos-para-el-2027-de-tc",
-      "title": "Di Meglio y la necesidad de encontrar pilotos para el 2027 de TC | Campeones",
-      "summary": "El histórico preparador pasó por Campeones y contó la difícil situación en la que se encuentra, sin pilotos confirmados de cara a la próxima temporada y con dos autos parados.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/di-meglio-y-la-necesidad-de-encontrar-pilotos-para-el-2027-de-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/260821-Di-Meglio-2-780x470-1.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-20T17:13:00.000Z",
-      "addedAt": "2026-12-20T20:12:31.645Z",
-      "category": "general",
-      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-mariano-werner-y-el-fin-de-una-racha-de-16-anos-en-el-tc",
@@ -413,6 +398,21 @@
       "addedAt": "2026-12-04T08:16:15.706Z",
       "category": "general",
       "tag": "Carrera"
+    },
+    {
+      "id": "campeones-com-ar-di-meglio-y-la-necesidad-de-encontrar-pilotos-para-el-2027-de-tc",
+      "title": "Di Meglio y la necesidad de encontrar pilotos para el 2027 de TC | Campeones",
+      "summary": "El histórico preparador pasó por Campeones y contó la difícil situación en la que se encuentra, sin pilotos confirmados de cara a la próxima temporada y con dos autos parados.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/di-meglio-y-la-necesidad-de-encontrar-pilotos-para-el-2027-de-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/260821-Di-Meglio-2-780x470-1.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-20T17:13:00.000Z",
+      "addedAt": "2026-12-20T20:12:31.645Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-teti-detallo-como-se-apresta-su-equipo-en-tc-y-tn",
@@ -1146,21 +1146,6 @@
       "language": "es",
       "publishedAt": "2026-11-26T11:04:52.000Z",
       "addedAt": "2026-11-26T14:30:18.778Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "www-tycsports-com-automovilismo-formula-1-las-vegas-clasificacion-antonello-pole-penalizacion-verstappen-id772467-html",
-      "title": "F1: La \"avivada\" de Kimi Antonelli que le dio la pole en una infartante qualy en Las Vegas",
-      "summary": "Cuando todos peleaban por el rebufo, el campeón del mundo los dejó pasar a todos y terminó siendo el último en cerrar la clasificación. Antes, sufrió para poder abrir la última vuelta.",
-      "source": "TyC Sports",
-      "sourceLabel": "TyC Sports",
-      "url": "https://www.tycsports.com/automovilismo/formula-1-las-vegas-clasificacion-antonello-pole-penalizacion-verstappen-id772467.html",
-      "image": "https://media.tycsports.com/files/2026/11/21/1006418/la-increible-imagen-en-la-q3-del-gran-premio-de-las-vegas-de-f1_862x485.webp",
-      "body": "Cuando todos peleaban por el rebufo, el campeón del mundo los dejó pasar a todos y terminó siendo el último en cerrar la clasificación. Antes, sufrió para poder abrir la última vuelta.\n\nLa increíble imagen en la Q3 del Gran Premio de Las Vegas de F1 + Seguinos en Kimi Antonelli (Mercedes) se quedó con el tiempo más rápido en la clasificación del Gran Premio de La Vegas de Fórmula 1 , pero el campeón del mundo no partirá desde la pole debido a que tendrá que cumplir una penalización de cinco puestos por haber utilizado su sexto motor de combustión interna.\n\nAntonelli fue uno de los cinco pilotos que sufrieron alguna sanción y le permitió \"heredar\" la pole a Max Verstappen (Red Bull), quien partirá en la primera fila junto a George Russell (Mercedes).\n\nUna \"avivada\", que por poco le sale muy mal, le permitió a Antoneli quedarse con el mejor tiempo en uan caótica definición de la clasificación, en la que todos los pilotos buscaban una succión clave en el complicado trazado de Las Vegas para ganar décimas valiosas.\n\nLos dos autos de Red Bull salieron adelante en la última parte de la qualy, los siguieron los dos McLaren y en el cierre se dio el gran espectáculo entre los Mercedes, lo Racing Bulls y los Alpine, uno de ellos al mando de Franco Colapinto.",
-      "language": "es",
-      "publishedAt": "2026-11-21T06:26:18.000Z",
-      "addedAt": "2026-11-21T08:12:15.060Z",
       "category": "general",
       "tag": "F1"
     },
@@ -2725,6 +2710,21 @@
       "tag": "Argentino"
     },
     {
+      "id": "www-tycsports-com-automovilismo-formula-1-las-vegas-clasificacion-antonello-pole-penalizacion-verstappen-id772467-html",
+      "title": "F1: La \"avivada\" de Kimi Antonelli que le dio la pole en una infartante qualy en Las Vegas",
+      "summary": "Cuando todos peleaban por el rebufo, el campeón del mundo los dejó pasar a todos y terminó siendo el último en cerrar la clasificación. Antes, sufrió para poder abrir la última vuelta.",
+      "source": "TyC Sports",
+      "sourceLabel": "TyC Sports",
+      "url": "https://www.tycsports.com/automovilismo/formula-1-las-vegas-clasificacion-antonello-pole-penalizacion-verstappen-id772467.html",
+      "image": "https://media.tycsports.com/files/2026/11/21/1006418/la-increible-imagen-en-la-q3-del-gran-premio-de-las-vegas-de-f1_862x485.webp",
+      "body": "Cuando todos peleaban por el rebufo, el campeón del mundo los dejó pasar a todos y terminó siendo el último en cerrar la clasificación. Antes, sufrió para poder abrir la última vuelta.\n\nLa increíble imagen en la Q3 del Gran Premio de Las Vegas de F1 + Seguinos en Kimi Antonelli (Mercedes) se quedó con el tiempo más rápido en la clasificación del Gran Premio de La Vegas de Fórmula 1 , pero el campeón del mundo no partirá desde la pole debido a que tendrá que cumplir una penalización de cinco puestos por haber utilizado su sexto motor de combustión interna.\n\nAntonelli fue uno de los cinco pilotos que sufrieron alguna sanción y le permitió \"heredar\" la pole a Max Verstappen (Red Bull), quien partirá en la primera fila junto a George Russell (Mercedes).\n\nUna \"avivada\", que por poco le sale muy mal, le permitió a Antoneli quedarse con el mejor tiempo en uan caótica definición de la clasificación, en la que todos los pilotos buscaban una succión clave en el complicado trazado de Las Vegas para ganar décimas valiosas.\n\nLos dos autos de Red Bull salieron adelante en la última parte de la qualy, los siguieron los dos McLaren y en el cierre se dio el gran espectáculo entre los Mercedes, lo Racing Bulls y los Alpine, uno de ellos al mando de Franco Colapinto.",
+      "language": "es",
+      "publishedAt": "2026-11-21T06:26:18.000Z",
+      "addedAt": "2026-11-21T08:12:15.060Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
       "id": "campeones-com-ar-newey-apela-a-cambios-en-la-suspension-del-nuevo-aston-martin-de-f1",
       "title": "Newey apela a cambios en la suspensión del nuevo Aston Martin de F1",
       "summary": "El exitoso ingeniero inglés y actualmente accionista del equipo que pertenece a Lawrence Stroll, utilizará el sistema \"Pull -rod\" como lo hizo en su etapa de Red Bull.",
@@ -2743,7 +2743,7 @@
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-21T02:42:39.988Z",
+      "createdAt": "2026-12-21T09:43:50.770Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-la-sorprendente-maniobra-de-colapinto-que-la-formula-1-eligio-como-la-mejor-del-ano-id77",
@@ -2757,36 +2757,6 @@
           "language": "es",
           "publishedAt": "2026-12-20T16:02:19.000Z",
           "addedAt": "2026-12-20T16:15:37.700Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-clasificacion-de-colapinto-en-el-gp-de-las-vegas-id771970",
-          "title": "Antonelli fue el más rápido, Verstappen largará primero y Colapinto terminó 10° en la clasificación del GP de Las Vegas",
-          "summary": "El piloto argentino consiguió meterse en la Q3 y terminó entre los diez mejores con su Alpine. El italiano de Mercedes se quedó con el mejor tiempo, por delante de Max Verstappen y George Russell. De todas formas, el italiano largará sexto por penalizaciones.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/f1-hora-y-donde-ver-en-vivo-la-clasificacion-de-colapinto-en-el-gp-de-las-vegas-id771970.html",
-          "image": "https://media.tycsports.com/files/2026/11/05/1003130/franco-colapinto_1440x810.webp",
-          "body": "El piloto argentino consiguió meterse en la Q3 y terminó entre los diez mejores con su Alpine. El italiano de Mercedes se quedó con el mejor tiempo, por delante de Max Verstappen y George Russell. De todas formas, el italiano largará sexto por penalizaciones.\n\nFranco Colapinto (Getty Images: Clive Rose). + Seguinos en Franco Colapinto tuvo una destacada actuación en la clasificación del Gran Premio de Las Vegas y terminó décimo con su Alpine, después de conseguir el pase a la Q3. El argentino, que partirá noveno por la penalización de Oscar Piastri, logró meterse entre los diez mejores en el circuito callejero estadounidense, mientras que Kimi Antonelli se quedó con la pole position, seguido por Max Verstappen (Red Bull) y George Russell (Mercedes). De todas formas, el italiano tiene una penalización de cinco lugares, por lo que empezará sexto y el neerlandes será el máximo beneficiado. La gran sorpresa de la jornada fue la eliminación de los dos Ferrari en la Q2, que dejó a Charles Leclerc y Lewis Hamilton fuera de la pelea por los primeros puestos.\n\nColapinto llegó a la clasificación con buenas sensaciones después de haber terminado quinto en la tercera práctica libre, una de sus mejores actuaciones del fin de semana. El piloto argentino consiguió trasladar ese rendimiento a la sesión decisiva y superó los dos primeros cortes para disputar la Q3, en la que finalmente ocupó la décima posición. El resultado le permitirá afrontar la carrera del domingo con posibilidades de pelear por sus primeros puntos en varias semanas .\n\nLa definición quedó en manos de Antonelli, quien consiguió imponerse en una sesión exigente sobre el trazado urbano de Las Vegas . El italiano superó a Verstappen y a su compañero Russell, quienes completaron los tres primeros lugares de la clasificac",
-          "language": "es",
-          "publishedAt": "2026-11-21T05:28:00.000Z",
-          "addedAt": "2026-11-19T21:49:49.084Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-colapinto-estallo-contra-sainz-por-una-polemica-maniobra-en-la-ultima-practica-libre-mal",
-          "title": "Colapinto estalló contra Sainz por una polémica maniobra en la última práctica libre: \"Maldito idiota\"",
-          "summary": "Durante la sesión en la que el piloto argentino finalizó en el quinto puesto, una insólita acción por parte del español de Williams despertó su ira. \"Tienen que penalizarlo\", reclamó.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/colapinto-estallo-contra-sainz-por-una-polemica-maniobra-en-la-ultima-practica-libre-maldito-idiota-id772448.html",
-          "image": "https://media.tycsports.com/files/2026/11/20/1006414/franco-colapinto-carlos-sainz-jr-_862x485.webp",
-          "body": "Durante la sesión en la que el piloto argentino finalizó en el quinto puesto, una insólita acción por parte del español de Williams despertó su ira. \"Tienen que penalizarlo\", reclamó.\n\nEl momento en que Carlos Sainz Jr. encierra a Franco Colapinto. + Seguinos en Franco Colapinto tuvo una gran Práctica Libre 3 en el Gran Premio de Las Vegas que casi llega a un anticipado final por una polémica maniobra por parte de Carlos Sainz Jr. sobre el argentino, que estalló en la radio y pidió que le sancione.\n\nCuando el piloto de Alpine salía a pista se topó con el español, que contra todo pronóstico le cerró el camino y encerró contra la pared en una riesgosa situación que desperó la ira del oriundo de Pilar , que propicionó un gesto con su mano derecha cuestionando al ex-Ferrari y abriendo la radio para descargarse.\n\nLa ira de Colapinto al ser encerrado por Sainz: \"Maldito idiota, tienen que penalizarlo\" @CarburandoTV \" ¡Maldito idiota! ¡¿Qué carajos?! \" , gritó sorprendido Colapinto mientras que su ingeniero de pista Stuart Barlow trató de calmarle confirmando que eleverían lo sucedido a las autoridades: \"Si, eso es bastante terrible, amigo. Vamos a reportarlo\" , contestó.\n\n\"Tienen que penalizarlo\" , replicó indignado el argentino que minutos antes tuvo que frenar su marcha para impedir chocar contra Sainz, que ingresó a la pista de manera peligrosa tras despitarse a la salida de una curva e ingresar a la zona de escapatoria del trazado urbano en Nevada.",
-          "language": "es",
-          "publishedAt": "2026-11-21T02:46:39.000Z",
-          "addedAt": "2026-11-21T08:12:15.021Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3014,13 +2984,7 @@
           "addedAt": "2026-11-29T19:09:08.298Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "createdAt": "2026-12-21T02:42:39.988Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074-html",
           "title": "Colapinto reveló por qué se subió al avión con el casco de F1 en la mano",
@@ -3050,7 +3014,13 @@
           "addedAt": "2026-11-22T17:03:16.971Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "createdAt": "2026-12-21T09:43:50.770Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-gp-las-vegas-formula-1-sexto-puesto-id772560-html",
           "title": "La alegría de Colapinto por su histórico sexto puesto en el GP de Las Vegas de la F1",
@@ -3290,12 +3260,42 @@
           "addedAt": "2026-12-15T07:05:47.964Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-sensaciones-encontradas-franco-colapinto-tras-probar-neumaticos-2027-vas-patinando-mas-i",
+          "title": "F1: Colapinto dio detalles de los nuevos desafíos que tendrán con los neumáticos para 2027",
+          "summary": "Si bien el argentino se mostró muy contento por haber terminado su trabajo del año, anticipó su parecer sobre los compuestos que usará la Fórmula 1 el año que viene con apreciaciones no tan positivas.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/sensaciones-encontradas-franco-colapinto-tras-probar-neumaticos-2027-vas-patinando-mas-id774609.html",
+          "image": "https://media.tycsports.com/files/2026/10/04/992824/franco-colapinto_1440x810.webp",
+          "body": "Si bien el argentino se mostró muy contento por haber terminado su trabajo del año, anticipó su parecer sobre los compuestos que usará la Fórmula 1 el año que viene con apreciaciones no tan positivas.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto (Jayce Illman/Getty Images). Franco Colapinto terminó este martes oficialmente con su trabajo de 2026 en la Fórmula 1 con Alpine: tras su undécimo puesto el domingo en el Gran Premio de Abu Dhabi, le faltaba una jornada para probar los neumáticos que utilizará la categoría en 2027: giró 600 kilómetros y logró el sexto mejor registro.\n\nLuego, ante la prensa, el argentino se mostró muy feliz por el deber cumplido, aunque no tan convencido con sus sensaciones por los compuestos: \"Fue un día largo, pero contento con el último día de trabajo con el equipo. Muchas vueltas para Pirelli, mucho compuesto distinto, así que contento con el día\", destacó. \"Degradan mucho más\", detalló sobre los neumáticos en un punto que podría complicarlo a futuro, y agregó: \"El grip trasero es mucho menor, vas patinando más, es parte de lo que va a haber el año que viene, así que hay que entenderlo un poco mejor\".\n\n\"Obviamente mucho por entender para el año que viene, que cambian bastante los compuestos y ahora a descansar un poco, volver a la fábrica unos días y después a descansar a Argentina. Voy a pasar unos días allá con la familia y para las Fiestas. Contento, con ganas de ir y terminar el año ya\"; se definió.\n\nAdemás, en su mensaje público de cierre de año, en el que agradeció a todo el equipo y le deseó felices vacaciones, el pilarense agregó: “Hicimos diferentes tandas, con mucha y poca carga de combustible, para recopilar información útil y entender algunas de las diferencias entre los compuestos y los cambios que hizo ",
+          "language": "es",
+          "publishedAt": "2026-12-09T02:40:09.000Z",
+          "addedAt": "2026-12-09T00:20:55.720Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-abu-dabi-id773850",
+          "title": "F1: Franco Colapinto mejoró su tiempo y terminó 12° en la Práctica Libre 2 del GP de Abu Dabi",
+          "summary": "El argentino disputa la última fecha de la temporada y este viernes terminó 15° en la PL1 y 12° en la PL2.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-abu-dabi-id773850.html",
+          "image": "https://media.tycsports.com/files/2026/12/04/1009465/franco-colapinto_1440x810.webp",
+          "body": "El argentino disputa la última fecha de la temporada y este viernes terminó 15° en la PL1 y 12° en la PL2.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto. (Photo by Ryan Pierse/Getty Images) La Fórmula 1, después del fin de semana en Qatar que terminó con victoria de Kimi Antonelli, disputa la última fecha de la temporada en el Gran Premio de Abu Dabi , que se lleva a cabo en el Circuito Yas Marina, y este viernes se realizaron las Prácticas Libres 1 y 2, donde Franco Colapinto culminó 15° y 12° respectivamente. El sábado desde las 7:30, entrena por última vez en las PL3. Conocé todos los detalles .\n\nTambién podés seguir la cobertura de la Fórmula 1 en vivo por Carburando.com .\n\nEl argentino empezó el fin de semana con un 15° puesto en la Práctica Libre 1. Colapinto giró cinco veces con los neumáticos medios y su mejor tiempo fue de 1:27.583 , mientras que el más rápido fue Max Verstappen (Red Bull) con 1:26.381. Horas más tarde entrenó en la PL2 y allí el piloto de Alpine marcó 1:26:480 mejorando considerablemente con ruedas blandas y terminó 12° .\n\nEste sábado, antes de la clasificación, Colapinto saldrá una última vez a la pista para disputar la Práctica Libre 3, que comenzará a las 7:30 de Argentina.",
+          "language": "es",
+          "publishedAt": "2026-12-05T03:13:14.000Z",
+          "addedAt": "2026-12-03T12:54:20.653Z",
+          "category": "argentino",
+          "tag": "Franco"
         }
       ]
     },
     {
       "page": 3,
-      "createdAt": "2026-12-21T02:42:39.988Z",
+      "createdAt": "2026-12-21T09:43:50.770Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-checo-perez-sancion-formula-1-gp-de-qatar-id772575-html",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-21T02:42:39.988Z",
+      "createdAt": "2026-12-21T09:43:50.770Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-la-confesion-de-russell-sobre-su-fallida-lucha-con-antonelli-por-ser-campeon-de-la-f1-mi",
@@ -3662,36 +3662,6 @@
           "addedAt": "2026-11-04T00:03:29.602Z",
           "category": "general",
           "tag": "Carrera"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-sensaciones-encontradas-franco-colapinto-tras-probar-neumaticos-2027-vas-patinando-mas-i",
-          "title": "F1: Colapinto dio detalles de los nuevos desafíos que tendrán con los neumáticos para 2027",
-          "summary": "Si bien el argentino se mostró muy contento por haber terminado su trabajo del año, anticipó su parecer sobre los compuestos que usará la Fórmula 1 el año que viene con apreciaciones no tan positivas.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/sensaciones-encontradas-franco-colapinto-tras-probar-neumaticos-2027-vas-patinando-mas-id774609.html",
-          "image": "https://media.tycsports.com/files/2026/10/04/992824/franco-colapinto_1440x810.webp",
-          "body": "Si bien el argentino se mostró muy contento por haber terminado su trabajo del año, anticipó su parecer sobre los compuestos que usará la Fórmula 1 el año que viene con apreciaciones no tan positivas.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto (Jayce Illman/Getty Images). Franco Colapinto terminó este martes oficialmente con su trabajo de 2026 en la Fórmula 1 con Alpine: tras su undécimo puesto el domingo en el Gran Premio de Abu Dhabi, le faltaba una jornada para probar los neumáticos que utilizará la categoría en 2027: giró 600 kilómetros y logró el sexto mejor registro.\n\nLuego, ante la prensa, el argentino se mostró muy feliz por el deber cumplido, aunque no tan convencido con sus sensaciones por los compuestos: \"Fue un día largo, pero contento con el último día de trabajo con el equipo. Muchas vueltas para Pirelli, mucho compuesto distinto, así que contento con el día\", destacó. \"Degradan mucho más\", detalló sobre los neumáticos en un punto que podría complicarlo a futuro, y agregó: \"El grip trasero es mucho menor, vas patinando más, es parte de lo que va a haber el año que viene, así que hay que entenderlo un poco mejor\".\n\n\"Obviamente mucho por entender para el año que viene, que cambian bastante los compuestos y ahora a descansar un poco, volver a la fábrica unos días y después a descansar a Argentina. Voy a pasar unos días allá con la familia y para las Fiestas. Contento, con ganas de ir y terminar el año ya\"; se definió.\n\nAdemás, en su mensaje público de cierre de año, en el que agradeció a todo el equipo y le deseó felices vacaciones, el pilarense agregó: “Hicimos diferentes tandas, con mucha y poca carga de combustible, para recopilar información útil y entender algunas de las diferencias entre los compuestos y los cambios que hizo ",
-          "language": "es",
-          "publishedAt": "2026-12-09T02:40:09.000Z",
-          "addedAt": "2026-12-09T00:20:55.720Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-abu-dabi-id773850",
-          "title": "F1: Franco Colapinto mejoró su tiempo y terminó 12° en la Práctica Libre 2 del GP de Abu Dabi",
-          "summary": "El argentino disputa la última fecha de la temporada y este viernes terminó 15° en la PL1 y 12° en la PL2.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-abu-dabi-id773850.html",
-          "image": "https://media.tycsports.com/files/2026/12/04/1009465/franco-colapinto_1440x810.webp",
-          "body": "El argentino disputa la última fecha de la temporada y este viernes terminó 15° en la PL1 y 12° en la PL2.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto. (Photo by Ryan Pierse/Getty Images) La Fórmula 1, después del fin de semana en Qatar que terminó con victoria de Kimi Antonelli, disputa la última fecha de la temporada en el Gran Premio de Abu Dabi , que se lleva a cabo en el Circuito Yas Marina, y este viernes se realizaron las Prácticas Libres 1 y 2, donde Franco Colapinto culminó 15° y 12° respectivamente. El sábado desde las 7:30, entrena por última vez en las PL3. Conocé todos los detalles .\n\nTambién podés seguir la cobertura de la Fórmula 1 en vivo por Carburando.com .\n\nEl argentino empezó el fin de semana con un 15° puesto en la Práctica Libre 1. Colapinto giró cinco veces con los neumáticos medios y su mejor tiempo fue de 1:27.583 , mientras que el más rápido fue Max Verstappen (Red Bull) con 1:26.381. Horas más tarde entrenó en la PL2 y allí el piloto de Alpine marcó 1:26:480 mejorando considerablemente con ruedas blandas y terminó 12° .\n\nEste sábado, antes de la clasificación, Colapinto saldrá una última vez a la pista para disputar la Práctica Libre 3, que comenzará a las 7:30 de Argentina.",
-          "language": "es",
-          "publishedAt": "2026-12-05T03:13:14.000Z",
-          "addedAt": "2026-12-03T12:54:20.653Z",
-          "category": "argentino",
-          "tag": "Franco"
         },
         {
           "id": "www-tycsports-com-automovilismo-formula-1-franco-colapinto-balance-alpine-2026-id774076-html",
@@ -3842,13 +3812,7 @@
           "addedAt": "2026-12-10T01:46:23.538Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-21T02:42:39.988Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-colapinto-volvio-a-las-pistas-en-abu-dabi-id774586-html",
           "title": "Franco Colapinto volvió a las pistas en Abu Dabi: sexto puesto y más de 600 kilómetros",
@@ -3878,7 +3842,13 @@
           "addedAt": "2026-12-06T21:24:27.458Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-21T09:43:50.771Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-bronca-y-enojo-de-colapinto-en-abu-dhabi-mala-largada-f1-formula-uno-id774351-html",
           "title": "“¿Qué c... fue eso?\": la bronca de Colapinto tras su complicada largada en el GP de Abu Dabi",
@@ -4011,6 +3981,36 @@
           "language": "es",
           "publishedAt": "2026-12-03T16:00:17.000Z",
           "addedAt": "2026-11-28T21:41:18.039Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-clasificacion-de-colapinto-en-el-gp-de-las-vegas-id771970",
+          "title": "Antonelli fue el más rápido, Verstappen largará primero y Colapinto terminó 10° en la clasificación del GP de Las Vegas",
+          "summary": "El piloto argentino consiguió meterse en la Q3 y terminó entre los diez mejores con su Alpine. El italiano de Mercedes se quedó con el mejor tiempo, por delante de Max Verstappen y George Russell. De todas formas, el italiano largará sexto por penalizaciones.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/f1-hora-y-donde-ver-en-vivo-la-clasificacion-de-colapinto-en-el-gp-de-las-vegas-id771970.html",
+          "image": "https://media.tycsports.com/files/2026/11/05/1003130/franco-colapinto_1440x810.webp",
+          "body": "El piloto argentino consiguió meterse en la Q3 y terminó entre los diez mejores con su Alpine. El italiano de Mercedes se quedó con el mejor tiempo, por delante de Max Verstappen y George Russell. De todas formas, el italiano largará sexto por penalizaciones.\n\nFranco Colapinto (Getty Images: Clive Rose). + Seguinos en Franco Colapinto tuvo una destacada actuación en la clasificación del Gran Premio de Las Vegas y terminó décimo con su Alpine, después de conseguir el pase a la Q3. El argentino, que partirá noveno por la penalización de Oscar Piastri, logró meterse entre los diez mejores en el circuito callejero estadounidense, mientras que Kimi Antonelli se quedó con la pole position, seguido por Max Verstappen (Red Bull) y George Russell (Mercedes). De todas formas, el italiano tiene una penalización de cinco lugares, por lo que empezará sexto y el neerlandes será el máximo beneficiado. La gran sorpresa de la jornada fue la eliminación de los dos Ferrari en la Q2, que dejó a Charles Leclerc y Lewis Hamilton fuera de la pelea por los primeros puestos.\n\nColapinto llegó a la clasificación con buenas sensaciones después de haber terminado quinto en la tercera práctica libre, una de sus mejores actuaciones del fin de semana. El piloto argentino consiguió trasladar ese rendimiento a la sesión decisiva y superó los dos primeros cortes para disputar la Q3, en la que finalmente ocupó la décima posición. El resultado le permitirá afrontar la carrera del domingo con posibilidades de pelear por sus primeros puntos en varias semanas .\n\nLa definición quedó en manos de Antonelli, quien consiguió imponerse en una sesión exigente sobre el trazado urbano de Las Vegas . El italiano superó a Verstappen y a su compañero Russell, quienes completaron los tres primeros lugares de la clasificac",
+          "language": "es",
+          "publishedAt": "2026-11-21T05:28:00.000Z",
+          "addedAt": "2026-11-19T21:49:49.084Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-colapinto-estallo-contra-sainz-por-una-polemica-maniobra-en-la-ultima-practica-libre-mal",
+          "title": "Colapinto estalló contra Sainz por una polémica maniobra en la última práctica libre: \"Maldito idiota\"",
+          "summary": "Durante la sesión en la que el piloto argentino finalizó en el quinto puesto, una insólita acción por parte del español de Williams despertó su ira. \"Tienen que penalizarlo\", reclamó.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/colapinto-estallo-contra-sainz-por-una-polemica-maniobra-en-la-ultima-practica-libre-maldito-idiota-id772448.html",
+          "image": "https://media.tycsports.com/files/2026/11/20/1006414/franco-colapinto-carlos-sainz-jr-_862x485.webp",
+          "body": "Durante la sesión en la que el piloto argentino finalizó en el quinto puesto, una insólita acción por parte del español de Williams despertó su ira. \"Tienen que penalizarlo\", reclamó.\n\nEl momento en que Carlos Sainz Jr. encierra a Franco Colapinto. + Seguinos en Franco Colapinto tuvo una gran Práctica Libre 3 en el Gran Premio de Las Vegas que casi llega a un anticipado final por una polémica maniobra por parte de Carlos Sainz Jr. sobre el argentino, que estalló en la radio y pidió que le sancione.\n\nCuando el piloto de Alpine salía a pista se topó con el español, que contra todo pronóstico le cerró el camino y encerró contra la pared en una riesgosa situación que desperó la ira del oriundo de Pilar , que propicionó un gesto con su mano derecha cuestionando al ex-Ferrari y abriendo la radio para descargarse.\n\nLa ira de Colapinto al ser encerrado por Sainz: \"Maldito idiota, tienen que penalizarlo\" @CarburandoTV \" ¡Maldito idiota! ¡¿Qué carajos?! \" , gritó sorprendido Colapinto mientras que su ingeniero de pista Stuart Barlow trató de calmarle confirmando que eleverían lo sucedido a las autoridades: \"Si, eso es bastante terrible, amigo. Vamos a reportarlo\" , contestó.\n\n\"Tienen que penalizarlo\" , replicó indignado el argentino que minutos antes tuvo que frenar su marcha para impedir chocar contra Sainz, que ingresó a la pista de manera peligrosa tras despitarse a la salida de una curva e ingresar a la zona de escapatoria del trazado urbano en Nevada.",
+          "language": "es",
+          "publishedAt": "2026-11-21T02:46:39.000Z",
+          "addedAt": "2026-11-21T08:12:15.021Z",
           "category": "argentino",
           "tag": "Franco"
         },
