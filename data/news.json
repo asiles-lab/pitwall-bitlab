@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T09:43:35.557Z",
-  "checkedAt": "2026-12-21T09:43:35.557Z",
+  "updatedAt": "2026-12-21T19:29:00.289Z",
+  "checkedAt": "2026-12-21T19:29:00.289Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,6 +39,51 @@
     "fallbackPerRun": 1
   },
   "backlog": [
+    {
+      "id": "campeones-com-ar-franco-colapinto-dijo-presente-en-la-bombonera",
+      "title": "Franco Colapinto dijo presente en La Bombonera",
+      "summary": "El pilarense comenzó sus vacaciones de la mejor manera: jugando en el partido de despedida de Carlos Tevez junto a Lionel Messi.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/franco-colapinto-dijo-presente-en-la-bombonera/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/FRANCO-COLAPINTO.webp",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-20T23:23:15.000Z",
+      "addedAt": "2026-12-21T19:29:04.290Z",
+      "category": "argentino",
+      "tag": "Franco"
+    },
+    {
+      "id": "campeones-com-ar-la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno",
+      "title": "La Pick Up campeona de Canapino ya tiene nuevo dueño",
+      "summary": "Walter Pérez, uno de los titulares del Canning Motorsport, confirmó que la unidad ya está en el equipo de Christian Pereyra, donde desembarcará el arrecifeño desde 2027.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Canapino-TCPK-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-16T17:26:37.000Z",
+      "addedAt": "2026-12-21T19:29:11.990Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo",
+      "title": "RVM Argentina correrá el Dakar 2027 con el piloto que entrena \"con Messi y Ronaldo\"",
+      "summary": "Cuando era pequeño vio el Dakar en su provincia y desde allí trabajó para cumplir el sueño junto a la marca argentina RVM Motos.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/RVM-Motos-Baltazar-Frezze-Pissoni-1.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-17T19:48:14.000Z",
+      "addedAt": "2026-12-21T19:29:05.806Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
     {
       "id": "campeones-com-ar-puma-energy-rally-team-experiencia-con-un-campeon-mundial-en-argentina",
       "title": "Puma Energy Rally Team: Experiencia con un campeón mundial en Argentina",
@@ -145,19 +190,19 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-mariano-werner-y-el-fin-de-una-racha-de-16-anos-en-el-tc",
-      "title": "Mariano Werner y el fin de una racha de 16 años en el TC",
-      "summary": "El entrerriano terminó una temporada de Turismo Carretera sin haber logrado al menos una “pole position” por primera vez desde 2009. Cómo le fue a los pilotos de Ford en clasificación en 2026.",
+      "id": "campeones-com-ar-los-cambios-deportivos-y-tecnicos-que-se-vienen-en-tc-pick-up",
+      "title": "Los cambios deportivos y técnicos que se vienen en TC Pick Up",
+      "summary": "Rodolfo Di Meglio contó la reunión que hubo entre equipos y la ACTC, para mejorar a la categoría desde varios aspectos. Recuperar inscriptos, mejorar la imagen y más.",
       "source": "Campeones",
       "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/mariano-werner-y-el-fin-de-una-racha-de-16-anos-en-el-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Werner-TC-2026-e1797596979295.jpg",
+      "url": "https://campeones.com.ar/los-cambios-deportivos-y-tecnicos-que-se-vienen-en-tc-pick-up/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/06/260623-TC-Pick-Up-5ta-fecha.jpeg",
       "body": "",
       "language": "es",
-      "publishedAt": "2026-12-18T12:24:44.000Z",
-      "addedAt": "2026-12-18T15:42:07.641Z",
-      "category": "argentino",
-      "tag": "Argentino"
+      "publishedAt": "2026-12-21T15:52:34.000Z",
+      "addedAt": "2026-12-21T19:29:04.779Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-moto3-morelli-culmino-6-y-perrone-16-en-la-clausura-en-valencia",
@@ -250,6 +295,21 @@
       "tag": "Franco"
     },
     {
+      "id": "campeones-com-ar-mariano-werner-y-el-fin-de-una-racha-de-16-anos-en-el-tc",
+      "title": "Mariano Werner y el fin de una racha de 16 años en el TC",
+      "summary": "El entrerriano terminó una temporada de Turismo Carretera sin haber logrado al menos una “pole position” por primera vez desde 2009. Cómo le fue a los pilotos de Ford en clasificación en 2026.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/mariano-werner-y-el-fin-de-una-racha-de-16-anos-en-el-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Werner-TC-2026-e1797596979295.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-18T12:24:44.000Z",
+      "addedAt": "2026-12-18T15:42:07.641Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
       "id": "campeones-com-ar-los-hermanos-sean-unidos-santino-y-bautista-panetta-con-el-automovilismo-en-las-venas",
       "title": "Los hermanos sean unidos: Santino y Bautista Panetta, con el automovilismo en las venas",
       "summary": "Los hermanos oriundos de Campana pasaron por Campeones y dieron detalles de su año deportivo, el futuro en Europa y cómo se ven uno con el otro.",
@@ -306,21 +366,6 @@
       "language": "es",
       "publishedAt": "2026-11-26T20:31:30.000Z",
       "addedAt": "2026-11-26T23:20:18.375Z",
-      "category": "argentino",
-      "tag": "Franco"
-    },
-    {
-      "id": "www-tycsports-com-automovilismo-por-que-colapinto-no-corre-riesgo-en-alpine-pese-a-los-rumores-sobre-bearman-id772496-ht",
-      "title": "Por qué Colapinto no corre riesgo en Alpine pese a los rumores sobre Bearman",
-      "summary": "Un portal aseguró que el británico analiza salir de Haas e insinuó que la escudería francesa es una opción, a pesar de que ya tiene la dupla confirmada para 2027.",
-      "source": "TyC Sports",
-      "sourceLabel": "TyC Sports",
-      "url": "https://www.tycsports.com/automovilismo/por-que-colapinto-no-corre-riesgo-en-alpine-pese-a-los-rumores-sobre-bearman-id772496.html",
-      "image": "https://media.tycsports.com/files/2026/11/21/1006507/franco-colapinto-y-oliver-bearman_1440x810.webp",
-      "body": "Un portal aseguró que el británico analiza salir de Haas e insinuó que la escudería francesa es una opción, a pesar de que ya tiene la dupla confirmada para 2027.\n\nFranco Colapinto y Oliver Bearman, juntos en el GP de Japón. (Kym Illman/Getty Images) + Seguinos en La temporada de Fórmula 1 está llegando a su fin. Las escuderías ya piensan en 2027 y aún resta una sola butaca por confirma r: el asiento de Oliver Bearman. En medio de la incertidumbre sobre su futuro, un nuevo rumor lo relacionó con Alpine...\n\nSegún el portal RacingNews365 , el británico de 21 años analiza marcharse de Haas. Incluso, insinuaron que la escudería francesa sería un posible destino, para ocupar el lugar de Franco Colapinto. Más allá de los chispazos internos en la temporada -con la tensión del choque con Pierre Gasly en el GP de Azerbaiyán- Alpine ya confirmó al piloto argentino para la próxima temporada de la Fórmula 1: seguirá como compañero del francés.\n\n\"Colapinto necesita crecer: el año que viene será crucial para él, tiene que demostrarme que ha madurado y que tiene lo necesario para continuar\" , explicó Flavio Briatore, asesor ejecutivo, en una entrevista con La Gazzetta. Por otra parte, destacó la evolución interna de la escudería desde su llegada en 2024 y valoró la unión entre las diferentes áreas de trabajo. \"Es un gran salto. Ahora el equipo está unido. La parte de ingeniería y la técnica están más o menos cohesionadas. Vuelve a ser un equipo de carreras. Eso es lo más importante\" , afirmó.\n\nDe esta manera, Alpine empieza a proyectar un 2027 con expectativas renovadas (y sin Oliver Bearman, más allá de los recientes rumores). El objetivo de Briatore es achicar la distancia con los equipos de punta y darle a Colapinto y Gasly un auto que les permita competir cada vez más cerca de los",
-      "language": "es",
-      "publishedAt": "2026-11-21T16:44:26.000Z",
-      "addedAt": "2026-11-21T21:44:48.341Z",
       "category": "argentino",
       "tag": "Franco"
     },
@@ -400,51 +445,6 @@
       "tag": "Carrera"
     },
     {
-      "id": "campeones-com-ar-di-meglio-y-la-necesidad-de-encontrar-pilotos-para-el-2027-de-tc",
-      "title": "Di Meglio y la necesidad de encontrar pilotos para el 2027 de TC | Campeones",
-      "summary": "El histórico preparador pasó por Campeones y contó la difícil situación en la que se encuentra, sin pilotos confirmados de cara a la próxima temporada y con dos autos parados.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/di-meglio-y-la-necesidad-de-encontrar-pilotos-para-el-2027-de-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/260821-Di-Meglio-2-780x470-1.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-20T17:13:00.000Z",
-      "addedAt": "2026-12-20T20:12:31.645Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-teti-detallo-como-se-apresta-su-equipo-en-tc-y-tn",
-      "title": "Teti detalló cómo se apresta su equipo en TC y TN",
-      "summary": "El loberense planifica la próxima temporada con dos pilotos de fuste en su escuadra: Lambiris en TC y Urcera en Clase 3. Además se refirió sobre los ajustes técnicos de ambas categorías.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/teti-detallo-como-se-apresta-su-equipo-en-tc-y-tn/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261220-Jeronimo-Teti.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-20T12:33:15.000Z",
-      "addedAt": "2026-12-20T16:15:39.236Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-tc2000-vuelven-los-200-km-de-buenos-aires-en-el-renovado-oscar-y-juan-galvez",
-      "title": "TC2000: ¿Vuelven los 200 Km de Buenos Aires en el renovado autódromo 'Oscar y Juan Gálvez'?",
-      "summary": "La fecha tentativa para el regreso del TC2000 al 'coliseo porteño' y la idea que tiene la categoría para la icónica carrera de duplas.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/tc2000-vuelven-los-200-km-de-buenos-aires-en-el-renovado-oscar-y-juan-galvez/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Autodromo-Buenos-Aires-Asfalto.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-14T17:45:55.000Z",
-      "addedAt": "2026-12-15T07:05:50.129Z",
-      "category": "general",
-      "tag": "Carrera"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-quien-es-julian-santero-el-piloto-mendocino-que-desbanco-a-agustin-canapino-y-volvio-a-s",
       "title": "Quién es Julián Santero, el nuevo campeón del TC",
       "summary": "Ganador de la máxima categoría de la ACTC en 2024, el mendocino coronó una campaña de película con la debutante BMW. Su camino sinuoso hacia el bicampeonato.",
@@ -458,21 +458,6 @@
       "addedAt": "2026-12-06T21:24:26.905Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-el-momento-de-mayor-riesgo-que-tuvo-colapinto-en-el-gp-de-las-vegas",
-      "title": "El momento de mayor riesgo que tuvo Colapinto en el GP de Las Vegas",
-      "summary": "Se conoció qué inconveniente afectó el andar del Haas de Oliver Bearman y que se descontroló tras superar al Alpine del argentino durante la tercera práctica de F1.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/el-momento-de-mayor-riesgo-que-tuvo-colapinto-en-el-gp-de-las-vegas/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/261121-F1-Colapinto-Bearman.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-21T16:54:41.000Z",
-      "addedAt": "2026-11-21T21:44:49.543Z",
-      "category": "argentino",
-      "tag": "Franco"
     },
     {
       "id": "www-tycsports-com-automovilismo-fuerte-revelacion-en-la-formula-1-si-no-gano-una-carrera-en-2027-tendre-que-parar-id7745",
@@ -1015,6 +1000,36 @@
       "tag": "Argentino"
     },
     {
+      "id": "campeones-com-ar-di-meglio-y-la-necesidad-de-encontrar-pilotos-para-el-2027-de-tc",
+      "title": "Di Meglio y la necesidad de encontrar pilotos para el 2027 de TC | Campeones",
+      "summary": "El histórico preparador pasó por Campeones y contó la difícil situación en la que se encuentra, sin pilotos confirmados de cara a la próxima temporada y con dos autos parados.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/di-meglio-y-la-necesidad-de-encontrar-pilotos-para-el-2027-de-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/260821-Di-Meglio-2-780x470-1.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-20T17:13:00.000Z",
+      "addedAt": "2026-12-20T20:12:31.645Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-teti-detallo-como-se-apresta-su-equipo-en-tc-y-tn",
+      "title": "Teti detalló cómo se apresta su equipo en TC y TN",
+      "summary": "El loberense planifica la próxima temporada con dos pilotos de fuste en su escuadra: Lambiris en TC y Urcera en Clase 3. Además se refirió sobre los ajustes técnicos de ambas categorías.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/teti-detallo-como-se-apresta-su-equipo-en-tc-y-tn/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261220-Jeronimo-Teti.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-20T12:33:15.000Z",
+      "addedAt": "2026-12-20T16:15:39.236Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
       "id": "campeones-com-ar-tc-a-50-anos-del-tricampeonato-de-hector-luis-gradassi",
       "title": "TC: a 50 años del tricampeonato de Héctor Luis Gradassi",
       "summary": "El cordobés conquistaba su cuarta y última corona y se convertía en el tercer tricampeón en años consecutivos en la historia del Turismo Carretera en una temporada signada por el dominio del “7 de Oro” de Roberto Mouras hasta que un trágico accidente lo cambió todo.",
@@ -1030,21 +1045,6 @@
       "tag": "F1"
     },
     {
-      "id": "campeones-com-ar-los-movimientos-confirmados-dentro-del-turismo-carreteta",
-      "title": "Los movimientos confirmados dentro del Turismo Carretera | Campeones",
-      "summary": "Ya hay ocho cambios de equipo y de marca, de cara al 2027. Aún resta por definirse la situación de muchos pilotos que no tienen escuadra confirmada.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-movimientos-confirmados-dentro-del-turismo-carreteta/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/10/Boxes-TC-San-Nicolas-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-18T15:36:39.000Z",
-      "addedAt": "2026-12-19T02:42:21.747Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
       "id": "campeones-com-ar-que-equipos-seran-los-primeros-en-mostrar-sus-modelos-de-f1-27",
       "title": "Qué equipos serán los primeros en mostrar sus modelos de F1 '27",
       "summary": "Williams y Ferrari han indicado que será en febrero cuando muestren sus nuevos coches con los que afrontarán la temporada venidera del campeonato mundial.",
@@ -1056,21 +1056,6 @@
       "language": "es",
       "publishedAt": "2026-12-17T15:04:04.000Z",
       "addedAt": "2026-12-17T15:44:59.022Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-varios-podios-con-alpine-en-la-f1-es-el-ambicioso-objetivo-de-flavio-briatore-para-2027",
-      "title": "\"Varios podios\" con Alpine en la F1 es el ambicioso objetivo de Flavio Briatore para 2027",
-      "summary": "Se mostró satisfecho con la evolución pero quiere otro avance: \"Para que yo esté contento, tenemos que conseguir varios podios en 2027\".",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/varios-podios-con-alpine-en-la-f1-es-el-ambicioso-objetivo-de-flavio-briatore-para-2027/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Alpine-Briatore-Colapinto-Gasly.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-14T18:50:08.000Z",
-      "addedAt": "2026-12-15T07:05:49.227Z",
       "category": "general",
       "tag": "F1"
     },
@@ -1146,6 +1131,21 @@
       "language": "es",
       "publishedAt": "2026-11-26T11:04:52.000Z",
       "addedAt": "2026-11-26T14:30:18.778Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-los-movimientos-confirmados-dentro-del-turismo-carreteta",
+      "title": "Los movimientos confirmados dentro del Turismo Carretera | Campeones",
+      "summary": "Ya hay ocho cambios de equipo y de marca, de cara al 2027. Aún resta por definirse la situación de muchos pilotos que no tienen escuadra confirmada.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-movimientos-confirmados-dentro-del-turismo-carreteta/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/10/Boxes-TC-San-Nicolas-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-18T15:36:39.000Z",
+      "addedAt": "2026-12-19T02:42:21.747Z",
       "category": "general",
       "tag": "F1"
     },
@@ -1236,21 +1236,6 @@
       "language": "es",
       "publishedAt": "2026-12-15T16:20:57.000Z",
       "addedAt": "2026-12-16T02:54:26.540Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-calendario-2027-de-turismo-carretera-y-categorias-fiscalizadas-por-actc",
-      "title": "Calendario 2027 de Turismo Carretera y categorías fiscalizadas por ACTC",
-      "summary": "En la sede de la entidad se realizó el lanzamiento que reveló las fechas de las competencias y algunos autódromos que se visitará.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/calendario-2027-de-turismo-carretera-y-categorias-fiscalizadas-por-actc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/ACTC-Sede-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-14T17:28:25.000Z",
-      "addedAt": "2026-12-15T07:05:50.127Z",
       "category": "general",
       "tag": "F1"
     },
@@ -1386,21 +1371,6 @@
       "language": "es",
       "publishedAt": "2026-11-30T22:48:58.000Z",
       "addedAt": "2026-11-30T23:19:08.236Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "www-tycsports-com-automovilismo-hamilton-revelo-los-dos-problemas-que-arruinaron-su-clasificacion-en-el-gp-de-las-vegas-",
-      "title": "Hamilton reveló los dos problemas que arruinaron su clasificación en Las Vegas",
-      "summary": "El siete veces campeón del mundo largará duodécimo tras sufrir daños en el fondo plano por escombros y perder el despliegue en su vuelta clasificatoria. Leclerc fue undécimo y admitió que el equipo “no hizo un buen trabajo”.",
-      "source": "TyC Sports",
-      "sourceLabel": "TyC Sports",
-      "url": "https://www.tycsports.com/automovilismo/hamilton-revelo-los-dos-problemas-que-arruinaron-su-clasificacion-en-el-gp-de-las-vegas-de-la-f1-id772487.html",
-      "image": "https://media.tycsports.com/files/2026/11/21/1006483/lewis-hamilton-en-el-gp-de-las-vegas-de-la-f1_1440x810.webp",
-      "body": "El siete veces campeón del mundo largará duodécimo tras sufrir daños en el fondo plano por escombros y perder el despliegue en su vuelta clasificatoria. Leclerc fue undécimo y admitió que el equipo “no hizo un buen trabajo”.\n\nLewis Hamilton en el GP de Las Vegas de la F1 + Seguinos en Lewis Hamilton no ocultó su frustración . El siete veces campeón del mundo de la Fórmula 1 quedó fuera del top 10 en la clasificación del Gran Premio de Las Vegas 2026 y apuntó a dos problemas concretos: daños en el suelo por escombros al inicio de la sesión y una falla en el despliegue que le costó seis décimas en una sola vuelta . “Cuando llueve, diluvia”, resumió.\n\nEl británico explicó que los escombros en pista afectaron el fondo plano de su Ferrari al comienzo de la clasificación. “Perdimos bastante carga aerodinámica con eso, unas décimas” , dijo. A ese golpe inicial se le sumó una falla en el despliegue durante su vuelta rápida: “Perdí como seis décimas solo en el despliegue”. Hamilton largará duodécimo, aunque sube un puesto gracias a la penalización de 10 posiciones que recibió Oscar Piastr i de McLaren. Charles Leclerc fue aún más crítico. El monegasco terminó undécimo —décimo con la penalización de Piastri— y reconoció que el Q3 estaba al alcance. “Sin duda, el tercer trimestre era posible, pero no hicimos un buen trabajo”, disparó. “Cometí un error y, al mismo tiempo, la ejecución ha sido muy deficiente. Ahora estoy muy enojado, así que prefiero no hablar mucho”.\n\nLeclerc también anticipó dificultades para remontar en carrera dado el déficit de Ferrari en las rectas del Strip de Las Vegas: “Perdemos un segundo en las rectas, así que literalmente no hay ningún lugar donde podamos adelantar”.\n\nMax Verstappen (Red Bull) largará desde la pole position junto a George Russell (Merced",
-      "language": "es",
-      "publishedAt": "2026-11-21T15:54:39.000Z",
-      "addedAt": "2026-11-21T16:16:58.931Z",
       "category": "general",
       "tag": "F1"
     },
@@ -2275,21 +2245,6 @@
       "tag": "Franco"
     },
     {
-      "id": "campeones-com-ar-carabajal-se-potencia-y-tambien-encabeza-la-ultima-practica-de-tc2000-olavarriense",
-      "title": "Carabajal se potencia y también encabeza la última práctica de TC2000 olavarriense",
-      "summary": "Las tres sesiones sabatinas fueron lideradas por el piloto chaqueño de Resistencia a bordo del VW de Halcón Motorsport, relegando en la última tanda al campeón Rossi.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/carabajal-se-potencia-y-tambien-encabeza-la-ultima-practica-de-tc2000-olavarriense/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/261121-TC2000-Carabajal-VW.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-21T17:37:52.000Z",
-      "addedAt": "2026-11-21T21:44:50.408Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-agustin-canapino-gano-la-final-del-turismo-carretera-en-neuquen-en-una-carrera-accidenta",
       "title": "Agustín Canapino ganó la final del Turismo Carretera en Neuquén en una carrera accidentada",
       "summary": "El Titán de Arrecifes aprovechó el problema que tuvo Matías Rossi y se convirtió en el primer piloto en ganar dos veces en ese autódromo.",
@@ -2303,6 +2258,21 @@
       "addedAt": "2026-10-18T07:11:27.980Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-tc2000-vuelven-los-200-km-de-buenos-aires-en-el-renovado-oscar-y-juan-galvez",
+      "title": "TC2000: ¿Vuelven los 200 Km de Buenos Aires en el renovado autódromo 'Oscar y Juan Gálvez'?",
+      "summary": "La fecha tentativa para el regreso del TC2000 al 'coliseo porteño' y la idea que tiene la categoría para la icónica carrera de duplas.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/tc2000-vuelven-los-200-km-de-buenos-aires-en-el-renovado-oscar-y-juan-galvez/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Autodromo-Buenos-Aires-Asfalto.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-14T17:45:55.000Z",
+      "addedAt": "2026-12-15T07:05:50.129Z",
+      "category": "general",
+      "tag": "Carrera"
     },
     {
       "id": "campeones-com-ar-nuevos-horarios-de-motogp-en-2027-incluyendo-al-gp-de-la-ciudad-de-buenos-aires",
@@ -2410,6 +2380,21 @@
       "tag": "Argentino"
     },
     {
+      "id": "www-tycsports-com-automovilismo-por-que-colapinto-no-corre-riesgo-en-alpine-pese-a-los-rumores-sobre-bearman-id772496-ht",
+      "title": "Por qué Colapinto no corre riesgo en Alpine pese a los rumores sobre Bearman",
+      "summary": "Un portal aseguró que el británico analiza salir de Haas e insinuó que la escudería francesa es una opción, a pesar de que ya tiene la dupla confirmada para 2027.",
+      "source": "TyC Sports",
+      "sourceLabel": "TyC Sports",
+      "url": "https://www.tycsports.com/automovilismo/por-que-colapinto-no-corre-riesgo-en-alpine-pese-a-los-rumores-sobre-bearman-id772496.html",
+      "image": "https://media.tycsports.com/files/2026/11/21/1006507/franco-colapinto-y-oliver-bearman_1440x810.webp",
+      "body": "Un portal aseguró que el británico analiza salir de Haas e insinuó que la escudería francesa es una opción, a pesar de que ya tiene la dupla confirmada para 2027.\n\nFranco Colapinto y Oliver Bearman, juntos en el GP de Japón. (Kym Illman/Getty Images) + Seguinos en La temporada de Fórmula 1 está llegando a su fin. Las escuderías ya piensan en 2027 y aún resta una sola butaca por confirma r: el asiento de Oliver Bearman. En medio de la incertidumbre sobre su futuro, un nuevo rumor lo relacionó con Alpine...\n\nSegún el portal RacingNews365 , el británico de 21 años analiza marcharse de Haas. Incluso, insinuaron que la escudería francesa sería un posible destino, para ocupar el lugar de Franco Colapinto. Más allá de los chispazos internos en la temporada -con la tensión del choque con Pierre Gasly en el GP de Azerbaiyán- Alpine ya confirmó al piloto argentino para la próxima temporada de la Fórmula 1: seguirá como compañero del francés.\n\n\"Colapinto necesita crecer: el año que viene será crucial para él, tiene que demostrarme que ha madurado y que tiene lo necesario para continuar\" , explicó Flavio Briatore, asesor ejecutivo, en una entrevista con La Gazzetta. Por otra parte, destacó la evolución interna de la escudería desde su llegada en 2024 y valoró la unión entre las diferentes áreas de trabajo. \"Es un gran salto. Ahora el equipo está unido. La parte de ingeniería y la técnica están más o menos cohesionadas. Vuelve a ser un equipo de carreras. Eso es lo más importante\" , afirmó.\n\nDe esta manera, Alpine empieza a proyectar un 2027 con expectativas renovadas (y sin Oliver Bearman, más allá de los recientes rumores). El objetivo de Briatore es achicar la distancia con los equipos de punta y darle a Colapinto y Gasly un auto que les permita competir cada vez más cerca de los",
+      "language": "es",
+      "publishedAt": "2026-11-21T16:44:26.000Z",
+      "addedAt": "2026-11-21T21:44:48.341Z",
+      "category": "argentino",
+      "tag": "Franco"
+    },
+    {
       "id": "campeones-com-ar-emerson-fittipaldi-en-exclusiva-en-campeones-y-con-una-contundente-mirada-sobre-colapinto",
       "title": "Emerson Fittipaldi, en exclusiva en Campeones y con una contundente mirada sobre Colapinto",
       "summary": "El campeón 1972 y 1974 de la Fórmula 1 habló sobre su recorrida por el autódromo de Buenos Aires. Además, destacó la importancia de la presencia latinoamericana en la \"Máxima\".",
@@ -2440,6 +2425,21 @@
       "tag": "Franco"
     },
     {
+      "id": "campeones-com-ar-varios-podios-con-alpine-en-la-f1-es-el-ambicioso-objetivo-de-flavio-briatore-para-2027",
+      "title": "\"Varios podios\" con Alpine en la F1 es el ambicioso objetivo de Flavio Briatore para 2027",
+      "summary": "Se mostró satisfecho con la evolución pero quiere otro avance: \"Para que yo esté contento, tenemos que conseguir varios podios en 2027\".",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/varios-podios-con-alpine-en-la-f1-es-el-ambicioso-objetivo-de-flavio-briatore-para-2027/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Alpine-Briatore-Colapinto-Gasly.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-14T18:50:08.000Z",
+      "addedAt": "2026-12-15T07:05:49.227Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
       "id": "campeones-com-ar-programa-especial-analisis-de-la-f1-con-los-especialistas-de-campeones",
       "title": "PROGRAMA ESPECIAL: Análisis de la F1 con los especialistas de Campeones",
       "summary": "Una producción especial de Campeones para reunir la mesa más repleta de la Fórmula 1 con opinión y análisis: Jueves 17/12 a las 11 horas.",
@@ -2466,6 +2466,36 @@
       "language": "es",
       "publishedAt": "2026-11-21T02:00:15.000Z",
       "addedAt": "2026-11-21T08:12:15.170Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-el-momento-de-mayor-riesgo-que-tuvo-colapinto-en-el-gp-de-las-vegas",
+      "title": "El momento de mayor riesgo que tuvo Colapinto en el GP de Las Vegas",
+      "summary": "Se conoció qué inconveniente afectó el andar del Haas de Oliver Bearman y que se descontroló tras superar al Alpine del argentino durante la tercera práctica de F1.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/el-momento-de-mayor-riesgo-que-tuvo-colapinto-en-el-gp-de-las-vegas/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/261121-F1-Colapinto-Bearman.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-21T16:54:41.000Z",
+      "addedAt": "2026-11-21T21:44:49.543Z",
+      "category": "argentino",
+      "tag": "Franco"
+    },
+    {
+      "id": "campeones-com-ar-calendario-2027-de-turismo-carretera-y-categorias-fiscalizadas-por-actc",
+      "title": "Calendario 2027 de Turismo Carretera y categorías fiscalizadas por ACTC",
+      "summary": "En la sede de la entidad se realizó el lanzamiento que reveló las fechas de las competencias y algunos autódromos que se visitará.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/calendario-2027-de-turismo-carretera-y-categorias-fiscalizadas-por-actc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/ACTC-Sede-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-14T17:28:25.000Z",
+      "addedAt": "2026-12-15T07:05:50.127Z",
       "category": "general",
       "tag": "F1"
     },
@@ -2708,43 +2738,43 @@
       "addedAt": "2026-12-20T23:44:27.595Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "www-tycsports-com-automovilismo-formula-1-las-vegas-clasificacion-antonello-pole-penalizacion-verstappen-id772467-html",
-      "title": "F1: La \"avivada\" de Kimi Antonelli que le dio la pole en una infartante qualy en Las Vegas",
-      "summary": "Cuando todos peleaban por el rebufo, el campeón del mundo los dejó pasar a todos y terminó siendo el último en cerrar la clasificación. Antes, sufrió para poder abrir la última vuelta.",
-      "source": "TyC Sports",
-      "sourceLabel": "TyC Sports",
-      "url": "https://www.tycsports.com/automovilismo/formula-1-las-vegas-clasificacion-antonello-pole-penalizacion-verstappen-id772467.html",
-      "image": "https://media.tycsports.com/files/2026/11/21/1006418/la-increible-imagen-en-la-q3-del-gran-premio-de-las-vegas-de-f1_862x485.webp",
-      "body": "Cuando todos peleaban por el rebufo, el campeón del mundo los dejó pasar a todos y terminó siendo el último en cerrar la clasificación. Antes, sufrió para poder abrir la última vuelta.\n\nLa increíble imagen en la Q3 del Gran Premio de Las Vegas de F1 + Seguinos en Kimi Antonelli (Mercedes) se quedó con el tiempo más rápido en la clasificación del Gran Premio de La Vegas de Fórmula 1 , pero el campeón del mundo no partirá desde la pole debido a que tendrá que cumplir una penalización de cinco puestos por haber utilizado su sexto motor de combustión interna.\n\nAntonelli fue uno de los cinco pilotos que sufrieron alguna sanción y le permitió \"heredar\" la pole a Max Verstappen (Red Bull), quien partirá en la primera fila junto a George Russell (Mercedes).\n\nUna \"avivada\", que por poco le sale muy mal, le permitió a Antoneli quedarse con el mejor tiempo en uan caótica definición de la clasificación, en la que todos los pilotos buscaban una succión clave en el complicado trazado de Las Vegas para ganar décimas valiosas.\n\nLos dos autos de Red Bull salieron adelante en la última parte de la qualy, los siguieron los dos McLaren y en el cierre se dio el gran espectáculo entre los Mercedes, lo Racing Bulls y los Alpine, uno de ellos al mando de Franco Colapinto.",
-      "language": "es",
-      "publishedAt": "2026-11-21T06:26:18.000Z",
-      "addedAt": "2026-11-21T08:12:15.060Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-newey-apela-a-cambios-en-la-suspension-del-nuevo-aston-martin-de-f1",
-      "title": "Newey apela a cambios en la suspensión del nuevo Aston Martin de F1",
-      "summary": "El exitoso ingeniero inglés y actualmente accionista del equipo que pertenece a Lawrence Stroll, utilizará el sistema \"Pull -rod\" como lo hizo en su etapa de Red Bull.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/newey-apela-a-cambios-en-la-suspension-del-nuevo-aston-martin-de-f1/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261210-F1-Newey-Aston-Martin.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-11T13:00:06.000Z",
-      "addedAt": "2026-12-21T02:42:35.980Z",
-      "category": "general",
-      "tag": "F1"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-21T09:43:50.770Z",
+      "createdAt": "2026-12-21T19:29:17.044Z",
       "items": [
+        {
+          "id": "www-tycsports-com-automovilismo-el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyend",
+          "title": "El posteo de Alpine después del partido de Colapinto en la despedida de Tevez: \"Las leyendas se unen\"",
+          "summary": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyendas-se-unen-id775966.html",
+          "image": "https://media.tycsports.com/files/2026/12/21/1012614/colapinto_862x485.webp?v=1",
+          "body": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto La relación de Franco Colapinto con el fútbol siempre ha sido periférica . Conocido es su fanatismo por Boca y palpable la pasión que despierta en sus seguidores. Por ambas cuestiones se explica su invitación a la emotiva despedida que Carlos Tevez organizó en la Bombonera , en la que disputó diez minutos del segundo tiempo del 7-5 de Boca contra Amigos de Tevez. Entre todo lo que dejó la noche, Alpine se pronunció a través de una postal . Carlitos y Lionel Messi, sus protagonistas .\n\n\"Las leyendas se unen: Franco Colapinto se unió a Lionel Messi y a otras leyendas del deporte en el partido despedida de Carlos Tevez\" , anunció la escudería francesa a través de sus redes sociales. En la foto, el piloto pilarense está de espaldas y abrazado a Tevez, su pareja ofensiva durante el complemento. La Pulga, a la izquierda del Apache, figura cerca de Colapinto como otras veces. El \"10\" los hermana a los tres.\n\n\"Hoy cumplí otro sueño… gracias Carlitos!!!!!! gracias bocaaaaaaa\" , se había manifestado previamente Colapinto, con su efusividad y naturalidad habituales. Misma postal, distinto mensaje. La gratitud por ser habilitado por Messi con un pase filtrado sobre la derecha. Y por acompañar a Tevez en el contragolpe del último gol, del partido y de Carlitos en el Templo.\n\nLa despedida de Tevez fue una fiesta. En ella, además de destacadas figuras y amigos del jugador del pueblo, estuvo presente la lógica comercial . Que Colapinto haya jugado un partido de fútbol se explica desde este factor . Ya nada podrá quitarle este cameo acompañado por Messi",
+          "language": "es",
+          "publishedAt": "2026-12-21T14:43:19.000Z",
+          "addedAt": "2026-12-21T19:29:01.485Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-partido-colapinto-despedida-de-tevez-hoy-cumpli-un-sueno-id775949-html",
+          "title": "Así fue el partido de Colapinto en la despedida de Tevez: la ovación de La Bombonera, el abrazo con Messi y el emotivo posteo",
+          "summary": "El piloto de la Fórmula 1 se bajó de su monoplaza, fue ovacionado por La Bombonera y jugó diez minutos en el partido homenaje a Carlitos. Se asoció bien con Messi y estuvo cerca de convertir un gol.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/partido-colapinto-despedida-de-tevez-hoy-cumpli-un-sueno-id775949.html",
+          "image": "https://media.tycsports.com/files/2026/12/21/1012614/colapinto_862x485.webp?v=1",
+          "body": "El piloto de la Fórmula 1 se bajó de su monoplaza, fue ovacionado por La Bombonera y jugó diez minutos en el partido homenaje a Carlitos. Se asoció bien con Messi y estuvo cerca de convertir un gol.\n\nAgregar a TyC Sports como fuente preferida en Google La chance clara de Colapinto en la despedida de Tevez Franco Colapinto dejó por un rato el mundo de los fierros y cumplió uno de sus grandes sueños: jugar por un rato a ser futbolista profesional, nada menos que en La Bombonera y en la despedida de Carlos Tevez . Apenas puso un pie en el campo de juego, fue ovacionado por los hinchas de Boca y se dio el lujo de tener diez minutos de acción durante el complemento y tirar alguna pared con Lionel Messi.\n\nEl piloto de la Fórmula 1 había fantaseado con que Leo le tirara un caño, pero finalmente fueron compañeros e intercambiaron varias palabras amistosamente mientras rodaba la pelota de un lado al otro . De los pies del crack rosarino nació la chance más clara que tuvo para marcar un gol: como si fuese el circuito de un Gran Premio, el pilarense vio un espacio y empezó a acelerar.\n\nCasi sin darse cuenta, el pase de zurda y de primera de Messi ya estaba en sus pies. Solo tuvo que hacer valer su ritmo atlético y pisar el área grande, aunque llegó con el tanque de reserva y terminó definiendo con un derechazo débil y mordido . Entre risas, a la pasada, Nicolás Burdisso lo felicitó por el pique y estrecharon las manos.\n\nMinutos después, acompañó a Carlitos en un contraataque letal, con el anhelo de que mirara hacia su derecha y tocara al medio . Finalmente, el homenajeado apostó por la acción personal y se despachó con un hat trick. El festejo quedará por siempre en la memoria de Colapinto, que se fundió en un abrazo con el ídolo de Fuerte Apache y con Leo.",
+          "language": "es",
+          "publishedAt": "2026-12-21T12:01:38.000Z",
+          "addedAt": "2026-12-21T19:29:01.457Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
         {
           "id": "www-tycsports-com-automovilismo-la-sorprendente-maniobra-de-colapinto-que-la-formula-1-eligio-como-la-mejor-del-ano-id77",
           "title": "La sorprendente maniobra de Colapinto que la Fórmula 1 eligió como la mejor del año",
@@ -2984,7 +3014,13 @@
           "addedAt": "2026-11-29T19:09:08.298Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "createdAt": "2026-12-21T19:29:17.044Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074-html",
           "title": "Colapinto reveló por qué se subió al avión con el casco de F1 en la mano",
@@ -3014,13 +3050,7 @@
           "addedAt": "2026-11-22T17:03:16.971Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "createdAt": "2026-12-21T09:43:50.770Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-gp-las-vegas-formula-1-sexto-puesto-id772560-html",
           "title": "La alegría de Colapinto por su histórico sexto puesto en el GP de Las Vegas de la F1",
@@ -3063,21 +3093,6 @@
           "language": "es",
           "publishedAt": "2026-12-19T14:31:15.000Z",
           "addedAt": "2026-12-19T14:42:18.611Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-fue-campeon-de-la-formula-2-correra-en-indycar-y-suena-con-ser-companero-de-colapinto-id",
-          "title": "Fue campeón de la Fórmula 2, correrá en IndyCar y sueña con ser compañero de Colapinto",
-          "summary": "Alex Dunne alcanzó la gloria pero no el boleto a la Fórmula 1. Su futuro inmediato estará en los Estados Unidos, pero su cabeza de joven prodigio no pierde la esperanza de llegar a la Máxima de la mano de Alpine.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/fue-campeon-de-la-formula-2-correra-en-indycar-y-suena-con-ser-companero-de-colapinto-id775564.html",
-          "image": "https://media.tycsports.com/files/2026/12/06/1009834/alex-dunne_1440x810.webp",
-          "body": "Alex Dunne alcanzó la gloria pero no el boleto a la Fórmula 1. Su futuro inmediato estará en los Estados Unidos, pero su cabeza de joven prodigio no pierde la esperanza de llegar a la Máxima de la mano de Alpine.\n\nAgregar a TyC Sports como fuente preferida en Google El irlandés Alex Dunne es campeón de Fórmula 2. (Clive Mason/Getty Images) Alex Dunne tiene 21 años y un sueño: ser piloto de la Fórmula 1 . Cada paso caminado por el irlandés ha sido parte de ese proceso: dominador en suelos británico e italiano en la F4 y talento descollante en la F3, su unión con McLaren en 2023 lo impulsó a subirse al MCL139 hegemónico en la Máxima edición 2025 . Solo fue por dos prácticas. Quiso más y huyó hacia Alpine, que en sus filas ya tenía a Franco Colapinto . Un año después fue campeón de la Fórmula 2. Pero la puerta no se abrió y deberá hacer escalas en el IndyCar. En Estados Unidos, seguirá cultivando su ambición .\n\nA Dale Coyne Racing , equipo intermedio en el motorsport estadounidense con sede en Illinois, lo sedujo su acotada aunque ya muy laureada trayectoria. Y a Dunne, sin espacio entre los mejores veintidós del mundo y sus estructuras, el cambio a \"un estilo de carrera distinto, circuitos nuevos y la oportunidad de competir en algunas de las pruebas más importantes del automovilismo, incluida la Indy 500\" . También el apoyo de Kingspan, multinacional irlandesa de materiales de construcción.\n\nSi Lando Norris y Oscar Piastri ejercieron como barricadas en Woking, el binomio Pierre Gasly-Colapinto no le permitió a Dunne seguir su ascenso escalado . Es el cuarto piloto en los últimos cinco años que sufre de esta malaria a pesar de integrar una academia de F1 : Felipe Drugovich en 2022, Theo Pourchaire en 2023 y Leonardo Fornaroli en 2025 forman parte del taponamiento del tale",
-          "language": "es",
-          "publishedAt": "2026-12-18T14:10:23.000Z",
-          "addedAt": "2026-12-18T15:42:04.739Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3232,21 +3247,6 @@
           "tag": "Franco"
         },
         {
-          "id": "www-tycsports-com-automovilismo-la-frustracion-de-colapinto-tras-terminar-decimo-en-la-clasificacion-de-las-vegas-estaba",
-          "title": "La frustración de Colapinto tras terminar décimo en la clasificación de Las Vegas: \"Estábamos para mucho más\"",
-          "summary": "El piloto argentino no se quedó conforme con su rendimiento en la instancia previa a la carrera en Estados Unidos. La temperatura de los neumáticos, un factor que conspiró en su contra.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/la-frustracion-de-colapinto-tras-terminar-decimo-en-la-clasificacion-de-las-vegas-estabamos-para-mucho-mas-id772468.html",
-          "image": "https://media.tycsports.com/files/2026/11/21/1006421/colapinto-qualy-las-vegas_1440x810.webp",
-          "body": "El piloto argentino no se quedó conforme con su rendimiento en la instancia previa a la carrera en Estados Unidos. La temperatura de los neumáticos, un factor que conspiró en su contra.\n\nColapinto tras su clasificación en Las Vegas (Getty Images). + Seguinos en El final del año se acerca y la vara sube para Franco Colapinto en la Fórmula 1 . Tanto que un décimo puesto en la clasificación de Las Vegas, en otro contexto un resultado más que destacado, fue objeto de la frustración del piloto argentino de Alpine. Y del deseo de ir por más en la carrera, que se disputará este domingo a la 1.00.\n\n\"Conforme no estoy, obviamente, porque estábamos para mucho más. Es una pena haber quedado tan atrás en la Q3 porque estábamos competitivos, pero siento que en ningún momento de la clasificación pusimos el auto a punto\" , analizó el oriundo de Pilar, cuya actuación estuvo condicionada por una puesta a punto deficitaria de los neumáticos.\n\nEn relación a este inconvienente, Colapinto disparó: \"Las gomas, muy frías, no entraban en temperatura. Es un desastre. Una pena porque el potencial estaba, pero habrá que avanzar en la carrera\" . La declaración de Franco deja en claro que un correcto estado de las cuatro lo podría haber llevado a luchar mucho más arriba.\n\nSin embargo, también reflexionó positivamente sobre el rendimiento del A526 en las curvas: \"Tenemos buena velocidad en las rectas, lo cual es positivo. Hay que intentar poner todo junto y vamos a hacer una buena carrera, sobre todo si tenemos una buena largada\".",
-          "language": "es",
-          "publishedAt": "2026-11-21T10:54:58.000Z",
-          "addedAt": "2026-11-21T16:16:58.904Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-briatore-gasly-colapinto-alpine-temporada-2027-id775313-html",
           "title": "Briatore le metió presión a Gasly y Colapinto: qué tendrá que hacer Alpine para estar \"contento\" en 2027",
           "summary": "El italiano cerró el año con un mensaje en sus redes sociales y le puso la vara alta a Colapinto y Gasly para la temporada que viene de la F1.",
@@ -3258,6 +3258,21 @@
           "language": "es",
           "publishedAt": "2026-12-14T19:51:09.000Z",
           "addedAt": "2026-12-15T07:05:47.964Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-fue-campeon-de-la-formula-2-correra-en-indycar-y-suena-con-ser-companero-de-colapinto-id",
+          "title": "Fue campeón de la Fórmula 2, correrá en IndyCar y sueña con ser compañero de Colapinto",
+          "summary": "Alex Dunne alcanzó la gloria pero no el boleto a la Fórmula 1. Su futuro inmediato estará en los Estados Unidos, pero su cabeza de joven prodigio no pierde la esperanza de llegar a la Máxima de la mano de Alpine.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/fue-campeon-de-la-formula-2-correra-en-indycar-y-suena-con-ser-companero-de-colapinto-id775564.html",
+          "image": "https://media.tycsports.com/files/2026/12/06/1009834/alex-dunne_1440x810.webp",
+          "body": "Alex Dunne alcanzó la gloria pero no el boleto a la Fórmula 1. Su futuro inmediato estará en los Estados Unidos, pero su cabeza de joven prodigio no pierde la esperanza de llegar a la Máxima de la mano de Alpine.\n\nAgregar a TyC Sports como fuente preferida en Google El irlandés Alex Dunne es campeón de Fórmula 2. (Clive Mason/Getty Images) Alex Dunne tiene 21 años y un sueño: ser piloto de la Fórmula 1 . Cada paso caminado por el irlandés ha sido parte de ese proceso: dominador en suelos británico e italiano en la F4 y talento descollante en la F3, su unión con McLaren en 2023 lo impulsó a subirse al MCL139 hegemónico en la Máxima edición 2025 . Solo fue por dos prácticas. Quiso más y huyó hacia Alpine, que en sus filas ya tenía a Franco Colapinto . Un año después fue campeón de la Fórmula 2. Pero la puerta no se abrió y deberá hacer escalas en el IndyCar. En Estados Unidos, seguirá cultivando su ambición .\n\nA Dale Coyne Racing , equipo intermedio en el motorsport estadounidense con sede en Illinois, lo sedujo su acotada aunque ya muy laureada trayectoria. Y a Dunne, sin espacio entre los mejores veintidós del mundo y sus estructuras, el cambio a \"un estilo de carrera distinto, circuitos nuevos y la oportunidad de competir en algunas de las pruebas más importantes del automovilismo, incluida la Indy 500\" . También el apoyo de Kingspan, multinacional irlandesa de materiales de construcción.\n\nSi Lando Norris y Oscar Piastri ejercieron como barricadas en Woking, el binomio Pierre Gasly-Colapinto no le permitió a Dunne seguir su ascenso escalado . Es el cuarto piloto en los últimos cinco años que sufre de esta malaria a pesar de integrar una academia de F1 : Felipe Drugovich en 2022, Theo Pourchaire en 2023 y Leonardo Fornaroli en 2025 forman parte del taponamiento del tale",
+          "language": "es",
+          "publishedAt": "2026-12-18T14:10:23.000Z",
+          "addedAt": "2026-12-18T15:42:04.739Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3275,27 +3290,12 @@
           "addedAt": "2026-12-09T00:20:55.720Z",
           "category": "argentino",
           "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-abu-dabi-id773850",
-          "title": "F1: Franco Colapinto mejoró su tiempo y terminó 12° en la Práctica Libre 2 del GP de Abu Dabi",
-          "summary": "El argentino disputa la última fecha de la temporada y este viernes terminó 15° en la PL1 y 12° en la PL2.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-abu-dabi-id773850.html",
-          "image": "https://media.tycsports.com/files/2026/12/04/1009465/franco-colapinto_1440x810.webp",
-          "body": "El argentino disputa la última fecha de la temporada y este viernes terminó 15° en la PL1 y 12° en la PL2.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto. (Photo by Ryan Pierse/Getty Images) La Fórmula 1, después del fin de semana en Qatar que terminó con victoria de Kimi Antonelli, disputa la última fecha de la temporada en el Gran Premio de Abu Dabi , que se lleva a cabo en el Circuito Yas Marina, y este viernes se realizaron las Prácticas Libres 1 y 2, donde Franco Colapinto culminó 15° y 12° respectivamente. El sábado desde las 7:30, entrena por última vez en las PL3. Conocé todos los detalles .\n\nTambién podés seguir la cobertura de la Fórmula 1 en vivo por Carburando.com .\n\nEl argentino empezó el fin de semana con un 15° puesto en la Práctica Libre 1. Colapinto giró cinco veces con los neumáticos medios y su mejor tiempo fue de 1:27.583 , mientras que el más rápido fue Max Verstappen (Red Bull) con 1:26.381. Horas más tarde entrenó en la PL2 y allí el piloto de Alpine marcó 1:26:480 mejorando considerablemente con ruedas blandas y terminó 12° .\n\nEste sábado, antes de la clasificación, Colapinto saldrá una última vez a la pista para disputar la Práctica Libre 3, que comenzará a las 7:30 de Argentina.",
-          "language": "es",
-          "publishedAt": "2026-12-05T03:13:14.000Z",
-          "addedAt": "2026-12-03T12:54:20.653Z",
-          "category": "argentino",
-          "tag": "Franco"
         }
       ]
     },
     {
       "page": 3,
-      "createdAt": "2026-12-21T09:43:50.770Z",
+      "createdAt": "2026-12-21T19:29:17.044Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-checo-perez-sancion-formula-1-gp-de-qatar-id772575-html",
@@ -3328,21 +3328,6 @@
           "tag": "F1"
         },
         {
-          "id": "www-tycsports-com-automovilismo-condenaron-a-un-piloto-amigo-de-mick-schumacher-por-abuso-sexual-contra-una-enfermera-qu",
-          "title": "Condenaron a un piloto amigo de Mick Schumacher por abuso sexual contra una enfermera que atendía a la leyenda de la F1",
-          "summary": "Joey Mawson, amigo del hijo del siete veces campeón mundial de Fórmula 1, recibió una pena de tres años y medio tras la revisión del fallo inicial.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/condenaron-a-un-piloto-amigo-de-mick-schumacher-por-abuso-sexual-contra-una-enfermera-que-atendia-a-la-leyenda-de-la-f1-id775782.html",
-          "image": "https://media.tycsports.com/files/2026/12/18/1012191/joey-mawson_1440x810.webp",
-          "body": "Joey Mawson, amigo del hijo del siete veces campeón mundial de Fórmula 1, recibió una pena de tres años y medio tras la revisión del fallo inicial.\n\nAgregar a TyC Sports como fuente preferida en Google Mawson, el amigo de Mick Schumacher que fue condenado por abuso sexual contra una enfermera que cuidaba a la leyenda de la F1. La situación judicial de Joey Mawson dio un giro seis meses después de su absolución en primera instancia. El piloto australiano, amigo de Mick Schumacher, fue condenado a 42 meses de prisión por el Tribunal Cantonal de Vaud, en Suiza, tras la denuncia de una enfermera que trabajaba en la residencia de Michael Schumacher.\n\nEl episodio ocurrió en noviembre de 2019, cuando el automovilista se hospedaba en la propiedad de la familia del expiloto alemán, en Gland. La denunciante formaba parte del equipo de profesionales que asistía al histórico referente de la Fórmula 1 desde su accidente de esquí en 2013.\n\nEn junio de 2026, el Tribunal de Policía de Nyon había absuelto al australiano por falta de pruebas suficientes . Sin embargo, la instancia de apelación revisó el caso y determinó que la mujer no estaba en condiciones de prestar consentimiento ni de oponer resistencia, aunque ratificó la absolución por el delito de violación.\n\nSegún informó el periódico suizo 24 Heures, los testimonios de dos compañeras de trabajo de la enfermera resultaron determinantes. Ambas aseguraron que debieron acompañarla hasta su habitación debido al estado en el que se encontraba tras haber consumido alcohol.",
-          "language": "es",
-          "publishedAt": "2026-12-18T17:04:29.000Z",
-          "addedAt": "2026-12-18T23:36:56.344Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
           "id": "campeones-com-ar-general-motors-cuenta-con-un-nuevo-edificio-para-su-division-motores",
           "title": "General Motors cuenta con un nuevo edificio para su división motores",
           "summary": "La flamante sede está en Charlotte y allí se realizará el desarrollo de la unidad de potencia para el motor V8 que usará Cadillac en F1 desde 2030.",
@@ -3358,17 +3343,17 @@
           "tag": "F1"
         },
         {
-          "id": "campeones-com-ar-facundo-chapur-con-motorista-confirmado-para-el-mustang-de-tc",
-          "title": "Facundo Chapur, con motorista confirmado para el Mustang de TC",
-          "summary": "Daniel Berra será el encargado de atender la planta impulsora del Ford del TMC Racing, tal cual lo hacia con Ricardo \"Caito\" Risatti.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/facundo-chapur-con-motorista-confirmado-para-el-mustang-de-tc/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/daniel-berra-facundo-chapur-tcm-racing-e1797603859873.jpg",
-          "body": "",
+          "id": "www-tycsports-com-automovilismo-condenaron-a-un-piloto-amigo-de-mick-schumacher-por-abuso-sexual-contra-una-enfermera-qu",
+          "title": "Condenaron a un piloto amigo de Mick Schumacher por abuso sexual contra una enfermera que atendía a la leyenda de la F1",
+          "summary": "Joey Mawson, amigo del hijo del siete veces campeón mundial de Fórmula 1, recibió una pena de tres años y medio tras la revisión del fallo inicial.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/condenaron-a-un-piloto-amigo-de-mick-schumacher-por-abuso-sexual-contra-una-enfermera-que-atendia-a-la-leyenda-de-la-f1-id775782.html",
+          "image": "https://media.tycsports.com/files/2026/12/18/1012191/joey-mawson_1440x810.webp",
+          "body": "Joey Mawson, amigo del hijo del siete veces campeón mundial de Fórmula 1, recibió una pena de tres años y medio tras la revisión del fallo inicial.\n\nAgregar a TyC Sports como fuente preferida en Google Mawson, el amigo de Mick Schumacher que fue condenado por abuso sexual contra una enfermera que cuidaba a la leyenda de la F1. La situación judicial de Joey Mawson dio un giro seis meses después de su absolución en primera instancia. El piloto australiano, amigo de Mick Schumacher, fue condenado a 42 meses de prisión por el Tribunal Cantonal de Vaud, en Suiza, tras la denuncia de una enfermera que trabajaba en la residencia de Michael Schumacher.\n\nEl episodio ocurrió en noviembre de 2019, cuando el automovilista se hospedaba en la propiedad de la familia del expiloto alemán, en Gland. La denunciante formaba parte del equipo de profesionales que asistía al histórico referente de la Fórmula 1 desde su accidente de esquí en 2013.\n\nEn junio de 2026, el Tribunal de Policía de Nyon había absuelto al australiano por falta de pruebas suficientes . Sin embargo, la instancia de apelación revisó el caso y determinó que la mujer no estaba en condiciones de prestar consentimiento ni de oponer resistencia, aunque ratificó la absolución por el delito de violación.\n\nSegún informó el periódico suizo 24 Heures, los testimonios de dos compañeras de trabajo de la enfermera resultaron determinantes. Ambas aseguraron que debieron acompañarla hasta su habitación debido al estado en el que se encontraba tras haber consumido alcohol.",
           "language": "es",
-          "publishedAt": "2026-12-18T14:26:12.000Z",
-          "addedAt": "2026-12-18T15:42:08.634Z",
+          "publishedAt": "2026-12-18T17:04:29.000Z",
+          "addedAt": "2026-12-18T23:36:56.344Z",
           "category": "general",
           "tag": "F1"
         },
@@ -3386,6 +3371,21 @@
           "addedAt": "2026-12-11T08:00:23.748Z",
           "category": "general",
           "tag": "Reglamento"
+        },
+        {
+          "id": "campeones-com-ar-facundo-chapur-con-motorista-confirmado-para-el-mustang-de-tc",
+          "title": "Facundo Chapur, con motorista confirmado para el Mustang de TC",
+          "summary": "Daniel Berra será el encargado de atender la planta impulsora del Ford del TMC Racing, tal cual lo hacia con Ricardo \"Caito\" Risatti.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/facundo-chapur-con-motorista-confirmado-para-el-mustang-de-tc/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/daniel-berra-facundo-chapur-tcm-racing-e1797603859873.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-18T14:26:12.000Z",
+          "addedAt": "2026-12-18T15:42:08.634Z",
+          "category": "general",
+          "tag": "F1"
         },
         {
           "id": "campeones-com-ar-avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-21T09:43:50.770Z",
+      "createdAt": "2026-12-21T19:29:17.044Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-la-confesion-de-russell-sobre-su-fallida-lucha-con-antonelli-por-ser-campeon-de-la-f1-mi",
@@ -3662,6 +3662,21 @@
           "addedAt": "2026-11-04T00:03:29.602Z",
           "category": "general",
           "tag": "Carrera"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-abu-dabi-id773850",
+          "title": "F1: Franco Colapinto mejoró su tiempo y terminó 12° en la Práctica Libre 2 del GP de Abu Dabi",
+          "summary": "El argentino disputa la última fecha de la temporada y este viernes terminó 15° en la PL1 y 12° en la PL2.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-abu-dabi-id773850.html",
+          "image": "https://media.tycsports.com/files/2026/12/04/1009465/franco-colapinto_1440x810.webp",
+          "body": "El argentino disputa la última fecha de la temporada y este viernes terminó 15° en la PL1 y 12° en la PL2.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto. (Photo by Ryan Pierse/Getty Images) La Fórmula 1, después del fin de semana en Qatar que terminó con victoria de Kimi Antonelli, disputa la última fecha de la temporada en el Gran Premio de Abu Dabi , que se lleva a cabo en el Circuito Yas Marina, y este viernes se realizaron las Prácticas Libres 1 y 2, donde Franco Colapinto culminó 15° y 12° respectivamente. El sábado desde las 7:30, entrena por última vez en las PL3. Conocé todos los detalles .\n\nTambién podés seguir la cobertura de la Fórmula 1 en vivo por Carburando.com .\n\nEl argentino empezó el fin de semana con un 15° puesto en la Práctica Libre 1. Colapinto giró cinco veces con los neumáticos medios y su mejor tiempo fue de 1:27.583 , mientras que el más rápido fue Max Verstappen (Red Bull) con 1:26.381. Horas más tarde entrenó en la PL2 y allí el piloto de Alpine marcó 1:26:480 mejorando considerablemente con ruedas blandas y terminó 12° .\n\nEste sábado, antes de la clasificación, Colapinto saldrá una última vez a la pista para disputar la Práctica Libre 3, que comenzará a las 7:30 de Argentina.",
+          "language": "es",
+          "publishedAt": "2026-12-05T03:13:14.000Z",
+          "addedAt": "2026-12-03T12:54:20.653Z",
+          "category": "argentino",
+          "tag": "Franco"
         },
         {
           "id": "www-tycsports-com-automovilismo-formula-1-franco-colapinto-balance-alpine-2026-id774076-html",
@@ -3761,7 +3776,7 @@
           "sourceLabel": "Campeones",
           "url": "https://campeones.com.ar/ricardo-juncos-deja-su-equipo-de-indycar-en-manos-de-brad-hollinger/",
           "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Ricardo-Juncos-Hollinger.png",
-          "body": "José “Pepe” Martos contó en Campeones cuáles son las novedades que se produjeron luego de la presentación del calendario en la sede de la ACTC y explicó cuáles son las razones por las cuales no es posible una eventual carrera inmediata en el “Juan Manuel Fangio” bonaerense.",
+          "body": "El joven piloto de 11 años se consagró en la división 60 Mini, con el equipo Zaffaroni Racing Team. La semana pasada, había ganado por primera vez en Rotax Argentina.",
           "language": "es",
           "publishedAt": "2026-12-19T15:40:35.000Z",
           "addedAt": "2026-12-19T18:52:33.739Z",
@@ -3827,7 +3842,13 @@
           "addedAt": "2026-12-09T00:20:55.853Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-21T19:29:17.044Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-sin-filtro-tras-el-gp-de-abu-dabi-fue-la-peor-largada-del-ano-y-su-balance-de-",
           "title": "Colapinto, sin filtro tras el GP de Abu Dabi: \"Fue la peor largada del año\" y su balance de la temporada",
@@ -3842,13 +3863,7 @@
           "addedAt": "2026-12-06T21:24:27.458Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-21T09:43:50.771Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-bronca-y-enojo-de-colapinto-en-abu-dhabi-mala-largada-f1-formula-uno-id774351-html",
           "title": "“¿Qué c... fue eso?\": la bronca de Colapinto tras su complicada largada en el GP de Abu Dabi",
@@ -4101,21 +4116,6 @@
           "language": "es",
           "publishedAt": "2026-12-08T13:46:07.000Z",
           "addedAt": "2026-12-20T20:12:32.613Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-las-vegas-id77183",
-          "title": "F1: Colapinto tuvo una gran práctica libre 3 y terminó 5° en el GP de Las Vegas",
-          "summary": "Las PL2 y 3 del GP de las Las Vegas tuvieron más acción porque la lluvia se secó la pista en comparación a las PL1, y en este contexto el argentino pudo terminar en el top 5.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-las-vegas-id771834.html",
-          "image": "https://media.tycsports.com/files/2026/11/19/1006117/colapinto-bajo-la-lluvia-de-las-vegas-en-la-pl1-clive-masongetty-images_1440x810.webp?v=1",
-          "body": "Las PL2 y 3 del GP de las Las Vegas tuvieron más acción porque la lluvia se secó la pista en comparación a las PL1, y en este contexto el argentino pudo terminar en el top 5.\n\nColapinto bajo la lluvia de Las Vegas en la PL1 (Clive Mason/Getty Images) + Seguinos en Franco Colapinto tuvo una destacada actuación en la tercera y última práctica libre del Gran Premio de Las Vegas de la Fórmula 1. El piloto argentino de Alpine finalizó en la quinta posición, a 1s157 de George Russell, quien marcó el mejor tiempo de la sesión , y dejó buenas sensaciones de cara a la clasificación. Además, logró ubicarse por delante de pilotos como Max Verstappen y Lewis Hamilton.\n\nTambién podés seguir la cobertura de la Fórmula 1 en vivo por Carburando.com .\n\nEl argentino mostró un rendimiento alentador en el circuito callejero estadounidense y consiguió meterse entre los cinco mejores en el último ensayo del fin de semana. Colapinto también superó a su compañero Pierre Gasly, quien terminó noveno, en una sesión que permitió a los equipos realizar los ajustes finales antes de la lucha por la pole position . La actuación representa una señal positiva para Alpine, que buscará trasladar el ritmo mostrado en los entrenamientos a la clasificación. En un trazado donde la velocidad en las rectas y la temperatura de los neumáticos juegan un papel fundamental, Colapinto intentará aprovechar el buen funcionamiento de su monoplaza para avanzar a la Q3 y conseguir una posición de largada favorable para la carrera del domingo.\n\nLa práctica libre 1 no entregó tiempos, ya que la presencia de una lluvia copiosa hizo que los protagonistas no giraran . El comienzo del segundo entrenamiento tuvo una tendencia similar para el equipo francés, ya que las condiciones de pista eran de humedad, por lo que los monoplaz",
-          "language": "es",
-          "publishedAt": "2026-11-21T02:20:21.000Z",
-          "addedAt": "2026-11-18T16:37:28.055Z",
           "category": "argentino",
           "tag": "Franco"
         }
