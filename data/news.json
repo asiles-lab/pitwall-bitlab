@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T07:59:11.260Z",
-  "checkedAt": "2026-12-22T07:59:11.260Z",
+  "updatedAt": "2026-12-22T15:46:43.837Z",
+  "checkedAt": "2026-12-22T15:46:43.837Z",
   "pageSize": 18,
   "sources": [
     {
@@ -160,6 +160,36 @@
       "tag": "Franco"
     },
     {
+      "id": "campeones-com-ar-mas-cambios-de-equipo-en-el-turismo-carretera",
+      "title": "Más cambios de equipo en el Turismo Carretera | Campeones",
+      "summary": "Continúa el movimiento de pases en el TC. Ahora el que realizó anuncios fue Nicolás Trosset, quien se desvinculó del \"Savino Sport\".",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/mas-cambios-de-equipo-en-el-turismo-carretera/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/08/260813-TC-Trosset.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-22T13:11:12.000Z",
+      "addedAt": "2026-12-22T15:46:46.775Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-los-mejores-de-cada-rubro-en-la-temporada-2026-de-turismo-carretera",
+      "title": "Los mejores de cada rubro en la temporada 2026 de Turismo Carretera",
+      "summary": "Un repaso a los pilotos y marcas con más “poles”, triunfos en series, podios, vueltas en punta, victorias y récords de vuelta en Finales. Además, quiénes fueron los únicos dos que vieron la bandera a cuadros en cada una de las 15 Finales.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-mejores-de-cada-rubro-en-la-temporada-2026-de-turismo-carretera/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Fritzler-Canapino-TC-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-22T12:59:02.000Z",
+      "addedAt": "2026-12-22T15:46:45.746Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
       "id": "campeones-com-ar-tc-pick-up-en-la-plata-werner-no-se-rinde-y-se-impone-en-la-serie",
       "title": "TC Pick Up en La Plata: Werner fue recargado y Santero se llevó la serie",
       "summary": "El piloto oficial Foton había doblegado a Agustín Canapino (Chevrolet S10) en la largada pero resultó penalizado con 4 puestos y el mendocino heredó la victoria con la Ford Ranger del DBG Motorsport. El “Titán” finalmente terminó 2º.",
@@ -188,21 +218,6 @@
       "addedAt": "2026-11-30T10:04:15.228Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-corrio-con-el-tc-en-la-ruta-armo-un-equipo-y-hoy-reina-en-el-zonal-con-un-bicampeonato",
-      "title": "Corrió con el TC en la ruta, armó un equipo y hoy reina en el zonal con un bicampeonato",
-      "summary": "Omar La Cortiglia, propietario del FF Racing, dio precisiones en Campeones sobre el título que consiguió Gastón Rossi en la Clase \"A\" del Procar, y que le valió el tricampeonato.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/corrio-con-el-tc-en-la-ruta-armo-un-equipo-y-hoy-reina-en-el-zonal-con-un-bicampeonato/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/OMAR-LA-CORTIGLIA-PROCAR-A-e1797887516248.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-21T21:41:10.000Z",
-      "addedAt": "2026-12-22T01:44:52.765Z",
-      "category": "general",
-      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-moto3-morelli-culmino-6-y-perrone-16-en-la-clausura-en-valencia",
@@ -443,6 +458,21 @@
       "addedAt": "2026-12-04T08:16:15.706Z",
       "category": "general",
       "tag": "Carrera"
+    },
+    {
+      "id": "campeones-com-ar-corrio-con-el-tc-en-la-ruta-armo-un-equipo-y-hoy-reina-en-el-zonal-con-un-bicampeonato",
+      "title": "Corrió con el TC en la ruta, armó un equipo y hoy reina en el zonal con un bicampeonato",
+      "summary": "Omar La Cortiglia, propietario del FF Racing, dio precisiones en Campeones sobre el título que consiguió Gastón Rossi en la Clase \"A\" del Procar, y que le valió el tricampeonato.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/corrio-con-el-tc-en-la-ruta-armo-un-equipo-y-hoy-reina-en-el-zonal-con-un-bicampeonato/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/OMAR-LA-CORTIGLIA-PROCAR-A-e1797887516248.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-21T21:41:10.000Z",
+      "addedAt": "2026-12-22T01:44:52.765Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-los-cambios-deportivos-y-tecnicos-que-se-vienen-en-tc-pick-up",
@@ -2230,36 +2260,6 @@
       "tag": "Franco"
     },
     {
-      "id": "campeones-com-ar-tp-clase-3-de-benedictis-y-canapino-ganaron-las-series-en-rafaela",
-      "title": "TP Clase 3: De Benedictis y Canapino ganaron las series en Rafaela",
-      "summary": "El arrecifeño del Febase Performance ganó la batería más veloz y largará la Final del Premio Coronación desde la “pole position”, a 5 puntos de Hermida Alonso, quien no pudo sostener la punta y llegó 3º en el primer parcial.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/tp-clase-3-de-benedictis-y-canapino-ganaron-las-series-en-rafaela/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/Canapino-TP-C3-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-22T13:58:19.000Z",
-      "addedAt": "2026-11-22T17:03:18.428Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-la-grilla-de-largada-de-la-penultima-fecha-2026-de-tc2000",
-      "title": "La grilla de largada de la penúltima fecha 2026 de TC2000",
-      "summary": "A la hora 12:35 se pondrá en marcha la competencia en el autódromo \"Hermanos Emiliozzi\" de Olavarría, con Franco Vivian largando primero y Matías Rossi desde el quinto puesto.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/la-grilla-de-largada-de-la-penultima-fecha-2026-de-tc2000/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/261122-TC2000-Olavarria.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-22T11:00:01.000Z",
-      "addedAt": "2026-11-22T17:03:26.773Z",
-      "category": "argentino",
-      "tag": "Franco"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-agustin-canapino-gano-la-final-del-turismo-carretera-en-neuquen-en-una-carrera-accidenta",
       "title": "Agustín Canapino ganó la final del Turismo Carretera en Neuquén en una carrera accidentada",
       "summary": "El Titán de Arrecifes aprovechó el problema que tuvo Matías Rossi y se convirtió en el primer piloto en ganar dos veces en ese autódromo.",
@@ -2743,7 +2743,7 @@
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-22T07:59:18.691Z",
+      "createdAt": "2026-12-22T15:47:10.965Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-la-sorprendente-maniobra-de-colapinto-que-la-formula-1-eligio-como-la-mejor-del-ano-id77",
@@ -2772,36 +2772,6 @@
           "language": "es",
           "publishedAt": "2026-12-19T20:00:56.000Z",
           "addedAt": "2026-12-19T22:00:21.996Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyend",
-          "title": "El posteo de Alpine después del partido de Colapinto en la despedida de Tevez: \"Las leyendas se unen\"",
-          "summary": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyendas-se-unen-id775966.html",
-          "image": "https://media.tycsports.com/files/2026/12/21/1012614/colapinto_862x485.webp?v=1",
-          "body": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto La relación de Franco Colapinto con el fútbol siempre ha sido periférica . Conocido es su fanatismo por Boca y palpable la pasión que despierta en sus seguidores. Por ambas cuestiones se explica su invitación a la emotiva despedida que Carlos Tevez organizó en la Bombonera , en la que disputó diez minutos del segundo tiempo del 7-5 de Boca contra Amigos de Tevez. Entre todo lo que dejó la noche, Alpine se pronunció a través de una postal . Carlitos y Lionel Messi, sus protagonistas .\n\n\"Las leyendas se unen: Franco Colapinto se unió a Lionel Messi y a otras leyendas del deporte en el partido despedida de Carlos Tevez\" , anunció la escudería francesa a través de sus redes sociales. En la foto, el piloto pilarense está de espaldas y abrazado a Tevez, su pareja ofensiva durante el complemento. La Pulga, a la izquierda del Apache, figura cerca de Colapinto como otras veces. El \"10\" los hermana a los tres.\n\n\"Hoy cumplí otro sueño… gracias Carlitos!!!!!! gracias bocaaaaaaa\" , se había manifestado previamente Colapinto, con su efusividad y naturalidad habituales. Misma postal, distinto mensaje. La gratitud por ser habilitado por Messi con un pase filtrado sobre la derecha. Y por acompañar a Tevez en el contragolpe del último gol, del partido y de Carlitos en el Templo.\n\nLa despedida de Tevez fue una fiesta. En ella, además de destacadas figuras y amigos del jugador del pueblo, estuvo presente la lógica comercial . Que Colapinto haya jugado un partido de fútbol se explica desde este factor . Ya nada podrá quitarle este cameo acompañado por Messi",
-          "language": "es",
-          "publishedAt": "2026-12-21T14:43:19.000Z",
-          "addedAt": "2026-12-21T19:29:01.485Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-partido-colapinto-despedida-de-tevez-hoy-cumpli-un-sueno-id775949-html",
-          "title": "Así fue el partido de Colapinto en la despedida de Tevez: la ovación de La Bombonera, el abrazo con Messi y el emotivo posteo",
-          "summary": "El piloto de la Fórmula 1 se bajó de su monoplaza, fue ovacionado por La Bombonera y jugó diez minutos en el partido homenaje a Carlitos. Se asoció bien con Messi y estuvo cerca de convertir un gol.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/partido-colapinto-despedida-de-tevez-hoy-cumpli-un-sueno-id775949.html",
-          "image": "https://media.tycsports.com/files/2026/12/21/1012614/colapinto_862x485.webp?v=1",
-          "body": "El piloto de la Fórmula 1 se bajó de su monoplaza, fue ovacionado por La Bombonera y jugó diez minutos en el partido homenaje a Carlitos. Se asoció bien con Messi y estuvo cerca de convertir un gol.\n\nAgregar a TyC Sports como fuente preferida en Google La chance clara de Colapinto en la despedida de Tevez Franco Colapinto dejó por un rato el mundo de los fierros y cumplió uno de sus grandes sueños: jugar por un rato a ser futbolista profesional, nada menos que en La Bombonera y en la despedida de Carlos Tevez . Apenas puso un pie en el campo de juego, fue ovacionado por los hinchas de Boca y se dio el lujo de tener diez minutos de acción durante el complemento y tirar alguna pared con Lionel Messi.\n\nEl piloto de la Fórmula 1 había fantaseado con que Leo le tirara un caño, pero finalmente fueron compañeros e intercambiaron varias palabras amistosamente mientras rodaba la pelota de un lado al otro . De los pies del crack rosarino nació la chance más clara que tuvo para marcar un gol: como si fuese el circuito de un Gran Premio, el pilarense vio un espacio y empezó a acelerar.\n\nCasi sin darse cuenta, el pase de zurda y de primera de Messi ya estaba en sus pies. Solo tuvo que hacer valer su ritmo atlético y pisar el área grande, aunque llegó con el tanque de reserva y terminó definiendo con un derechazo débil y mordido . Entre risas, a la pasada, Nicolás Burdisso lo felicitó por el pique y estrecharon las manos.\n\nMinutos después, acompañó a Carlitos en un contraataque letal, con el anhelo de que mirara hacia su derecha y tocara al medio . Finalmente, el homenajeado apostó por la acción personal y se despachó con un hat trick. El festejo quedará por siempre en la memoria de Colapinto, que se fundió en un abrazo con el ídolo de Fuerte Apache y con Leo.",
-          "language": "es",
-          "publishedAt": "2026-12-21T12:01:38.000Z",
-          "addedAt": "2026-12-21T19:29:01.457Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2911,6 +2881,21 @@
           "tag": "Franco"
         },
         {
+          "id": "campeones-com-ar-colapinto-ganador-del-olimpia-de-plata-y-fangio-distinguido-con-el-olimpia-infinito",
+          "title": "Colapinto, ganador del Olimpia de Plata y Fangio distinguido con el Olimpia Infinito",
+          "summary": "El pilarense, que este año completó su primera temporada completa dentro de la Fórmula 1 siendo 12°, se quedó con la presea. Por su parte, el quíntuple recibió la distinción en la nueva terna.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/colapinto-ganador-del-olimpia-de-plata-y-fangio-distinguido-con-el-olimpia-infinito/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/09/260905-F1-Colapinto.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-22T13:49:36.000Z",
+          "addedAt": "2026-12-22T15:46:46.774Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
           "id": "www-tycsports-com-automovilismo-el-sorpresivo-ranking-de-mejores-pilotos-de-la-historia-de-f1-el-puesto-de-fangio-y-una-",
           "title": "El sorpresivo ranking de mejores pilotos de la historia de F1: el puesto de Fangio y una increíble ausencia",
           "summary": "Un estudio estadístico de un medio británico ubicó al quíntuple campeón argentino segundo en su ranking histórico solo por detrás de Max Verstappen.",
@@ -3014,70 +2999,40 @@
           "addedAt": "2026-11-26T23:20:15.605Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyend",
+          "title": "El posteo de Alpine después del partido de Colapinto en la despedida de Tevez: \"Las leyendas se unen\"",
+          "summary": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyendas-se-unen-id775966.html",
+          "image": "https://media.tycsports.com/files/2026/12/21/1012614/colapinto_862x485.webp?v=1",
+          "body": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto La relación de Franco Colapinto con el fútbol siempre ha sido periférica . Conocido es su fanatismo por Boca y palpable la pasión que despierta en sus seguidores. Por ambas cuestiones se explica su invitación a la emotiva despedida que Carlos Tevez organizó en la Bombonera , en la que disputó diez minutos del segundo tiempo del 7-5 de Boca contra Amigos de Tevez. Entre todo lo que dejó la noche, Alpine se pronunció a través de una postal . Carlitos y Lionel Messi, sus protagonistas .\n\n\"Las leyendas se unen: Franco Colapinto se unió a Lionel Messi y a otras leyendas del deporte en el partido despedida de Carlos Tevez\" , anunció la escudería francesa a través de sus redes sociales. En la foto, el piloto pilarense está de espaldas y abrazado a Tevez, su pareja ofensiva durante el complemento. La Pulga, a la izquierda del Apache, figura cerca de Colapinto como otras veces. El \"10\" los hermana a los tres.\n\n\"Hoy cumplí otro sueño… gracias Carlitos!!!!!! gracias bocaaaaaaa\" , se había manifestado previamente Colapinto, con su efusividad y naturalidad habituales. Misma postal, distinto mensaje. La gratitud por ser habilitado por Messi con un pase filtrado sobre la derecha. Y por acompañar a Tevez en el contragolpe del último gol, del partido y de Carlitos en el Templo.\n\nLa despedida de Tevez fue una fiesta. En ella, además de destacadas figuras y amigos del jugador del pueblo, estuvo presente la lógica comercial . Que Colapinto haya jugado un partido de fútbol se explica desde este factor . Ya nada podrá quitarle este cameo acompañado por Messi",
+          "language": "es",
+          "publishedAt": "2026-12-21T14:43:19.000Z",
+          "addedAt": "2026-12-21T19:29:01.485Z",
+          "category": "argentino",
+          "tag": "Franco"
         }
       ]
     },
     {
       "page": 2,
-      "createdAt": "2026-12-22T07:59:18.691Z",
+      "createdAt": "2026-12-22T15:47:10.965Z",
       "items": [
         {
-          "id": "www-tycsports-com-automovilismo-el-elogio-de-briatore-para-colapinto-por-el-sexto-puesto-en-las-vegas-id772568-html",
-          "title": "El elogio de Briatore para Colapinto por el sexto puesto en Las Vegas en la F1",
-          "summary": "El jefe ejecutivo de Alpine destacó lo que consiguió el argentino en el Gran Premio en el que sumó ocho puntos e igualó su mejor actuación.",
+          "id": "www-tycsports-com-automovilismo-partido-colapinto-despedida-de-tevez-hoy-cumpli-un-sueno-id775949-html",
+          "title": "Así fue el partido de Colapinto en la despedida de Tevez: la ovación de La Bombonera, el abrazo con Messi y el emotivo posteo",
+          "summary": "El piloto de la Fórmula 1 se bajó de su monoplaza, fue ovacionado por La Bombonera y jugó diez minutos en el partido homenaje a Carlitos. Se asoció bien con Messi y estuvo cerca de convertir un gol.",
           "source": "TyC Sports",
           "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/el-elogio-de-briatore-para-colapinto-por-el-sexto-puesto-en-las-vegas-id772568.html",
-          "image": "https://media.tycsports.com/files/2026/11/22/1006714/briatore_1440x810.webp",
-          "body": "El jefe ejecutivo de Alpine destacó lo que consiguió el argentino en el Gran Premio en el que sumó ocho puntos e igualó su mejor actuación.\n\nBriatore durante el Gran Premio de Las Vegas que resultó muy beneficioso para Alpine (Kym Illman/Getty Images) + Seguinos en Franco Colapinto cerró un gran fin de semana con su sexto puesto en el Gran Premio de Las Vegas , con el que igualó su mejor actuación en su recorrido en la Fórmula 1 . Luego de la carrera, el italiano Flavio Briatore, asesor ejecutivo de Alpine, destacó lo hecho por el piloto argentino y calificó lo suyo como \"un gran trabajo\".\n\n\"Un fantástico resultado de @alpinef1team. Tanto Pierre como Franco hicieron un gran trabajo y condujeron bien en una carrera que requirió mucha precisión y concentración\" , aseguró el italiano minutos después de finalizado el Gran Premio a través de un posteo que publicó en su cuenta de Instagram .\n\n\"Este resultado nos da mucho para ser optimistas y da al equipo algo que celebrar en Enstone después de una dura racha de resultados en la segunda mitad de la temporada \" , agregó luego el jefe de Alpine, feliz por los resultados de sus dos pilotos: con el sexto puesto, Colapinto sumó ocho puntos, mientras que Gasly llegó quinto y cosechó diez unidades .\n\nPor último, Briatore hizo un balance sobre lo que fue la actuación de los dos pilotos en Las Vegas: \"En conjunto, ha sido un fin de semana muy sólido para todo el equipo en Las Vegas y, con 18 puntos sumados, supone también nuestro mejor resultado en lo que va de temporada. ¡Enhorabuena!\" .",
+          "url": "https://www.tycsports.com/automovilismo/partido-colapinto-despedida-de-tevez-hoy-cumpli-un-sueno-id775949.html",
+          "image": "https://media.tycsports.com/files/2026/12/21/1012614/colapinto_862x485.webp?v=1",
+          "body": "El piloto de la Fórmula 1 se bajó de su monoplaza, fue ovacionado por La Bombonera y jugó diez minutos en el partido homenaje a Carlitos. Se asoció bien con Messi y estuvo cerca de convertir un gol.\n\nAgregar a TyC Sports como fuente preferida en Google La chance clara de Colapinto en la despedida de Tevez Franco Colapinto dejó por un rato el mundo de los fierros y cumplió uno de sus grandes sueños: jugar por un rato a ser futbolista profesional, nada menos que en La Bombonera y en la despedida de Carlos Tevez . Apenas puso un pie en el campo de juego, fue ovacionado por los hinchas de Boca y se dio el lujo de tener diez minutos de acción durante el complemento y tirar alguna pared con Lionel Messi.\n\nEl piloto de la Fórmula 1 había fantaseado con que Leo le tirara un caño, pero finalmente fueron compañeros e intercambiaron varias palabras amistosamente mientras rodaba la pelota de un lado al otro . De los pies del crack rosarino nació la chance más clara que tuvo para marcar un gol: como si fuese el circuito de un Gran Premio, el pilarense vio un espacio y empezó a acelerar.\n\nCasi sin darse cuenta, el pase de zurda y de primera de Messi ya estaba en sus pies. Solo tuvo que hacer valer su ritmo atlético y pisar el área grande, aunque llegó con el tanque de reserva y terminó definiendo con un derechazo débil y mordido . Entre risas, a la pasada, Nicolás Burdisso lo felicitó por el pique y estrecharon las manos.\n\nMinutos después, acompañó a Carlitos en un contraataque letal, con el anhelo de que mirara hacia su derecha y tocara al medio . Finalmente, el homenajeado apostó por la acción personal y se despachó con un hat trick. El festejo quedará por siempre en la memoria de Colapinto, que se fundió en un abrazo con el ídolo de Fuerte Apache y con Leo.",
           "language": "es",
-          "publishedAt": "2026-11-22T13:48:49.000Z",
-          "addedAt": "2026-11-22T17:03:16.971Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-franco-colapinto-gp-las-vegas-formula-1-sexto-puesto-id772560-html",
-          "title": "La alegría de Colapinto por su histórico sexto puesto en el GP de Las Vegas de la F1",
-          "summary": "El argentino, que había largado noveno, sumó ocho unidades y repitió su mejor resultado en la Fórmula 1. Además, destacó la competitividad de Alpine y contó qué dificultades atravesó durante la carrera.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/franco-colapinto-gp-las-vegas-formula-1-sexto-puesto-id772560.html",
-          "image": "https://media.tycsports.com/files/2026/11/19/1005989/franco-colapinto_1440x810.webp?v=1",
-          "body": "El argentino, que había largado noveno, sumó ocho unidades y repitió su mejor resultado en la Fórmula 1. Además, destacó la competitividad de Alpine y contó qué dificultades atravesó durante la carrera.\n\nFranco Colapinto se encuentra en el puesto número 12 del Campeonato de Pilotos de la Fórmula 1. (Mark Thompson/Getty Images) + Seguinos en Franco Colapinto finalizó sexto en el Gran Premio de Las Vegas. El argentino largó desde el noveno lugar y repitió su mejor resultado en la Fórmula 1 hasta el momento. Por su parte, Max Verstappen ganó la carrera y el podio lo completaron Lando Norris y Oscar Piastri. Pierre Gasly, su compañero de equipo, culminó la carrera en el quinto puesto. Tras su actuación, el pilarense reveló su alegría por pelear con los de arriba .\n\n“Fue una carrera larga, creo que divertida para los fanáticos, divertida para ver. Lindo haber peleado con los equipos de adelante . Así que nada, contento obviamente con los puntos, contento con el puesto seis y el cinco de Pierre. Muy positivo” , expresó el nacido en Buenos Aires. Igualmente, reconoció que las primeras vueltas no fueron buenas, ya que los neumáticos blandos “no tenían nada de grip” (agarre) y, comparado con el resto, iban “muy mal, bloqueando y patinando mucho”. Colapinto ya había conseguido finalizar sexto en la F1 . Fue en el Gran Premio de Canadá, en Montreal, en mayo de 2026. Ahora, seis meses después, volvió a repetir ese resultado y alcanzó nuevamente su mejor actuación en la categoría. \" Poder adelantar a los McLaren y a los Ferrari es muy divertido para nosotros, y es algo que no podemos hacer muy seguido . Desde Monza no habíamos vuelto a hacerlo y ahora estamos peleando contra ellos. Así que eso fue muy positivo y creo que, después de estas dos últimas carreras difíciles, el equipo se",
-          "language": "es",
-          "publishedAt": "2026-11-22T11:31:11.000Z",
-          "addedAt": "2026-11-22T17:03:16.992Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-f1-horario-y-por-donde-ver-en-vivo-la-carrera-del-gp-de-las-vegas-id772159-html",
-          "title": "F1: Franco Colapinto brilló en Las Vegas y terminó 6° en un GP frenético que ganó Verstappen",
-          "summary": "El argentino tuvo un nivel espectacular durante toda la carrera e igualó su mejor marca en la Fórmula 1, en una carrera que quedó en manos del piloto de Red Bull.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/f1-horario-y-por-donde-ver-en-vivo-la-carrera-del-gp-de-las-vegas-id772159.html",
-          "image": "https://media.tycsports.com/files/2026/11/22/1006685/colapinto_1440x810.webp",
-          "body": "El argentino tuvo un nivel espectacular durante toda la carrera e igualó su mejor marca en la Fórmula 1, en una carrera que quedó en manos del piloto de Red Bull.\n\nColapinto durante el Gran Premio de Las Vegas en el que alcanzó su mejor posición(Clive Rose/Getty Images) + Seguinos en La Fórmula 1 tuvo una de las mejores carreras del año con el Gran Premio de Las Vegas 2026, en el que Max Verstappen (Red Bull) se quedó con un triunfo que se definió en la última vuelta con cuatro pilotos luchando por la victoria. Por otro lado, Franco Colapinto se reencontró con su mejor nivel y, tras largar noveno, culminó sexto sumando ocho puntos en la tabla de pilotos .\n\nLa carrera no dio respiro en ninguna de las 50 vueltas : la largada tuvo a Max Verstappen defendiendo la punta, en primer lugar, de su compañero de equipo Isack Hadjar, aunque un par de vueltas después se sumaría George Russell de Mercedes. Por su parte, Colapinto volvió a salir bien y tocó el sexto luego, pero rápidamente volvió al noveno inicial e incluso llegó a bajar al 11° .\n\nLIGHTS OUT IN VEGAS! WATCH THE RACE START #F1 #LasVegasGP https://t.co/VaZiRYESYD\n\nA partir de ahí, Max se disputó la punta de la carrera constantemente con varios pilotos, y de hecho cinco automovilistas lideraron el GP de Las Vegas en alguna de las 50 vueltas. Tanto Verstappen como Hadjar, Norris, Russell y Antonelli estuvieron delante de todos , pero siempre se terminó imponiendo el tetracampeón del mundo.",
-          "language": "es",
-          "publishedAt": "2026-11-22T10:48:04.000Z",
-          "addedAt": "2026-11-21T08:12:14.878Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-el-nuevo-destino-de-jack-doohan-el-piloto-al-que-franco-colapinto-reemplazo-en-alpine-id",
-          "title": "El nuevo destino de Jack Doohan, el piloto al que Franco Colapinto reemplazó en Alpine",
-          "summary": "El australiano, que durante 2026 fue reserva de Haas, llegó a un acuerdo con Toyota para volver a competir a tiempo completo en Japón.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/el-nuevo-destino-de-jack-doohan-el-piloto-al-que-franco-colapinto-reemplazo-en-alpine-id775851.html",
-          "image": "https://media.tycsports.com/files/2026/12/19/1012319/jack-doohan_1440x810.webp",
-          "body": "El australiano, que durante 2026 fue reserva de Haas, llegó a un acuerdo con Toyota para volver a competir a tiempo completo en Japón.\n\nAgregar a TyC Sports como fuente preferida en Google Jack Doohan fue piloto de reserva de Haas y correrá el campeonato japonés de Super GT. (Clive Mason/Getty Images) Después de una temporada sin un lugar asegurado en la grilla de la Fórmula 1, Jack Doohan tendrá una nueva oportunidad como piloto titular en 2027. El australiano, que perdió su butaca en Alpine a manos de Franco Colapinto, fue confirmado por Toyota para disputar el campeonato japonés de Super GT.\n\nA los 23 años, se incorporará al TR Team SARD para competir en la división GT500, la más importante del certamen. Estará al volante del Toyota GR Supra número 39 y compartirá el vehículo con Yuhi Sekiguchi, quien se consagró campeón de la categoría en 2021. \"Estoy feliz y orgulloso de formar parte del programa de Toyota\", manifestó tras el anuncio de la compañía. El desembarco en territorio asiático le permitirá afrontar una temporada completa por primera vez desde su salida de la máxima categoría del automovilismo.\n\nDoohan había conseguido su ascenso a la Fórmula 1 tras integrar la academia de la escudería francesa y debutar en el cierre de 2024. Sin embargo, apenas disputó seis Grandes Premios en 2025 antes de que la estructura decidiera reemplazarlo por el argentino, quien había llegado desde Williams. Si bien inicialmente el cambio se anunció por cinco fechas, a partir del GP de Emilia-Romaña, Colapinto se mantuvo como compañero de Pierre Gasly durante el resto del campeonato. En enero de 2026, el australiano oficializó su desvinculación de Alpine y posteriormente se incorporó a Haas como reserva.\n\nEn paralelo a sus obligaciones con la escudería estadounidense, el expiloto d",
-          "language": "es",
-          "publishedAt": "2026-12-19T14:31:15.000Z",
-          "addedAt": "2026-12-19T14:42:18.611Z",
+          "publishedAt": "2026-12-21T12:01:38.000Z",
+          "addedAt": "2026-12-21T19:29:01.457Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3217,6 +3172,21 @@
           "tag": "Franco"
         },
         {
+          "id": "www-tycsports-com-automovilismo-el-nuevo-destino-de-jack-doohan-el-piloto-al-que-franco-colapinto-reemplazo-en-alpine-id",
+          "title": "El nuevo destino de Jack Doohan, el piloto al que Franco Colapinto reemplazó en Alpine",
+          "summary": "El australiano, que durante 2026 fue reserva de Haas, llegó a un acuerdo con Toyota para volver a competir a tiempo completo en Japón.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/el-nuevo-destino-de-jack-doohan-el-piloto-al-que-franco-colapinto-reemplazo-en-alpine-id775851.html",
+          "image": "https://media.tycsports.com/files/2026/12/19/1012319/jack-doohan_1440x810.webp",
+          "body": "El australiano, que durante 2026 fue reserva de Haas, llegó a un acuerdo con Toyota para volver a competir a tiempo completo en Japón.\n\nAgregar a TyC Sports como fuente preferida en Google Jack Doohan fue piloto de reserva de Haas y correrá el campeonato japonés de Super GT. (Clive Mason/Getty Images) Después de una temporada sin un lugar asegurado en la grilla de la Fórmula 1, Jack Doohan tendrá una nueva oportunidad como piloto titular en 2027. El australiano, que perdió su butaca en Alpine a manos de Franco Colapinto, fue confirmado por Toyota para disputar el campeonato japonés de Super GT.\n\nA los 23 años, se incorporará al TR Team SARD para competir en la división GT500, la más importante del certamen. Estará al volante del Toyota GR Supra número 39 y compartirá el vehículo con Yuhi Sekiguchi, quien se consagró campeón de la categoría en 2021. \"Estoy feliz y orgulloso de formar parte del programa de Toyota\", manifestó tras el anuncio de la compañía. El desembarco en territorio asiático le permitirá afrontar una temporada completa por primera vez desde su salida de la máxima categoría del automovilismo.\n\nDoohan había conseguido su ascenso a la Fórmula 1 tras integrar la academia de la escudería francesa y debutar en el cierre de 2024. Sin embargo, apenas disputó seis Grandes Premios en 2025 antes de que la estructura decidiera reemplazarlo por el argentino, quien había llegado desde Williams. Si bien inicialmente el cambio se anunció por cinco fechas, a partir del GP de Emilia-Romaña, Colapinto se mantuvo como compañero de Pierre Gasly durante el resto del campeonato. En enero de 2026, el australiano oficializó su desvinculación de Alpine y posteriormente se incorporó a Haas como reserva.\n\nEn paralelo a sus obligaciones con la escudería estadounidense, el expiloto d",
+          "language": "es",
+          "publishedAt": "2026-12-19T14:31:15.000Z",
+          "addedAt": "2026-12-19T14:42:18.611Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
           "id": "www-tycsports-com-automovilismo-fue-campeon-de-la-formula-2-correra-en-indycar-y-suena-con-ser-companero-de-colapinto-id",
           "title": "Fue campeón de la Fórmula 2, correrá en IndyCar y sueña con ser compañero de Colapinto",
           "summary": "Alex Dunne alcanzó la gloria pero no el boleto a la Fórmula 1. Su futuro inmediato estará en los Estados Unidos, pero su cabeza de joven prodigio no pierde la esperanza de llegar a la Máxima de la mano de Alpine.",
@@ -3290,27 +3260,57 @@
           "addedAt": "2026-11-26T14:30:18.741Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-formula-1-franco-colapinto-gp-de-las-vegas-elogio-top-10-power-rankings-id772837-html",
+          "title": "\"Era justo lo que necesitaba\": Colapinto, al top 10 de los Power Rankings de la F1 tras un gran GP de Las Vegas",
+          "summary": "El piloto argentino recibió ocho puntos en los Power Rankings, se metió en el Top 10 y quedó por encima de varios nombres importantes de la categoría.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/formula-1-franco-colapinto-gp-de-las-vegas-elogio-top-10-power-rankings-id772837.html",
+          "image": "https://media.tycsports.com/files/2026/11/23/1006954/franco-colapinto_1440x810.webp",
+          "body": "El piloto argentino recibió ocho puntos en los Power Rankings, se metió en el Top 10 y quedó por encima de varios nombres importantes de la categoría.\n\nFranco Colapinto terminó sexto en el GP de Las Vegas e igualó así su mejor posición histórica en una carrera de la F1 (Clive Mason/Getty Images). + Seguinos en Con su sexto puesto en el Gran Premio de Las Vegas, Franco Colapinto volvió a meterse entre los pilotos destacados de la Fórmula 1 . El argentino recibió una valoración de ocho puntos en los tradicionales Power Rankings de la categoría y se metió en el top 10 del escalafón , por encima de varios nombres destacados.\n\nEl resultado le permitió igualar su mejor actuación histórica en la máxima categoría y volver a figurar entre los diez pilotos más destacados del fin de semana . El reconocimiento llegó de parte de un panel de cinco especialistas de la F1, que califica del 1 al 10 el rendimiento individual de cada competidor, sin tener en cuenta el potencial de su monoplaza.\n\nLos jueces valoraron especialmente su recuperación después de una seguidilla de competencias complicadas . \" Tras una racha complicada de carreras, el fin de semana de Las Vegas fue justo lo que Franco Colapinto necesitaba ”, señalaron en su análisis.\n\nAdemás, destacaron su desempeño durante la clasificación, en la que consiguió acompañar a su compañero de equipo, Pierre Gasly, hasta la Q3 . También mencionaron las dificultades que atravesó con un juego usado de neumáticos blandos durante el primer stint , aunque logró convertir ese escenario en un sexto puesto en la bandera a cuadros.",
+          "language": "es",
+          "publishedAt": "2026-11-24T23:46:11.000Z",
+          "addedAt": "2026-11-25T03:37:21.541Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-mesa-de-campeones",
+          "title": "Esta noche: Mesa de Campeones con el balance del 2026 y el año de Colapinto",
+          "summary": "No te pierdas como cada lunes el programa que reúne a los ganadores de cada fin de semana, con la conducción de Jorge Luis Legnani. Miralo a partir de la hora 21:00 por la señal El Garage TV y en simultáneo por nuestras plataformas audiovisuales.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/mesa-de-campeones/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/11/MESA-DE-CAMPEONES-DICIEMBRE.jpeg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-21T19:06:40.000Z",
+          "addedAt": "2026-12-22T01:44:52.772Z",
+          "category": "argentino",
+          "tag": "Franco"
         }
       ]
     },
     {
       "page": 3,
-      "createdAt": "2026-12-22T07:59:18.691Z",
+      "createdAt": "2026-12-22T15:47:10.965Z",
       "items": [
         {
-          "id": "www-tycsports-com-automovilismo-checo-perez-sancion-formula-1-gp-de-qatar-id772575-html",
-          "title": "Un piloto de F1 recibió una sanción y perderá cinco lugares en el próximo GP de Qatar",
-          "summary": "El mexicano recibió una penalización tras provocar un choque durante la carrera de Las Vegas y tendrá que cumplir el castigo en la próxima fecha del campeonato.",
+          "id": "www-tycsports-com-automovilismo-ferrari-mueve-fichas-y-apunta-a-horner-vasseur-formula-1-red-bull-id776086-html",
+          "title": "El bombazo que prepara Ferrari: inició contactos con un histórico de Red Bull en la Fórmula 1",
+          "summary": "La escudería italiana busca un nuevo jefe de equipo y ya habría mantenido conversaciones con el histórico exdirector de Red Bull, ganador de 14 títulos mundiales.",
           "source": "TyC Sports",
           "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/checo-perez-sancion-formula-1-gp-de-qatar-id772575.html",
-          "image": "https://media.tycsports.com/files/2026/11/22/1006729/checo-perez-_1440x810.webp",
-          "body": "El mexicano recibió una penalización tras provocar un choque durante la carrera de Las Vegas y tendrá que cumplir el castigo en la próxima fecha del campeonato.\n\nCheco Pérez fue sancionado y largará cinco puestos más atrás en Qatar (Rudy Carezzevoli/Getty Images) + Seguinos en Sergio \"Checo\" Pérez, piloto de Cadillac, tendrá que largar cinco posiciones por detrás del lugar que consiga en la clasificación del Gran Premio de Qatar de Fórmula 1 porque fue sancionado por los comisarios deportivos luego de protagonizar un accidente con Rafael Camara, de Haas , durante la carrera en Las Vegas.\n\nEl incidente ocurrió cerca de la mitad de la competencia, cuando el mexicano buscó superar al brasileño en la llegada a la curva 14 . En plena maniobra, la rueda delantera derecha de su monoplaza impactó contra la trasera izquierda de su rival y ambos vehículos terminaron contra las barreras de contención. Las consecuencias fueron diferentes para los protagonistas. Mientras que Camara logró continuar en pista y finalizar en el 16° puesto, Pérez sufrió daños que lo obligaron a abandonar . La situación quedó bajo investigación de las autoridades, que analizaron las responsabilidades de cada corredor.\n\nTras revisar las imágenes y escuchar a los involucrados, los comisarios concluyeron que el piloto de Cadillac no tenía derecho a disputar la posición en ese sector del circuito . Por ese motivo, inicialmente le aplicaron una penalización de diez segundos.\n\nSin embargo, como el mexicano no pudo completar la carrera, el castigo se trasladó a la siguiente fecha del calendario. De esta manera, deberá retroceder cinco lugares en la parrilla de salida del GP de Qatar, independientemente de la posición que obtenga en la clasificación. En el informe oficial, las autoridades fundamentaron su decisió",
+          "url": "https://www.tycsports.com/automovilismo/ferrari-mueve-fichas-y-apunta-a-horner-vasseur-formula-1-red-bull-id776086.html",
+          "image": "https://media.tycsports.com/files/2026/12/22/1012898/christian-horner-y-max-verstappen_416x234.webp?v=1",
+          "body": "La escudería italiana busca un nuevo jefe de equipo y ya habría mantenido conversaciones con el histórico exdirector de Red Bull, ganador de 14 títulos mundiales.\n\nAgregar a TyC Sports como fuente preferida en Google Christian Horner y Max Verstappen. Ferrari inició contactos con Christian Horner para que sea su nuevo jefe de equipo en la Fórmula 1, tras la salida de Frédéric Vasseur. El británico, que viene de conducir a Red Bull durante dos décadas y conquistar 14 títulos mundiales, aparece como uno de los principales candidatos para asumir el cargo de cara a la próxima temporada.\n\nSegún informó el medio italiano Auto Racer, la escudería de Maranello ya mantuvo reuniones con el exdirector de Red Bull. Las conversaciones se encuentran en una etapa inicial y los principales puntos por resolver serían el poder de decisión que tendría Horner dentro de la estructura y la duración de un eventual contrato.\n\nEl interés de Ferrari por el británico no es nuevo. A mediados de 2025, cuando comenzaron a circular las versiones sobre su posible salida de Red Bull, su nombre ya había aparecido como una alternativa para el equipo italiano. Sin embargo, en aquel momento la dirigencia decidió continuar con Vasseur. Horner dejó Red Bull el 9 de julio de 2025, después de 20 años al frente de la escudería. Durante su gestión consiguió seis campeonatos de Constructores y ocho de Pilotos, con Sebastian Vettel y Max Verstappen como protagonistas de dos etapas de dominio en la categoría. Además, fue una pieza clave en la consolidación del equipo desde su llegada a la Fórmula 1 en 2005.\n\nMientras tanto, Ferrari también analiza otras alternativas para ocupar el puesto que quedó vacante tras la salida del francés. Entre los nombres que trascendieron aparecen Massimo Rivola, actual responsable de ",
           "language": "es",
-          "publishedAt": "2026-11-22T15:17:18.000Z",
-          "addedAt": "2026-11-22T17:03:17.168Z",
+          "publishedAt": "2026-12-22T15:27:05.000Z",
+          "addedAt": "2026-12-22T15:46:44.906Z",
           "category": "general",
-          "tag": "Carrera"
+          "tag": "F1"
         },
         {
           "id": "www-tycsports-com-automovilismo-adrian-sutil-de-piloto-de-f1-a-juicio-por-fraude-en-alemania-con-hulkenberg-y-zverev-com",
@@ -3328,21 +3328,6 @@
           "tag": "F1"
         },
         {
-          "id": "campeones-com-ar-general-motors-cuenta-con-un-nuevo-edificio-para-su-division-motores",
-          "title": "General Motors cuenta con un nuevo edificio para su división motores",
-          "summary": "La flamante sede está en Charlotte y allí se realizará el desarrollo de la unidad de potencia para el motor V8 que usará Cadillac en F1 desde 2030.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/general-motors-cuenta-con-un-nuevo-edificio-para-su-division-motores/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261219-F1-GM-Cadillac-F1-sede-motor-V8.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-19T13:30:56.000Z",
-          "addedAt": "2026-12-19T14:42:20.202Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-condenaron-a-un-piloto-amigo-de-mick-schumacher-por-abuso-sexual-contra-una-enfermera-qu",
           "title": "Condenaron a un piloto amigo de Mick Schumacher por abuso sexual contra una enfermera que atendía a la leyenda de la F1",
           "summary": "Joey Mawson, amigo del hijo del siete veces campeón mundial de Fórmula 1, recibió una pena de tres años y medio tras la revisión del fallo inicial.",
@@ -3354,6 +3339,21 @@
           "language": "es",
           "publishedAt": "2026-12-18T17:04:29.000Z",
           "addedAt": "2026-12-18T23:36:56.344Z",
+          "category": "general",
+          "tag": "F1"
+        },
+        {
+          "id": "campeones-com-ar-general-motors-cuenta-con-un-nuevo-edificio-para-su-division-motores",
+          "title": "General Motors cuenta con un nuevo edificio para su división motores",
+          "summary": "La flamante sede está en Charlotte y allí se realizará el desarrollo de la unidad de potencia para el motor V8 que usará Cadillac en F1 desde 2030.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/general-motors-cuenta-con-un-nuevo-edificio-para-su-division-motores/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261219-F1-GM-Cadillac-F1-sede-motor-V8.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-19T13:30:56.000Z",
+          "addedAt": "2026-12-19T14:42:20.202Z",
           "category": "general",
           "tag": "F1"
         },
@@ -3463,6 +3463,21 @@
           "tag": "F1"
         },
         {
+          "id": "www-tycsports-com-automovilismo-checo-perez-sancion-formula-1-gp-de-qatar-id772575-html",
+          "title": "Un piloto de F1 recibió una sanción y perderá cinco lugares en el próximo GP de Qatar",
+          "summary": "El mexicano recibió una penalización tras provocar un choque durante la carrera de Las Vegas y tendrá que cumplir el castigo en la próxima fecha del campeonato.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/checo-perez-sancion-formula-1-gp-de-qatar-id772575.html",
+          "image": "https://media.tycsports.com/files/2026/11/22/1006729/checo-perez-_1440x810.webp",
+          "body": "El mexicano recibió una penalización tras provocar un choque durante la carrera de Las Vegas y tendrá que cumplir el castigo en la próxima fecha del campeonato.\n\nCheco Pérez fue sancionado y largará cinco puestos más atrás en Qatar (Rudy Carezzevoli/Getty Images) + Seguinos en Sergio \"Checo\" Pérez, piloto de Cadillac, tendrá que largar cinco posiciones por detrás del lugar que consiga en la clasificación del Gran Premio de Qatar de Fórmula 1 porque fue sancionado por los comisarios deportivos luego de protagonizar un accidente con Rafael Camara, de Haas , durante la carrera en Las Vegas.\n\nEl incidente ocurrió cerca de la mitad de la competencia, cuando el mexicano buscó superar al brasileño en la llegada a la curva 14 . En plena maniobra, la rueda delantera derecha de su monoplaza impactó contra la trasera izquierda de su rival y ambos vehículos terminaron contra las barreras de contención. Las consecuencias fueron diferentes para los protagonistas. Mientras que Camara logró continuar en pista y finalizar en el 16° puesto, Pérez sufrió daños que lo obligaron a abandonar . La situación quedó bajo investigación de las autoridades, que analizaron las responsabilidades de cada corredor.\n\nTras revisar las imágenes y escuchar a los involucrados, los comisarios concluyeron que el piloto de Cadillac no tenía derecho a disputar la posición en ese sector del circuito . Por ese motivo, inicialmente le aplicaron una penalización de diez segundos.\n\nSin embargo, como el mexicano no pudo completar la carrera, el castigo se trasladó a la siguiente fecha del calendario. De esta manera, deberá retroceder cinco lugares en la parrilla de salida del GP de Qatar, independientemente de la posición que obtenga en la clasificación. En el informe oficial, las autoridades fundamentaron su decisió",
+          "language": "es",
+          "publishedAt": "2026-11-22T15:17:18.000Z",
+          "addedAt": "2026-11-22T17:03:17.168Z",
+          "category": "general",
+          "tag": "Carrera"
+        },
+        {
           "id": "www-tycsports-com-automovilismo-fernando-alonso-bombazo-formula-1-gp-de-mexico-id769666-html",
           "title": "Bronca y sorpresiva confesión de Fernando Alonso en el GP de México de la F1",
           "summary": "El español anticipó que recién volverán a verlo en Brasil, que será el próximo fin de semana, después de que el motor de su Aston Martin fallara y lo obligara a abandonar.",
@@ -3551,7 +3566,13 @@
           "addedAt": "2026-10-25T23:34:59.885Z",
           "category": "general",
           "tag": "Carrera"
-        },
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "createdAt": "2026-12-22T15:47:10.965Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-era-lider-de-la-f1-un-accidente-le-destrozo-las-piernas-y-perdio-el-titulo-la-historia-d",
           "title": "Era líder de la F1, un accidente le destrozó las piernas y perdió el título: la historia de Didier Pironi",
@@ -3566,13 +3587,7 @@
           "addedAt": "2026-10-27T14:45:19.647Z",
           "category": "general",
           "tag": "Clima"
-        }
-      ]
-    },
-    {
-      "page": 4,
-      "createdAt": "2026-12-22T07:59:18.691Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-la-confesion-de-russell-sobre-su-fallida-lucha-con-antonelli-por-ser-campeon-de-la-f1-mi",
           "title": "La confesión de Russell sobre su fallida lucha por ser campeón de la F1: \"Mi visión tuvo altibajos\"",
@@ -3649,66 +3664,6 @@
           "tag": "Carrera"
         },
         {
-          "id": "www-tycsports-com-automovilismo-alerta-en-la-formula-1-aseguran-que-la-escuderia-cadillac-podria-ser-vendida-tras-su-pri",
-          "title": "Alerta en la Fórmula 1: aseguran que la escudería Cadillac podría ser vendida tras su primera temporada",
-          "summary": "Tras una primera campaña donde no sumó punto a falta de cuatro carreras para su conclusión, el accionista mayoritario le puso precio a su porción y ya habría siete candidatos para quedarse con el equipo estadounidense.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/alerta-en-la-formula-1-aseguran-que-la-escuderia-cadillac-podria-ser-vendida-tras-su-primera-temporada-id770222.html",
-          "image": "https://media.tycsports.com/files/2026/11/03/1002597/cadillac-formula-1_1440x810.webp?v=2",
-          "body": "Tras una primera campaña donde no sumó punto a falta de cuatro carreras para su conclusión, el accionista mayoritario le puso precio a su porción y ya habría siete candidatos para quedarse con el equipo estadounidense.\n\nCadillac podría cambiar de dueño tras su primera temporada en la Fórmula 1. (Rudy Carezzevoli/Getty Images) + Seguinos en Cadillac tuvo su esperado debut en la Fórmula 1 durante la temporada 2026 y antes de finalizar su primera campaña surgieron versiones de que el equipo podría ser vendido luego de que el dueño del principal paquete accionario le pusiera precio a la escudería.\n\nSegún Sportico , el empresario estadounidense Mark Walter puso sobre la mesa la posibilidad de vender las acciones correspondientes al grupo TWG Global en una cifra cerca a los tres mil millones de dólares ; un monto exorbitante pero que despertó el interés dentro del mundo del automovilismo.\n\nEl motivo detrás de la posible venta es la reorganización dentro de las inversiones deportivas del grupo empresarial liderado por Mark Walter, que forma parte del consorcio que meses atrás adquirió Los Angeles Lakers por 12.500 millones de dólares . Ante esta gran inversión, Walter vendió sus acciones en Chelsea, las cuales oscilaban un 13%, al accionista mayoritario Clearlake Capital y aseguran que busca desprenderse de Los Angeles Sparks, franquicia de la WNBA.\n\nEl único activo \"intocable\" para el magnate es Los Angeles Dodgers , el equipo de la MLB con el que se consagró campeón en las temporadas 2024 y 2025 siendo una de las franquicias mejores valuados en todos los Estados Unidos.",
-          "language": "es",
-          "publishedAt": "2026-11-03T20:49:06.000Z",
-          "addedAt": "2026-11-04T00:03:29.602Z",
-          "category": "general",
-          "tag": "Carrera"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-formula-1-franco-colapinto-gp-de-las-vegas-elogio-top-10-power-rankings-id772837-html",
-          "title": "\"Era justo lo que necesitaba\": Colapinto, al top 10 de los Power Rankings de la F1 tras un gran GP de Las Vegas",
-          "summary": "El piloto argentino recibió ocho puntos en los Power Rankings, se metió en el Top 10 y quedó por encima de varios nombres importantes de la categoría.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/formula-1-franco-colapinto-gp-de-las-vegas-elogio-top-10-power-rankings-id772837.html",
-          "image": "https://media.tycsports.com/files/2026/11/23/1006954/franco-colapinto_1440x810.webp",
-          "body": "El piloto argentino recibió ocho puntos en los Power Rankings, se metió en el Top 10 y quedó por encima de varios nombres importantes de la categoría.\n\nFranco Colapinto terminó sexto en el GP de Las Vegas e igualó así su mejor posición histórica en una carrera de la F1 (Clive Mason/Getty Images). + Seguinos en Con su sexto puesto en el Gran Premio de Las Vegas, Franco Colapinto volvió a meterse entre los pilotos destacados de la Fórmula 1 . El argentino recibió una valoración de ocho puntos en los tradicionales Power Rankings de la categoría y se metió en el top 10 del escalafón , por encima de varios nombres destacados.\n\nEl resultado le permitió igualar su mejor actuación histórica en la máxima categoría y volver a figurar entre los diez pilotos más destacados del fin de semana . El reconocimiento llegó de parte de un panel de cinco especialistas de la F1, que califica del 1 al 10 el rendimiento individual de cada competidor, sin tener en cuenta el potencial de su monoplaza.\n\nLos jueces valoraron especialmente su recuperación después de una seguidilla de competencias complicadas . \" Tras una racha complicada de carreras, el fin de semana de Las Vegas fue justo lo que Franco Colapinto necesitaba ”, señalaron en su análisis.\n\nAdemás, destacaron su desempeño durante la clasificación, en la que consiguió acompañar a su compañero de equipo, Pierre Gasly, hasta la Q3 . También mencionaron las dificultades que atravesó con un juego usado de neumáticos blandos durante el primer stint , aunque logró convertir ese escenario en un sexto puesto en la bandera a cuadros.",
-          "language": "es",
-          "publishedAt": "2026-11-24T23:46:11.000Z",
-          "addedAt": "2026-11-25T03:37:21.541Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-como-quedo-colapinto-en-el-campeonato-de-la-f1-tras-su-sexto-puesto-en-las-vegas-id77255",
-          "title": "Cómo quedó Colapinto en el campeonato de la F1 tras su sexto puesto en Las Vegas",
-          "summary": "Con su actuación en Estados Unidos, el argentino sumó seis unidades y está metido en la pelea por escalar posiciones en el campeonato. El panorama que le queda de cara al cierre.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/como-quedo-colapinto-en-el-campeonato-de-la-f1-tras-su-sexto-puesto-en-las-vegas-id772559.html",
-          "image": "https://media.tycsports.com/files/2026/11/22/1006686/colapinto_1440x810.webp?v=1",
-          "body": "Con su actuación en Estados Unidos, el argentino sumó seis unidades y está metido en la pelea por escalar posiciones en el campeonato. El panorama que le queda de cara al cierre.\n\nEl argentino sumó ocho puntos gracias a su sexto puesto que lo acercaron a Lindblad (Mark Thompson/Getty Images + Seguinos en Franco Colapinto terminó en el sexto puesto en el Gran Premio de Las Vegas e igualó su mejor posición desde que corre en la Fórmula 1 . Con esto, el argentino de Alpine sumó ocho puntos en el Campeonato del Mundo, en el que la escudería compite por quedarse con el quinto lugar en la tabla de constructores, y se acercó a Arvid Lindblad, su principal competidor.\n\nCon los puntos que consiguió en una gran carrera en la que largó noveno, el pilarense llegó a las 35 unidades en la temporada 2026 y se ubica en el puesto 12 del Campeonato de Pilotos, en el que el italiano Kimi Antonelli, de Mercedes, ya se quedó con el título.\n\nDe esta manera, Colapinto quedó a tres unidades del undécimo lugar que por ahora le corresponde a Lindblad , de Racing Bulls, la escudería con la que Alpine compite cabeza a cabeza por el quinto puesto de Constructores. En Las Vegas, el británico no pudo terminar la carrera.\n\nPor su parte, el francés Pierre Gasly, compañero del argentino, marcha décimo con 52 puntos , ya que este domingo finalizó quinto y cosechó 10 unidades.",
-          "language": "es",
-          "publishedAt": "2026-11-22T11:28:24.000Z",
-          "addedAt": "2026-11-22T17:03:16.850Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-mesa-de-campeones",
-          "title": "Esta noche: Mesa de Campeones con el balance del 2026 y el año de Colapinto",
-          "summary": "No te pierdas como cada lunes el programa que reúne a los ganadores de cada fin de semana, con la conducción de Jorge Luis Legnani. Miralo a partir de la hora 21:00 por la señal El Garage TV y en simultáneo por nuestras plataformas audiovisuales.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/mesa-de-campeones/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/11/MESA-DE-CAMPEONES-DICIEMBRE.jpeg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-21T19:06:40.000Z",
-          "addedAt": "2026-12-22T01:44:52.772Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-la-formula-1-planea-un-historico-cambio-que-podria-afectar-a-alpine-id772633-html",
           "title": "La Fórmula 1 planea un histórico cambio que podría afectar a Alpine",
           "summary": "En las última horas trascendió que la categoría reina del automovilismo a nivel mundial se plantea poner un límite a los fabricantes de motores desde la temporada 2030, situación que podría obligar al equipo de Franco Colapinto a dejar su alianza con Mercedes.",
@@ -3735,21 +3690,6 @@
           "language": "es",
           "publishedAt": "2026-12-02T11:14:26.000Z",
           "addedAt": "2026-12-03T12:54:20.997Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
-          "id": "campeones-com-ar-ricardo-juncos-deja-su-equipo-de-indycar-en-manos-de-brad-hollinger",
-          "title": "Ricardo Juncos deja su equipo de IndyCar en manos de Brad Hollinger",
-          "summary": "El empresario estadounidense asume la propiedad total de la escuadra que el argentino creó en 2003 y que ahora pasará a llamarse Hollinger Motorsport. “Ya compartiré a su debido tiempo lo que viene para mí”, señaló Juncos.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/ricardo-juncos-deja-su-equipo-de-indycar-en-manos-de-brad-hollinger/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Ricardo-Juncos-Hollinger.png",
-          "body": "Omar La Cortiglia, propietario del FF Racing, dio precisiones en Campeones sobre el título que consiguió Gastón Rossi en la Clase «A» del Procar, y que le valió el tricampeonato.",
-          "language": "es",
-          "publishedAt": "2026-12-19T15:40:35.000Z",
-          "addedAt": "2026-12-19T18:52:33.739Z",
           "category": "argentino",
           "tag": "Argentino"
         },
@@ -3842,13 +3782,7 @@
           "addedAt": "2026-12-09T00:20:55.853Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-22T07:59:18.691Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-colapinto-sin-filtro-tras-el-gp-de-abu-dabi-fue-la-peor-largada-del-ano-y-su-balance-de-",
           "title": "Colapinto, sin filtro tras el GP de Abu Dabi: \"Fue la peor largada del año\" y su balance de la temporada",
@@ -3908,7 +3842,13 @@
           "addedAt": "2026-12-04T17:11:45.700Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-22T15:47:10.965Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-y-un-dia-complicado-en-la-primera-jornada-de-practicas-de-abu-dabi-id77",
           "title": "Colapinto y \"un día complicado\" en la primera jornada de prácticas de Abu Dabi",
@@ -3983,6 +3923,21 @@
           "addedAt": "2026-12-04T17:11:50.088Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-ricardo-juncos-deja-su-equipo-de-indycar-en-manos-de-brad-hollinger",
+          "title": "Ricardo Juncos deja su equipo de IndyCar en manos de Brad Hollinger",
+          "summary": "El empresario estadounidense asume la propiedad total de la escuadra que el argentino creó en 2003 y que ahora pasará a llamarse Hollinger Motorsport. “Ya compartiré a su debido tiempo lo que viene para mí”, señaló Juncos.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/ricardo-juncos-deja-su-equipo-de-indycar-en-manos-de-brad-hollinger/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Ricardo-Juncos-Hollinger.png",
+          "body": "Omar La Cortiglia, propietario del FF Racing, dio precisiones en Campeones sobre el título que consiguió Gastón Rossi en la Clase «A» del Procar, y que le valió el tricampeonato.",
+          "language": "es",
+          "publishedAt": "2026-12-19T15:40:35.000Z",
+          "addedAt": "2026-12-19T18:52:33.739Z",
+          "category": "argentino",
+          "tag": "Argentino"
         },
         {
           "id": "campeones-com-ar-fin-de-semana-de-campeones-con-franco-colapinto-en-la-f1-2",
@@ -4101,6 +4056,51 @@
           "language": "es",
           "publishedAt": "2026-12-14T19:51:09.000Z",
           "addedAt": "2026-12-15T07:05:47.964Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-el-elogio-de-briatore-para-colapinto-por-el-sexto-puesto-en-las-vegas-id772568-html",
+          "title": "El elogio de Briatore para Colapinto por el sexto puesto en Las Vegas en la F1",
+          "summary": "El jefe ejecutivo de Alpine destacó lo que consiguió el argentino en el Gran Premio en el que sumó ocho puntos e igualó su mejor actuación.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/el-elogio-de-briatore-para-colapinto-por-el-sexto-puesto-en-las-vegas-id772568.html",
+          "image": "https://media.tycsports.com/files/2026/11/22/1006714/briatore_1440x810.webp",
+          "body": "El jefe ejecutivo de Alpine destacó lo que consiguió el argentino en el Gran Premio en el que sumó ocho puntos e igualó su mejor actuación.\n\nBriatore durante el Gran Premio de Las Vegas que resultó muy beneficioso para Alpine (Kym Illman/Getty Images) + Seguinos en Franco Colapinto cerró un gran fin de semana con su sexto puesto en el Gran Premio de Las Vegas , con el que igualó su mejor actuación en su recorrido en la Fórmula 1 . Luego de la carrera, el italiano Flavio Briatore, asesor ejecutivo de Alpine, destacó lo hecho por el piloto argentino y calificó lo suyo como \"un gran trabajo\".\n\n\"Un fantástico resultado de @alpinef1team. Tanto Pierre como Franco hicieron un gran trabajo y condujeron bien en una carrera que requirió mucha precisión y concentración\" , aseguró el italiano minutos después de finalizado el Gran Premio a través de un posteo que publicó en su cuenta de Instagram .\n\n\"Este resultado nos da mucho para ser optimistas y da al equipo algo que celebrar en Enstone después de una dura racha de resultados en la segunda mitad de la temporada \" , agregó luego el jefe de Alpine, feliz por los resultados de sus dos pilotos: con el sexto puesto, Colapinto sumó ocho puntos, mientras que Gasly llegó quinto y cosechó diez unidades .\n\nPor último, Briatore hizo un balance sobre lo que fue la actuación de los dos pilotos en Las Vegas: \"En conjunto, ha sido un fin de semana muy sólido para todo el equipo en Las Vegas y, con 18 puntos sumados, supone también nuestro mejor resultado en lo que va de temporada. ¡Enhorabuena!\" .",
+          "language": "es",
+          "publishedAt": "2026-11-22T13:48:49.000Z",
+          "addedAt": "2026-11-22T17:03:16.971Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-franco-colapinto-gp-las-vegas-formula-1-sexto-puesto-id772560-html",
+          "title": "La alegría de Colapinto por su histórico sexto puesto en el GP de Las Vegas de la F1",
+          "summary": "El argentino, que había largado noveno, sumó ocho unidades y repitió su mejor resultado en la Fórmula 1. Además, destacó la competitividad de Alpine y contó qué dificultades atravesó durante la carrera.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/franco-colapinto-gp-las-vegas-formula-1-sexto-puesto-id772560.html",
+          "image": "https://media.tycsports.com/files/2026/11/19/1005989/franco-colapinto_1440x810.webp?v=1",
+          "body": "El argentino, que había largado noveno, sumó ocho unidades y repitió su mejor resultado en la Fórmula 1. Además, destacó la competitividad de Alpine y contó qué dificultades atravesó durante la carrera.\n\nFranco Colapinto se encuentra en el puesto número 12 del Campeonato de Pilotos de la Fórmula 1. (Mark Thompson/Getty Images) + Seguinos en Franco Colapinto finalizó sexto en el Gran Premio de Las Vegas. El argentino largó desde el noveno lugar y repitió su mejor resultado en la Fórmula 1 hasta el momento. Por su parte, Max Verstappen ganó la carrera y el podio lo completaron Lando Norris y Oscar Piastri. Pierre Gasly, su compañero de equipo, culminó la carrera en el quinto puesto. Tras su actuación, el pilarense reveló su alegría por pelear con los de arriba .\n\n“Fue una carrera larga, creo que divertida para los fanáticos, divertida para ver. Lindo haber peleado con los equipos de adelante . Así que nada, contento obviamente con los puntos, contento con el puesto seis y el cinco de Pierre. Muy positivo” , expresó el nacido en Buenos Aires. Igualmente, reconoció que las primeras vueltas no fueron buenas, ya que los neumáticos blandos “no tenían nada de grip” (agarre) y, comparado con el resto, iban “muy mal, bloqueando y patinando mucho”. Colapinto ya había conseguido finalizar sexto en la F1 . Fue en el Gran Premio de Canadá, en Montreal, en mayo de 2026. Ahora, seis meses después, volvió a repetir ese resultado y alcanzó nuevamente su mejor actuación en la categoría. \" Poder adelantar a los McLaren y a los Ferrari es muy divertido para nosotros, y es algo que no podemos hacer muy seguido . Desde Monza no habíamos vuelto a hacerlo y ahora estamos peleando contra ellos. Así que eso fue muy positivo y creo que, después de estas dos últimas carreras difíciles, el equipo se",
+          "language": "es",
+          "publishedAt": "2026-11-22T11:31:11.000Z",
+          "addedAt": "2026-11-22T17:03:16.992Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-f1-horario-y-por-donde-ver-en-vivo-la-carrera-del-gp-de-las-vegas-id772159-html",
+          "title": "F1: Franco Colapinto brilló en Las Vegas y terminó 6° en un GP frenético que ganó Verstappen",
+          "summary": "El argentino tuvo un nivel espectacular durante toda la carrera e igualó su mejor marca en la Fórmula 1, en una carrera que quedó en manos del piloto de Red Bull.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/f1-horario-y-por-donde-ver-en-vivo-la-carrera-del-gp-de-las-vegas-id772159.html",
+          "image": "https://media.tycsports.com/files/2026/11/22/1006685/colapinto_1440x810.webp",
+          "body": "El argentino tuvo un nivel espectacular durante toda la carrera e igualó su mejor marca en la Fórmula 1, en una carrera que quedó en manos del piloto de Red Bull.\n\nColapinto durante el Gran Premio de Las Vegas en el que alcanzó su mejor posición(Clive Rose/Getty Images) + Seguinos en La Fórmula 1 tuvo una de las mejores carreras del año con el Gran Premio de Las Vegas 2026, en el que Max Verstappen (Red Bull) se quedó con un triunfo que se definió en la última vuelta con cuatro pilotos luchando por la victoria. Por otro lado, Franco Colapinto se reencontró con su mejor nivel y, tras largar noveno, culminó sexto sumando ocho puntos en la tabla de pilotos .\n\nLa carrera no dio respiro en ninguna de las 50 vueltas : la largada tuvo a Max Verstappen defendiendo la punta, en primer lugar, de su compañero de equipo Isack Hadjar, aunque un par de vueltas después se sumaría George Russell de Mercedes. Por su parte, Colapinto volvió a salir bien y tocó el sexto luego, pero rápidamente volvió al noveno inicial e incluso llegó a bajar al 11° .\n\nLIGHTS OUT IN VEGAS! WATCH THE RACE START #F1 #LasVegasGP https://t.co/VaZiRYESYD\n\nA partir de ahí, Max se disputó la punta de la carrera constantemente con varios pilotos, y de hecho cinco automovilistas lideraron el GP de Las Vegas en alguna de las 50 vueltas. Tanto Verstappen como Hadjar, Norris, Russell y Antonelli estuvieron delante de todos , pero siempre se terminó imponiendo el tetracampeón del mundo.",
+          "language": "es",
+          "publishedAt": "2026-11-22T10:48:04.000Z",
+          "addedAt": "2026-11-21T08:12:14.878Z",
           "category": "argentino",
           "tag": "Franco"
         },
