@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T01:44:50.066Z",
-  "checkedAt": "2026-12-22T01:44:50.066Z",
+  "updatedAt": "2026-12-22T07:59:11.260Z",
+  "checkedAt": "2026-12-22T07:59:11.260Z",
   "pageSize": 18,
   "sources": [
     {
@@ -40,34 +40,19 @@
   },
   "backlog": [
     {
-      "id": "campeones-com-ar-franco-colapinto-dijo-presente-en-la-bombonera",
-      "title": "Franco Colapinto dijo presente en La Bombonera",
-      "summary": "El pilarense comenzó sus vacaciones de la mejor manera: jugando en el partido de despedida de Carlos Tevez junto a Lionel Messi.",
+      "id": "campeones-com-ar-colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi",
+      "title": "Colapinto completó más de 600 Km durante el test de F1 en Abu Dhabi",
+      "summary": "Con los Alpine, el piloto argentino y el italiano Gabriele Minì integraron el Top10 que encabezó McLaren, probando los neumáticos que se usarán en 2027.",
       "source": "Campeones",
       "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/franco-colapinto-dijo-presente-en-la-bombonera/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/FRANCO-COLAPINTO.webp",
+      "url": "https://campeones.com.ar/colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261208-F1-Colapinto-test-Abu-Dhabi.jpg",
       "body": "",
       "language": "es",
-      "publishedAt": "2026-12-20T23:23:15.000Z",
-      "addedAt": "2026-12-21T19:29:04.290Z",
+      "publishedAt": "2026-12-08T13:46:07.000Z",
+      "addedAt": "2026-12-22T07:59:16.351Z",
       "category": "argentino",
       "tag": "Franco"
-    },
-    {
-      "id": "campeones-com-ar-agustin-canapino-decidio-el-numero-que-usara-en-tc",
-      "title": "Agustín Canapino decidió el número que usará en TC | Campeones",
-      "summary": "El Titán lucirá el N°2 por primera vez en su historia en el Turismo Carretera, en lo que será su décimo número distinto.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/agustin-canapino-decidio-el-numero-que-usara-en-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/Canapino-TC-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-21T20:47:16.000Z",
-      "addedAt": "2026-12-22T01:44:52.764Z",
-      "category": "argentino",
-      "tag": "Argentino"
     },
     {
       "id": "campeones-com-ar-la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno",
@@ -216,21 +201,6 @@
       "language": "es",
       "publishedAt": "2026-12-21T21:41:10.000Z",
       "addedAt": "2026-12-22T01:44:52.765Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-los-cambios-deportivos-y-tecnicos-que-se-vienen-en-tc-pick-up",
-      "title": "Los cambios deportivos y técnicos que se vienen en TC Pick Up",
-      "summary": "Rodolfo Di Meglio contó la reunión que hubo entre equipos y la ACTC, para mejorar a la categoría desde varios aspectos. Recuperar inscriptos, mejorar la imagen y más.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-cambios-deportivos-y-tecnicos-que-se-vienen-en-tc-pick-up/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/06/260623-TC-Pick-Up-5ta-fecha.jpeg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-21T15:52:34.000Z",
-      "addedAt": "2026-12-21T19:29:04.779Z",
       "category": "general",
       "tag": "F1"
     },
@@ -473,6 +443,21 @@
       "addedAt": "2026-12-04T08:16:15.706Z",
       "category": "general",
       "tag": "Carrera"
+    },
+    {
+      "id": "campeones-com-ar-los-cambios-deportivos-y-tecnicos-que-se-vienen-en-tc-pick-up",
+      "title": "Los cambios deportivos y técnicos que se vienen en TC Pick Up",
+      "summary": "Rodolfo Di Meglio contó la reunión que hubo entre equipos y la ACTC, para mejorar a la categoría desde varios aspectos. Recuperar inscriptos, mejorar la imagen y más.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-cambios-deportivos-y-tecnicos-que-se-vienen-en-tc-pick-up/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/06/260623-TC-Pick-Up-5ta-fecha.jpeg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-21T15:52:34.000Z",
+      "addedAt": "2026-12-21T19:29:04.779Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "www-tycsports-com-automovilismo-quien-es-julian-santero-el-piloto-mendocino-que-desbanco-a-agustin-canapino-y-volvio-a-s",
@@ -2738,28 +2723,28 @@
       "addedAt": "2026-11-20T11:23:03.662Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "carburando-com-ar-blog-el-plan-de-juan-angel-rosso-para-afianzarse-en-el-tcr-south-america",
+      "title": "El plan de Juan Ángel Rosso para afianzarse en el TCR South America",
+      "summary": "El piloto argentino detalla cómo busca consolidar su vínculo con la marca y escalar en la categoría sudamericana de turismos. Un proyecto técnico…",
+      "source": "Carburando",
+      "sourceLabel": "Carburando",
+      "url": "https://carburando.com.ar/blog/el-plan-de-juan-angel-rosso-para-afianzarse-en-el-tcr-south-america",
+      "image": "https://carburando.com.ar/covers/22/el-plan-de-juan-angel-rosso-para-afianzarse-en-el-tcr-south-23087.webp",
+      "body": "El piloto argentino detalla cómo busca consolidar su vínculo con la marca y escalar en la categoría sudamericana de turismos. Un proyecto técnico y estratégico que apunta a crecer de forma sostenida.\n\nJuan Ángel Rosso encara la temporada 2026 del TCR South America con un objetivo claro: afianzarse definitivamente con la marca que representa y transformar su presencia en la categoría en un proyecto sólido y a largo plazo.\n\nEl cordobés, que ya acumula experiencia en diferentes categorías del automovilismo nacional e internacional, entiende que el TCR es un escalón clave para proyectarse. \"Estamos tratando de afianzarnos con la marca\", explica con la franqueza que lo caracteriza. Esa frase resume una estrategia que va más allá de correr una o dos fechas: se trata de construir una relación técnica y comercial duradera con el equipo y el fabricante.\n\nEn el TCR South America los autos compiten bajo un reglamento técnico basado en el TCR International, con motores turbo de 2.0 litros, tracción delantera y un peso mínimo que ronda los 1.280 kilos según la balanza de performance. Esto obliga a los pilotos y equipos a trabajar muy cerca del fabricante para lograr el setup ideal en cada circuito. Rosso sabe que solo con continuidad se pueden extraer los datos necesarios para evolucionar el paquete.\n\nEl plan pasa por varias patas. Primero, la parte técnica: lograr que el auto se adapte mejor a los trazados sudamericanos, que tienen características muy distintas a los europeos. Segundo, la deportiva: sumar kilómetros y resultados consistentes que permitan pelear por podios y victorias de manera regular. Y tercero, la comercial: fortalecer la imagen de la marca en el mercado argentino y regional, algo que los sponsors valoran especialmente en un contexto económico complejo.",
+      "language": "es",
+      "publishedAt": "2026-09-11T21:20:22.000Z",
+      "addedAt": "2026-12-22T07:59:12.507Z",
+      "category": "argentino",
+      "tag": "Argentino"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-22T01:44:54.732Z",
+      "createdAt": "2026-12-22T07:59:18.691Z",
       "items": [
-        {
-          "id": "www-tycsports-com-automovilismo-el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyend",
-          "title": "El posteo de Alpine después del partido de Colapinto en la despedida de Tevez: \"Las leyendas se unen\"",
-          "summary": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyendas-se-unen-id775966.html",
-          "image": "https://media.tycsports.com/files/2026/12/21/1012614/colapinto_862x485.webp?v=1",
-          "body": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto La relación de Franco Colapinto con el fútbol siempre ha sido periférica . Conocido es su fanatismo por Boca y palpable la pasión que despierta en sus seguidores. Por ambas cuestiones se explica su invitación a la emotiva despedida que Carlos Tevez organizó en la Bombonera , en la que disputó diez minutos del segundo tiempo del 7-5 de Boca contra Amigos de Tevez. Entre todo lo que dejó la noche, Alpine se pronunció a través de una postal . Carlitos y Lionel Messi, sus protagonistas .\n\n\"Las leyendas se unen: Franco Colapinto se unió a Lionel Messi y a otras leyendas del deporte en el partido despedida de Carlos Tevez\" , anunció la escudería francesa a través de sus redes sociales. En la foto, el piloto pilarense está de espaldas y abrazado a Tevez, su pareja ofensiva durante el complemento. La Pulga, a la izquierda del Apache, figura cerca de Colapinto como otras veces. El \"10\" los hermana a los tres.\n\n\"Hoy cumplí otro sueño… gracias Carlitos!!!!!! gracias bocaaaaaaa\" , se había manifestado previamente Colapinto, con su efusividad y naturalidad habituales. Misma postal, distinto mensaje. La gratitud por ser habilitado por Messi con un pase filtrado sobre la derecha. Y por acompañar a Tevez en el contragolpe del último gol, del partido y de Carlitos en el Templo.\n\nLa despedida de Tevez fue una fiesta. En ella, además de destacadas figuras y amigos del jugador del pueblo, estuvo presente la lógica comercial . Que Colapinto haya jugado un partido de fútbol se explica desde este factor . Ya nada podrá quitarle este cameo acompañado por Messi",
-          "language": "es",
-          "publishedAt": "2026-12-21T14:43:19.000Z",
-          "addedAt": "2026-12-21T19:29:01.485Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
         {
           "id": "www-tycsports-com-automovilismo-la-sorprendente-maniobra-de-colapinto-que-la-formula-1-eligio-como-la-mejor-del-ano-id77",
           "title": "La sorprendente maniobra de Colapinto que la Fórmula 1 eligió como la mejor del año",
@@ -2791,19 +2776,19 @@
           "tag": "Franco"
         },
         {
-          "id": "www-tycsports-com-automovilismo-el-sorpresivo-ranking-de-mejores-pilotos-de-la-historia-de-f1-el-puesto-de-fangio-y-una-",
-          "title": "El sorpresivo ranking de mejores pilotos de la historia de F1: el puesto de Fangio y una increíble ausencia",
-          "summary": "Un estudio estadístico de un medio británico ubicó al quíntuple campeón argentino segundo en su ranking histórico solo por detrás de Max Verstappen.",
+          "id": "www-tycsports-com-automovilismo-el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyend",
+          "title": "El posteo de Alpine después del partido de Colapinto en la despedida de Tevez: \"Las leyendas se unen\"",
+          "summary": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.",
           "source": "TyC Sports",
           "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/el-sorpresivo-ranking-de-mejores-pilotos-de-la-historia-de-f1-el-puesto-de-fangio-y-una-increible-ausencia-id776018.html",
-          "image": "https://media.tycsports.com/files/2025/08/01/867877/juan-manuel-fangio-1957-gran-premio-de-alemania_1440x810.webp?v=35",
-          "body": "Un estudio estadístico de un medio británico ubicó al quíntuple campeón argentino segundo en su ranking histórico solo por detrás de Max Verstappen.\n\nAgregar a TyC Sports como fuente preferida en Google Fangio, segundo en el ranking de los mejores pilotos de la historia de un medio británico (Bernard Cahier/Getty Images). Juan Manuel Fangio quedó en el segundo puesto del ranking de los mejores pilotos de la historia de la Fórmula 1 elaborado por un medio británico. El Chueco alcanzó los 2067 puntos y solo fue superado por Max Verstappen, que sumó 2088.\n\nPara armar el Top 10, el medio Planet F1 adaptó el sistema Elo , creado originalmente para el ajedrez. Todos los pilotos arrancaron con 1500 puntos y se fue modificando según sus actuaciones a lo largo de sus carreras. El estudio tuvo en cuenta el rendimiento frente a los compañeros de equipo, la fiabilidad mecánica y las diferencias entre épocas. El de Balcarce consiguió su máxima puntuación en el Gran Premio de Italia de 1957, año en el que ganó su quinto y último título mundial. Además, se mantuvo por encima de los 2000 puntos desde el GP de Bélgica de 1955 hasta su retiro , en Francia 1958.\n\nVerstappen, por su parte, logró su mejor registro en el Gran Premio de Abu Dhabi de 2025. A casi setenta años de su última consagración, Fangio quedó apenas 21 unidades por debajo del neerlandés.\n\nEntre las grandes sorpresas, Ayrton Senna no apareció entre los diez primeros . Según PlanetF1, en la valoración del brasileño incidieron la exigente rivalidad con Alain Prost en McLaren y las diferencias entre sus actuaciones en clasificación y en carrera.",
+          "url": "https://www.tycsports.com/automovilismo/el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyendas-se-unen-id775966.html",
+          "image": "https://media.tycsports.com/files/2026/12/21/1012614/colapinto_862x485.webp?v=1",
+          "body": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto La relación de Franco Colapinto con el fútbol siempre ha sido periférica . Conocido es su fanatismo por Boca y palpable la pasión que despierta en sus seguidores. Por ambas cuestiones se explica su invitación a la emotiva despedida que Carlos Tevez organizó en la Bombonera , en la que disputó diez minutos del segundo tiempo del 7-5 de Boca contra Amigos de Tevez. Entre todo lo que dejó la noche, Alpine se pronunció a través de una postal . Carlitos y Lionel Messi, sus protagonistas .\n\n\"Las leyendas se unen: Franco Colapinto se unió a Lionel Messi y a otras leyendas del deporte en el partido despedida de Carlos Tevez\" , anunció la escudería francesa a través de sus redes sociales. En la foto, el piloto pilarense está de espaldas y abrazado a Tevez, su pareja ofensiva durante el complemento. La Pulga, a la izquierda del Apache, figura cerca de Colapinto como otras veces. El \"10\" los hermana a los tres.\n\n\"Hoy cumplí otro sueño… gracias Carlitos!!!!!! gracias bocaaaaaaa\" , se había manifestado previamente Colapinto, con su efusividad y naturalidad habituales. Misma postal, distinto mensaje. La gratitud por ser habilitado por Messi con un pase filtrado sobre la derecha. Y por acompañar a Tevez en el contragolpe del último gol, del partido y de Carlitos en el Templo.\n\nLa despedida de Tevez fue una fiesta. En ella, además de destacadas figuras y amigos del jugador del pueblo, estuvo presente la lógica comercial . Que Colapinto haya jugado un partido de fútbol se explica desde este factor . Ya nada podrá quitarle este cameo acompañado por Messi",
           "language": "es",
-          "publishedAt": "2026-12-21T19:51:16.000Z",
-          "addedAt": "2026-12-22T01:44:51.146Z",
+          "publishedAt": "2026-12-21T14:43:19.000Z",
+          "addedAt": "2026-12-21T19:29:01.485Z",
           "category": "argentino",
-          "tag": "Argentino"
+          "tag": "Franco"
         },
         {
           "id": "www-tycsports-com-automovilismo-partido-colapinto-despedida-de-tevez-hoy-cumpli-un-sueno-id775949-html",
@@ -2911,21 +2896,6 @@
           "tag": "Franco"
         },
         {
-          "id": "www-tycsports-com-automovilismo-alpine-valoro-impacto-road-show-franco-colapinto-buenos-aires-parte-importante-temporada",
-          "title": "Alpine valoró el impacto del Road Show de Franco Colapinto en Buenos Aires: \"Una parte importante de la temporada\"",
-          "summary": "Guy Martin, director de marketing de la escudería de Fórmula 1, remarcó la importancia de la multitud que acompañó al argentino en la exhibición de abril: \"La oportunidad de mostrar el potencial sin explotar del público latinoamericano\".",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/alpine-valoro-impacto-road-show-franco-colapinto-buenos-aires-parte-importante-temporada-id775343.html",
-          "image": "https://media.tycsports.com/files/2026/12/15/1011611/colapinto-buenos-aires_1440x810.webp",
-          "body": "Guy Martin, director de marketing de la escudería de Fórmula 1, remarcó la importancia de la multitud que acompañó al argentino en la exhibición de abril: \"La oportunidad de mostrar el potencial sin explotar del público latinoamericano\".\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto demostró que Buenos Aires tiene una gran plaza de público paa el regreso de la F1 (Alpine). Con la temporada 2026 terminada, es hora de balances en la Fórmula 1 y para Franco Colapinto hay más buenas que malas tras su primer año completo en la Máxima. Ahora, desde Alpine le reconocieron la impresionante masa de público que fue capaz de mover en Buenos Aires en su Road Show de abril como una muestra de la potencial plaza de aficionados tanto al equipo como a la categoría.\n\nQuien se refirió al suceso fue Guy Martin, director de marketing global de la firma, quien no pudo soslayar las 600 mil personas presentes en el evento. “Los aficionados argentinos se volcaron con el equipo, Franco y la Fórmula 1 y fue fantástico ver tanto apoyo y pasión por este deporte en un país que no ha albergado una carrera en casi 30 años” , le dijo a la revista Sector. “Me di cuenta de lo verdaderamente global que es este deporte y del potencial que tiene en diferentes regiones donde ya existen bases de aficionados\" , remarcó, destacando que por estas latitudes el producto ya está presentado y ampliamente aceptado: \"No hace falta decir ‘¿qué es la Fórmula 1?, ¿quiénes son Alpine y Franco Colapinto?’; el amor y la pasión están ahí, esperando ser recompensados”.\n\nTambién, el directivo elogió la buena voluntad del equipo y los patrocinadores para hacer posible el espectáculo aprovechando el parate por la postergación de la carrera de Baréin y la suspensión de la de Arabia Saudita: “En lugar de tener q",
-          "language": "es",
-          "publishedAt": "2026-12-15T03:07:47.000Z",
-          "addedAt": "2026-12-15T07:05:48.056Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-f1-qatar-gran-premio-grilla-partida-sancion-camara-bortoleto-id773408-html",
           "title": "Sanción y cambio en la grilla de partida para el GP de Qatar de F1: quiénes se beneficiaron",
           "summary": "El brasileño Camara fue penalizado con tres lugares por una \"obstrucción indebida\" a Bortoletto, en la clasificación de este sábado. Colapinto largará 14&ordm; con el Alpine.",
@@ -2939,6 +2909,21 @@
           "addedAt": "2026-11-29T02:38:57.347Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-el-sorpresivo-ranking-de-mejores-pilotos-de-la-historia-de-f1-el-puesto-de-fangio-y-una-",
+          "title": "El sorpresivo ranking de mejores pilotos de la historia de F1: el puesto de Fangio y una increíble ausencia",
+          "summary": "Un estudio estadístico de un medio británico ubicó al quíntuple campeón argentino segundo en su ranking histórico solo por detrás de Max Verstappen.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/el-sorpresivo-ranking-de-mejores-pilotos-de-la-historia-de-f1-el-puesto-de-fangio-y-una-increible-ausencia-id776018.html",
+          "image": "https://media.tycsports.com/files/2025/08/01/867877/juan-manuel-fangio-1957-gran-premio-de-alemania_1440x810.webp?v=35",
+          "body": "Un estudio estadístico de un medio británico ubicó al quíntuple campeón argentino segundo en su ranking histórico solo por detrás de Max Verstappen.\n\nAgregar a TyC Sports como fuente preferida en Google Fangio, segundo en el ranking de los mejores pilotos de la historia de un medio británico (Bernard Cahier/Getty Images). Juan Manuel Fangio quedó en el segundo puesto del ranking de los mejores pilotos de la historia de la Fórmula 1 elaborado por un medio británico. El Chueco alcanzó los 2067 puntos y solo fue superado por Max Verstappen, que sumó 2088.\n\nPara armar el Top 10, el medio Planet F1 adaptó el sistema Elo , creado originalmente para el ajedrez. Todos los pilotos arrancaron con 1500 puntos y se fue modificando según sus actuaciones a lo largo de sus carreras. El estudio tuvo en cuenta el rendimiento frente a los compañeros de equipo, la fiabilidad mecánica y las diferencias entre épocas. El de Balcarce consiguió su máxima puntuación en el Gran Premio de Italia de 1957, año en el que ganó su quinto y último título mundial. Además, se mantuvo por encima de los 2000 puntos desde el GP de Bélgica de 1955 hasta su retiro , en Francia 1958.\n\nVerstappen, por su parte, logró su mejor registro en el Gran Premio de Abu Dhabi de 2025. A casi setenta años de su última consagración, Fangio quedó apenas 21 unidades por debajo del neerlandés.\n\nEntre las grandes sorpresas, Ayrton Senna no apareció entre los diez primeros . Según PlanetF1, en la valoración del brasileño incidieron la exigente rivalidad con Alain Prost en McLaren y las diferencias entre sus actuaciones en clasificación y en carrera.",
+          "language": "es",
+          "publishedAt": "2026-12-21T19:51:16.000Z",
+          "addedAt": "2026-12-22T01:44:51.146Z",
+          "category": "argentino",
+          "tag": "Argentino"
         },
         {
           "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-carrera-de-colapinto-en-el-gp-de-abu-dabi-id774161-html",
@@ -3014,13 +2999,7 @@
           "addedAt": "2026-11-29T19:09:08.298Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "createdAt": "2026-12-22T01:44:54.732Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074-html",
           "title": "Colapinto reveló por qué se subió al avión con el casco de F1 en la mano",
@@ -3035,7 +3014,13 @@
           "addedAt": "2026-11-26T23:20:15.605Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "createdAt": "2026-12-22T07:59:18.691Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-el-elogio-de-briatore-para-colapinto-por-el-sexto-puesto-en-las-vegas-id772568-html",
           "title": "El elogio de Briatore para Colapinto por el sexto puesto en Las Vegas en la F1",
@@ -3232,36 +3217,6 @@
           "tag": "Franco"
         },
         {
-          "id": "www-tycsports-com-automovilismo-la-alegria-de-colapinto-por-la-consagracion-de-boca-antes-del-gran-premio-de-las-vegas-i",
-          "title": "La alegría de Colapinto por la consagración de Boca antes del Gran Premio de Las Vegas",
-          "summary": "Previo al comienzo a las acciones en el trazado urbano en la ciudad estadounidense, el piloto argentino evidenció su felicidad por la obtención de la Copa Sudamericana.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/la-alegria-de-colapinto-por-la-consagracion-de-boca-antes-del-gran-premio-de-las-vegas-id772540.html",
-          "image": "https://media.tycsports.com/files/2026/11/16/1005359/franco-colapinto-alpine_1440x810.webp?v=1",
-          "body": "Previo al comienzo a las acciones en el trazado urbano en la ciudad estadounidense, el piloto argentino evidenció su felicidad por la obtención de la Copa Sudamericana.\n\nFranco Colapinto celebró la consagración de Boca en la Copa Sudamericana antes del Gran Premio de Las Vegas de la Fórmula 1. (Kym Illman/Getty Images) + Seguinos en Franco Colapinto disputará el Gran Premio de Las Vegas de la Fórmula 1 pero antes del comienzo a las acciones expresó su alegría por la consagración de Boca en la Copa Sudamericana 2026 .\n\n\"Estamos como locos, arrancamos bien el día\" , afirmó con una sonrisa de oreja a oreja en diálogo con ESPN al arribar al circuito emplazado en el corazón de la ciudad insignia del estado de Nevada.\n\nTambién el oriundo de Pilar confesó que estuvo atento a las acciones y reiteró su felicidad por el gran comienzo a su jornada, donde buscará cortar su racha de carreras sin poder puntuar en la categoría: \"Sí, lo ví y muy contento. Un buen arranque\" .\n\nSolo quince días atrás el piloto argentino vio el título del Xeneize en la Liga Profesional 2026 desde el mítico circuito Interlagos tras la clasificación del Gran Premio de Brasil, al estar presente con una computadora observando las acciones en el paddock acompañado por Bizarrap y con un puño apretado tras el agónico triunfo sobre Defensa y Justicia.",
-          "language": "es",
-          "publishedAt": "2026-11-22T03:03:07.000Z",
-          "addedAt": "2026-11-22T08:52:26.643Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-mesa-de-campeones",
-          "title": "Esta noche: Mesa de Campeones con el balance del 2026 y el año de Colapinto",
-          "summary": "No te pierdas como cada lunes el programa que reúne a los ganadores de cada fin de semana, con la conducción de Jorge Luis Legnani. Miralo a partir de la hora 21:00 por la señal El Garage TV y en simultáneo por nuestras plataformas audiovisuales.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/mesa-de-campeones/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/11/MESA-DE-CAMPEONES-DICIEMBRE.jpeg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-21T19:06:40.000Z",
-          "addedAt": "2026-12-22T01:44:52.772Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-fue-campeon-de-la-formula-2-correra-en-indycar-y-suena-con-ser-companero-de-colapinto-id",
           "title": "Fue campeón de la Fórmula 2, correrá en IndyCar y sueña con ser compañero de Colapinto",
           "summary": "Alex Dunne alcanzó la gloria pero no el boleto a la Fórmula 1. Su futuro inmediato estará en los Estados Unidos, pero su cabeza de joven prodigio no pierde la esperanza de llegar a la Máxima de la mano de Alpine.",
@@ -3290,12 +3245,57 @@
           "addedAt": "2026-12-09T00:20:55.720Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-abu-dabi-id773850",
+          "title": "F1: Franco Colapinto mejoró su tiempo y terminó 12° en la Práctica Libre 2 del GP de Abu Dabi",
+          "summary": "El argentino disputa la última fecha de la temporada y este viernes terminó 15° en la PL1 y 12° en la PL2.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-abu-dabi-id773850.html",
+          "image": "https://media.tycsports.com/files/2026/12/04/1009465/franco-colapinto_1440x810.webp",
+          "body": "El argentino disputa la última fecha de la temporada y este viernes terminó 15° en la PL1 y 12° en la PL2.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto. (Photo by Ryan Pierse/Getty Images) La Fórmula 1, después del fin de semana en Qatar que terminó con victoria de Kimi Antonelli, disputa la última fecha de la temporada en el Gran Premio de Abu Dabi , que se lleva a cabo en el Circuito Yas Marina, y este viernes se realizaron las Prácticas Libres 1 y 2, donde Franco Colapinto culminó 15° y 12° respectivamente. El sábado desde las 7:30, entrena por última vez en las PL3. Conocé todos los detalles .\n\nTambién podés seguir la cobertura de la Fórmula 1 en vivo por Carburando.com .\n\nEl argentino empezó el fin de semana con un 15° puesto en la Práctica Libre 1. Colapinto giró cinco veces con los neumáticos medios y su mejor tiempo fue de 1:27.583 , mientras que el más rápido fue Max Verstappen (Red Bull) con 1:26.381. Horas más tarde entrenó en la PL2 y allí el piloto de Alpine marcó 1:26:480 mejorando considerablemente con ruedas blandas y terminó 12° .\n\nEste sábado, antes de la clasificación, Colapinto saldrá una última vez a la pista para disputar la Práctica Libre 3, que comenzará a las 7:30 de Argentina.",
+          "language": "es",
+          "publishedAt": "2026-12-05T03:13:14.000Z",
+          "addedAt": "2026-12-03T12:54:20.653Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-formula-1-franco-colapinto-balance-alpine-2026-id774076-html",
+          "title": "Colapinto eligió tres carreras en las que el Alpine \"fue realmente fuerte\" en la F1",
+          "summary": "El piloto de Pilar valoró el crecimiento del equipo en la temporada de la F1, recordó sus mejores actuaciones y explicó cuál será el desafío para el próximo campeonato.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/formula-1-franco-colapinto-balance-alpine-2026-id774076.html",
+          "image": "https://media.tycsports.com/files/2026/11/23/1006954/franco-colapinto_1440x810.webp",
+          "body": "El piloto de Pilar valoró el crecimiento del equipo en la temporada de la F1, recordó sus mejores actuaciones y explicó cuál será el desafío para el próximo campeonato.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto y un balance positivo con Alpine en 2026 (Clive Mason/Getty Images). En la previa del Gran Premio de Abu Dhabi, Franco Colapinto analizó la evolución de Alpine durante la temporada 2026 de la Fórmula 1 y destacó el crecimiento que tuvo la escudería respecto del año anterior. Además, identificó los circuitos en los que el monoplaza alcanzó su mejor rendimiento y remarcó qué aspecto deberán fortalecer.\n\nAl momento de repasar los puntos más altos del campeonato, el piloto de Pilar destacó tres escenarios en particular: Monza, Bakú y Las Vegas . \" Creo que nuestro auto fue realmente fuerte en Monza, Bakú y Las Vegas. Probablemente fueron esos tres circuitos. Pero todavía tenés otras 21 carreras en el año y querés estar luchando con los demás \", explicó.\n\nSegún su análisis, la principal diferencia estuvo vinculada con las características de cada trazado. \" No es que estuviéramos fuera de los puntos en todas las demás, pero hubo una clara diferencia entre esos circuitos de largas rectas y baja carga aerodinámica y el resto del año \", señaló.\n\nEn esa línea, el argentino valoró las oportunidades que tuvo el equipo para acercarse a los puestos de privilegio. \" Tuvimos algunas oportunidades claras de estar muy cerca del podio o de luchar con los equipos de punta, lo cual es muy alentador y muy lindo para nosotros. Para un equipo de la zona media como hemos sido esta temporada, poder luchar tan cerca de un podio es algo muy bueno y una gran motivación \", sostuvo.",
+          "language": "es",
+          "publishedAt": "2026-12-03T21:51:03.000Z",
+          "addedAt": "2026-12-04T08:16:15.429Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-qatar-id772757-ht",
+          "title": "F1: horario y dónde ver en vivo la práctica libre de Colapinto en el GP de Qatar 2026",
+          "summary": "El argentino no pudo superar su 12&ordm; puesto de la primera práctica. Ahora, su actividad continuará con la clasificación.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-qatar-id772757.html",
+          "image": "https://media.tycsports.com/files/2026/11/27/1007902/colapinto-se-ubico-12-en-la-fp1-del-gp-de-qatar_1440x810.webp?v=1",
+          "body": "El argentino no pudo superar su 12º puesto de la primera práctica. Ahora, su actividad continuará con la clasificación.\n\nColapinto, se ubicó 12 en la FP1 del GP de Qatar (Getty Images) + Seguinos en Franco Colapinto finalizó 16º en la tercera práctica libre Gran Premio de Qatar, tras haber conseguido un 15° lugar en la sesión anterior. Pierre Gasly, su compañero, fue 0.535s más rápido en la FP1 y terminó 10°. En el último entrenamiento del sábado, el francés debió finalizó dos puestos por encima del argentino. Mirá también\n\nEn la última sesión de entrenamiento, Colapinto terminó 16°. El argentino marcó 1:25.638 en Lusail y quedó dos puestos por detrás de su compañero de Alpine, Pierre Gasly, que fue 14°. Kimi Antonelli lideró con 1:22.400 y completó el pleno en los entrenamientos antes de la clasificación, prevista para las 15 de Argentina.\n\nEl más rápido del viernes fue el campeón Kimi Antonelli , que firmó una vuelta de 1m23s077 con el Mercedes en la FP2. Por detrás de él se ubicaron su compañero George Russell y Lando Norris, a +0.127s y +0.445s , respectivamente. La sesión fue frenada dos veces con bandera roja: una para limpiar la pista y otra luego del despiste de Gasly.\n\nEl Circuito Internacional de Lusail, ubicado en las afueras de la capital, Doha, donde se corre el Gran Premio de Qatar fue levantado inicialmente para recibir al Moto GP, competencia que desembarcó en 2004. Su construcción se terminó en un año y en 2021 llegó la Fórmula 1 allí. Dos años más tarde se firmó un contrato para que sea habitual sede por diez años, hasta 2033.",
+          "language": "es",
+          "publishedAt": "2026-11-28T17:16:04.000Z",
+          "addedAt": "2026-11-26T14:30:18.741Z",
+          "category": "argentino",
+          "tag": "Franco"
         }
       ]
     },
     {
       "page": 3,
-      "createdAt": "2026-12-22T01:44:54.732Z",
+      "createdAt": "2026-12-22T07:59:18.691Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-checo-perez-sancion-formula-1-gp-de-qatar-id772575-html",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-22T01:44:54.732Z",
+      "createdAt": "2026-12-22T07:59:18.691Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-la-confesion-de-russell-sobre-su-fallida-lucha-con-antonelli-por-ser-campeon-de-la-f1-mi",
@@ -3664,51 +3664,6 @@
           "tag": "Carrera"
         },
         {
-          "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-abu-dabi-id773850",
-          "title": "F1: Franco Colapinto mejoró su tiempo y terminó 12° en la Práctica Libre 2 del GP de Abu Dabi",
-          "summary": "El argentino disputa la última fecha de la temporada y este viernes terminó 15° en la PL1 y 12° en la PL2.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-abu-dabi-id773850.html",
-          "image": "https://media.tycsports.com/files/2026/12/04/1009465/franco-colapinto_1440x810.webp",
-          "body": "El argentino disputa la última fecha de la temporada y este viernes terminó 15° en la PL1 y 12° en la PL2.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto. (Photo by Ryan Pierse/Getty Images) La Fórmula 1, después del fin de semana en Qatar que terminó con victoria de Kimi Antonelli, disputa la última fecha de la temporada en el Gran Premio de Abu Dabi , que se lleva a cabo en el Circuito Yas Marina, y este viernes se realizaron las Prácticas Libres 1 y 2, donde Franco Colapinto culminó 15° y 12° respectivamente. El sábado desde las 7:30, entrena por última vez en las PL3. Conocé todos los detalles .\n\nTambién podés seguir la cobertura de la Fórmula 1 en vivo por Carburando.com .\n\nEl argentino empezó el fin de semana con un 15° puesto en la Práctica Libre 1. Colapinto giró cinco veces con los neumáticos medios y su mejor tiempo fue de 1:27.583 , mientras que el más rápido fue Max Verstappen (Red Bull) con 1:26.381. Horas más tarde entrenó en la PL2 y allí el piloto de Alpine marcó 1:26:480 mejorando considerablemente con ruedas blandas y terminó 12° .\n\nEste sábado, antes de la clasificación, Colapinto saldrá una última vez a la pista para disputar la Práctica Libre 3, que comenzará a las 7:30 de Argentina.",
-          "language": "es",
-          "publishedAt": "2026-12-05T03:13:14.000Z",
-          "addedAt": "2026-12-03T12:54:20.653Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-formula-1-franco-colapinto-balance-alpine-2026-id774076-html",
-          "title": "Colapinto eligió tres carreras en las que el Alpine \"fue realmente fuerte\" en la F1",
-          "summary": "El piloto de Pilar valoró el crecimiento del equipo en la temporada de la F1, recordó sus mejores actuaciones y explicó cuál será el desafío para el próximo campeonato.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/formula-1-franco-colapinto-balance-alpine-2026-id774076.html",
-          "image": "https://media.tycsports.com/files/2026/11/23/1006954/franco-colapinto_1440x810.webp",
-          "body": "El piloto de Pilar valoró el crecimiento del equipo en la temporada de la F1, recordó sus mejores actuaciones y explicó cuál será el desafío para el próximo campeonato.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto y un balance positivo con Alpine en 2026 (Clive Mason/Getty Images). En la previa del Gran Premio de Abu Dhabi, Franco Colapinto analizó la evolución de Alpine durante la temporada 2026 de la Fórmula 1 y destacó el crecimiento que tuvo la escudería respecto del año anterior. Además, identificó los circuitos en los que el monoplaza alcanzó su mejor rendimiento y remarcó qué aspecto deberán fortalecer.\n\nAl momento de repasar los puntos más altos del campeonato, el piloto de Pilar destacó tres escenarios en particular: Monza, Bakú y Las Vegas . \" Creo que nuestro auto fue realmente fuerte en Monza, Bakú y Las Vegas. Probablemente fueron esos tres circuitos. Pero todavía tenés otras 21 carreras en el año y querés estar luchando con los demás \", explicó.\n\nSegún su análisis, la principal diferencia estuvo vinculada con las características de cada trazado. \" No es que estuviéramos fuera de los puntos en todas las demás, pero hubo una clara diferencia entre esos circuitos de largas rectas y baja carga aerodinámica y el resto del año \", señaló.\n\nEn esa línea, el argentino valoró las oportunidades que tuvo el equipo para acercarse a los puestos de privilegio. \" Tuvimos algunas oportunidades claras de estar muy cerca del podio o de luchar con los equipos de punta, lo cual es muy alentador y muy lindo para nosotros. Para un equipo de la zona media como hemos sido esta temporada, poder luchar tan cerca de un podio es algo muy bueno y una gran motivación \", sostuvo.",
-          "language": "es",
-          "publishedAt": "2026-12-03T21:51:03.000Z",
-          "addedAt": "2026-12-04T08:16:15.429Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-qatar-id772757-ht",
-          "title": "F1: horario y dónde ver en vivo la práctica libre de Colapinto en el GP de Qatar 2026",
-          "summary": "El argentino no pudo superar su 12&ordm; puesto de la primera práctica. Ahora, su actividad continuará con la clasificación.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-qatar-id772757.html",
-          "image": "https://media.tycsports.com/files/2026/11/27/1007902/colapinto-se-ubico-12-en-la-fp1-del-gp-de-qatar_1440x810.webp?v=1",
-          "body": "El argentino no pudo superar su 12º puesto de la primera práctica. Ahora, su actividad continuará con la clasificación.\n\nColapinto, se ubicó 12 en la FP1 del GP de Qatar (Getty Images) + Seguinos en Franco Colapinto finalizó 16º en la tercera práctica libre Gran Premio de Qatar, tras haber conseguido un 15° lugar en la sesión anterior. Pierre Gasly, su compañero, fue 0.535s más rápido en la FP1 y terminó 10°. En el último entrenamiento del sábado, el francés debió finalizó dos puestos por encima del argentino. Mirá también\n\nEn la última sesión de entrenamiento, Colapinto terminó 16°. El argentino marcó 1:25.638 en Lusail y quedó dos puestos por detrás de su compañero de Alpine, Pierre Gasly, que fue 14°. Kimi Antonelli lideró con 1:22.400 y completó el pleno en los entrenamientos antes de la clasificación, prevista para las 15 de Argentina.\n\nEl más rápido del viernes fue el campeón Kimi Antonelli , que firmó una vuelta de 1m23s077 con el Mercedes en la FP2. Por detrás de él se ubicaron su compañero George Russell y Lando Norris, a +0.127s y +0.445s , respectivamente. La sesión fue frenada dos veces con bandera roja: una para limpiar la pista y otra luego del despiste de Gasly.\n\nEl Circuito Internacional de Lusail, ubicado en las afueras de la capital, Doha, donde se corre el Gran Premio de Qatar fue levantado inicialmente para recibir al Moto GP, competencia que desembarcó en 2004. Su construcción se terminó en un año y en 2021 llegó la Fórmula 1 allí. Dos años más tarde se firmó un contrato para que sea habitual sede por diez años, hasta 2033.",
-          "language": "es",
-          "publishedAt": "2026-11-28T17:16:04.000Z",
-          "addedAt": "2026-11-26T14:30:18.741Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-formula-1-franco-colapinto-gp-de-las-vegas-elogio-top-10-power-rankings-id772837-html",
           "title": "\"Era justo lo que necesitaba\": Colapinto, al top 10 de los Power Rankings de la F1 tras un gran GP de Las Vegas",
           "summary": "El piloto argentino recibió ocho puntos en los Power Rankings, se metió en el Top 10 y quedó por encima de varios nombres importantes de la categoría.",
@@ -3735,6 +3690,21 @@
           "language": "es",
           "publishedAt": "2026-11-22T11:28:24.000Z",
           "addedAt": "2026-11-22T17:03:16.850Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-mesa-de-campeones",
+          "title": "Esta noche: Mesa de Campeones con el balance del 2026 y el año de Colapinto",
+          "summary": "No te pierdas como cada lunes el programa que reúne a los ganadores de cada fin de semana, con la conducción de Jorge Luis Legnani. Miralo a partir de la hora 21:00 por la señal El Garage TV y en simultáneo por nuestras plataformas audiovisuales.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/mesa-de-campeones/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/11/MESA-DE-CAMPEONES-DICIEMBRE.jpeg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-21T19:06:40.000Z",
+          "addedAt": "2026-12-22T01:44:52.772Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3782,6 +3752,21 @@
           "addedAt": "2026-12-19T18:52:33.739Z",
           "category": "argentino",
           "tag": "Argentino"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-alpine-valoro-impacto-road-show-franco-colapinto-buenos-aires-parte-importante-temporada",
+          "title": "Alpine valoró el impacto del Road Show de Franco Colapinto en Buenos Aires: \"Una parte importante de la temporada\"",
+          "summary": "Guy Martin, director de marketing de la escudería de Fórmula 1, remarcó la importancia de la multitud que acompañó al argentino en la exhibición de abril: \"La oportunidad de mostrar el potencial sin explotar del público latinoamericano\".",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/alpine-valoro-impacto-road-show-franco-colapinto-buenos-aires-parte-importante-temporada-id775343.html",
+          "image": "https://media.tycsports.com/files/2026/12/15/1011611/colapinto-buenos-aires_1440x810.webp",
+          "body": "Guy Martin, director de marketing de la escudería de Fórmula 1, remarcó la importancia de la multitud que acompañó al argentino en la exhibición de abril: \"La oportunidad de mostrar el potencial sin explotar del público latinoamericano\".\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto demostró que Buenos Aires tiene una gran plaza de público paa el regreso de la F1 (Alpine). Con la temporada 2026 terminada, es hora de balances en la Fórmula 1 y para Franco Colapinto hay más buenas que malas tras su primer año completo en la Máxima. Ahora, desde Alpine le reconocieron la impresionante masa de público que fue capaz de mover en Buenos Aires en su Road Show de abril como una muestra de la potencial plaza de aficionados tanto al equipo como a la categoría.\n\nQuien se refirió al suceso fue Guy Martin, director de marketing global de la firma, quien no pudo soslayar las 600 mil personas presentes en el evento. “Los aficionados argentinos se volcaron con el equipo, Franco y la Fórmula 1 y fue fantástico ver tanto apoyo y pasión por este deporte en un país que no ha albergado una carrera en casi 30 años” , le dijo a la revista Sector. “Me di cuenta de lo verdaderamente global que es este deporte y del potencial que tiene en diferentes regiones donde ya existen bases de aficionados\" , remarcó, destacando que por estas latitudes el producto ya está presentado y ampliamente aceptado: \"No hace falta decir ‘¿qué es la Fórmula 1?, ¿quiénes son Alpine y Franco Colapinto?’; el amor y la pasión están ahí, esperando ser recompensados”.\n\nTambién, el directivo elogió la buena voluntad del equipo y los patrocinadores para hacer posible el espectáculo aprovechando el parate por la postergación de la carrera de Baréin y la suspensión de la de Arabia Saudita: “En lugar de tener q",
+          "language": "es",
+          "publishedAt": "2026-12-15T03:07:47.000Z",
+          "addedAt": "2026-12-15T07:05:48.056Z",
+          "category": "argentino",
+          "tag": "Franco"
         },
         {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-kush-maini-alpine-id775314-html",
@@ -3842,13 +3827,7 @@
           "addedAt": "2026-12-10T01:46:23.538Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-22T01:44:54.732Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-colapinto-volvio-a-las-pistas-en-abu-dabi-id774586-html",
           "title": "Franco Colapinto volvió a las pistas en Abu Dabi: sexto puesto y más de 600 kilómetros",
@@ -3863,7 +3842,13 @@
           "addedAt": "2026-12-09T00:20:55.853Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-22T07:59:18.691Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-sin-filtro-tras-el-gp-de-abu-dabi-fue-la-peor-largada-del-ano-y-su-balance-de-",
           "title": "Colapinto, sin filtro tras el GP de Abu Dabi: \"Fue la peor largada del año\" y su balance de la temporada",
@@ -4045,6 +4030,21 @@
           "tag": "Franco"
         },
         {
+          "id": "campeones-com-ar-franco-colapinto-dijo-presente-en-la-bombonera",
+          "title": "Franco Colapinto dijo presente en La Bombonera",
+          "summary": "El pilarense comenzó sus vacaciones de la mejor manera: jugando en el partido de despedida de Carlos Tevez junto a Lionel Messi.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/franco-colapinto-dijo-presente-en-la-bombonera/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/FRANCO-COLAPINTO.webp",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-20T23:23:15.000Z",
+          "addedAt": "2026-12-21T19:29:04.290Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
           "id": "campeones-com-ar-el-campeonato-de-rally-argentino-delineo-la-mitad-de-sus-carreras-en-2027",
           "title": "El campeonato de Rally Argentino delineó la mitad de sus carreras en 2027",
           "summary": "La categoría afrontará su 48.ª temporada y ya cuenta con cinco de las 9 fechas confirmada; su apertura será con la competencia que será válida por certamen sudamericano y test para el futuro Rally de Argentina.",
@@ -4105,17 +4105,17 @@
           "tag": "Franco"
         },
         {
-          "id": "campeones-com-ar-mas-de-medio-millon-de-personas-siguio-al-automovilismo-argentino-en-2026",
-          "title": "Más de medio millón de personas siguió al automovilismo argentino en 2026",
-          "summary": "De acuerdo al relevamiento del equipo Campeones, presente en las principales competencias de la actividad nacional, el TC sigue siendo la categoría con mayor afluencia y que duplica a TN y TC2000.",
+          "id": "campeones-com-ar-agustin-canapino-decidio-el-numero-que-usara-en-tc",
+          "title": "Agustín Canapino decidió el número que usará en TC | Campeones",
+          "summary": "El Titán lucirá el N°2 por primera vez en su historia en el Turismo Carretera, en lo que será su décimo número distinto.",
           "source": "Campeones",
           "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/mas-de-medio-millon-de-personas-siguio-al-automovilismo-argentino-en-2026/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261219-TC-Publico.jpg",
+          "url": "https://campeones.com.ar/agustin-canapino-decidio-el-numero-que-usara-en-tc/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/11/Canapino-TC-2026.jpg",
           "body": "",
           "language": "es",
-          "publishedAt": "2026-12-20T00:31:57.000Z",
-          "addedAt": "2026-12-20T00:48:45.416Z",
+          "publishedAt": "2026-12-21T20:47:16.000Z",
+          "addedAt": "2026-12-22T01:44:52.764Z",
           "category": "argentino",
           "tag": "Argentino"
         }
