@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T15:46:43.837Z",
-  "checkedAt": "2026-12-22T15:46:43.837Z",
+  "updatedAt": "2026-12-22T21:04:22.658Z",
+  "checkedAt": "2026-12-22T21:04:22.658Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,36 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi",
-      "title": "Colapinto completó más de 600 Km durante el test de F1 en Abu Dhabi",
-      "summary": "Con los Alpine, el piloto argentino y el italiano Gabriele Minì integraron el Top10 que encabezó McLaren, probando los neumáticos que se usarán en 2027.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261208-F1-Colapinto-test-Abu-Dhabi.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-08T13:46:07.000Z",
-      "addedAt": "2026-12-22T07:59:16.351Z",
-      "category": "argentino",
-      "tag": "Franco"
-    },
-    {
-      "id": "campeones-com-ar-la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno",
-      "title": "La Pick Up campeona de Canapino ya tiene nuevo dueño",
-      "summary": "Walter Pérez, uno de los titulares del Canning Motorsport, confirmó que la unidad ya está en el equipo de Christian Pereyra, donde desembarcará el arrecifeño desde 2027.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/la-pick-up-campeona-de-canapino-ya-tiene-nuevo-dueno/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Canapino-TCPK-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-16T17:26:37.000Z",
-      "addedAt": "2026-12-21T19:29:11.990Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
     {
       "id": "campeones-com-ar-rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo",
       "title": "RVM Argentina correrá el Dakar 2027 con el piloto que entrena \"con Messi y Ronaldo\"",
@@ -160,36 +130,6 @@
       "tag": "Franco"
     },
     {
-      "id": "campeones-com-ar-mas-cambios-de-equipo-en-el-turismo-carretera",
-      "title": "Más cambios de equipo en el Turismo Carretera | Campeones",
-      "summary": "Continúa el movimiento de pases en el TC. Ahora el que realizó anuncios fue Nicolás Trosset, quien se desvinculó del \"Savino Sport\".",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/mas-cambios-de-equipo-en-el-turismo-carretera/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/08/260813-TC-Trosset.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-22T13:11:12.000Z",
-      "addedAt": "2026-12-22T15:46:46.775Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-los-mejores-de-cada-rubro-en-la-temporada-2026-de-turismo-carretera",
-      "title": "Los mejores de cada rubro en la temporada 2026 de Turismo Carretera",
-      "summary": "Un repaso a los pilotos y marcas con más “poles”, triunfos en series, podios, vueltas en punta, victorias y récords de vuelta en Finales. Además, quiénes fueron los únicos dos que vieron la bandera a cuadros en cada una de las 15 Finales.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-mejores-de-cada-rubro-en-la-temporada-2026-de-turismo-carretera/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Fritzler-Canapino-TC-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-22T12:59:02.000Z",
-      "addedAt": "2026-12-22T15:46:45.746Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
       "id": "campeones-com-ar-tc-pick-up-en-la-plata-werner-no-se-rinde-y-se-impone-en-la-serie",
       "title": "TC Pick Up en La Plata: Werner fue recargado y Santero se llevó la serie",
       "summary": "El piloto oficial Foton había doblegado a Agustín Canapino (Chevrolet S10) en la largada pero resultó penalizado con 4 puestos y el mendocino heredó la victoria con la Ford Ranger del DBG Motorsport. El “Titán” finalmente terminó 2º.",
@@ -218,6 +158,36 @@
       "addedAt": "2026-11-30T10:04:15.228Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-mas-cambios-de-equipo-en-el-turismo-carretera",
+      "title": "Más cambios de equipo en el Turismo Carretera | Campeones",
+      "summary": "Continúa el movimiento de pases en el TC. Ahora el que realizó anuncios fue Nicolás Trosset, quien se desvinculó del \"Savino Sport\".",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/mas-cambios-de-equipo-en-el-turismo-carretera/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/08/260813-TC-Trosset.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-22T13:11:12.000Z",
+      "addedAt": "2026-12-22T15:46:46.775Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-los-mejores-de-cada-rubro-en-la-temporada-2026-de-turismo-carretera",
+      "title": "Los mejores de cada rubro en la temporada 2026 de Turismo Carretera",
+      "summary": "Un repaso a los pilotos y marcas con más “poles”, triunfos en series, podios, vueltas en punta, victorias y récords de vuelta en Finales. Además, quiénes fueron los únicos dos que vieron la bandera a cuadros en cada una de las 15 Finales.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-mejores-de-cada-rubro-en-la-temporada-2026-de-turismo-carretera/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Fritzler-Canapino-TC-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-22T12:59:02.000Z",
+      "addedAt": "2026-12-22T15:46:45.746Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-moto3-morelli-culmino-6-y-perrone-16-en-la-clausura-en-valencia",
@@ -475,21 +445,6 @@
       "tag": "F1"
     },
     {
-      "id": "campeones-com-ar-los-cambios-deportivos-y-tecnicos-que-se-vienen-en-tc-pick-up",
-      "title": "Los cambios deportivos y técnicos que se vienen en TC Pick Up",
-      "summary": "Rodolfo Di Meglio contó la reunión que hubo entre equipos y la ACTC, para mejorar a la categoría desde varios aspectos. Recuperar inscriptos, mejorar la imagen y más.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-cambios-deportivos-y-tecnicos-que-se-vienen-en-tc-pick-up/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/06/260623-TC-Pick-Up-5ta-fecha.jpeg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-21T15:52:34.000Z",
-      "addedAt": "2026-12-21T19:29:04.779Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-quien-es-julian-santero-el-piloto-mendocino-que-desbanco-a-agustin-canapino-y-volvio-a-s",
       "title": "Quién es Julián Santero, el nuevo campeón del TC",
       "summary": "Ganador de la máxima categoría de la ACTC en 2024, el mendocino coronó una campaña de película con la debutante BMW. Su camino sinuoso hacia el bicampeonato.",
@@ -578,21 +533,6 @@
       "addedAt": "2026-11-24T00:08:23.277Z",
       "category": "general",
       "tag": "Carrera"
-    },
-    {
-      "id": "www-tycsports-com-automovilismo-lapidaria-respuesta-verstappen-a-russell-f1-id772589-html",
-      "title": "Lapidaria respuesta de Verstappen a Russell tras ganar el Gran Premio de Las Vegas: “Está muy por debajo de mi nivel”",
-      "summary": "El piloto de Red Bull apuntó contra su rival de Mercedes, quien lo había criticado con dureza luego del toque que protagonizaron en la práctica del viernes. “Habla mucho fuera de la pista”, aseguró el neerlandés.",
-      "source": "TyC Sports",
-      "sourceLabel": "TyC Sports",
-      "url": "https://www.tycsports.com/automovilismo/lapidaria-respuesta-verstappen-a-russell-f1-id772589.html",
-      "image": "https://media.tycsports.com/files/2026/11/22/1006767/vegas_1440x810.webp?v=1",
-      "body": "El piloto de Red Bull apuntó contra su rival de Mercedes, quien lo había criticado con dureza luego del toque que protagonizaron en la práctica del viernes. “Habla mucho fuera de la pista”, aseguró el neerlandés.\n\nMax Verstappen y George Russell protagonizaron un nuevo cruce en el GP de Las Vegas. (Photo by Clive Rose/Getty Images) + Seguinos en Tras quedarse con la victoria en el Gran Premio de Las Vegas de Fórmula 1 , Max Verstappen apuntó contra George Russell, quien sufrió incidente por un error propio a dos vueltas del final y se quedó sin chances de subir al podio. El neerlandés se refirió a las explosivas declaraciones que el británico había tenido contra él durante el fin de semana y dejó en claro que su rival está “muy por debajo” de su nivel.\n\nEl conflicto entre ambos pilotos se originó en la práctica libre 3 del viernes, cuando ambos protagonizaron un toque en pista. Luego de la sesión, el hombre de Mercedes responsabilizó al tetracampeón de Red Bull, quien recibió una advertencia de los comisarios por la maniobra.\n\n\"Lo hace semana tras semana con muchos pilotos y todo el mundo lo acepta. Yo no voy a aceptar que alguien me fastidie de esta manera y luego vaya por ahí como si fuera más importante y superior que todos los demás. Alguien tiene que plantarle cara\" , expresó Russell, visiblemente enojado, por el accionar de su contrincante.\n\nEn la carrera del sábado, ambos largaron desde la primera fila y protagonizaron un entretenido duelo con varios cambios de posiciones , aunque fue siempre Max quien se mostró más dominante. Pero el momento de quiebre ocurrió a dos vueltas del final, cuando Russell intentó adelantar a su compañero de equipo, Kimi Antonelli, bloqueó neumáticos y se golpeó contra el muro. Si bien pudo terminar la carrera, cayó hasta la novena pos",
-      "language": "es",
-      "publishedAt": "2026-11-22T20:04:25.000Z",
-      "addedAt": "2026-11-22T22:24:45.524Z",
-      "category": "general",
-      "tag": "F1"
     },
     {
       "id": "carburando-com-ar-blog-colapinto-no-es-el-unico-dos-pilotos-mas-suman-sanciones-en-la-parrilla",
@@ -1030,19 +970,19 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-en-olavarria-matias-rossi-se-corono-por-septima-vez-campeon-argentino-de-tc2000",
-      "title": "En Olavarría, Matías Rossi se coronó por séptima vez campeón argentino de TC2000",
-      "summary": "El piloto de Toyota Gazoo Racing Argentina se impuso en el autódromo \"Hermanos Emiliozzi\" y así igualó la marca de Juan María Traverso, además de festejar su 12.° título en el automovilismo argentino.",
+      "id": "campeones-com-ar-los-cambios-deportivos-y-tecnicos-que-se-vienen-en-tc-pick-up",
+      "title": "Los cambios deportivos y técnicos que se vienen en TC Pick Up",
+      "summary": "Rodolfo Di Meglio contó la reunión que hubo entre equipos y la ACTC, para mejorar a la categoría desde varios aspectos. Recuperar inscriptos, mejorar la imagen y más.",
       "source": "Campeones",
       "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/en-olavarria-matias-rossi-se-corono-por-septima-vez-campeon-argentino-de-tc2000/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/261122-TC2000-Rossi.jpg",
+      "url": "https://campeones.com.ar/los-cambios-deportivos-y-tecnicos-que-se-vienen-en-tc-pick-up/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/06/260623-TC-Pick-Up-5ta-fecha.jpeg",
       "body": "",
       "language": "es",
-      "publishedAt": "2026-11-22T16:14:21.000Z",
-      "addedAt": "2026-11-22T17:03:17.598Z",
-      "category": "argentino",
-      "tag": "Argentino"
+      "publishedAt": "2026-12-21T15:52:34.000Z",
+      "addedAt": "2026-12-21T19:29:04.779Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-di-meglio-y-la-necesidad-de-encontrar-pilotos-para-el-2027-de-tc",
@@ -1266,21 +1206,6 @@
       "language": "es",
       "publishedAt": "2026-12-15T22:07:28.000Z",
       "addedAt": "2026-12-16T02:54:26.287Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-en-el-arranque-nos-visito-bautista-damiani-el-campeon-de-tc-pista",
-      "title": "En \"El Arranque\" nos visitó Bautista Damiani, el campeón de TC Pista",
-      "summary": "Quien consiguió el título en la segunda división de la ACTC estuvo en los estudios Campeones Media repasando su temporada y contando cómo será su actividad internacional en Europa.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/en-el-arranque-nos-visito-bautista-damiani-el-campeon-de-tc-pista/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261215-TCP-Bautista-Damiani.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-15T16:20:57.000Z",
-      "addedAt": "2026-12-16T02:54:26.540Z",
       "category": "general",
       "tag": "F1"
     },
@@ -2245,21 +2170,6 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-turismo-pista-matias-canapino-es-el-nuevo-campeon-de-la-clase-3",
-      "title": "Turismo Pista: ¡Matías Canapino es el nuevo campeón de la Clase 3!",
-      "summary": "El arrecifeño terminó 2º en Rafaela con el Chevrolet Onix del Febase Performance y consiguió su primer título a nivel nacional. Franco De Benedictis (Toyota Etios) logró su 2ª victoria de la temporada tras una Final que, a diferencia de lo que sucedió con las clases menores del TP, careció de grandes emociones.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/turismo-pista-matias-canapino-es-el-nuevo-campeon-de-la-clase-3/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/Canapino-Victoria-TP-C3-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-22T17:43:55.000Z",
-      "addedAt": "2026-11-22T22:24:46.879Z",
-      "category": "argentino",
-      "tag": "Franco"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-agustin-canapino-gano-la-final-del-turismo-carretera-en-neuquen-en-una-carrera-accidenta",
       "title": "Agustín Canapino ganó la final del Turismo Carretera en Neuquén en una carrera accidentada",
       "summary": "El Titán de Arrecifes aprovechó el problema que tuvo Matías Rossi y se convirtió en el primer piloto en ganar dos veces en ese autódromo.",
@@ -2346,21 +2256,6 @@
       "language": "es",
       "publishedAt": "2026-12-03T20:56:36.000Z",
       "addedAt": "2026-12-04T08:16:17.696Z",
-      "category": "general",
-      "tag": "Carrera"
-    },
-    {
-      "id": "campeones-com-ar-bernardo-llaver-grito-campeon-en-el-turismo-carretera-2000",
-      "title": "Bernardo Llaver gritó campeón en el Turismo Carretera 2000 | Campeones",
-      "summary": "El mendocino llegó tercero en un final vibrante en Rafaela. Con el Honda Civic del Coiro Competición, dominó durante gran parte del año y se alzó con un primera corona a nivel nacional. Mario Valle ganó la carrera tras una sanción al campeón y a Humberto Krujoski.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/bernardo-llaver-grito-campeon-en-el-turismo-carretera-2000/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/05/Llaver-TurCar2000-2026-1.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-22T16:53:51.000Z",
-      "addedAt": "2026-12-16T02:54:30.208Z",
       "category": "general",
       "tag": "Carrera"
     },
@@ -2498,6 +2393,21 @@
       "addedAt": "2026-11-21T21:44:49.543Z",
       "category": "argentino",
       "tag": "Franco"
+    },
+    {
+      "id": "campeones-com-ar-en-el-arranque-nos-visito-bautista-damiani-el-campeon-de-tc-pista",
+      "title": "En \"El Arranque\" nos visitó Bautista Damiani, el campeón de TC Pista",
+      "summary": "Quien consiguió el título en la segunda división de la ACTC estuvo en los estudios Campeones Media repasando su temporada y contando cómo será su actividad internacional en Europa.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/en-el-arranque-nos-visito-bautista-damiani-el-campeon-de-tc-pista/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261215-TCP-Bautista-Damiani.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-15T16:20:57.000Z",
+      "addedAt": "2026-12-16T02:54:26.540Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-calendario-2027-de-turismo-carretera-y-categorias-fiscalizadas-por-actc",
@@ -2695,6 +2605,21 @@
       "tag": "F1"
     },
     {
+      "id": "www-tycsports-com-automovilismo-lapidaria-respuesta-verstappen-a-russell-f1-id772589-html",
+      "title": "Lapidaria respuesta de Verstappen a Russell tras ganar el Gran Premio de Las Vegas: “Está muy por debajo de mi nivel”",
+      "summary": "El piloto de Red Bull apuntó contra su rival de Mercedes, quien lo había criticado con dureza luego del toque que protagonizaron en la práctica del viernes. “Habla mucho fuera de la pista”, aseguró el neerlandés.",
+      "source": "TyC Sports",
+      "sourceLabel": "TyC Sports",
+      "url": "https://www.tycsports.com/automovilismo/lapidaria-respuesta-verstappen-a-russell-f1-id772589.html",
+      "image": "https://media.tycsports.com/files/2026/11/22/1006767/vegas_1440x810.webp?v=1",
+      "body": "El piloto de Red Bull apuntó contra su rival de Mercedes, quien lo había criticado con dureza luego del toque que protagonizaron en la práctica del viernes. “Habla mucho fuera de la pista”, aseguró el neerlandés.\n\nMax Verstappen y George Russell protagonizaron un nuevo cruce en el GP de Las Vegas. (Photo by Clive Rose/Getty Images) + Seguinos en Tras quedarse con la victoria en el Gran Premio de Las Vegas de Fórmula 1 , Max Verstappen apuntó contra George Russell, quien sufrió incidente por un error propio a dos vueltas del final y se quedó sin chances de subir al podio. El neerlandés se refirió a las explosivas declaraciones que el británico había tenido contra él durante el fin de semana y dejó en claro que su rival está “muy por debajo” de su nivel.\n\nEl conflicto entre ambos pilotos se originó en la práctica libre 3 del viernes, cuando ambos protagonizaron un toque en pista. Luego de la sesión, el hombre de Mercedes responsabilizó al tetracampeón de Red Bull, quien recibió una advertencia de los comisarios por la maniobra.\n\n\"Lo hace semana tras semana con muchos pilotos y todo el mundo lo acepta. Yo no voy a aceptar que alguien me fastidie de esta manera y luego vaya por ahí como si fuera más importante y superior que todos los demás. Alguien tiene que plantarle cara\" , expresó Russell, visiblemente enojado, por el accionar de su contrincante.\n\nEn la carrera del sábado, ambos largaron desde la primera fila y protagonizaron un entretenido duelo con varios cambios de posiciones , aunque fue siempre Max quien se mostró más dominante. Pero el momento de quiebre ocurrió a dos vueltas del final, cuando Russell intentó adelantar a su compañero de equipo, Kimi Antonelli, bloqueó neumáticos y se golpeó contra el muro. Si bien pudo terminar la carrera, cayó hasta la novena pos",
+      "language": "es",
+      "publishedAt": "2026-11-22T20:04:25.000Z",
+      "addedAt": "2026-11-22T22:24:45.524Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
       "id": "www-tycsports-com-automovilismo-sorpresa-en-la-f1-cinco-pilotos-fueron-sancionados-antes-de-la-qualy-del-gp-de-las-vegas",
       "title": "Sorpresa en la F1: cinco pilotos fueron sancionados antes de la qualy del GP de Las Vegas",
       "summary": "Oliver Bearman, Carlos Sainz, Oscar Piastri, Kimi Antonelli y Lance Stroll fueron penalizados por modificaciones en sus monoplazas.",
@@ -2708,6 +2633,21 @@
       "addedAt": "2026-11-20T19:11:07.766Z",
       "category": "general",
       "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-en-olavarria-matias-rossi-se-corono-por-septima-vez-campeon-argentino-de-tc2000",
+      "title": "En Olavarría, Matías Rossi se coronó por séptima vez campeón argentino de TC2000",
+      "summary": "El piloto de Toyota Gazoo Racing Argentina se impuso en el autódromo \"Hermanos Emiliozzi\" y así igualó la marca de Juan María Traverso, además de festejar su 12.° título en el automovilismo argentino.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/en-olavarria-matias-rossi-se-corono-por-septima-vez-campeon-argentino-de-tc2000/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/261122-TC2000-Rossi.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-22T16:14:21.000Z",
+      "addedAt": "2026-11-22T17:03:17.598Z",
+      "category": "argentino",
+      "tag": "Argentino"
     },
     {
       "id": "campeones-com-ar-girolami-clasifico-5-en-macao-donde-urrutia-marco-la-pole-del-tcr-world-tour",
@@ -2738,12 +2678,72 @@
       "addedAt": "2026-12-22T07:59:12.507Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "carburando-com-ar-blog-la-mentalidad-de-ignacio-fain-estas-cinco-carreras-uno-las-encara-a-todo",
+      "title": "La mentalidad de Ignacio Faín: “Estas cinco carreras uno las encara a todo o nada”",
+      "summary": "El piloto de Junín debuta en la Copa de Oro del Turismo Carretera y explica cómo cambia el chip cuando llega la fase decisiva del campeonato. Análisis…",
+      "source": "Carburando",
+      "sourceLabel": "Carburando",
+      "url": "https://carburando.com.ar/blog/la-mentalidad-de-ignacio-fain-estas-cinco-carreras-uno-las-encara-a-todo",
+      "image": "https://carburando.com.ar/covers/22/la-mentalidad-de-ignacio-fain-estas-cinco-carreras-uno-las-e-23080.webp",
+      "body": "El piloto de Junín debuta en la Copa de Oro del Turismo Carretera y explica cómo cambia el chip cuando llega la fase decisiva del campeonato. Análisis de su preparación y objetivos para las cinco finales.\n\nIgnacio Faín encara su primera Copa de Oro del Turismo Carretera con la convicción de que las cinco carreras finales se disputan de manera distinta al resto del año. “Estas cinco carreras uno las encara a todo o nada”, afirma el piloto de Junín, que clasificó a la instancia decisiva tras una temporada regular sólida con el Chevrolet del equipo de José Savino.\n\nEn el TC, la Copa de Oro representa el momento donde el campeonato se reinicia con un nuevo formato. Los doce clasificados llegan con el puntaje reseteado y solo cuentan los puntos que se sumen en las cinco fechas restantes. Esa particularidad obliga a cambiar la mentalidad: ya no alcanza con sumar de a poco, hay que ir por las victorias o al menos por podios consistentes si se quiere pelear el título.\n\nFaín llega con experiencia acumulada en la categoría, pero reconoce que debutar en la Copa implica un salto. Durante la fase regular se prioriza la regularidad, evitar abandonos y acumular la mayor cantidad de puntos posible para entrar entre los doce. Una vez adentro, el enfoque pasa a ser más agresivo. “Hay que tener el auto para pelear adelante todas las fechas y no cometer errores”, explica.\n\nDesde el punto de vista técnico, su equipo trabajó en la puesta a punto pensando en circuitos que se vienen: mezcla de autódromos rápidos y semipermanentes donde el grip y la confiabilidad del motor V8 serán claves. El Chevrolet ya demostró velocidad en varias carreras, pero ahora la exigencia es mantener ese nivel sin fisuras durante las cinco finales.",
+      "language": "es",
+      "publishedAt": "2026-09-11T20:50:23.000Z",
+      "addedAt": "2026-12-22T21:04:23.977Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-newey-apela-a-cambios-en-la-suspension-del-nuevo-aston-martin-de-f1",
+      "title": "Newey apela a cambios en la suspensión del nuevo Aston Martin de F1",
+      "summary": "El exitoso ingeniero inglés y actualmente accionista del equipo que pertenece a Lawrence Stroll, utilizará el sistema \"Pull -rod\" como lo hizo en su etapa de Red Bull.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/newey-apela-a-cambios-en-la-suspension-del-nuevo-aston-martin-de-f1/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261210-F1-Newey-Aston-Martin.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-11T13:00:06.000Z",
+      "addedAt": "2026-12-22T21:04:29.181Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-turismo-pista-matias-canapino-es-el-nuevo-campeon-de-la-clase-3",
+      "title": "Turismo Pista: ¡Matías Canapino es el nuevo campeón de la Clase 3!",
+      "summary": "El arrecifeño terminó 2º en Rafaela con el Chevrolet Onix del Febase Performance y consiguió su primer título a nivel nacional. Franco De Benedictis (Toyota Etios) logró su 2ª victoria de la temporada tras una Final que, a diferencia de lo que sucedió con las clases menores del TP, careció de grandes emociones.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/turismo-pista-matias-canapino-es-el-nuevo-campeon-de-la-clase-3/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/Canapino-Victoria-TP-C3-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-22T17:43:55.000Z",
+      "addedAt": "2026-11-22T22:24:46.879Z",
+      "category": "argentino",
+      "tag": "Franco"
+    },
+    {
+      "id": "campeones-com-ar-tcr-world-tour-girolami-se-ubico-6-en-las-practicas-de-macao",
+      "title": "TCR World Tour: Girolami se ubicó 6.° en las prácticas de Macao",
+      "summary": "A bordo de un Hyundai, el piloto cordobés cumplió con las primeras sesiones cronometradas en donde el más veloz fue el uruguayo Urrutia.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/tcr-world-tour-girolami-se-ubico-6-en-las-practicas-de-macao/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/261119-TCRWT-Girolami-Macao-Hyundai.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-19T11:50:01.000Z",
+      "addedAt": "2026-12-22T21:04:29.455Z",
+      "category": "argentino",
+      "tag": "Argentino"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-22T15:47:10.965Z",
+      "createdAt": "2026-12-22T21:04:34.988Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-la-sorprendente-maniobra-de-colapinto-que-la-formula-1-eligio-como-la-mejor-del-ano-id77",
@@ -2881,36 +2881,6 @@
           "tag": "Franco"
         },
         {
-          "id": "campeones-com-ar-colapinto-ganador-del-olimpia-de-plata-y-fangio-distinguido-con-el-olimpia-infinito",
-          "title": "Colapinto, ganador del Olimpia de Plata y Fangio distinguido con el Olimpia Infinito",
-          "summary": "El pilarense, que este año completó su primera temporada completa dentro de la Fórmula 1 siendo 12°, se quedó con la presea. Por su parte, el quíntuple recibió la distinción en la nueva terna.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/colapinto-ganador-del-olimpia-de-plata-y-fangio-distinguido-con-el-olimpia-infinito/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/09/260905-F1-Colapinto.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-22T13:49:36.000Z",
-          "addedAt": "2026-12-22T15:46:46.774Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-el-sorpresivo-ranking-de-mejores-pilotos-de-la-historia-de-f1-el-puesto-de-fangio-y-una-",
-          "title": "El sorpresivo ranking de mejores pilotos de la historia de F1: el puesto de Fangio y una increíble ausencia",
-          "summary": "Un estudio estadístico de un medio británico ubicó al quíntuple campeón argentino segundo en su ranking histórico solo por detrás de Max Verstappen.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/el-sorpresivo-ranking-de-mejores-pilotos-de-la-historia-de-f1-el-puesto-de-fangio-y-una-increible-ausencia-id776018.html",
-          "image": "https://media.tycsports.com/files/2025/08/01/867877/juan-manuel-fangio-1957-gran-premio-de-alemania_1440x810.webp?v=35",
-          "body": "Un estudio estadístico de un medio británico ubicó al quíntuple campeón argentino segundo en su ranking histórico solo por detrás de Max Verstappen.\n\nAgregar a TyC Sports como fuente preferida en Google Fangio, segundo en el ranking de los mejores pilotos de la historia de un medio británico (Bernard Cahier/Getty Images). Juan Manuel Fangio quedó en el segundo puesto del ranking de los mejores pilotos de la historia de la Fórmula 1 elaborado por un medio británico. El Chueco alcanzó los 2067 puntos y solo fue superado por Max Verstappen, que sumó 2088.\n\nPara armar el Top 10, el medio Planet F1 adaptó el sistema Elo , creado originalmente para el ajedrez. Todos los pilotos arrancaron con 1500 puntos y se fue modificando según sus actuaciones a lo largo de sus carreras. El estudio tuvo en cuenta el rendimiento frente a los compañeros de equipo, la fiabilidad mecánica y las diferencias entre épocas. El de Balcarce consiguió su máxima puntuación en el Gran Premio de Italia de 1957, año en el que ganó su quinto y último título mundial. Además, se mantuvo por encima de los 2000 puntos desde el GP de Bélgica de 1955 hasta su retiro , en Francia 1958.\n\nVerstappen, por su parte, logró su mejor registro en el Gran Premio de Abu Dhabi de 2025. A casi setenta años de su última consagración, Fangio quedó apenas 21 unidades por debajo del neerlandés.\n\nEntre las grandes sorpresas, Ayrton Senna no apareció entre los diez primeros . Según PlanetF1, en la valoración del brasileño incidieron la exigente rivalidad con Alain Prost en McLaren y las diferencias entre sus actuaciones en clasificación y en carrera.",
-          "language": "es",
-          "publishedAt": "2026-12-21T19:51:16.000Z",
-          "addedAt": "2026-12-22T01:44:51.146Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-carrera-de-colapinto-en-el-gp-de-abu-dabi-id774161-html",
           "title": "F1: Franco Colapinto cerró el 2026 con un 11° puesto en el GP de Abu Dabi que ganó Max Verstappen",
           "summary": "El argentino no pudo recuperarse de una mala largada y culminó la temporada al borde de la zona de puntos. Por su parte, el piloto de Red Bull brilló en la última carrera del año y se quedó con la victoria.",
@@ -3014,13 +2984,7 @@
           "addedAt": "2026-12-21T19:29:01.485Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "createdAt": "2026-12-22T15:47:10.965Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-partido-colapinto-despedida-de-tevez-hoy-cumpli-un-sueno-id775949-html",
           "title": "Así fue el partido de Colapinto en la despedida de Tevez: la ovación de La Bombonera, el abrazo con Messi y el emotivo posteo",
@@ -3050,7 +3014,13 @@
           "addedAt": "2026-12-12T01:25:07.565Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "createdAt": "2026-12-22T21:04:34.988Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-emocionante-intercambio-colapinto-y-su-ingeniero-de-alpine-tras-el-gp-de-abu-dabi-me-has",
           "title": "Emocionante diálogo entre Colapinto y su ingeniero de Alpine tras el GP de Abu Dabi: “Me has...”",
@@ -3172,6 +3142,21 @@
           "tag": "Franco"
         },
         {
+          "id": "campeones-com-ar-colapinto-ganador-del-olimpia-de-plata-y-fangio-distinguido-con-el-olimpia-infinito",
+          "title": "Colapinto, ganador del Olimpia de Plata y Fangio distinguido con el Olimpia Infinito",
+          "summary": "El pilarense, que este año completó su primera temporada completa dentro de la Fórmula 1 siendo 12°, se quedó con la presea. Por su parte, el quíntuple recibió la distinción en la nueva terna.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/colapinto-ganador-del-olimpia-de-plata-y-fangio-distinguido-con-el-olimpia-infinito/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/09/260905-F1-Colapinto.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-22T13:49:36.000Z",
+          "addedAt": "2026-12-22T15:46:46.774Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
           "id": "www-tycsports-com-automovilismo-el-nuevo-destino-de-jack-doohan-el-piloto-al-que-franco-colapinto-reemplazo-en-alpine-id",
           "title": "El nuevo destino de Jack Doohan, el piloto al que Franco Colapinto reemplazó en Alpine",
           "summary": "El australiano, que durante 2026 fue reserva de Haas, llegó a un acuerdo con Toyota para volver a competir a tiempo completo en Japón.",
@@ -3200,6 +3185,21 @@
           "addedAt": "2026-12-18T15:42:04.739Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-el-sorpresivo-ranking-de-mejores-pilotos-de-la-historia-de-f1-el-puesto-de-fangio-y-una-",
+          "title": "El sorpresivo ranking de mejores pilotos de la historia de F1: el puesto de Fangio y una increíble ausencia",
+          "summary": "Un estudio estadístico de un medio británico ubicó al quíntuple campeón argentino segundo en su ranking histórico solo por detrás de Max Verstappen.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/el-sorpresivo-ranking-de-mejores-pilotos-de-la-historia-de-f1-el-puesto-de-fangio-y-una-increible-ausencia-id776018.html",
+          "image": "https://media.tycsports.com/files/2025/08/01/867877/juan-manuel-fangio-1957-gran-premio-de-alemania_1440x810.webp?v=35",
+          "body": "Un estudio estadístico de un medio británico ubicó al quíntuple campeón argentino segundo en su ranking histórico solo por detrás de Max Verstappen.\n\nAgregar a TyC Sports como fuente preferida en Google Fangio, segundo en el ranking de los mejores pilotos de la historia de un medio británico (Bernard Cahier/Getty Images). Juan Manuel Fangio quedó en el segundo puesto del ranking de los mejores pilotos de la historia de la Fórmula 1 elaborado por un medio británico. El Chueco alcanzó los 2067 puntos y solo fue superado por Max Verstappen, que sumó 2088.\n\nPara armar el Top 10, el medio Planet F1 adaptó el sistema Elo , creado originalmente para el ajedrez. Todos los pilotos arrancaron con 1500 puntos y se fue modificando según sus actuaciones a lo largo de sus carreras. El estudio tuvo en cuenta el rendimiento frente a los compañeros de equipo, la fiabilidad mecánica y las diferencias entre épocas. El de Balcarce consiguió su máxima puntuación en el Gran Premio de Italia de 1957, año en el que ganó su quinto y último título mundial. Además, se mantuvo por encima de los 2000 puntos desde el GP de Bélgica de 1955 hasta su retiro , en Francia 1958.\n\nVerstappen, por su parte, logró su mejor registro en el Gran Premio de Abu Dhabi de 2025. A casi setenta años de su última consagración, Fangio quedó apenas 21 unidades por debajo del neerlandés.\n\nEntre las grandes sorpresas, Ayrton Senna no apareció entre los diez primeros . Según PlanetF1, en la valoración del brasileño incidieron la exigente rivalidad con Alain Prost en McLaren y las diferencias entre sus actuaciones en clasificación y en carrera.",
+          "language": "es",
+          "publishedAt": "2026-12-21T19:51:16.000Z",
+          "addedAt": "2026-12-22T01:44:51.146Z",
+          "category": "argentino",
+          "tag": "Argentino"
         },
         {
           "id": "www-tycsports-com-automovilismo-sensaciones-encontradas-franco-colapinto-tras-probar-neumaticos-2027-vas-patinando-mas-i",
@@ -3277,17 +3277,17 @@
           "tag": "Franco"
         },
         {
-          "id": "campeones-com-ar-mesa-de-campeones",
-          "title": "Esta noche: Mesa de Campeones con el balance del 2026 y el año de Colapinto",
-          "summary": "No te pierdas como cada lunes el programa que reúne a los ganadores de cada fin de semana, con la conducción de Jorge Luis Legnani. Miralo a partir de la hora 21:00 por la señal El Garage TV y en simultáneo por nuestras plataformas audiovisuales.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/mesa-de-campeones/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/11/MESA-DE-CAMPEONES-DICIEMBRE.jpeg",
-          "body": "",
+          "id": "www-tycsports-com-automovilismo-la-formula-1-planea-un-historico-cambio-que-podria-afectar-a-alpine-id772633-html",
+          "title": "La Fórmula 1 planea un histórico cambio que podría afectar a Alpine",
+          "summary": "En las última horas trascendió que la categoría reina del automovilismo a nivel mundial se plantea poner un límite a los fabricantes de motores desde la temporada 2030, situación que podría obligar al equipo de Franco Colapinto a dejar su alianza con Mercedes.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/la-formula-1-planea-un-historico-cambio-que-podria-afectar-a-alpine-id772633.html",
+          "image": "https://media.tycsports.com/files/2026/11/19/1005989/franco-colapinto_1440x810.webp?v=1",
+          "body": "En las última horas trascendió que la categoría reina del automovilismo a nivel mundial se plantea poner un límite a los fabricantes de motores desde la temporada 2030, situación que podría obligar al equipo de Franco Colapinto a dejar su alianza con Mercedes.\n\nFranco Colapinto finalizó en el sexto puesto del Gran Premio de Las Vegas de la Fórmula 1. (Mark Thompson/Getty Images) + Seguinos en Pocas horas después de un histórico Gran Premio de Las Vegas , en Europa trascendieron versiones de un fuerte cambio que se mantiene en carpeta por la Fórmula 1 de cara a los modificaciones reglamentarias del 2030 , donde junto al regreso de los motores V8 podría establecer un límite a los fabricantes de motores que podría afectar de gran manera a Alpine .\n\nSegún el medio especializado Motorsport , la intención sería que las marcas que desarrollan sus propias unidades de potencia solamente puedan suministrar a dos equipos: el propio y un único cliente . Una situación que despierta gran preocupación en aquellos que hoy llevan motores Ferrari y en particular Mercedes.\n\nJunto al propio equipo germano, hay otras tres escuderías actualmente en la parrilla que llevan sus motores: Alpine, McLaren y Williams . En caso de que esta idea se materialice, dos de ellos deberán recurrir a otro fabricante para potenciar sus monoplazas . Por el lado de Ferrari, junto a su propio equipo también suministra a Haas y Cadillac, equipo que se espera que pase a tener motores propios para cuando arriben las nuevas regulaciones.\n\nEn el resto de la parrilla el panorama parece más claro. Red Bull Powertrains (en alianza con Ford) se encargará de Red Bull y Racing Bulls, Honda mantiene una alianza con Aston Martin y Audi se encargará de si mismo como también lo hará el previamente mencionado Cadillac . Escenar",
           "language": "es",
-          "publishedAt": "2026-12-21T19:06:40.000Z",
-          "addedAt": "2026-12-22T01:44:52.772Z",
+          "publishedAt": "2026-11-23T12:01:02.000Z",
+          "addedAt": "2026-11-23T12:15:49.612Z",
           "category": "argentino",
           "tag": "Franco"
         }
@@ -3295,7 +3295,7 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-22T15:47:10.965Z",
+      "createdAt": "2026-12-22T21:04:34.988Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-ferrari-mueve-fichas-y-apunta-a-horner-vasseur-formula-1-red-bull-id776086-html",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-22T15:47:10.965Z",
+      "createdAt": "2026-12-22T21:04:34.988Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-era-lider-de-la-f1-un-accidente-le-destrozo-las-piernas-y-perdio-el-titulo-la-historia-d",
@@ -3662,21 +3662,6 @@
           "addedAt": "2026-11-17T08:12:46.039Z",
           "category": "general",
           "tag": "Carrera"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-la-formula-1-planea-un-historico-cambio-que-podria-afectar-a-alpine-id772633-html",
-          "title": "La Fórmula 1 planea un histórico cambio que podría afectar a Alpine",
-          "summary": "En las última horas trascendió que la categoría reina del automovilismo a nivel mundial se plantea poner un límite a los fabricantes de motores desde la temporada 2030, situación que podría obligar al equipo de Franco Colapinto a dejar su alianza con Mercedes.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/la-formula-1-planea-un-historico-cambio-que-podria-afectar-a-alpine-id772633.html",
-          "image": "https://media.tycsports.com/files/2026/11/19/1005989/franco-colapinto_1440x810.webp?v=1",
-          "body": "En las última horas trascendió que la categoría reina del automovilismo a nivel mundial se plantea poner un límite a los fabricantes de motores desde la temporada 2030, situación que podría obligar al equipo de Franco Colapinto a dejar su alianza con Mercedes.\n\nFranco Colapinto finalizó en el sexto puesto del Gran Premio de Las Vegas de la Fórmula 1. (Mark Thompson/Getty Images) + Seguinos en Pocas horas después de un histórico Gran Premio de Las Vegas , en Europa trascendieron versiones de un fuerte cambio que se mantiene en carpeta por la Fórmula 1 de cara a los modificaciones reglamentarias del 2030 , donde junto al regreso de los motores V8 podría establecer un límite a los fabricantes de motores que podría afectar de gran manera a Alpine .\n\nSegún el medio especializado Motorsport , la intención sería que las marcas que desarrollan sus propias unidades de potencia solamente puedan suministrar a dos equipos: el propio y un único cliente . Una situación que despierta gran preocupación en aquellos que hoy llevan motores Ferrari y en particular Mercedes.\n\nJunto al propio equipo germano, hay otras tres escuderías actualmente en la parrilla que llevan sus motores: Alpine, McLaren y Williams . En caso de que esta idea se materialice, dos de ellos deberán recurrir a otro fabricante para potenciar sus monoplazas . Por el lado de Ferrari, junto a su propio equipo también suministra a Haas y Cadillac, equipo que se espera que pase a tener motores propios para cuando arriben las nuevas regulaciones.\n\nEn el resto de la parrilla el panorama parece más claro. Red Bull Powertrains (en alianza con Ford) se encargará de Red Bull y Racing Bulls, Honda mantiene una alianza con Aston Martin y Audi se encargará de si mismo como también lo hará el previamente mencionado Cadillac . Escenar",
-          "language": "es",
-          "publishedAt": "2026-11-23T12:01:02.000Z",
-          "addedAt": "2026-11-23T12:15:49.612Z",
-          "category": "argentino",
-          "tag": "Franco"
         },
         {
           "id": "www-tycsports-com-automovilismo-nicolas-varrone-seguira-en-corvette-y-disputara-el-imsa-en-2027-id773840-html",
@@ -3842,13 +3827,7 @@
           "addedAt": "2026-12-04T17:11:45.700Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-22T15:47:10.965Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-y-un-dia-complicado-en-la-primera-jornada-de-practicas-de-abu-dabi-id77",
           "title": "Colapinto y \"un día complicado\" en la primera jornada de prácticas de Abu Dabi",
@@ -3863,7 +3842,13 @@
           "addedAt": "2026-12-04T17:11:45.678Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-22T21:04:34.988Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-cena-pilotos-f1-fin-de-ano-albon-russell-antonelli-id774082-html",
           "title": "Colapinto, en la cena de pilotos: con quién se sentó, las bromas y el pase de factura a Antonelli",
@@ -3932,7 +3917,7 @@
           "sourceLabel": "Campeones",
           "url": "https://campeones.com.ar/ricardo-juncos-deja-su-equipo-de-indycar-en-manos-de-brad-hollinger/",
           "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Ricardo-Juncos-Hollinger.png",
-          "body": "Omar La Cortiglia, propietario del FF Racing, dio precisiones en Campeones sobre el título que consiguió Gastón Rossi en la Clase «A» del Procar, y que le valió el tricampeonato.",
+          "body": "El pergaminense retornará a la marca con la cual consiguió su segundo título nacional; el coche está siendo reacondicionado por Ambrogio Racing y será atendido por MG-C Pergamino.",
           "language": "es",
           "publishedAt": "2026-12-19T15:40:35.000Z",
           "addedAt": "2026-12-19T18:52:33.739Z",
@@ -3981,6 +3966,21 @@
           "language": "es",
           "publishedAt": "2026-11-21T02:46:39.000Z",
           "addedAt": "2026-11-21T08:12:15.021Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-mesa-de-campeones",
+          "title": "Esta noche: Mesa de Campeones con el balance del 2026 y el año de Colapinto",
+          "summary": "No te pierdas como cada lunes el programa que reúne a los ganadores de cada fin de semana, con la conducción de Jorge Luis Legnani. Miralo a partir de la hora 21:00 por la señal El Garage TV y en simultáneo por nuestras plataformas audiovisuales.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/mesa-de-campeones/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/11/MESA-DE-CAMPEONES-DICIEMBRE.jpeg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-21T19:06:40.000Z",
+          "addedAt": "2026-12-22T01:44:52.772Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -4060,6 +4060,21 @@
           "tag": "Franco"
         },
         {
+          "id": "campeones-com-ar-colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi",
+          "title": "Colapinto completó más de 600 Km durante el test de F1 en Abu Dhabi",
+          "summary": "Con los Alpine, el piloto argentino y el italiano Gabriele Minì integraron el Top10 que encabezó McLaren, probando los neumáticos que se usarán en 2027.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261208-F1-Colapinto-test-Abu-Dhabi.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-08T13:46:07.000Z",
+          "addedAt": "2026-12-22T07:59:16.351Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
           "id": "www-tycsports-com-automovilismo-el-elogio-de-briatore-para-colapinto-por-el-sexto-puesto-en-las-vegas-id772568-html",
           "title": "El elogio de Briatore para Colapinto por el sexto puesto en Las Vegas en la F1",
           "summary": "El jefe ejecutivo de Alpine destacó lo que consiguió el argentino en el Gran Premio en el que sumó ocho puntos e igualó su mejor actuación.",
@@ -4103,21 +4118,6 @@
           "addedAt": "2026-11-21T08:12:14.878Z",
           "category": "argentino",
           "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-agustin-canapino-decidio-el-numero-que-usara-en-tc",
-          "title": "Agustín Canapino decidió el número que usará en TC | Campeones",
-          "summary": "El Titán lucirá el N°2 por primera vez en su historia en el Turismo Carretera, en lo que será su décimo número distinto.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/agustin-canapino-decidio-el-numero-que-usara-en-tc/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/11/Canapino-TC-2026.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-21T20:47:16.000Z",
-          "addedAt": "2026-12-22T01:44:52.764Z",
-          "category": "argentino",
-          "tag": "Argentino"
         }
       ]
     }
