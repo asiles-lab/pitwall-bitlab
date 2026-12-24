@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T07:19:27.174Z",
-  "checkedAt": "2026-12-24T07:19:27.174Z",
+  "updatedAt": "2026-12-24T14:58:20.605Z",
+  "checkedAt": "2026-12-24T14:58:20.605Z",
   "pageSize": 18,
   "sources": [
     {
@@ -130,19 +130,19 @@
       "tag": "Franco"
     },
     {
-      "id": "campeones-com-ar-con-mayor-potencia-mejoraran-las-carreras-de-turismo-carretera",
-      "title": "Con mayor potencia, ¿mejorarán las carreras de Turismo Carretera?",
-      "summary": "Rody Agut visitó a los \"Grandes Campeones\" y se refirió a las modificaciones que deberían hacer en la mecánica de los autos para aprovechar los 800hp que se pretenden desde 2028.",
+      "id": "campeones-com-ar-el-tc2000-presento-su-calendario-2027",
+      "title": "El TC2000 presentó su calendario 2027 | Campeones",
+      "summary": "Sin sedes confirmadas, la categoría iniciará su camino el 21 de marzo y lo cerrará el 5 de diciembre. Qué fecha es la tentativa para la visita al \"Gálvez\".",
       "source": "Campeones",
       "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/con-mayor-potencia-mejoraran-las-carreras-de-turismo-carretera/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261222-TC-Motores-2028.jpg",
+      "url": "https://campeones.com.ar/el-tc2000-presento-su-calendario-2027/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/tc2000-1.jpg",
       "body": "",
       "language": "es",
-      "publishedAt": "2026-12-23T11:24:16.000Z",
-      "addedAt": "2026-12-23T15:14:10.741Z",
+      "publishedAt": "2026-12-24T13:58:33.000Z",
+      "addedAt": "2026-12-24T14:58:22.961Z",
       "category": "general",
-      "tag": "Carrera"
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-tc-pick-up-en-la-plata-werner-no-se-rinde-y-se-impone-en-la-serie",
@@ -280,6 +280,21 @@
       "tag": "Franco"
     },
     {
+      "id": "campeones-com-ar-con-mayor-potencia-mejoraran-las-carreras-de-turismo-carretera",
+      "title": "Con mayor potencia, ¿mejorarán las carreras de Turismo Carretera?",
+      "summary": "Rody Agut visitó a los \"Grandes Campeones\" y se refirió a las modificaciones que deberían hacer en la mecánica de los autos para aprovechar los 800hp que se pretenden desde 2028.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/con-mayor-potencia-mejoraran-las-carreras-de-turismo-carretera/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261222-TC-Motores-2028.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-23T11:24:16.000Z",
+      "addedAt": "2026-12-23T15:14:10.741Z",
+      "category": "general",
+      "tag": "Carrera"
+    },
+    {
       "id": "campeones-com-ar-mariano-werner-y-el-fin-de-una-racha-de-16-anos-en-el-tc",
       "title": "Mariano Werner y el fin de una racha de 16 años en el TC",
       "summary": "El entrerriano terminó una temporada de Turismo Carretera sin haber logrado al menos una “pole position” por primera vez desde 2009. Cómo le fue a los pilotos de Ford en clasificación en 2026.",
@@ -411,21 +426,6 @@
       "language": "es",
       "publishedAt": "2026-12-23T18:10:22.000Z",
       "addedAt": "2026-12-23T20:48:52.091Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-los-costos-y-el-nivel-de-las-divisionales-actc-otra-vez-en-discusion",
-      "title": "Los costos y el nivel de las divisionales ACTC otra vez en discusión | Campeones",
-      "summary": "Mauro Medina, director del Rus Med Team, dialogó con Campeones y analizó la unificación del TC Pick Up y el TC Mouras. Además, las medidas a tomar para mejorar el nivel, aumentar el parque y recobrar la transparencia.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-costos-y-el-nivel-de-las-divisionales-actc-otra-vez-en-discusion/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/tc-mouras-actc.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-23T14:58:05.000Z",
-      "addedAt": "2026-12-23T15:14:09.895Z",
       "category": "general",
       "tag": "F1"
     },
@@ -940,6 +940,21 @@
       "tag": "Argentino"
     },
     {
+      "id": "campeones-com-ar-los-costos-y-el-nivel-de-las-divisionales-actc-otra-vez-en-discusion",
+      "title": "Los costos y el nivel de las divisionales ACTC otra vez en discusión | Campeones",
+      "summary": "Mauro Medina, director del Rus Med Team, dialogó con Campeones y analizó la unificación del TC Pick Up y el TC Mouras. Además, las medidas a tomar para mejorar el nivel, aumentar el parque y recobrar la transparencia.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-costos-y-el-nivel-de-las-divisionales-actc-otra-vez-en-discusion/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/tc-mouras-actc.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-23T14:58:05.000Z",
+      "addedAt": "2026-12-23T15:14:09.895Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
       "id": "campeones-com-ar-mas-cambios-de-equipo-en-el-turismo-carretera",
       "title": "Más cambios de equipo en el Turismo Carretera | Campeones",
       "summary": "Continúa el movimiento de pases en el TC. Ahora el que realizó anuncios fue Nicolás Trosset, quien se desvinculó del \"Savino Sport\".",
@@ -1176,21 +1191,6 @@
       "language": "es",
       "publishedAt": "2026-12-17T17:00:50.000Z",
       "addedAt": "2026-12-17T20:00:02.610Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-primeros-giros-de-chapur-con-el-mustang-de-tc",
-      "title": "Primeros giros de Chapur con el Mustang de TC | Campeones",
-      "summary": "El cordobés ya se subió al auto del TCM Racing con el cual competirá en 2027. El equipo cumple con un día de pruebas en La Plata.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/primeros-giros-de-chapur-con-el-mustang-de-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/IMG_1270.jpeg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-17T13:49:16.000Z",
-      "addedAt": "2026-12-17T15:44:58.654Z",
       "category": "general",
       "tag": "F1"
     },
@@ -2395,6 +2395,21 @@
       "tag": "Franco"
     },
     {
+      "id": "campeones-com-ar-primeros-giros-de-chapur-con-el-mustang-de-tc",
+      "title": "Primeros giros de Chapur con el Mustang de TC | Campeones",
+      "summary": "El cordobés ya se subió al auto del TCM Racing con el cual competirá en 2027. El equipo cumple con un día de pruebas en La Plata.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/primeros-giros-de-chapur-con-el-mustang-de-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/IMG_1270.jpeg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-17T13:49:16.000Z",
+      "addedAt": "2026-12-17T15:44:58.654Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
       "id": "campeones-com-ar-alex-dunne-llega-a-la-indycar",
       "title": "Alex Dunne llega a la IndyCar",
       "summary": "El piloto irlandés estará junto al equipo Dale Coyne Racing y estará al volante de un Honda, luego del título conseguido en la FIA Fórmula 2.",
@@ -2723,27 +2738,12 @@
       "addedAt": "2026-11-20T11:23:03.662Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "carburando-com-ar-blog-el-plan-de-juan-angel-rosso-para-afianzarse-en-el-tcr-south-america",
-      "title": "El plan de Juan Ángel Rosso para afianzarse en el TCR South America",
-      "summary": "El piloto argentino detalla cómo busca consolidar su vínculo con la marca y escalar en la categoría sudamericana de turismos. Un proyecto técnico…",
-      "source": "Carburando",
-      "sourceLabel": "Carburando",
-      "url": "https://carburando.com.ar/blog/el-plan-de-juan-angel-rosso-para-afianzarse-en-el-tcr-south-america",
-      "image": "https://carburando.com.ar/covers/22/el-plan-de-juan-angel-rosso-para-afianzarse-en-el-tcr-south-23087.webp",
-      "body": "El piloto argentino detalla cómo busca consolidar su vínculo con la marca y escalar en la categoría sudamericana de turismos. Un proyecto técnico y estratégico que apunta a crecer de forma sostenida.\n\nJuan Ángel Rosso encara la temporada 2026 del TCR South America con un objetivo claro: afianzarse definitivamente con la marca que representa y transformar su presencia en la categoría en un proyecto sólido y a largo plazo.\n\nEl cordobés, que ya acumula experiencia en diferentes categorías del automovilismo nacional e internacional, entiende que el TCR es un escalón clave para proyectarse. \"Estamos tratando de afianzarnos con la marca\", explica con la franqueza que lo caracteriza. Esa frase resume una estrategia que va más allá de correr una o dos fechas: se trata de construir una relación técnica y comercial duradera con el equipo y el fabricante.\n\nEn el TCR South America los autos compiten bajo un reglamento técnico basado en el TCR International, con motores turbo de 2.0 litros, tracción delantera y un peso mínimo que ronda los 1.280 kilos según la balanza de performance. Esto obliga a los pilotos y equipos a trabajar muy cerca del fabricante para lograr el setup ideal en cada circuito. Rosso sabe que solo con continuidad se pueden extraer los datos necesarios para evolucionar el paquete.\n\nEl plan pasa por varias patas. Primero, la parte técnica: lograr que el auto se adapte mejor a los trazados sudamericanos, que tienen características muy distintas a los europeos. Segundo, la deportiva: sumar kilómetros y resultados consistentes que permitan pelear por podios y victorias de manera regular. Y tercero, la comercial: fortalecer la imagen de la marca en el mercado argentino y regional, algo que los sponsors valoran especialmente en un contexto económico complejo.",
-      "language": "es",
-      "publishedAt": "2026-09-11T21:20:22.000Z",
-      "addedAt": "2026-12-24T00:56:14.100Z",
-      "category": "argentino",
-      "tag": "Argentino"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-24T07:19:38.343Z",
+      "createdAt": "2026-12-24T14:58:33.868Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-sorpresa-el-piloto-de-alpine-que-eligio-correr-en-indycar-antes-que-ser-suplente-de-cola",
@@ -2836,21 +2836,6 @@
           "tag": "Franco"
         },
         {
-          "id": "www-tycsports-com-automovilismo-tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402-html",
-          "title": "Tiene 15 años, correrá en Italia y sigue los pasos de Colapinto",
-          "summary": "José Bautista Delich es cordobés y una gran promesa del automovilismo argentino. Su próximo paso estará en la Fórmula 4, categoría en la que despuntó el hoy embajador argentino en la Fórmula 1.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402.html",
-          "image": "https://media.tycsports.com/files/2026/12/15/1011702/jose-bautista-delich_1440x810.webp",
-          "body": "José Bautista Delich es cordobés y una gran promesa del automovilismo argentino. Su próximo paso estará en la Fórmula 4, categoría en la que despuntó el hoy embajador argentino en la Fórmula 1.\n\nAgregar a TyC Sports como fuente preferida en Google José Bautista Delich, joven promesa del automovilismo argentino que correrá en F4 italiana. El automovilismo nacional vive tiempos de proyección y de exposición internacional gracias a Franco Colapinto. José Bautista Delich, joven piloto cordobés de 15 años, es un hijo más de este contexto virtuoso : flamante refuerzo del equipo Alpha 54 Racing, competirá en la Fórmula 4 italiana en 2027 . Colapinto no corrió en Italia, pero sí en España. La misma categoría vio nacer al gran piloto argentino y acogerá a un proyecto al que vale la pena seguirle la pista.\n\nEl kárting —también potenciado por el \"efecto Colapinto\"— fue, es y será cuna de grandes. Delich se inició en los circuitos a los diez años, durante el pandémico 2021 y bajo el paraguas de una familia dedicada a la producción agropecuaria en La Calera. Dos años más tarde, ya estaba en Europa : disputó la LeCont Trophy 2023 en Valencia, ciudad española en la que se destacó en la categoría Mini primero y en la Junior después con la estructura Kali-Kart . No fue su última gesta valenciana.\n\nLos aceleramientos llegaron en 2024 y 2025: las IAME World Finals, principal evento del campeonato internacional de karting organizado por IAME Motorsport, vieron a Delich representando a la Argentina y entre los mejores trece entre cien competidores ; en la Winter Cup de Valencia fue top diez.\n\nEl Campeonato Argentino de Kárting, un triunfo y dos podios mediante, lo hizo conocido en su tierra. Y la FIA Karting Academy Trophy, certamen organizado por la máxima entidad del automovilismo mundial",
-          "language": "es",
-          "publishedAt": "2026-12-17T10:09:24.000Z",
-          "addedAt": "2026-12-17T15:44:54.068Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-f1-qatar-gran-premio-grilla-partida-sancion-camara-bortoleto-id773408-html",
           "title": "Sanción y cambio en la grilla de partida para el GP de Qatar de F1: quiénes se beneficiaron",
           "summary": "El brasileño Camara fue penalizado con tres lugares por una \"obstrucción indebida\" a Bortoletto, en la clasificación de este sábado. Colapinto largará 14&ordm; con el Alpine.",
@@ -2862,6 +2847,36 @@
           "language": "es",
           "publishedAt": "2026-11-28T23:53:38.000Z",
           "addedAt": "2026-11-29T02:38:57.347Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-franco-colapinto-manejo-un-tc-en-san-nicolas",
+          "title": "VIDEO: Franco Colapinto manejó un TC en San Nicolás | Campeones",
+          "summary": "En el marco del \"Sponsor Day\" de su amigo Gabriel Gandulia, el piloto de Fórmula 1 estuvo al volante del Ford Mustang y se divirtió en el \"Juan María Traverso\".",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/franco-colapinto-manejo-un-tc-en-san-nicolas/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_966321444_18676989871048190_5384519466905066987_n-e1798121466392.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-24T14:14:29.000Z",
+          "addedAt": "2026-12-24T14:58:22.504Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-formula-1-cuando-la-realidad-desmiente-a-la-estadistica",
+          "title": "Fórmula 1: Cuando la realidad desmiente a la estadística",
+          "summary": "Al analizar y evaluar la temporada que Franco Colapinto hizo en Fórmula 1, se destaca su performance en comparación con Pierre Gasly, su precisión para largar y la gestión sobre el Alpine A526, aunque hay ciertos intereses en denostar esto y relegarlo en el ranking anual.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/formula-1-cuando-la-realidad-desmiente-a-la-estadistica/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261224-F1-Colapinto-Alpine.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-24T14:10:51.000Z",
+          "addedAt": "2026-12-24T14:58:22.973Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2986,42 +3001,6 @@
           "tag": "Franco"
         },
         {
-          "id": "www-tycsports-com-automovilismo-el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyend",
-          "title": "El posteo de Alpine después del partido de Colapinto en la despedida de Tevez: \"Las leyendas se unen\"",
-          "summary": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyendas-se-unen-id775966.html",
-          "image": "https://media.tycsports.com/files/2026/12/21/1012614/colapinto_862x485.webp?v=1",
-          "body": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto La relación de Franco Colapinto con el fútbol siempre ha sido periférica . Conocido es su fanatismo por Boca y palpable la pasión que despierta en sus seguidores. Por ambas cuestiones se explica su invitación a la emotiva despedida que Carlos Tevez organizó en la Bombonera , en la que disputó diez minutos del segundo tiempo del 7-5 de Boca contra Amigos de Tevez. Entre todo lo que dejó la noche, Alpine se pronunció a través de una postal . Carlitos y Lionel Messi, sus protagonistas .\n\n\"Las leyendas se unen: Franco Colapinto se unió a Lionel Messi y a otras leyendas del deporte en el partido despedida de Carlos Tevez\" , anunció la escudería francesa a través de sus redes sociales. En la foto, el piloto pilarense está de espaldas y abrazado a Tevez, su pareja ofensiva durante el complemento. La Pulga, a la izquierda del Apache, figura cerca de Colapinto como otras veces. El \"10\" los hermana a los tres.\n\n\"Hoy cumplí otro sueño… gracias Carlitos!!!!!! gracias bocaaaaaaa\" , se había manifestado previamente Colapinto, con su efusividad y naturalidad habituales. Misma postal, distinto mensaje. La gratitud por ser habilitado por Messi con un pase filtrado sobre la derecha. Y por acompañar a Tevez en el contragolpe del último gol, del partido y de Carlitos en el Templo.\n\nLa despedida de Tevez fue una fiesta. En ella, además de destacadas figuras y amigos del jugador del pueblo, estuvo presente la lógica comercial . Que Colapinto haya jugado un partido de fútbol se explica desde este factor . Ya nada podrá quitarle este cameo acompañado por Messi",
-          "language": "es",
-          "publishedAt": "2026-12-21T14:43:19.000Z",
-          "addedAt": "2026-12-21T19:29:01.485Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-partido-colapinto-despedida-de-tevez-hoy-cumpli-un-sueno-id775949-html",
-          "title": "Así fue el partido de Colapinto en la despedida de Tevez: la ovación de La Bombonera, el abrazo con Messi y el emotivo posteo",
-          "summary": "El piloto de la Fórmula 1 se bajó de su monoplaza, fue ovacionado por La Bombonera y jugó diez minutos en el partido homenaje a Carlitos. Se asoció bien con Messi y estuvo cerca de convertir un gol.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/partido-colapinto-despedida-de-tevez-hoy-cumpli-un-sueno-id775949.html",
-          "image": "https://media.tycsports.com/files/2026/12/21/1012614/colapinto_862x485.webp?v=1",
-          "body": "El piloto de la Fórmula 1 se bajó de su monoplaza, fue ovacionado por La Bombonera y jugó diez minutos en el partido homenaje a Carlitos. Se asoció bien con Messi y estuvo cerca de convertir un gol.\n\nAgregar a TyC Sports como fuente preferida en Google La chance clara de Colapinto en la despedida de Tevez Franco Colapinto dejó por un rato el mundo de los fierros y cumplió uno de sus grandes sueños: jugar por un rato a ser futbolista profesional, nada menos que en La Bombonera y en la despedida de Carlos Tevez . Apenas puso un pie en el campo de juego, fue ovacionado por los hinchas de Boca y se dio el lujo de tener diez minutos de acción durante el complemento y tirar alguna pared con Lionel Messi.\n\nEl piloto de la Fórmula 1 había fantaseado con que Leo le tirara un caño, pero finalmente fueron compañeros e intercambiaron varias palabras amistosamente mientras rodaba la pelota de un lado al otro . De los pies del crack rosarino nació la chance más clara que tuvo para marcar un gol: como si fuese el circuito de un Gran Premio, el pilarense vio un espacio y empezó a acelerar.\n\nCasi sin darse cuenta, el pase de zurda y de primera de Messi ya estaba en sus pies. Solo tuvo que hacer valer su ritmo atlético y pisar el área grande, aunque llegó con el tanque de reserva y terminó definiendo con un derechazo débil y mordido . Entre risas, a la pasada, Nicolás Burdisso lo felicitó por el pique y estrecharon las manos.\n\nMinutos después, acompañó a Carlitos en un contraataque letal, con el anhelo de que mirara hacia su derecha y tocara al medio . Finalmente, el homenajeado apostó por la acción personal y se despachó con un hat trick. El festejo quedará por siempre en la memoria de Colapinto, que se fundió en un abrazo con el ídolo de Fuerte Apache y con Leo.",
-          "language": "es",
-          "publishedAt": "2026-12-21T12:01:38.000Z",
-          "addedAt": "2026-12-21T19:29:01.457Z",
-          "category": "argentino",
-          "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "createdAt": "2026-12-24T07:19:38.343Z",
-      "items": [
-        {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-se-puso-al-mando-de-un-avion-privado-el-video-como-copiloto-que-sorpren",
           "title": "Colapinto sorprendió a sus seguidores con un video piloteando un avión",
           "summary": "La experiencia ocurrió durante sus vacaciones en México, antes del Gran Premio de México. El argentino compartió las imágenes y dejó una divertida advertencia durante el vuelo.",
@@ -3035,7 +3014,13 @@
           "addedAt": "2026-12-12T01:25:07.565Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "createdAt": "2026-12-24T14:58:33.868Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-emocionante-intercambio-colapinto-y-su-ingeniero-de-alpine-tras-el-gp-de-abu-dabi-me-has",
           "title": "Emocionante diálogo entre Colapinto y su ingeniero de Alpine tras el GP de Abu Dabi: “Me has...”",
@@ -3127,17 +3112,32 @@
           "tag": "Franco"
         },
         {
-          "id": "www-tycsports-com-automovilismo-el-amigo-invisible-de-la-f1-que-regalo-recibio-colapinto-de-stroll-y-el-obsequio-para-an",
-          "title": "El amigo invisible de la F1: qué regaló recibió Colapinto de Stroll y el obsequio para Antonelli",
-          "summary": "El piloto de Alpine fue el 'Secret Santa' del flamante campeón del mundo de la Fórmula 1, quien agradeció el obsequio y le hizo una divertida advertencia.",
+          "id": "www-tycsports-com-automovilismo-el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyend",
+          "title": "El posteo de Alpine después del partido de Colapinto en la despedida de Tevez: \"Las leyendas se unen\"",
+          "summary": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.",
           "source": "TyC Sports",
           "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/el-amigo-invisible-de-la-f1-que-regalo-recibio-colapinto-de-stroll-y-el-obsequio-para-antonelli-id776249.html",
-          "image": "https://media.tycsports.com/files/2026/12/23/1013176/los-regalos-bien-argentos-de-colapinto-en-el-amigo-invisible-de-la-formula-2_1440x810.webp",
-          "body": "El piloto de Alpine fue el 'Secret Santa' del flamante campeón del mundo de la Fórmula 1, quien agradeció el obsequio y le hizo una divertida advertencia.\n\nAgregar a TyC Sports como fuente preferida en Google Los regalos bien argentos de Colapinto en el amigo invisible de la Fórmula 1 Franco Colapinto fue uno de los protagonistas del tradicional amigo invisible (Secret Santa) que organiza la Fórmula 1 cada fin de año. El argentino tuvo que hacerle un regalo a Andrea Kimi Antonelli, reciente campeón del mundo, y lo sorprendió con varios productos típicos de nuestro país.\n\nAntes de enviar sus presentes, el pilarense abrió los obsequios que le mandó Lance Stroll: recibió un mate con su número (43), un paquete de yerba y una botella con \"algo canadiense\".\n\nColapinto y Stroll tiene un historial de cruces picantes. A fines de 2025, el argentino había acusado al canadiense porque \" siempre está sacando gente de la pista, no mira los espejos, no deja espacio; y mandó a Gabi (Bortoletto) contra el muro”\n\nLa respuesta de Stroll fue tan rápida como irónica. En diálogo con la prensa, incluido Motorsport, afirmó: “Escuché sobre eso. No sé, tal vez está frustrado y enojado con la vida” . Cuando le recordaron que el piloto de Alpine no sumó puntos esta temporada, fue más lejos: “Tiene cero puntos. Probablemente debería concentrarse en lo suyo y tratar de sumar algunos ”. Y cerró: “Necesita hablar de otras cosas irrelevantes. Mi consejo es que se enfoque en sumar un punto” .",
+          "url": "https://www.tycsports.com/automovilismo/el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyendas-se-unen-id775966.html",
+          "image": "https://media.tycsports.com/files/2026/12/21/1012614/colapinto_862x485.webp?v=1",
+          "body": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto La relación de Franco Colapinto con el fútbol siempre ha sido periférica . Conocido es su fanatismo por Boca y palpable la pasión que despierta en sus seguidores. Por ambas cuestiones se explica su invitación a la emotiva despedida que Carlos Tevez organizó en la Bombonera , en la que disputó diez minutos del segundo tiempo del 7-5 de Boca contra Amigos de Tevez. Entre todo lo que dejó la noche, Alpine se pronunció a través de una postal . Carlitos y Lionel Messi, sus protagonistas .\n\n\"Las leyendas se unen: Franco Colapinto se unió a Lionel Messi y a otras leyendas del deporte en el partido despedida de Carlos Tevez\" , anunció la escudería francesa a través de sus redes sociales. En la foto, el piloto pilarense está de espaldas y abrazado a Tevez, su pareja ofensiva durante el complemento. La Pulga, a la izquierda del Apache, figura cerca de Colapinto como otras veces. El \"10\" los hermana a los tres.\n\n\"Hoy cumplí otro sueño… gracias Carlitos!!!!!! gracias bocaaaaaaa\" , se había manifestado previamente Colapinto, con su efusividad y naturalidad habituales. Misma postal, distinto mensaje. La gratitud por ser habilitado por Messi con un pase filtrado sobre la derecha. Y por acompañar a Tevez en el contragolpe del último gol, del partido y de Carlitos en el Templo.\n\nLa despedida de Tevez fue una fiesta. En ella, además de destacadas figuras y amigos del jugador del pueblo, estuvo presente la lógica comercial . Que Colapinto haya jugado un partido de fútbol se explica desde este factor . Ya nada podrá quitarle este cameo acompañado por Messi",
           "language": "es",
-          "publishedAt": "2026-12-23T20:48:10.000Z",
-          "addedAt": "2026-12-23T20:48:49.134Z",
+          "publishedAt": "2026-12-21T14:43:19.000Z",
+          "addedAt": "2026-12-21T19:29:01.485Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-partido-colapinto-despedida-de-tevez-hoy-cumpli-un-sueno-id775949-html",
+          "title": "Así fue el partido de Colapinto en la despedida de Tevez: la ovación de La Bombonera, el abrazo con Messi y el emotivo posteo",
+          "summary": "El piloto de la Fórmula 1 se bajó de su monoplaza, fue ovacionado por La Bombonera y jugó diez minutos en el partido homenaje a Carlitos. Se asoció bien con Messi y estuvo cerca de convertir un gol.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/partido-colapinto-despedida-de-tevez-hoy-cumpli-un-sueno-id775949.html",
+          "image": "https://media.tycsports.com/files/2026/12/21/1012614/colapinto_862x485.webp?v=1",
+          "body": "El piloto de la Fórmula 1 se bajó de su monoplaza, fue ovacionado por La Bombonera y jugó diez minutos en el partido homenaje a Carlitos. Se asoció bien con Messi y estuvo cerca de convertir un gol.\n\nAgregar a TyC Sports como fuente preferida en Google La chance clara de Colapinto en la despedida de Tevez Franco Colapinto dejó por un rato el mundo de los fierros y cumplió uno de sus grandes sueños: jugar por un rato a ser futbolista profesional, nada menos que en La Bombonera y en la despedida de Carlos Tevez . Apenas puso un pie en el campo de juego, fue ovacionado por los hinchas de Boca y se dio el lujo de tener diez minutos de acción durante el complemento y tirar alguna pared con Lionel Messi.\n\nEl piloto de la Fórmula 1 había fantaseado con que Leo le tirara un caño, pero finalmente fueron compañeros e intercambiaron varias palabras amistosamente mientras rodaba la pelota de un lado al otro . De los pies del crack rosarino nació la chance más clara que tuvo para marcar un gol: como si fuese el circuito de un Gran Premio, el pilarense vio un espacio y empezó a acelerar.\n\nCasi sin darse cuenta, el pase de zurda y de primera de Messi ya estaba en sus pies. Solo tuvo que hacer valer su ritmo atlético y pisar el área grande, aunque llegó con el tanque de reserva y terminó definiendo con un derechazo débil y mordido . Entre risas, a la pasada, Nicolás Burdisso lo felicitó por el pique y estrecharon las manos.\n\nMinutos después, acompañó a Carlitos en un contraataque letal, con el anhelo de que mirara hacia su derecha y tocara al medio . Finalmente, el homenajeado apostó por la acción personal y se despachó con un hat trick. El festejo quedará por siempre en la memoria de Colapinto, que se fundió en un abrazo con el ídolo de Fuerte Apache y con Leo.",
+          "language": "es",
+          "publishedAt": "2026-12-21T12:01:38.000Z",
+          "addedAt": "2026-12-21T19:29:01.457Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3187,17 +3187,17 @@
           "tag": "Argentino"
         },
         {
-          "id": "campeones-com-ar-colapinto-acompano-a-gabriel-gandulia-en-su-primer-test-con-un-mustang-de-tc",
-          "title": "Colapinto acompañó a Gabriel Gandulia en su primer test con un Mustang de TC | Campeones",
-          "summary": "Fue en el circuito de San Nicolás, en donde el piloto de F1 aconsejó a su amigo, quien estará debutando en la categoría más popular del país en 2027 con el equipo Moriatis Competición.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/colapinto-acompano-a-gabriel-gandulia-en-su-primer-test-con-un-mustang-de-tc/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261223-TC-F1-Colapinto-Gandulia.jpg",
-          "body": "",
+          "id": "www-tycsports-com-automovilismo-el-amigo-invisible-de-la-f1-que-regalo-recibio-colapinto-de-stroll-y-el-obsequio-para-an",
+          "title": "El amigo invisible de la F1: qué regaló recibió Colapinto de Stroll y el obsequio para Antonelli",
+          "summary": "El piloto de Alpine fue el 'Secret Santa' del flamante campeón del mundo de la Fórmula 1, quien agradeció el obsequio y le hizo una divertida advertencia.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/el-amigo-invisible-de-la-f1-que-regalo-recibio-colapinto-de-stroll-y-el-obsequio-para-antonelli-id776249.html",
+          "image": "https://media.tycsports.com/files/2026/12/23/1013176/los-regalos-bien-argentos-de-colapinto-en-el-amigo-invisible-de-la-formula-2_1440x810.webp",
+          "body": "El piloto de Alpine fue el 'Secret Santa' del flamante campeón del mundo de la Fórmula 1, quien agradeció el obsequio y le hizo una divertida advertencia.\n\nAgregar a TyC Sports como fuente preferida en Google Los regalos bien argentos de Colapinto en el amigo invisible de la Fórmula 1 Franco Colapinto fue uno de los protagonistas del tradicional amigo invisible (Secret Santa) que organiza la Fórmula 1 cada fin de año. El argentino tuvo que hacerle un regalo a Andrea Kimi Antonelli, reciente campeón del mundo, y lo sorprendió con varios productos típicos de nuestro país.\n\nAntes de enviar sus presentes, el pilarense abrió los obsequios que le mandó Lance Stroll: recibió un mate con su número (43), un paquete de yerba y una botella con \"algo canadiense\".\n\nColapinto y Stroll tiene un historial de cruces picantes. A fines de 2025, el argentino había acusado al canadiense porque \" siempre está sacando gente de la pista, no mira los espejos, no deja espacio; y mandó a Gabi (Bortoletto) contra el muro”\n\nLa respuesta de Stroll fue tan rápida como irónica. En diálogo con la prensa, incluido Motorsport, afirmó: “Escuché sobre eso. No sé, tal vez está frustrado y enojado con la vida” . Cuando le recordaron que el piloto de Alpine no sumó puntos esta temporada, fue más lejos: “Tiene cero puntos. Probablemente debería concentrarse en lo suyo y tratar de sumar algunos ”. Y cerró: “Necesita hablar de otras cosas irrelevantes. Mi consejo es que se enfoque en sumar un punto” .",
           "language": "es",
-          "publishedAt": "2026-12-23T10:32:50.000Z",
-          "addedAt": "2026-12-23T15:14:09.726Z",
+          "publishedAt": "2026-12-23T20:48:10.000Z",
+          "addedAt": "2026-12-23T20:48:49.134Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3295,7 +3295,7 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-24T07:19:38.343Z",
+      "createdAt": "2026-12-24T14:58:33.868Z",
       "items": [
         {
           "id": "campeones-com-ar-trosset-ya-tiene-equipo-para-su-continuidad-en-el-tc",
@@ -3324,21 +3324,6 @@
           "language": "es",
           "publishedAt": "2026-12-23T11:06:53.000Z",
           "addedAt": "2026-12-23T15:14:08.479Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
-          "id": "campeones-com-ar-la-caf-comunico-la-unificacion-de-tc-pick-up-y-tc-mouras",
-          "title": "Ya es oficial la unificación de TC Pick Up y TC Mouras | Campeones",
-          "summary": "Tal cual anticipó Campeones, el bajo parque automotor motivó a que las divisionales \"teloneras\" desaparezcan y se unan a las principales.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/la-caf-comunico-la-unificacion-de-tc-pick-up-y-tc-mouras/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-actc.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-23T13:29:51.000Z",
-          "addedAt": "2026-12-23T15:14:09.398Z",
           "category": "general",
           "tag": "F1"
         },
@@ -3384,6 +3369,21 @@
           "language": "es",
           "publishedAt": "2026-12-18T17:04:29.000Z",
           "addedAt": "2026-12-18T23:36:56.344Z",
+          "category": "general",
+          "tag": "F1"
+        },
+        {
+          "id": "campeones-com-ar-la-caf-comunico-la-unificacion-de-tc-pick-up-y-tc-mouras",
+          "title": "Ya es oficial la unificación de TC Pick Up y TC Mouras | Campeones",
+          "summary": "Tal cual anticipó Campeones, el bajo parque automotor motivó a que las divisionales \"teloneras\" desaparezcan y se unan a las principales.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/la-caf-comunico-la-unificacion-de-tc-pick-up-y-tc-mouras/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-actc.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-23T13:29:51.000Z",
+          "addedAt": "2026-12-23T15:14:09.398Z",
           "category": "general",
           "tag": "F1"
         },
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-24T07:19:38.343Z",
+      "createdAt": "2026-12-24T14:58:33.868Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-sorpresa-en-la-f1-esteban-ocon-no-correra-el-resto-del-gran-premio-de-mexico-en-haas-id7",
@@ -3662,6 +3662,21 @@
           "addedAt": "2026-10-24T21:13:08.981Z",
           "category": "general",
           "tag": "F1"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402-html",
+          "title": "Tiene 15 años, correrá en Italia y sigue los pasos de Colapinto",
+          "summary": "José Bautista Delich es cordobés y una gran promesa del automovilismo argentino. Su próximo paso estará en la Fórmula 4, categoría en la que despuntó el hoy embajador argentino en la Fórmula 1.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402.html",
+          "image": "https://media.tycsports.com/files/2026/12/15/1011702/jose-bautista-delich_1440x810.webp",
+          "body": "José Bautista Delich es cordobés y una gran promesa del automovilismo argentino. Su próximo paso estará en la Fórmula 4, categoría en la que despuntó el hoy embajador argentino en la Fórmula 1.\n\nAgregar a TyC Sports como fuente preferida en Google José Bautista Delich, joven promesa del automovilismo argentino que correrá en F4 italiana. El automovilismo nacional vive tiempos de proyección y de exposición internacional gracias a Franco Colapinto. José Bautista Delich, joven piloto cordobés de 15 años, es un hijo más de este contexto virtuoso : flamante refuerzo del equipo Alpha 54 Racing, competirá en la Fórmula 4 italiana en 2027 . Colapinto no corrió en Italia, pero sí en España. La misma categoría vio nacer al gran piloto argentino y acogerá a un proyecto al que vale la pena seguirle la pista.\n\nEl kárting —también potenciado por el \"efecto Colapinto\"— fue, es y será cuna de grandes. Delich se inició en los circuitos a los diez años, durante el pandémico 2021 y bajo el paraguas de una familia dedicada a la producción agropecuaria en La Calera. Dos años más tarde, ya estaba en Europa : disputó la LeCont Trophy 2023 en Valencia, ciudad española en la que se destacó en la categoría Mini primero y en la Junior después con la estructura Kali-Kart . No fue su última gesta valenciana.\n\nLos aceleramientos llegaron en 2024 y 2025: las IAME World Finals, principal evento del campeonato internacional de karting organizado por IAME Motorsport, vieron a Delich representando a la Argentina y entre los mejores trece entre cien competidores ; en la Winter Cup de Valencia fue top diez.\n\nEl Campeonato Argentino de Kárting, un triunfo y dos podios mediante, lo hizo conocido en su tierra. Y la FIA Karting Academy Trophy, certamen organizado por la máxima entidad del automovilismo mundial",
+          "language": "es",
+          "publishedAt": "2026-12-17T10:09:24.000Z",
+          "addedAt": "2026-12-17T15:44:54.068Z",
+          "category": "argentino",
+          "tag": "Franco"
         },
         {
           "id": "www-tycsports-com-automovilismo-mas-reconocimiento-formula-1-para-franco-colapinto-llamo-maestro-de-las-salvadas-id77555",
@@ -3827,7 +3842,13 @@
           "addedAt": "2026-12-06T21:24:26.993Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-24T14:58:33.868Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-palpito-la-despedida-de-tevez-soy-medio-patadura-y-que-me-meta-un-cano-messi-i",
           "title": "Colapinto palpitó la despedida de Tevez: \"Soy medio patadura\" y \"que me meta un caño Messi\"",
@@ -3842,13 +3863,7 @@
           "addedAt": "2026-12-06T21:24:27.383Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-24T07:19:38.343Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-clasificacion-de-colapinto-en-el-gp-de-abu-dabi-id773851-",
           "title": "Colapinto largará 13° y Hadjar hizo su primera pole en el GP de Abu Dabi",
@@ -3906,6 +3921,21 @@
           "language": "es",
           "publishedAt": "2026-12-02T02:56:12.000Z",
           "addedAt": "2026-12-02T10:43:08.020Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-colapinto-acompano-a-gabriel-gandulia-en-su-primer-test-con-un-mustang-de-tc",
+          "title": "Colapinto acompañó a Gabriel Gandulia en su primer test con un Mustang de TC | Campeones",
+          "summary": "Fue en el circuito de San Nicolás, en donde el piloto de F1 aconsejó a su amigo, quien estará debutando en la categoría más popular del país en 2027 con el equipo Moriatis Competición.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/colapinto-acompano-a-gabriel-gandulia-en-su-primer-test-con-un-mustang-de-tc/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261223-TC-F1-Colapinto-Gandulia.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-23T10:32:50.000Z",
+          "addedAt": "2026-12-23T15:14:09.726Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -4086,36 +4116,6 @@
           "language": "es",
           "publishedAt": "2026-12-14T19:51:09.000Z",
           "addedAt": "2026-12-15T07:05:47.964Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-franco-colapinto-dijo-presente-en-la-bombonera",
-          "title": "Franco Colapinto dijo presente en La Bombonera",
-          "summary": "El pilarense comenzó sus vacaciones de la mejor manera: jugando en el partido de despedida de Carlos Tevez junto a Lionel Messi.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/franco-colapinto-dijo-presente-en-la-bombonera/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/FRANCO-COLAPINTO.webp",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-20T23:23:15.000Z",
-          "addedAt": "2026-12-21T19:29:04.290Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi",
-          "title": "Colapinto completó más de 600 Km durante el test de F1 en Abu Dhabi",
-          "summary": "Con los Alpine, el piloto argentino y el italiano Gabriele Minì integraron el Top10 que encabezó McLaren, probando los neumáticos que se usarán en 2027.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/colapinto-completo-mas-de-600-km-durante-el-test-de-f1-en-abu-dhabi/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261208-F1-Colapinto-test-Abu-Dhabi.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-08T13:46:07.000Z",
-          "addedAt": "2026-12-22T07:59:16.351Z",
           "category": "argentino",
           "tag": "Franco"
         }
