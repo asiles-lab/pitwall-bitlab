@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T00:56:13.125Z",
-  "checkedAt": "2026-12-24T00:56:13.125Z",
+  "updatedAt": "2026-12-24T07:19:27.174Z",
+  "checkedAt": "2026-12-24T07:19:27.174Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,6 +39,21 @@
     "fallbackPerRun": 1
   },
   "backlog": [
+    {
+      "id": "campeones-com-ar-rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo",
+      "title": "RVM Argentina correrá el Dakar 2027 con el piloto que entrena \"con Messi y Ronaldo\"",
+      "summary": "Cuando era pequeño vio el Dakar en su provincia y desde allí trabajó para cumplir el sueño junto a la marca argentina RVM Motos.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/rvm-argentina-correra-el-dakar-2027-con-el-piloto-que-entrena-con-messi-y-ronaldo/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/RVM-Motos-Baltazar-Frezze-Pissoni-1.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-17T19:48:14.000Z",
+      "addedAt": "2026-12-24T07:19:30.569Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
     {
       "id": "campeones-com-ar-puma-energy-rally-team-experiencia-con-un-campeon-mundial-en-argentina",
       "title": "Puma Energy Rally Team: Experiencia con un campeón mundial en Argentina",
@@ -158,36 +173,6 @@
       "addedAt": "2026-11-30T10:04:15.228Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-es-urgente-recuperar-la-credibilidad-en-el-tc",
-      "title": "Es urgente recuperar la credibilidad en el TC",
-      "summary": "La técnica del Turismo Carretera estuvo en el centro de la escena durante buena parte del 2026, donde los rumores fueron casi una constante. En Mesa de Campeones se debatió.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/es-urgente-recuperar-la-credibilidad-en-el-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/TURISMO-CARRETERA-2026-LA-PLATA.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-23T18:10:22.000Z",
-      "addedAt": "2026-12-23T20:48:52.091Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-los-costos-y-el-nivel-de-las-divisionales-actc-otra-vez-en-discusion",
-      "title": "Los costos y el nivel de las divisionales ACTC otra vez en discusión | Campeones",
-      "summary": "Mauro Medina, director del Rus Med Team, dialogó con Campeones y analizó la unificación del TC Pick Up y el TC Mouras. Además, las medidas a tomar para mejorar el nivel, aumentar el parque y recobrar la transparencia.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-costos-y-el-nivel-de-las-divisionales-actc-otra-vez-en-discusion/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/tc-mouras-actc.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-23T14:58:05.000Z",
-      "addedAt": "2026-12-23T15:14:09.895Z",
-      "category": "general",
-      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-agustin-canapino-decidio-el-numero-que-usara-en-tc",
@@ -413,6 +398,36 @@
       "addedAt": "2026-12-04T08:16:15.706Z",
       "category": "general",
       "tag": "Carrera"
+    },
+    {
+      "id": "campeones-com-ar-es-urgente-recuperar-la-credibilidad-en-el-tc",
+      "title": "Es urgente recuperar la credibilidad en el TC",
+      "summary": "La técnica del Turismo Carretera estuvo en el centro de la escena durante buena parte del 2026, donde los rumores fueron casi una constante. En Mesa de Campeones se debatió.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/es-urgente-recuperar-la-credibilidad-en-el-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/TURISMO-CARRETERA-2026-LA-PLATA.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-23T18:10:22.000Z",
+      "addedAt": "2026-12-23T20:48:52.091Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-los-costos-y-el-nivel-de-las-divisionales-actc-otra-vez-en-discusion",
+      "title": "Los costos y el nivel de las divisionales ACTC otra vez en discusión | Campeones",
+      "summary": "Mauro Medina, director del Rus Med Team, dialogó con Campeones y analizó la unificación del TC Pick Up y el TC Mouras. Además, las medidas a tomar para mejorar el nivel, aumentar el parque y recobrar la transparencia.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-costos-y-el-nivel-de-las-divisionales-actc-otra-vez-en-discusion/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/tc-mouras-actc.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-23T14:58:05.000Z",
+      "addedAt": "2026-12-23T15:14:09.895Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "www-tycsports-com-automovilismo-quien-es-julian-santero-el-piloto-mendocino-que-desbanco-a-agustin-canapino-y-volvio-a-s",
@@ -2723,55 +2738,40 @@
       "addedAt": "2026-12-24T00:56:14.100Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "carburando-com-ar-blog-la-mentalidad-de-ignacio-fain-estas-cinco-carreras-uno-las-encara-a-todo",
-      "title": "La mentalidad de Ignacio Faín: “Estas cinco carreras uno las encara a todo o nada”",
-      "summary": "El piloto de Junín debuta en la Copa de Oro del Turismo Carretera y explica cómo cambia el chip cuando llega la fase decisiva del campeonato. Análisis…",
-      "source": "Carburando",
-      "sourceLabel": "Carburando",
-      "url": "https://carburando.com.ar/blog/la-mentalidad-de-ignacio-fain-estas-cinco-carreras-uno-las-encara-a-todo",
-      "image": "https://carburando.com.ar/covers/22/la-mentalidad-de-ignacio-fain-estas-cinco-carreras-uno-las-e-23080.webp",
-      "body": "El piloto de Junín debuta en la Copa de Oro del Turismo Carretera y explica cómo cambia el chip cuando llega la fase decisiva del campeonato. Análisis de su preparación y objetivos para las cinco finales.\n\nIgnacio Faín encara su primera Copa de Oro del Turismo Carretera con la convicción de que las cinco carreras finales se disputan de manera distinta al resto del año. “Estas cinco carreras uno las encara a todo o nada”, afirma el piloto de Junín, que clasificó a la instancia decisiva tras una temporada regular sólida con el Chevrolet del equipo de José Savino.\n\nEn el TC, la Copa de Oro representa el momento donde el campeonato se reinicia con un nuevo formato. Los doce clasificados llegan con el puntaje reseteado y solo cuentan los puntos que se sumen en las cinco fechas restantes. Esa particularidad obliga a cambiar la mentalidad: ya no alcanza con sumar de a poco, hay que ir por las victorias o al menos por podios consistentes si se quiere pelear el título.\n\nFaín llega con experiencia acumulada en la categoría, pero reconoce que debutar en la Copa implica un salto. Durante la fase regular se prioriza la regularidad, evitar abandonos y acumular la mayor cantidad de puntos posible para entrar entre los doce. Una vez adentro, el enfoque pasa a ser más agresivo. “Hay que tener el auto para pelear adelante todas las fechas y no cometer errores”, explica.\n\nDesde el punto de vista técnico, su equipo trabajó en la puesta a punto pensando en circuitos que se vienen: mezcla de autódromos rápidos y semipermanentes donde el grip y la confiabilidad del motor V8 serán claves. El Chevrolet ya demostró velocidad en varias carreras, pero ahora la exigencia es mantener ese nivel sin fisuras durante las cinco finales.",
-      "language": "es",
-      "publishedAt": "2026-09-11T20:50:23.000Z",
-      "addedAt": "2026-12-24T00:56:14.470Z",
-      "category": "argentino",
-      "tag": "Argentino"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-24T00:56:20.773Z",
+      "createdAt": "2026-12-24T07:19:38.343Z",
       "items": [
         {
-          "id": "www-tycsports-com-automovilismo-colapinto-acompano-a-probar-a-un-piloto-amigo-que-debutara-en-el-tc-con-el-43-en-el-auto",
-          "title": "Colapinto acompañó a probar a un piloto amigo que debutará en el TC con el 43 en el auto",
-          "summary": "El piloto de Alpine estuvo en San Nicolás y aconsejó a Gabriel Gandulia, que ensayó con el Ford Mustang con el que debutará en la categoría en 2027.",
+          "id": "www-tycsports-com-automovilismo-sorpresa-el-piloto-de-alpine-que-eligio-correr-en-indycar-antes-que-ser-suplente-de-cola",
+          "title": "Sorpresa: el piloto de Alpine que eligió correr en IndyCar antes que ser suplente de Colapinto en la F1",
+          "summary": "Alex Dunne, campeón de la F2, explicó los motivos de su desembarco en Estados Unidos y detalló su estrategia para llegar a la Máxima.",
           "source": "TyC Sports",
           "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/colapinto-acompano-a-probar-a-un-piloto-amigo-que-debutara-en-el-tc-con-el-43-en-el-auto-id776175.html",
-          "image": "https://media.tycsports.com/files/2026/12/22/1013062/colapinto-visita-gandulia_1440x810.webp",
-          "body": "El piloto de Alpine estuvo en San Nicolás y aconsejó a Gabriel Gandulia, que ensayó con el Ford Mustang con el que debutará en la categoría en 2027.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto aprovechó su estadía en Buenos Aires para aconsejar a Gabriel Gandulia, quien debutará en el TC con el número 43. Franco Colapinto aprovechó su estadía en Argentina para acercarse este martes al autódromo de San Nicolás, donde acompañó a su amigo Gabriel Gandulia en una prueba con el Ford Mustang del Moriatis Competición con el que hará su estreno en el Turismo Carretera durante la temporada 2027 .\n\nSegún informó Carburando , el piloto de Alpine, que asistió junto a su padre, Aníbal, y a Emiliano Caratozzolo, otro de sus amigos, siguió de cerca el ensayo, revisó las imágenes de las cámaras a bordo y le acercó a Gandulia algunas recomendaciones sobre el manejo.\n\nEmanuel Moriatis contó, en un video que difundió la ACTC, que el representante argentino en la Fórmula 1 estuvo \" aconsejándolo en algunas curvas y disfrutando desde afuera lo que es un Turismo Carretera \", en una jornada en la que le tocó vivir la actividad lejos del volante.\n\nEl auto, además, dejó un guiño que no pasó inadvertido, ya que l levó en sus laterales el número 43, el mismo con el que Colapinto se identifica en la máxima categoría del automovilismo mundial .",
+          "url": "https://www.tycsports.com/automovilismo/sorpresa-el-piloto-de-alpine-que-eligio-correr-en-indycar-antes-que-ser-suplente-de-colapinto-en-la-formula-1-id776278.html",
+          "image": "https://media.tycsports.com/files/2026/12/06/1009832/alex-dunne_1440x810.webp",
+          "body": "Alex Dunne, campeón de la F2, explicó los motivos de su desembarco en Estados Unidos y detalló su estrategia para llegar a la Máxima.\n\nAgregar a TyC Sports como fuente preferida en Google Alex Dunne, de la academia de Alpine, se consagró campeón de Fórmula 2. (Kym Illman/Getty Images) Alex Dunne no está dispuesto a pasar una temporada sin competir para mantenerse cerca de la Fórmula 1. El irlandés, que se consagró campeón de la F2 en 2026, continuará su carrera en la IndyCar pese a su vínculo con Alpine, escudería que tiene a Franco Colapinto y Pierre Gasly como titulares y a Gabriele Mini como reserva.\n\nA los 21 años, el europeo firmó con Dale Coyne Racing para disputar las 18 fechas del calendario 2027, incluidas las 500 Millas de Indianápolis. Estará al mando del monoplaza número 18, equipado con motor Honda. En una entrevista con el canal de YouTube IndyCar Extra with Kevin Lee, el joven explicó por qué priorizó la posibilidad de competir: “No me atrae mucho la idea de estar sentado al fondo del garaje, con los auriculares puestos, viendo cómo conducen otros cuando siento que debería ser yo quien está al volante. No me interesa estar en esa situación”.\n\nEl irlandés se sumó a la lista de campeones de la Fórmula 2 que no consiguieron un asiento titular en la Máxima tras su consagración, tal como les ocurrió a Felipe Drugovich en 2022, Théo Pourchaire en 2023 y Leonardo Fornaroli en 2025.\n\nSin embargo, su desembarco en el automovilismo estadounidense no implica renunciar al objetivo de llegar a la F1. El integrante de la academia de Alpine pretende aprovechar los fines de semana libres para realizar otras actividades que lo mantengan vinculado a la categoría.",
           "language": "es",
-          "publishedAt": "2026-12-23T02:05:59.000Z",
-          "addedAt": "2026-12-23T07:30:03.375Z",
+          "publishedAt": "2026-12-24T01:30:03.000Z",
+          "addedAt": "2026-12-24T07:19:28.053Z",
           "category": "argentino",
           "tag": "Franco"
         },
         {
-          "id": "www-tycsports-com-automovilismo-leandro-paredes-no-dudo-definir-franco-colapinto-tras-verlo-la-bombonera-como-futbolista",
-          "title": "Leandro Paredes no dudó al definir a Franco Colapinto tras verlo en La Bombonera: \"Como futbolista es un...\"",
-          "summary": "El capitán de Boca compartió campo de juego con el piloto Fórmula 1 y se refirió con humor a su performance con la pelotita.",
+          "id": "www-tycsports-com-automovilismo-colapinto-manejo-un-tc-en-san-nicolas-y-no-pudo-ocultar-su-felicidad-al-fin-id776282-htm",
+          "title": "Colapinto manejó un TC en San Nicolás y no pudo ocultar su felicidad",
+          "summary": "El piloto de Alpine aprovechó sus vacaciones en la Argentina para girar con un Ford Mustang y mostró su entusiasmo en las redes.",
           "source": "TyC Sports",
           "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/leandro-paredes-no-dudo-definir-franco-colapinto-tras-verlo-la-bombonera-como-futbolista-es-id776170.html",
-          "image": "https://media.tycsports.com/files/2026/12/21/1012613/la-chance-clara-de-colapinto-en-la-despedida-de-tevez_862x485.webp",
-          "body": "El capitán de Boca compartió campo de juego con el piloto Fórmula 1 y se refirió con humor a su performance con la pelotita.\n\nAgregar a TyC Sports como fuente preferida en Google El piloto de la F1 definió mordido y cruzado tras un pase de Messi. Unos últimos días a puro cierre de año unieron a figuras del deporte en eventos tan relevantes como dispares: Leandro Paredes dijo presente tanto el domingo en el partido despedida de Carlos Tevez como el lunes llevándose el Olimpia de Oro de la entrega de estatuillas organizada por el Círculo de Periodistas Deportivos. Y en la gala de premiación se explayó sobre Franco Colapinto jugando al fútbol en La Bombonera. ¿Cuál fue el veredicto del capitán de Boca?\n\n“Ayer hablamos un rato, es bostero como yo así que tuvimos una charla muy buena”, introdujo el mediocampista de la Selección Argentina quien, a la hora de definir las cualidades futbolísticas del pilarense, fue menos amable ante la pregunta de Carburando : “Como jugador, es un buen piloto”. Más allá de las risas, Paredes bancó totalmente las actuaciones de Colapinto en la máxima categoría del automovilismo mundial : “Empecé a seguir la Fórmula 1 cuando arrancó Franco, antes miraba pero me aburría un poco. Hoy en día estamos pendientes de cómo le va a él”.\n\nAdemás de adueñarse del reconocimiento al mejor deportista argentino del año en un 2026 con otros grandes candidatos, el volante compartió el Olimpia de Plata con Lionel Messi, mientras que Colapinto volvió a llevarse la terna de automovilismo.",
+          "url": "https://www.tycsports.com/automovilismo/colapinto-manejo-un-tc-en-san-nicolas-y-no-pudo-ocultar-su-felicidad-al-fin-id776282.html",
+          "image": "https://media.tycsports.com/files/2026/12/23/1013229/colapinto-tc_1440x810.webp",
+          "body": "El piloto de Alpine aprovechó sus vacaciones en la Argentina para girar con un Ford Mustang y mostró su entusiasmo en las redes.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto manejó un Ford Mustang en su visita a San Nicolás. Franco Colapinto encontró en las vacaciones la oportunidad para darse un gusto que tenía pendiente y se subió a un auto de Turismo Carretera en el autódromo Juan María Traverso, de San Nicolás, donde giró con un Ford Mustang y luego compartió la experiencia con sus seguidores.\n\n“ ¡Al fin! ”, escribió en sus historias de Instagram el piloto de Alpine, que también publicó un video de una vuelta completa al trazado bonaerense y acompañó las imágenes con otro mensaje que dejó en claro cuánto había disfrutado: “ Toma vueltita completa que divertido ”.\n\nLa actividad formó parte de una jornada en la que hubo pruebas en pista y compromisos con patrocinadores , y que el pilarense de 23 años compartió con su íntimo amigo Gabriel Gandulia, quien se prepara para disputar su primera temporada en el TC después de haber logrado el ascenso como subcampeón del TC Pista con el Moriatis Competición.\n\nDurante su experiencia a bordo del Mustang, Colapinto estuvo acompañado por Jazmín Oltra, nieta de Silvio Oltra, el campeón del TC2000 en 1987 que falleció en 1995, en el accidente de helicóptero en el que también perdió la vida Carlos Menem Jr.",
           "language": "es",
-          "publishedAt": "2026-12-23T01:04:44.000Z",
-          "addedAt": "2026-12-23T01:15:17.284Z",
+          "publishedAt": "2026-12-24T02:17:58.000Z",
+          "addedAt": "2026-12-24T07:19:28.350Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2847,21 +2847,6 @@
           "language": "es",
           "publishedAt": "2026-12-17T10:09:24.000Z",
           "addedAt": "2026-12-17T15:44:54.068Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-mas-reconocimiento-formula-1-para-franco-colapinto-llamo-maestro-de-las-salvadas-id77555",
-          "title": "El video de la Fórmula 1 llamando \"maestro\" a Franco Colapinto",
-          "summary": "Repasando los mejores momentos de la temporada, la cuenta oficial de la Máxima volvió a rendirse ante el talento del argentino.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/mas-reconocimiento-formula-1-para-franco-colapinto-llamo-maestro-de-las-salvadas-id775552.html",
-          "image": "https://media.tycsports.com/files/2026/11/05/1003067/franco-colapinto_1440x810.webp",
-          "body": "Repasando los mejores momentos de la temporada, la cuenta oficial de la Máxima volvió a rendirse ante el talento del argentino.\n\nAgregar a TyC Sports como fuente preferida en Google El video de la F1 llamando \"maestro\" a Franco Colapinto Más allá de las vicisitudes con su Alpine, Franco Colapinto pudo cerrar en lo personal un gran 2026, en el que por fin pudo completar una temporada entera en la Fórmula 1 y continuar demostrando su talento también con resultados.\n\nEste miércoles, la cuenta oficial de La Máxima recopiló algunos de sus mejores momentos en un posteo dedicado exclusivamente a él. \"¿El nuevo maestro de las salvadas\", se preguntó, antes de exponer fragmentos en los que logró dominar el auto como nadie. \"Algunas paradas épicas y un gran control del coche por parte de Franco Colapinto esta temporada\", completó la F1 con un emoji de aplauso como muestra de admiración, en un posteo que celebraron los fanáticos.\n\nEntre las maniobras seleccionadas, no podía faltar cuando esquivó a puro reflejo a Liam Lawson en la largada de Australia, evitando también chocar contra el muro metiendo el auto en un lugar imposible, justo en el inicio de una temporada llena de cuestionamientos a los nuevos coches y reglamento. Un accidente allí habría sido un desastre a varios niveles, teniendo en cuenta además que Lawson se quedó detenido por un problema de batería.\n\nAdemás, la poca fiabilidad del Alpine, en donde los problemas de agarre fueron una constante en todo el año, tuvo como contrapartida que el argentino pudiera lucir su muñeca a la hora de encauzarlo. Así, se lo vio corrigiendo con maestría en España, Brasil y Estados Unidos bajo la lluvia, evitando despistes e impactos contra muros.",
-          "language": "es",
-          "publishedAt": "2026-12-17T03:07:04.000Z",
-          "addedAt": "2026-12-17T08:54:23.576Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2971,6 +2956,36 @@
           "tag": "Franco"
         },
         {
+          "id": "www-tycsports-com-automovilismo-colapinto-acompano-a-probar-a-un-piloto-amigo-que-debutara-en-el-tc-con-el-43-en-el-auto",
+          "title": "Colapinto acompañó a probar a un piloto amigo que debutará en el TC con el 43 en el auto",
+          "summary": "El piloto de Alpine estuvo en San Nicolás y aconsejó a Gabriel Gandulia, que ensayó con el Ford Mustang con el que debutará en la categoría en 2027.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/colapinto-acompano-a-probar-a-un-piloto-amigo-que-debutara-en-el-tc-con-el-43-en-el-auto-id776175.html",
+          "image": "https://media.tycsports.com/files/2026/12/22/1013062/colapinto-visita-gandulia_1440x810.webp",
+          "body": "El piloto de Alpine estuvo en San Nicolás y aconsejó a Gabriel Gandulia, que ensayó con el Ford Mustang con el que debutará en la categoría en 2027.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto aprovechó su estadía en Buenos Aires para aconsejar a Gabriel Gandulia, quien debutará en el TC con el número 43. Franco Colapinto aprovechó su estadía en Argentina para acercarse este martes al autódromo de San Nicolás, donde acompañó a su amigo Gabriel Gandulia en una prueba con el Ford Mustang del Moriatis Competición con el que hará su estreno en el Turismo Carretera durante la temporada 2027 .\n\nSegún informó Carburando , el piloto de Alpine, que asistió junto a su padre, Aníbal, y a Emiliano Caratozzolo, otro de sus amigos, siguió de cerca el ensayo, revisó las imágenes de las cámaras a bordo y le acercó a Gandulia algunas recomendaciones sobre el manejo.\n\nEmanuel Moriatis contó, en un video que difundió la ACTC, que el representante argentino en la Fórmula 1 estuvo \" aconsejándolo en algunas curvas y disfrutando desde afuera lo que es un Turismo Carretera \", en una jornada en la que le tocó vivir la actividad lejos del volante.\n\nEl auto, además, dejó un guiño que no pasó inadvertido, ya que l levó en sus laterales el número 43, el mismo con el que Colapinto se identifica en la máxima categoría del automovilismo mundial .",
+          "language": "es",
+          "publishedAt": "2026-12-23T02:05:59.000Z",
+          "addedAt": "2026-12-23T07:30:03.375Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-leandro-paredes-no-dudo-definir-franco-colapinto-tras-verlo-la-bombonera-como-futbolista",
+          "title": "Leandro Paredes no dudó al definir a Franco Colapinto tras verlo en La Bombonera: \"Como futbolista es un...\"",
+          "summary": "El capitán de Boca compartió campo de juego con el piloto Fórmula 1 y se refirió con humor a su performance con la pelotita.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/leandro-paredes-no-dudo-definir-franco-colapinto-tras-verlo-la-bombonera-como-futbolista-es-id776170.html",
+          "image": "https://media.tycsports.com/files/2026/12/21/1012613/la-chance-clara-de-colapinto-en-la-despedida-de-tevez_862x485.webp",
+          "body": "El capitán de Boca compartió campo de juego con el piloto Fórmula 1 y se refirió con humor a su performance con la pelotita.\n\nAgregar a TyC Sports como fuente preferida en Google El piloto de la F1 definió mordido y cruzado tras un pase de Messi. Unos últimos días a puro cierre de año unieron a figuras del deporte en eventos tan relevantes como dispares: Leandro Paredes dijo presente tanto el domingo en el partido despedida de Carlos Tevez como el lunes llevándose el Olimpia de Oro de la entrega de estatuillas organizada por el Círculo de Periodistas Deportivos. Y en la gala de premiación se explayó sobre Franco Colapinto jugando al fútbol en La Bombonera. ¿Cuál fue el veredicto del capitán de Boca?\n\n“Ayer hablamos un rato, es bostero como yo así que tuvimos una charla muy buena”, introdujo el mediocampista de la Selección Argentina quien, a la hora de definir las cualidades futbolísticas del pilarense, fue menos amable ante la pregunta de Carburando : “Como jugador, es un buen piloto”. Más allá de las risas, Paredes bancó totalmente las actuaciones de Colapinto en la máxima categoría del automovilismo mundial : “Empecé a seguir la Fórmula 1 cuando arrancó Franco, antes miraba pero me aburría un poco. Hoy en día estamos pendientes de cómo le va a él”.\n\nAdemás de adueñarse del reconocimiento al mejor deportista argentino del año en un 2026 con otros grandes candidatos, el volante compartió el Olimpia de Plata con Lionel Messi, mientras que Colapinto volvió a llevarse la terna de automovilismo.",
+          "language": "es",
+          "publishedAt": "2026-12-23T01:04:44.000Z",
+          "addedAt": "2026-12-23T01:15:17.284Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
           "id": "www-tycsports-com-automovilismo-el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyend",
           "title": "El posteo de Alpine después del partido de Colapinto en la despedida de Tevez: \"Las leyendas se unen\"",
           "summary": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.",
@@ -2999,7 +3014,13 @@
           "addedAt": "2026-12-21T19:29:01.457Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "createdAt": "2026-12-24T07:19:38.343Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-se-puso-al-mando-de-un-avion-privado-el-video-como-copiloto-que-sorpren",
           "title": "Colapinto sorprendió a sus seguidores con un video piloteando un avión",
@@ -3014,13 +3035,7 @@
           "addedAt": "2026-12-12T01:25:07.565Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "createdAt": "2026-12-24T00:56:20.773Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-emocionante-intercambio-colapinto-y-su-ingeniero-de-alpine-tras-el-gp-de-abu-dabi-me-has",
           "title": "Emocionante diálogo entre Colapinto y su ingeniero de Alpine tras el GP de Abu Dabi: “Me has...”",
@@ -3108,21 +3123,6 @@
           "language": "es",
           "publishedAt": "2026-11-25T02:49:11.000Z",
           "addedAt": "2026-11-25T03:37:21.480Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-formula-1-rendida-ante-largada-franco-colapinto-las-vegas-id772719-html",
-          "title": "La Fórmula 1, rendida ante la largada de Franco Colapinto en Las Vegas",
-          "summary": "La cuenta oficial de la máxima categoría destacó una nueva gran salida del argentino como parte de la buena carrera de Alpine el último domingo.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/formula-1-rendida-ante-largada-franco-colapinto-las-vegas--id772719.html",
-          "image": "https://media.tycsports.com/files/2026/11/22/1006685/colapinto_1440x810.webp",
-          "body": "La cuenta oficial de la máxima categoría destacó una nueva gran salida del argentino como parte de la buena carrera de Alpine el último domingo.\n\nLas largadas de Colapinto y Gasly que destacó la F1 + Seguinos en Franco Colapinto volvió a demostrar que las largadas son uno de sus grandes puntos fuertes en la Fórmula 1. En el Gran Premio de Las Vegas, el argentino que metería puesto 6 tuvo un arranque sobresaliente que le permitió ganar posiciones y fue destacado por la cuenta oficial de la categoría, que también elogió el desempeño de Pierre Gasly, finalmente quinto.\n\nEl pilarense aprovechó el inconveniente que sufrió Liam Lawson que lo obligó a ausentarse de la parrilla, buscó el hueco y avanzó hasta el sexto lugar. “¡Avanzando desde el principio con los pilotos de Alpine, en camino a puntos dobles! El Gran Premio de Las Vegas de Pierre y Franco comenzó con estas reacciones de salida”, publicó la Fórmula 1 en su cuenta oficial de X, en reconocimiento al inicio de los dos pilotos de la escudería francesa. De acuerdo con los registros de la categoría, Colapinto y Gasly tuvieron un tiempo de reacción de 0.25 segundos para pisar el acelerador tras la señal lumínica. Sin embargo, el argentino marcó una diferencia: necesitó 5.10 segundos para pasar de 0 a 200 km/h, mientras que el francés llegó a esa velocidad en 5.17 segundos.\n\nEsa pequeña ventaja resultó decisiva en los primeros metros. Colapinto consiguió colocar el tren delantero de su monoplaza por delante del de Gasly en el sector externo de la primera curva y le ganó la posición en ese tramo inicial. Después, ambos coches padecieron en distintos momentos de la carrera un sobrecalentamiento que mermó sus chances.\n\nDespués, el argentino se refirió al comportamiento de los neumáticos blandos, que le impidieron sostener el",
-          "language": "es",
-          "publishedAt": "2026-11-24T02:44:35.000Z",
-          "addedAt": "2026-11-24T09:46:39.569Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3295,7 +3295,7 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-24T00:56:20.773Z",
+      "createdAt": "2026-12-24T07:19:38.343Z",
       "items": [
         {
           "id": "campeones-com-ar-trosset-ya-tiene-equipo-para-su-continuidad-en-el-tc",
@@ -3313,21 +3313,6 @@
           "tag": "F1"
         },
         {
-          "id": "campeones-com-ar-la-caf-comunico-la-unificacion-de-tc-pick-up-y-tc-mouras",
-          "title": "Ya es oficial la unificación de TC Pick Up y TC Mouras | Campeones",
-          "summary": "Tal cual anticipó Campeones, el bajo parque automotor motivó a que las divisionales \"teloneras\" desaparezcan y se unan a las principales.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/la-caf-comunico-la-unificacion-de-tc-pick-up-y-tc-mouras/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-actc.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-23T13:29:51.000Z",
-          "addedAt": "2026-12-23T15:14:09.398Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-luto-en-el-automovilismo-muerto-a-expiloto-tc-pista-ricardo-degoumois-id776191-html",
           "title": "Luto en el automovilismo: encontraron muerto a un expiloto de TC Pista",
           "summary": "Ricardo Degoumois fue hallado sin vida en su domicilio de Reconquista, Santa Fe. Tenía 27 años.",
@@ -3339,6 +3324,21 @@
           "language": "es",
           "publishedAt": "2026-12-23T11:06:53.000Z",
           "addedAt": "2026-12-23T15:14:08.479Z",
+          "category": "general",
+          "tag": "F1"
+        },
+        {
+          "id": "campeones-com-ar-la-caf-comunico-la-unificacion-de-tc-pick-up-y-tc-mouras",
+          "title": "Ya es oficial la unificación de TC Pick Up y TC Mouras | Campeones",
+          "summary": "Tal cual anticipó Campeones, el bajo parque automotor motivó a que las divisionales \"teloneras\" desaparezcan y se unan a las principales.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/la-caf-comunico-la-unificacion-de-tc-pick-up-y-tc-mouras/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-actc.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-23T13:29:51.000Z",
+          "addedAt": "2026-12-23T15:14:09.398Z",
           "category": "general",
           "tag": "F1"
         },
@@ -3433,21 +3433,6 @@
           "tag": "F1"
         },
         {
-          "id": "campeones-com-ar-avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras",
-          "title": "Avanzan las unificaciones de TC Pick Up y TC Mouras",
-          "summary": "La ACTC eliminaría las \"teloneras\" para dejar divisionales mayores y fuertes, en un año con bajo parque automotor en la mayoría de las mismas.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-foto-actc-la-plata.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-17T02:42:46.000Z",
-          "addedAt": "2026-12-16T14:11:10.251Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-checo-perez-anticipo-la-fecha-en-la-que-se-retirara-de-la-formula-1-id774837-html",
           "title": "El histórico de la F1 que le puso fecha a su retiro",
           "summary": "El piloto mexicano dio a conocer el momento en el cual imagina poner punto final a su ilustre carrera en la categoría reina del automovilismo a nivel mundial.",
@@ -3523,6 +3508,21 @@
           "tag": "Carrera"
         },
         {
+          "id": "campeones-com-ar-avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras",
+          "title": "Avanzan las unificaciones de TC Pick Up y TC Mouras",
+          "summary": "La ACTC eliminaría las \"teloneras\" para dejar divisionales mayores y fuertes, en un año con bajo parque automotor en la mayoría de las mismas.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-foto-actc-la-plata.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-17T02:42:46.000Z",
+          "addedAt": "2026-12-16T14:11:10.251Z",
+          "category": "general",
+          "tag": "F1"
+        },
+        {
           "id": "www-tycsports-com-automovilismo-fernando-alonso-bombazo-formula-1-gp-de-mexico-id769666-html",
           "title": "Bronca y sorpresiva confesión de Fernando Alonso en el GP de México de la F1",
           "summary": "El español anticipó que recién volverán a verlo en Brasil, que será el próximo fin de semana, después de que el motor de su Aston Martin fallara y lo obligara a abandonar.",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-24T00:56:20.773Z",
+      "createdAt": "2026-12-24T07:19:38.343Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-sorpresa-en-la-f1-esteban-ocon-no-correra-el-resto-del-gran-premio-de-mexico-en-haas-id7",
@@ -3662,6 +3662,21 @@
           "addedAt": "2026-10-24T21:13:08.981Z",
           "category": "general",
           "tag": "F1"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-mas-reconocimiento-formula-1-para-franco-colapinto-llamo-maestro-de-las-salvadas-id77555",
+          "title": "El video de la Fórmula 1 llamando \"maestro\" a Franco Colapinto",
+          "summary": "Repasando los mejores momentos de la temporada, la cuenta oficial de la Máxima volvió a rendirse ante el talento del argentino.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/mas-reconocimiento-formula-1-para-franco-colapinto-llamo-maestro-de-las-salvadas-id775552.html",
+          "image": "https://media.tycsports.com/files/2026/11/05/1003067/franco-colapinto_1440x810.webp",
+          "body": "Repasando los mejores momentos de la temporada, la cuenta oficial de la Máxima volvió a rendirse ante el talento del argentino.\n\nAgregar a TyC Sports como fuente preferida en Google El video de la F1 llamando \"maestro\" a Franco Colapinto Más allá de las vicisitudes con su Alpine, Franco Colapinto pudo cerrar en lo personal un gran 2026, en el que por fin pudo completar una temporada entera en la Fórmula 1 y continuar demostrando su talento también con resultados.\n\nEste miércoles, la cuenta oficial de La Máxima recopiló algunos de sus mejores momentos en un posteo dedicado exclusivamente a él. \"¿El nuevo maestro de las salvadas\", se preguntó, antes de exponer fragmentos en los que logró dominar el auto como nadie. \"Algunas paradas épicas y un gran control del coche por parte de Franco Colapinto esta temporada\", completó la F1 con un emoji de aplauso como muestra de admiración, en un posteo que celebraron los fanáticos.\n\nEntre las maniobras seleccionadas, no podía faltar cuando esquivó a puro reflejo a Liam Lawson en la largada de Australia, evitando también chocar contra el muro metiendo el auto en un lugar imposible, justo en el inicio de una temporada llena de cuestionamientos a los nuevos coches y reglamento. Un accidente allí habría sido un desastre a varios niveles, teniendo en cuenta además que Lawson se quedó detenido por un problema de batería.\n\nAdemás, la poca fiabilidad del Alpine, en donde los problemas de agarre fueron una constante en todo el año, tuvo como contrapartida que el argentino pudiera lucir su muñeca a la hora de encauzarlo. Así, se lo vio corrigiendo con maestría en España, Brasil y Estados Unidos bajo la lluvia, evitando despistes e impactos contra muros.",
+          "language": "es",
+          "publishedAt": "2026-12-17T03:07:04.000Z",
+          "addedAt": "2026-12-17T08:54:23.576Z",
+          "category": "argentino",
+          "tag": "Franco"
         },
         {
           "id": "www-tycsports-com-automovilismo-el-insolito-pedido-que-recibio-colapinto-y-que-tuvo-que-rechazar-le-dije-que-no-id775524",
@@ -3827,7 +3842,13 @@
           "addedAt": "2026-12-06T21:24:27.383Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-24T07:19:38.343Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-clasificacion-de-colapinto-en-el-gp-de-abu-dabi-id773851-",
           "title": "Colapinto largará 13° y Hadjar hizo su primera pole en el GP de Abu Dabi",
@@ -3842,13 +3863,7 @@
           "addedAt": "2026-12-04T17:11:45.700Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-24T00:56:20.773Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-y-un-dia-complicado-en-la-primera-jornada-de-practicas-de-abu-dabi-id77",
           "title": "Colapinto y \"un día complicado\" en la primera jornada de prácticas de Abu Dabi",
@@ -4101,21 +4116,6 @@
           "language": "es",
           "publishedAt": "2026-12-08T13:46:07.000Z",
           "addedAt": "2026-12-22T07:59:16.351Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-el-elogio-de-briatore-para-colapinto-por-el-sexto-puesto-en-las-vegas-id772568-html",
-          "title": "El elogio de Briatore para Colapinto por el sexto puesto en Las Vegas en la F1",
-          "summary": "El jefe ejecutivo de Alpine destacó lo que consiguió el argentino en el Gran Premio en el que sumó ocho puntos e igualó su mejor actuación.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/el-elogio-de-briatore-para-colapinto-por-el-sexto-puesto-en-las-vegas-id772568.html",
-          "image": "https://media.tycsports.com/files/2026/11/22/1006714/briatore_1440x810.webp",
-          "body": "El jefe ejecutivo de Alpine destacó lo que consiguió el argentino en el Gran Premio en el que sumó ocho puntos e igualó su mejor actuación.\n\nBriatore durante el Gran Premio de Las Vegas que resultó muy beneficioso para Alpine (Kym Illman/Getty Images) + Seguinos en Franco Colapinto cerró un gran fin de semana con su sexto puesto en el Gran Premio de Las Vegas , con el que igualó su mejor actuación en su recorrido en la Fórmula 1 . Luego de la carrera, el italiano Flavio Briatore, asesor ejecutivo de Alpine, destacó lo hecho por el piloto argentino y calificó lo suyo como \"un gran trabajo\".\n\n\"Un fantástico resultado de @alpinef1team. Tanto Pierre como Franco hicieron un gran trabajo y condujeron bien en una carrera que requirió mucha precisión y concentración\" , aseguró el italiano minutos después de finalizado el Gran Premio a través de un posteo que publicó en su cuenta de Instagram .\n\n\"Este resultado nos da mucho para ser optimistas y da al equipo algo que celebrar en Enstone después de una dura racha de resultados en la segunda mitad de la temporada \" , agregó luego el jefe de Alpine, feliz por los resultados de sus dos pilotos: con el sexto puesto, Colapinto sumó ocho puntos, mientras que Gasly llegó quinto y cosechó diez unidades .\n\nPor último, Briatore hizo un balance sobre lo que fue la actuación de los dos pilotos en Las Vegas: \"En conjunto, ha sido un fin de semana muy sólido para todo el equipo en Las Vegas y, con 18 puntos sumados, supone también nuestro mejor resultado en lo que va de temporada. ¡Enhorabuena!\" .",
-          "language": "es",
-          "publishedAt": "2026-11-22T13:48:49.000Z",
-          "addedAt": "2026-11-22T17:03:16.971Z",
           "category": "argentino",
           "tag": "Franco"
         }
