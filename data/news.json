@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T07:38:28.120Z",
-  "checkedAt": "2026-12-25T07:38:28.120Z",
+  "updatedAt": "2026-12-25T15:13:18.124Z",
+  "checkedAt": "2026-12-25T15:13:18.124Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,36 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-la-desazon-de-colapinto-por-la-dificultad-en-la-largada-de-abu-dhabi-que-le-impidio-sumar",
-      "title": "La desazón de Colapinto por la dificultad en la largada de Abu Dhabi que le impidió sumar",
-      "summary": "Al concluir la última ronda del campeonato 2026 de Fórmula 1, el piloto argentino se lamentó por la reacción del Alpine cuando se apagaron los semáforos de Yas Marina, en donde probará en la semana.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/la-desazon-de-colapinto-por-la-dificultad-en-la-largada-de-abu-dhabi-que-le-impidio-sumar/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261206-F1-Franco-Colapinto.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-06T23:40:47.000Z",
-      "addedAt": "2026-12-15T07:05:51.278Z",
-      "category": "argentino",
-      "tag": "Franco"
-    },
-    {
-      "id": "campeones-com-ar-colapinto-completo-las-practicas-de-abu-dhabi-siendo-13-con-el-alpine",
-      "title": "Colapinto completó las prácticas de Abu Dhabi siendo 13.° con el Alpine",
-      "summary": "La última sesión de ensayos de Fórmula 1 sirvió para los ajustes requeridos antes de la clasificación que se llevará a cabo a la hora 11:00 de Argentina; el argentino aventajó a su compañero Gasly, en tanto que Norris fue el más veloz.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/colapinto-completo-las-practicas-de-abu-dhabi-siendo-13-con-el-alpine/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261205-F1-Colapinto.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-05T11:36:57.000Z",
-      "addedAt": "2026-12-05T16:36:45.159Z",
-      "category": "argentino",
-      "tag": "Franco"
-    },
     {
       "id": "campeones-com-ar-franco-colapinto-proyecta-el-ano-2027-de-alpine-en-la-formula-1",
       "title": "Franco Colapinto proyecta el año 2027 de Alpine en la Fórmula 1",
@@ -235,21 +205,6 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-mariano-werner-y-el-fin-de-una-racha-de-16-anos-en-el-tc",
-      "title": "Mariano Werner y el fin de una racha de 16 años en el TC",
-      "summary": "El entrerriano terminó una temporada de Turismo Carretera sin haber logrado al menos una “pole position” por primera vez desde 2009. Cómo le fue a los pilotos de Ford en clasificación en 2026.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/mariano-werner-y-el-fin-de-una-racha-de-16-anos-en-el-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Werner-TC-2026-e1797596979295.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-18T12:24:44.000Z",
-      "addedAt": "2026-12-18T15:42:07.641Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
       "id": "campeones-com-ar-scalabroni-encuentra-la-virtud-en-briatore-le-cambio-la-cabeza-a-colapinto",
       "title": "Scalabroni encuentra la virtud en Briatore: \"Le cambió la cabeza a Colapinto\"",
       "summary": "El reconocido diseñador encontró en el asesor ejecutivo de Alpine la explicación a los cambios de actitud del pilarense.",
@@ -338,21 +293,6 @@
       "addedAt": "2026-12-04T08:16:15.706Z",
       "category": "general",
       "tag": "Carrera"
-    },
-    {
-      "id": "campeones-com-ar-el-tc2000-presento-su-calendario-2027",
-      "title": "El TC2000 presentó su calendario 2027 | Campeones",
-      "summary": "Sin sedes confirmadas, la categoría iniciará su camino el 21 de marzo y lo cerrará el 5 de diciembre. Qué fecha es la tentativa para la visita al \"Gálvez\".",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/el-tc2000-presento-su-calendario-2027/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/tc2000-1.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-24T13:58:33.000Z",
-      "addedAt": "2026-12-24T14:58:22.961Z",
-      "category": "general",
-      "tag": "F1"
     },
     {
       "id": "www-tycsports-com-automovilismo-quien-es-julian-santero-el-piloto-mendocino-que-desbanco-a-agustin-canapino-y-volvio-a-s",
@@ -865,6 +805,21 @@
       "tag": "Argentino"
     },
     {
+      "id": "campeones-com-ar-el-tc2000-presento-su-calendario-2027",
+      "title": "El TC2000 presentó su calendario 2027 | Campeones",
+      "summary": "Sin sedes confirmadas, la categoría iniciará su camino el 21 de marzo y lo cerrará el 5 de diciembre. Qué fecha es la tentativa para la visita al \"Gálvez\".",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/el-tc2000-presento-su-calendario-2027/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/tc2000-1.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-24T13:58:33.000Z",
+      "addedAt": "2026-12-24T14:58:22.961Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
       "id": "campeones-com-ar-es-urgente-recuperar-la-credibilidad-en-el-tc",
       "title": "Es urgente recuperar la credibilidad en el TC",
       "summary": "La técnica del Turismo Carretera estuvo en el centro de la escena durante buena parte del 2026, donde los rumores fueron casi una constante. En Mesa de Campeones se debatió.",
@@ -891,36 +846,6 @@
       "language": "es",
       "publishedAt": "2026-12-23T14:58:05.000Z",
       "addedAt": "2026-12-23T15:14:09.895Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-mas-cambios-de-equipo-en-el-turismo-carretera",
-      "title": "Más cambios de equipo en el Turismo Carretera | Campeones",
-      "summary": "Continúa el movimiento de pases en el TC. Ahora el que realizó anuncios fue Nicolás Trosset, quien se desvinculó del \"Savino Sport\".",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/mas-cambios-de-equipo-en-el-turismo-carretera/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/08/260813-TC-Trosset.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-22T13:11:12.000Z",
-      "addedAt": "2026-12-22T15:46:46.775Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-los-mejores-de-cada-rubro-en-la-temporada-2026-de-turismo-carretera",
-      "title": "Los mejores de cada rubro en la temporada 2026 de Turismo Carretera",
-      "summary": "Un repaso a los pilotos y marcas con más “poles”, triunfos en series, podios, vueltas en punta, victorias y récords de vuelta en Finales. Además, quiénes fueron los únicos dos que vieron la bandera a cuadros en cada una de las 15 Finales.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-mejores-de-cada-rubro-en-la-temporada-2026-de-turismo-carretera/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Fritzler-Canapino-TC-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-22T12:59:02.000Z",
-      "addedAt": "2026-12-22T15:46:45.746Z",
       "category": "general",
       "tag": "F1"
     },
@@ -996,6 +921,36 @@
       "language": "es",
       "publishedAt": "2026-11-26T11:04:52.000Z",
       "addedAt": "2026-11-26T14:30:18.778Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-mas-cambios-de-equipo-en-el-turismo-carretera",
+      "title": "Más cambios de equipo en el Turismo Carretera | Campeones",
+      "summary": "Continúa el movimiento de pases en el TC. Ahora el que realizó anuncios fue Nicolás Trosset, quien se desvinculó del \"Savino Sport\".",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/mas-cambios-de-equipo-en-el-turismo-carretera/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/08/260813-TC-Trosset.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-22T13:11:12.000Z",
+      "addedAt": "2026-12-22T15:46:46.775Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-los-mejores-de-cada-rubro-en-la-temporada-2026-de-turismo-carretera",
+      "title": "Los mejores de cada rubro en la temporada 2026 de Turismo Carretera",
+      "summary": "Un repaso a los pilotos y marcas con más “poles”, triunfos en series, podios, vueltas en punta, victorias y récords de vuelta en Finales. Además, quiénes fueron los únicos dos que vieron la bandera a cuadros en cada una de las 15 Finales.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-mejores-de-cada-rubro-en-la-temporada-2026-de-turismo-carretera/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Fritzler-Canapino-TC-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-22T12:59:02.000Z",
+      "addedAt": "2026-12-22T15:46:45.746Z",
       "category": "general",
       "tag": "F1"
     },
@@ -1268,6 +1223,21 @@
       "addedAt": "2026-12-04T23:59:35.649Z",
       "category": "general",
       "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-mariano-werner-y-el-fin-de-una-racha-de-16-anos-en-el-tc",
+      "title": "Mariano Werner y el fin de una racha de 16 años en el TC",
+      "summary": "El entrerriano terminó una temporada de Turismo Carretera sin haber logrado al menos una “pole position” por primera vez desde 2009. Cómo le fue a los pilotos de Ford en clasificación en 2026.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/mariano-werner-y-el-fin-de-una-racha-de-16-anos-en-el-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Werner-TC-2026-e1797596979295.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-18T12:24:44.000Z",
+      "addedAt": "2026-12-18T15:42:07.641Z",
+      "category": "argentino",
+      "tag": "Argentino"
     },
     {
       "id": "campeones-com-ar-los-hermanos-sean-unidos-santino-y-bautista-panetta-con-el-automovilismo-en-las-venas",
@@ -2050,21 +2020,6 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-tc-fain-ya-tiene-el-cambio-de-equipo-y-marca-para-el-2027",
-      "title": "TC: Fain ya tiene el cambio de equipo y marca para el 2027 | Campeones",
-      "summary": "La CAF de la ACTC aprobó el pase de Torino a Ford y del equipo de Trotta Racing al Galarza Racing para el año venidero.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/tc-fain-ya-tiene-el-cambio-de-equipo-y-marca-para-el-2027/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/10/2610021-TC-Fain.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-25T12:45:52.000Z",
-      "addedAt": "2026-11-25T13:32:18.652Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-agustin-canapino-gano-la-final-del-turismo-carretera-en-neuquen-en-una-carrera-accidenta",
       "title": "Agustín Canapino ganó la final del Turismo Carretera en Neuquén en una carrera accidentada",
       "summary": "El Titán de Arrecifes aprovechó el problema que tuvo Matías Rossi y se convirtió en el primer piloto en ganar dos veces en ese autódromo.",
@@ -2738,12 +2693,57 @@
       "addedAt": "2026-12-25T07:38:29.233Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-tc-fain-ya-tiene-el-cambio-de-equipo-y-marca-para-el-2027",
+      "title": "TC: Fain ya tiene el cambio de equipo y marca para el 2027 | Campeones",
+      "summary": "La CAF de la ACTC aprobó el pase de Torino a Ford y del equipo de Trotta Racing al Galarza Racing para el año venidero.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/tc-fain-ya-tiene-el-cambio-de-equipo-y-marca-para-el-2027/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/10/2610021-TC-Fain.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-25T12:45:52.000Z",
+      "addedAt": "2026-11-25T13:32:18.652Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-stellantis-cesa-su-programa-con-peugeot-en-wec-y-opel-y-citroen-en-formula-e",
+      "title": "Stellantis cesa su programa con Peugeot en WEC y Opel y Citroën en Fórmula E",
+      "summary": "La experiencia y los recursos del área Motorsport seguirán siendo activos clave dedicados a las necesidades de los clientes.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/stellantis-cesa-su-programa-con-peugeot-en-wec-y-opel-y-citroen-en-formula-e/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/261125-WEC-Stellantis.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-24T19:42:09.000Z",
+      "addedAt": "2026-12-25T15:13:27.995Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-tcr-world-tour-girolami-se-ubico-6-en-las-practicas-de-macao",
+      "title": "TCR World Tour: Girolami se ubicó 6.° en las prácticas de Macao",
+      "summary": "A bordo de un Hyundai, el piloto cordobés cumplió con las primeras sesiones cronometradas en donde el más veloz fue el uruguayo Urrutia.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/tcr-world-tour-girolami-se-ubico-6-en-las-practicas-de-macao/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/261119-TCRWT-Girolami-Macao-Hyundai.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-19T11:50:01.000Z",
+      "addedAt": "2026-12-25T15:13:24.500Z",
+      "category": "argentino",
+      "tag": "Argentino"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-25T07:38:34.930Z",
+      "createdAt": "2026-12-25T15:13:29.493Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-lucas-benamo-f1-carrera-coach-deportivo-id776325-html",
@@ -2776,21 +2776,6 @@
           "tag": "Franco"
         },
         {
-          "id": "www-tycsports-com-automovilismo-fia-f1-2027-numeros-equipos-pilotos-colapinto-antonelli-campeon-id776328-html",
-          "title": "Qué número usará cada piloto de la F1 en 2027: por qué Antonelli rechazó el 1 y qué cambió en Alpine",
-          "summary": "El campeón mantendrá el 12 en el Mercedes, Colapinto sigue con el 43 y un par de pilotos modificarán el de este 2026.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/fia-f1-2027-numeros-equipos-pilotos-colapinto-antonelli-campeon-id776328.html",
-          "image": "https://media.tycsports.com/files/2026/10/30/1001314/kimi-antonelli-kym-illmangetty-images_1440x810.webp",
-          "body": "El campeón mantendrá el 12 en el Mercedes, Colapinto sigue con el 43 y un par de pilotos modificarán el de este 2026.\n\nAgregar a TyC Sports como fuente preferida en Google Kimi Antonelli rechazó el 1 tras ser campeón en la F1 (Kym Illman/Getty Images) La FIA confirmó la inscripción de los 11 equipos que formarán parte de la próxima temporada de la Fórmula 1 -los mismos que este año- y junto a ello el número que utilizará cada piloto. El argentino Franco Colapinto mantendrá en el Alpine el 43 que tiene su origen en una situación familiar.\n\nUna de las situaciones más destacadas es la decisión que tomó el piloto italiano Kimi Antonelli, quien después de consagrarse campeón optó por rechazar llevar el número 1 en su Mercedes.\n\nEl motivo por el que Antonelli mantendrá el 12 y no utilizará el 1 tiene que ver con la superstición: \"Cada vez que lo he utilizado en alguna categoría, la siguiente prueba fue un desastre, por lo que seguiré con el que tengo\".\n\nLa última vez que la F1 no tuvo el N°1 en su parrilla fue en la temporada 2021 y se debió a que el inglés Lewis Hamilton, campeón en 2020 también con Mercedes, decidió mantener el 44 en su auto.",
-          "language": "es",
-          "publishedAt": "2026-12-24T20:51:58.000Z",
-          "addedAt": "2026-12-25T00:50:16.079Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-colapinto-manejo-un-tc-en-san-nicolas-y-no-pudo-ocultar-su-felicidad-al-fin-id776282-htm",
           "title": "Colapinto manejó un TC en San Nicolás y no pudo ocultar su felicidad",
           "summary": "El piloto de Alpine aprovechó sus vacaciones en la Argentina para girar con un Ford Mustang y mostró su entusiasmo en las redes.",
@@ -2802,6 +2787,21 @@
           "language": "es",
           "publishedAt": "2026-12-24T02:17:58.000Z",
           "addedAt": "2026-12-24T07:19:28.350Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-fia-f1-2027-numeros-equipos-pilotos-colapinto-antonelli-campeon-id776328-html",
+          "title": "Qué número usará cada piloto de la F1 en 2027: por qué Antonelli rechazó el 1 y qué cambió en Alpine",
+          "summary": "El campeón mantendrá el 12 en el Mercedes, Colapinto sigue con el 43 y un par de pilotos modificarán el de este 2026.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/fia-f1-2027-numeros-equipos-pilotos-colapinto-antonelli-campeon-id776328.html",
+          "image": "https://media.tycsports.com/files/2026/10/30/1001314/kimi-antonelli-kym-illmangetty-images_1440x810.webp",
+          "body": "El campeón mantendrá el 12 en el Mercedes, Colapinto sigue con el 43 y un par de pilotos modificarán el de este 2026.\n\nAgregar a TyC Sports como fuente preferida en Google Kimi Antonelli rechazó el 1 tras ser campeón en la F1 (Kym Illman/Getty Images) La FIA confirmó la inscripción de los 11 equipos que formarán parte de la próxima temporada de la Fórmula 1 -los mismos que este año- y junto a ello el número que utilizará cada piloto. El argentino Franco Colapinto mantendrá en el Alpine el 43 que tiene su origen en una situación familiar.\n\nUna de las situaciones más destacadas es la decisión que tomó el piloto italiano Kimi Antonelli, quien después de consagrarse campeón optó por rechazar llevar el número 1 en su Mercedes.\n\nEl motivo por el que Antonelli mantendrá el 12 y no utilizará el 1 tiene que ver con la superstición: \"Cada vez que lo he utilizado en alguna categoría, la siguiente prueba fue un desastre, por lo que seguiré con el que tengo\".\n\nLa última vez que la F1 no tuvo el N°1 en su parrilla fue en la temporada 2021 y se debió a que el inglés Lewis Hamilton, campeón en 2020 también con Mercedes, decidió mantener el 44 en su auto.",
+          "language": "es",
+          "publishedAt": "2026-12-24T20:51:58.000Z",
+          "addedAt": "2026-12-25T00:50:16.079Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3019,7 +3019,7 @@
     },
     {
       "page": 2,
-      "createdAt": "2026-12-25T07:38:34.930Z",
+      "createdAt": "2026-12-25T15:13:29.493Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapintofp3-gran-premio-abu-dhabi-formula-1-id774266-html",
@@ -3127,21 +3127,6 @@
           "tag": "Franco"
         },
         {
-          "id": "www-tycsports-com-automovilismo-fue-campeon-de-la-formula-2-correra-en-indycar-y-suena-con-ser-companero-de-colapinto-id",
-          "title": "Fue campeón de la Fórmula 2, correrá en IndyCar y sueña con ser compañero de Colapinto",
-          "summary": "Alex Dunne alcanzó la gloria pero no el boleto a la Fórmula 1. Su futuro inmediato estará en los Estados Unidos, pero su cabeza de joven prodigio no pierde la esperanza de llegar a la Máxima de la mano de Alpine.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/fue-campeon-de-la-formula-2-correra-en-indycar-y-suena-con-ser-companero-de-colapinto-id775564.html",
-          "image": "https://media.tycsports.com/files/2026/12/06/1009834/alex-dunne_1440x810.webp",
-          "body": "Alex Dunne alcanzó la gloria pero no el boleto a la Fórmula 1. Su futuro inmediato estará en los Estados Unidos, pero su cabeza de joven prodigio no pierde la esperanza de llegar a la Máxima de la mano de Alpine.\n\nAgregar a TyC Sports como fuente preferida en Google El irlandés Alex Dunne es campeón de Fórmula 2. (Clive Mason/Getty Images) Alex Dunne tiene 21 años y un sueño: ser piloto de la Fórmula 1 . Cada paso caminado por el irlandés ha sido parte de ese proceso: dominador en suelos británico e italiano en la F4 y talento descollante en la F3, su unión con McLaren en 2023 lo impulsó a subirse al MCL139 hegemónico en la Máxima edición 2025 . Solo fue por dos prácticas. Quiso más y huyó hacia Alpine, que en sus filas ya tenía a Franco Colapinto . Un año después fue campeón de la Fórmula 2. Pero la puerta no se abrió y deberá hacer escalas en el IndyCar. En Estados Unidos, seguirá cultivando su ambición .\n\nA Dale Coyne Racing , equipo intermedio en el motorsport estadounidense con sede en Illinois, lo sedujo su acotada aunque ya muy laureada trayectoria. Y a Dunne, sin espacio entre los mejores veintidós del mundo y sus estructuras, el cambio a \"un estilo de carrera distinto, circuitos nuevos y la oportunidad de competir en algunas de las pruebas más importantes del automovilismo, incluida la Indy 500\" . También el apoyo de Kingspan, multinacional irlandesa de materiales de construcción.\n\nSi Lando Norris y Oscar Piastri ejercieron como barricadas en Woking, el binomio Pierre Gasly-Colapinto no le permitió a Dunne seguir su ascenso escalado . Es el cuarto piloto en los últimos cinco años que sufre de esta malaria a pesar de integrar una academia de F1 : Felipe Drugovich en 2022, Theo Pourchaire en 2023 y Leonardo Fornaroli en 2025 forman parte del taponamiento del tale",
-          "language": "es",
-          "publishedAt": "2026-12-18T14:10:23.000Z",
-          "addedAt": "2026-12-18T15:42:04.739Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "campeones-com-ar-el-campeonato-de-rally-argentino-delinea-sus-carreras-de-2027",
           "title": "El campeonato de Rally Argentino delinea sus carreras de 2027",
           "summary": "La categoría afrontará su 48.ª temporada y va confirmando los lugares de las 9 fechas programadas; su apertura será con la competencia que será válida por certamen sudamericano y test para el futuro Rally de Argentina.",
@@ -3232,36 +3217,6 @@
           "tag": "Franco"
         },
         {
-          "id": "campeones-com-ar-franco-colapinto-manejo-un-tc-en-san-nicolas",
-          "title": "VIDEO: Franco Colapinto manejó un TC en San Nicolás | Campeones",
-          "summary": "En el marco del \"Sponsor Day\" de su amigo Gabriel Gandulia, el piloto de Fórmula 1 estuvo al volante del Ford Mustang y se divirtió en el \"Juan María Traverso\".",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/franco-colapinto-manejo-un-tc-en-san-nicolas/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_966321444_18676989871048190_5384519466905066987_n-e1798121466392.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-24T14:14:29.000Z",
-          "addedAt": "2026-12-24T14:58:22.504Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-formula-1-cuando-la-realidad-desmiente-a-la-estadistica",
-          "title": "Fórmula 1: Cuando la realidad desmiente a la estadística",
-          "summary": "Al analizar y evaluar la temporada que Franco Colapinto hizo en Fórmula 1, se destaca su performance en comparación con Pierre Gasly, su precisión para largar y la gestión sobre el Alpine A526, aunque hay ciertos intereses en denostar esto y relegarlo en el ranking anual.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/formula-1-cuando-la-realidad-desmiente-a-la-estadistica/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261224-F1-Colapinto-Alpine.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-24T14:10:51.000Z",
-          "addedAt": "2026-12-24T14:58:22.973Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-nicolas-varrone-seguira-en-corvette-y-disputara-el-imsa-en-2027-id773840-html",
           "title": "Nico Varrone confirmó su futuro tras su salida de la F2",
           "summary": "El piloto argentino renovó su vínculo con Pratt Miller Motorsports y participará de las principales pruebas de resistencia del campeonato norteamericano.",
@@ -3290,12 +3245,57 @@
           "addedAt": "2026-12-18T02:45:49.711Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402-html",
+          "title": "Tiene 15 años, correrá en Italia y sigue los pasos de Colapinto",
+          "summary": "José Bautista Delich es cordobés y una gran promesa del automovilismo argentino. Su próximo paso estará en la Fórmula 4, categoría en la que despuntó el hoy embajador argentino en la Fórmula 1.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402.html",
+          "image": "https://media.tycsports.com/files/2026/12/15/1011702/jose-bautista-delich_1440x810.webp",
+          "body": "José Bautista Delich es cordobés y una gran promesa del automovilismo argentino. Su próximo paso estará en la Fórmula 4, categoría en la que despuntó el hoy embajador argentino en la Fórmula 1.\n\nAgregar a TyC Sports como fuente preferida en Google José Bautista Delich, joven promesa del automovilismo argentino que correrá en F4 italiana. El automovilismo nacional vive tiempos de proyección y de exposición internacional gracias a Franco Colapinto. José Bautista Delich, joven piloto cordobés de 15 años, es un hijo más de este contexto virtuoso : flamante refuerzo del equipo Alpha 54 Racing, competirá en la Fórmula 4 italiana en 2027 . Colapinto no corrió en Italia, pero sí en España. La misma categoría vio nacer al gran piloto argentino y acogerá a un proyecto al que vale la pena seguirle la pista.\n\nEl kárting —también potenciado por el \"efecto Colapinto\"— fue, es y será cuna de grandes. Delich se inició en los circuitos a los diez años, durante el pandémico 2021 y bajo el paraguas de una familia dedicada a la producción agropecuaria en La Calera. Dos años más tarde, ya estaba en Europa : disputó la LeCont Trophy 2023 en Valencia, ciudad española en la que se destacó en la categoría Mini primero y en la Junior después con la estructura Kali-Kart . No fue su última gesta valenciana.\n\nLos aceleramientos llegaron en 2024 y 2025: las IAME World Finals, principal evento del campeonato internacional de karting organizado por IAME Motorsport, vieron a Delich representando a la Argentina y entre los mejores trece entre cien competidores ; en la Winter Cup de Valencia fue top diez.\n\nEl Campeonato Argentino de Kárting, un triunfo y dos podios mediante, lo hizo conocido en su tierra. Y la FIA Karting Academy Trophy, certamen organizado por la máxima entidad del automovilismo mundial",
+          "language": "es",
+          "publishedAt": "2026-12-17T10:09:24.000Z",
+          "addedAt": "2026-12-17T15:44:54.068Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-mas-reconocimiento-formula-1-para-franco-colapinto-llamo-maestro-de-las-salvadas-id77555",
+          "title": "El video de la Fórmula 1 llamando \"maestro\" a Franco Colapinto",
+          "summary": "Repasando los mejores momentos de la temporada, la cuenta oficial de la Máxima volvió a rendirse ante el talento del argentino.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/mas-reconocimiento-formula-1-para-franco-colapinto-llamo-maestro-de-las-salvadas-id775552.html",
+          "image": "https://media.tycsports.com/files/2026/11/05/1003067/franco-colapinto_1440x810.webp",
+          "body": "Repasando los mejores momentos de la temporada, la cuenta oficial de la Máxima volvió a rendirse ante el talento del argentino.\n\nAgregar a TyC Sports como fuente preferida en Google El video de la F1 llamando \"maestro\" a Franco Colapinto Más allá de las vicisitudes con su Alpine, Franco Colapinto pudo cerrar en lo personal un gran 2026, en el que por fin pudo completar una temporada entera en la Fórmula 1 y continuar demostrando su talento también con resultados.\n\nEste miércoles, la cuenta oficial de La Máxima recopiló algunos de sus mejores momentos en un posteo dedicado exclusivamente a él. \"¿El nuevo maestro de las salvadas\", se preguntó, antes de exponer fragmentos en los que logró dominar el auto como nadie. \"Algunas paradas épicas y un gran control del coche por parte de Franco Colapinto esta temporada\", completó la F1 con un emoji de aplauso como muestra de admiración, en un posteo que celebraron los fanáticos.\n\nEntre las maniobras seleccionadas, no podía faltar cuando esquivó a puro reflejo a Liam Lawson en la largada de Australia, evitando también chocar contra el muro metiendo el auto en un lugar imposible, justo en el inicio de una temporada llena de cuestionamientos a los nuevos coches y reglamento. Un accidente allí habría sido un desastre a varios niveles, teniendo en cuenta además que Lawson se quedó detenido por un problema de batería.\n\nAdemás, la poca fiabilidad del Alpine, en donde los problemas de agarre fueron una constante en todo el año, tuvo como contrapartida que el argentino pudiera lucir su muñeca a la hora de encauzarlo. Así, se lo vio corrigiendo con maestría en España, Brasil y Estados Unidos bajo la lluvia, evitando despistes e impactos contra muros.",
+          "language": "es",
+          "publishedAt": "2026-12-17T03:07:04.000Z",
+          "addedAt": "2026-12-17T08:54:23.576Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-el-insolito-pedido-que-recibio-colapinto-y-que-tuvo-que-rechazar-le-dije-que-no-id775524",
+          "title": "El insólito pedido que recibió Colapinto y que tuvo que rechazar: \"Le dije que no\"",
+          "summary": "Una fanática le pidió al piloto argentino de Alpine &iexcl;que le firme la cara! El joven pilarense rechazó la petición.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/el-insolito-pedido-que-recibio-colapinto-y-que-tuvo-que-rechazar-le-dije-que-no-id775524.html",
+          "image": "https://media.tycsports.com/files/2026/12/16/1011925/el-insolito-pedido-que-recibio-colapinto-y-que-tuvo-que-rechazar-le-dije-que-no-1_416x234.webp",
+          "body": "Una fanática le pidió al piloto argentino de Alpine ¡que le firme la cara! El joven pilarense rechazó la petición.\n\nAgregar a TyC Sports como fuente preferida en Google El insólito pedido que recibió Colapinto y que tuvo que rechazar: \"Le dije que no\" Franco Colapinto ya disfruta de sus vacaciones tras su tercera temporada en la Fórmula 1. Y, en un encuentro con fanáticos, recibió un insólito pedido, que finalmente rechazó...\n\nEl piloto argentino de Alpine participó de un evento junto a Pierre Gasly, su compañero de equipo. Allí, firmaron camisetas y distintos objetos que les acercaron. En ese momento, una fanática sorprendió a Franco Colapinto con un pedido más que llamativo: quería que el joven pilarense ¡le firme la cara!\n\n\"Le dije que no\", expresó el piloto argentino de Alpine. Por su parte, Pierre Gasly, dejó en claro que no tenía problemas en acceder: \"A mí no me importa\". En ese encuentro con fanáticos, al francés le acercaron una guitarra, mientras que a Colapinto le dieron una camiseta de la Selección Argentina con el número 43, su dorsal en la Fórmula 1.\n\nEl pilarense ya disfruta sus vacaciones y deberá esperar algunos meses hasta retomar la actividad oficial en la Fórmula 1: la próxima temporada iniciará el fin del 14 de marzo de 2027, con el Gran Premio de Bahréin.",
+          "language": "es",
+          "publishedAt": "2026-12-16T20:27:53.000Z",
+          "addedAt": "2026-12-16T22:15:24.782Z",
+          "category": "argentino",
+          "tag": "Franco"
         }
       ]
     },
     {
       "page": 3,
-      "createdAt": "2026-12-25T07:38:34.930Z",
+      "createdAt": "2026-12-25T15:13:29.493Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-luto-en-el-automovilismo-muerto-a-expiloto-tc-pista-ricardo-degoumois-id776191-html",
@@ -3418,21 +3418,6 @@
           "tag": "Reglamento"
         },
         {
-          "id": "campeones-com-ar-facundo-chapur-con-motorista-confirmado-para-el-mustang-de-tc",
-          "title": "Facundo Chapur, con motorista confirmado para el Mustang de TC",
-          "summary": "Daniel Berra será el encargado de atender la planta impulsora del Ford del TMC Racing, tal cual lo hacia con Ricardo \"Caito\" Risatti.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/facundo-chapur-con-motorista-confirmado-para-el-mustang-de-tc/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/daniel-berra-facundo-chapur-tcm-racing-e1797603859873.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-18T14:26:12.000Z",
-          "addedAt": "2026-12-18T15:42:08.634Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-checo-perez-anticipo-la-fecha-en-la-que-se-retirara-de-la-formula-1-id774837-html",
           "title": "El histórico de la F1 que le puso fecha a su retiro",
           "summary": "El piloto mexicano dio a conocer el momento en el cual imagina poner punto final a su ilustre carrera en la categoría reina del automovilismo a nivel mundial.",
@@ -3508,6 +3493,21 @@
           "tag": "Carrera"
         },
         {
+          "id": "campeones-com-ar-facundo-chapur-con-motorista-confirmado-para-el-mustang-de-tc",
+          "title": "Facundo Chapur, con motorista confirmado para el Mustang de TC",
+          "summary": "Daniel Berra será el encargado de atender la planta impulsora del Ford del TMC Racing, tal cual lo hacia con Ricardo \"Caito\" Risatti.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/facundo-chapur-con-motorista-confirmado-para-el-mustang-de-tc/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/daniel-berra-facundo-chapur-tcm-racing-e1797603859873.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-18T14:26:12.000Z",
+          "addedAt": "2026-12-18T15:42:08.634Z",
+          "category": "general",
+          "tag": "F1"
+        },
+        {
           "id": "campeones-com-ar-avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras",
           "title": "Avanzan las unificaciones de TC Pick Up y TC Mouras",
           "summary": "La ACTC eliminaría las \"teloneras\" para dejar divisionales mayores y fuertes, en un año con bajo parque automotor en la mayoría de las mismas.",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-25T07:38:34.930Z",
+      "createdAt": "2026-12-25T15:13:29.493Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-sorpresa-en-la-f1-esteban-ocon-no-correra-el-resto-del-gran-premio-de-mexico-en-haas-id7",
@@ -3662,51 +3662,6 @@
           "addedAt": "2026-10-24T21:13:08.981Z",
           "category": "general",
           "tag": "F1"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402-html",
-          "title": "Tiene 15 años, correrá en Italia y sigue los pasos de Colapinto",
-          "summary": "José Bautista Delich es cordobés y una gran promesa del automovilismo argentino. Su próximo paso estará en la Fórmula 4, categoría en la que despuntó el hoy embajador argentino en la Fórmula 1.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/tiene-15-anos-correra-en-italia-y-sigue-los-pasos-de-colapinto-id775402.html",
-          "image": "https://media.tycsports.com/files/2026/12/15/1011702/jose-bautista-delich_1440x810.webp",
-          "body": "José Bautista Delich es cordobés y una gran promesa del automovilismo argentino. Su próximo paso estará en la Fórmula 4, categoría en la que despuntó el hoy embajador argentino en la Fórmula 1.\n\nAgregar a TyC Sports como fuente preferida en Google José Bautista Delich, joven promesa del automovilismo argentino que correrá en F4 italiana. El automovilismo nacional vive tiempos de proyección y de exposición internacional gracias a Franco Colapinto. José Bautista Delich, joven piloto cordobés de 15 años, es un hijo más de este contexto virtuoso : flamante refuerzo del equipo Alpha 54 Racing, competirá en la Fórmula 4 italiana en 2027 . Colapinto no corrió en Italia, pero sí en España. La misma categoría vio nacer al gran piloto argentino y acogerá a un proyecto al que vale la pena seguirle la pista.\n\nEl kárting —también potenciado por el \"efecto Colapinto\"— fue, es y será cuna de grandes. Delich se inició en los circuitos a los diez años, durante el pandémico 2021 y bajo el paraguas de una familia dedicada a la producción agropecuaria en La Calera. Dos años más tarde, ya estaba en Europa : disputó la LeCont Trophy 2023 en Valencia, ciudad española en la que se destacó en la categoría Mini primero y en la Junior después con la estructura Kali-Kart . No fue su última gesta valenciana.\n\nLos aceleramientos llegaron en 2024 y 2025: las IAME World Finals, principal evento del campeonato internacional de karting organizado por IAME Motorsport, vieron a Delich representando a la Argentina y entre los mejores trece entre cien competidores ; en la Winter Cup de Valencia fue top diez.\n\nEl Campeonato Argentino de Kárting, un triunfo y dos podios mediante, lo hizo conocido en su tierra. Y la FIA Karting Academy Trophy, certamen organizado por la máxima entidad del automovilismo mundial",
-          "language": "es",
-          "publishedAt": "2026-12-17T10:09:24.000Z",
-          "addedAt": "2026-12-17T15:44:54.068Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-mas-reconocimiento-formula-1-para-franco-colapinto-llamo-maestro-de-las-salvadas-id77555",
-          "title": "El video de la Fórmula 1 llamando \"maestro\" a Franco Colapinto",
-          "summary": "Repasando los mejores momentos de la temporada, la cuenta oficial de la Máxima volvió a rendirse ante el talento del argentino.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/mas-reconocimiento-formula-1-para-franco-colapinto-llamo-maestro-de-las-salvadas-id775552.html",
-          "image": "https://media.tycsports.com/files/2026/11/05/1003067/franco-colapinto_1440x810.webp",
-          "body": "Repasando los mejores momentos de la temporada, la cuenta oficial de la Máxima volvió a rendirse ante el talento del argentino.\n\nAgregar a TyC Sports como fuente preferida en Google El video de la F1 llamando \"maestro\" a Franco Colapinto Más allá de las vicisitudes con su Alpine, Franco Colapinto pudo cerrar en lo personal un gran 2026, en el que por fin pudo completar una temporada entera en la Fórmula 1 y continuar demostrando su talento también con resultados.\n\nEste miércoles, la cuenta oficial de La Máxima recopiló algunos de sus mejores momentos en un posteo dedicado exclusivamente a él. \"¿El nuevo maestro de las salvadas\", se preguntó, antes de exponer fragmentos en los que logró dominar el auto como nadie. \"Algunas paradas épicas y un gran control del coche por parte de Franco Colapinto esta temporada\", completó la F1 con un emoji de aplauso como muestra de admiración, en un posteo que celebraron los fanáticos.\n\nEntre las maniobras seleccionadas, no podía faltar cuando esquivó a puro reflejo a Liam Lawson en la largada de Australia, evitando también chocar contra el muro metiendo el auto en un lugar imposible, justo en el inicio de una temporada llena de cuestionamientos a los nuevos coches y reglamento. Un accidente allí habría sido un desastre a varios niveles, teniendo en cuenta además que Lawson se quedó detenido por un problema de batería.\n\nAdemás, la poca fiabilidad del Alpine, en donde los problemas de agarre fueron una constante en todo el año, tuvo como contrapartida que el argentino pudiera lucir su muñeca a la hora de encauzarlo. Así, se lo vio corrigiendo con maestría en España, Brasil y Estados Unidos bajo la lluvia, evitando despistes e impactos contra muros.",
-          "language": "es",
-          "publishedAt": "2026-12-17T03:07:04.000Z",
-          "addedAt": "2026-12-17T08:54:23.576Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-el-insolito-pedido-que-recibio-colapinto-y-que-tuvo-que-rechazar-le-dije-que-no-id775524",
-          "title": "El insólito pedido que recibió Colapinto y que tuvo que rechazar: \"Le dije que no\"",
-          "summary": "Una fanática le pidió al piloto argentino de Alpine &iexcl;que le firme la cara! El joven pilarense rechazó la petición.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/el-insolito-pedido-que-recibio-colapinto-y-que-tuvo-que-rechazar-le-dije-que-no-id775524.html",
-          "image": "https://media.tycsports.com/files/2026/12/16/1011925/el-insolito-pedido-que-recibio-colapinto-y-que-tuvo-que-rechazar-le-dije-que-no-1_416x234.webp",
-          "body": "Una fanática le pidió al piloto argentino de Alpine ¡que le firme la cara! El joven pilarense rechazó la petición.\n\nAgregar a TyC Sports como fuente preferida en Google El insólito pedido que recibió Colapinto y que tuvo que rechazar: \"Le dije que no\" Franco Colapinto ya disfruta de sus vacaciones tras su tercera temporada en la Fórmula 1. Y, en un encuentro con fanáticos, recibió un insólito pedido, que finalmente rechazó...\n\nEl piloto argentino de Alpine participó de un evento junto a Pierre Gasly, su compañero de equipo. Allí, firmaron camisetas y distintos objetos que les acercaron. En ese momento, una fanática sorprendió a Franco Colapinto con un pedido más que llamativo: quería que el joven pilarense ¡le firme la cara!\n\n\"Le dije que no\", expresó el piloto argentino de Alpine. Por su parte, Pierre Gasly, dejó en claro que no tenía problemas en acceder: \"A mí no me importa\". En ese encuentro con fanáticos, al francés le acercaron una guitarra, mientras que a Colapinto le dieron una camiseta de la Selección Argentina con el número 43, su dorsal en la Fórmula 1.\n\nEl pilarense ya disfruta sus vacaciones y deberá esperar algunos meses hasta retomar la actividad oficial en la Fórmula 1: la próxima temporada iniciará el fin del 14 de marzo de 2027, con el Gran Premio de Bahréin.",
-          "language": "es",
-          "publishedAt": "2026-12-16T20:27:53.000Z",
-          "addedAt": "2026-12-16T22:15:24.782Z",
-          "category": "argentino",
-          "tag": "Franco"
         },
         {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-despidio-ano-sede-alpine-con-homenaje-mono-punch-id775438-html",
@@ -3842,13 +3797,7 @@
           "addedAt": "2026-12-06T21:24:26.993Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-25T07:38:34.930Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-colapinto-palpito-la-despedida-de-tevez-soy-medio-patadura-y-que-me-meta-un-cano-messi-i",
           "title": "Colapinto palpitó la despedida de Tevez: \"Soy medio patadura\" y \"que me meta un caño Messi\"",
@@ -3893,7 +3842,13 @@
           "addedAt": "2026-12-04T17:11:45.678Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-25T15:13:29.493Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-cena-pilotos-f1-fin-de-ano-albon-russell-antonelli-id774082-html",
           "title": "Colapinto, en la cena de pilotos: con quién se sentó, las bromas y el pase de factura a Antonelli",
@@ -4045,17 +4000,32 @@
           "tag": "Franco"
         },
         {
-          "id": "campeones-com-ar-colapinto-ganador-del-olimpia-de-plata-y-fangio-distinguido-con-el-olimpia-infinito",
-          "title": "Colapinto, ganador del Olimpia de Plata y Fangio distinguido con el Olimpia Infinito",
-          "summary": "El pilarense, que este año completó su primera temporada completa dentro de la Fórmula 1 siendo 12°, se quedó con la presea. Por su parte, el quíntuple recibió la distinción en la nueva terna.",
+          "id": "campeones-com-ar-franco-colapinto-manejo-un-tc-en-san-nicolas",
+          "title": "VIDEO: Franco Colapinto manejó un TC en San Nicolás | Campeones",
+          "summary": "En el marco del \"Sponsor Day\" de su amigo Gabriel Gandulia, el piloto de Fórmula 1 estuvo al volante del Ford Mustang y se divirtió en el \"Juan María Traverso\".",
           "source": "Campeones",
           "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/colapinto-ganador-del-olimpia-de-plata-y-fangio-distinguido-con-el-olimpia-infinito/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/09/260905-F1-Colapinto.jpg",
+          "url": "https://campeones.com.ar/franco-colapinto-manejo-un-tc-en-san-nicolas/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_966321444_18676989871048190_5384519466905066987_n-e1798121466392.jpg",
           "body": "",
           "language": "es",
-          "publishedAt": "2026-12-22T13:49:36.000Z",
-          "addedAt": "2026-12-22T15:46:46.774Z",
+          "publishedAt": "2026-12-24T14:14:29.000Z",
+          "addedAt": "2026-12-24T14:58:22.504Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-formula-1-cuando-la-realidad-desmiente-a-la-estadistica",
+          "title": "Fórmula 1: Cuando la realidad desmiente a la estadística",
+          "summary": "Al analizar y evaluar la temporada que Franco Colapinto hizo en Fórmula 1, se destaca su performance en comparación con Pierre Gasly, su precisión para largar y la gestión sobre el Alpine A526, aunque hay ciertos intereses en denostar esto y relegarlo en el ranking anual.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/formula-1-cuando-la-realidad-desmiente-a-la-estadistica/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261224-F1-Colapinto-Alpine.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-24T14:10:51.000Z",
+          "addedAt": "2026-12-24T14:58:22.973Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -4105,6 +4075,21 @@
           "tag": "Franco"
         },
         {
+          "id": "campeones-com-ar-colapinto-ganador-del-olimpia-de-plata-y-fangio-distinguido-con-el-olimpia-infinito",
+          "title": "Colapinto, ganador del Olimpia de Plata y Fangio distinguido con el Olimpia Infinito",
+          "summary": "El pilarense, que este año completó su primera temporada completa dentro de la Fórmula 1 siendo 12°, se quedó con la presea. Por su parte, el quíntuple recibió la distinción en la nueva terna.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/colapinto-ganador-del-olimpia-de-plata-y-fangio-distinguido-con-el-olimpia-infinito/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/09/260905-F1-Colapinto.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-22T13:49:36.000Z",
+          "addedAt": "2026-12-22T15:46:46.774Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
           "id": "campeones-com-ar-franco-colapinto-dijo-presente-en-la-bombonera",
           "title": "Franco Colapinto dijo presente en La Bombonera",
           "summary": "El pilarense comenzó sus vacaciones de la mejor manera: jugando en el partido de despedida de Carlos Tevez junto a Lionel Messi.",
@@ -4116,6 +4101,21 @@
           "language": "es",
           "publishedAt": "2026-12-20T23:23:15.000Z",
           "addedAt": "2026-12-25T07:38:31.166Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-fue-campeon-de-la-formula-2-correra-en-indycar-y-suena-con-ser-companero-de-colapinto-id",
+          "title": "Fue campeón de la Fórmula 2, correrá en IndyCar y sueña con ser compañero de Colapinto",
+          "summary": "Alex Dunne alcanzó la gloria pero no el boleto a la Fórmula 1. Su futuro inmediato estará en los Estados Unidos, pero su cabeza de joven prodigio no pierde la esperanza de llegar a la Máxima de la mano de Alpine.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/fue-campeon-de-la-formula-2-correra-en-indycar-y-suena-con-ser-companero-de-colapinto-id775564.html",
+          "image": "https://media.tycsports.com/files/2026/12/06/1009834/alex-dunne_1440x810.webp",
+          "body": "Alex Dunne alcanzó la gloria pero no el boleto a la Fórmula 1. Su futuro inmediato estará en los Estados Unidos, pero su cabeza de joven prodigio no pierde la esperanza de llegar a la Máxima de la mano de Alpine.\n\nAgregar a TyC Sports como fuente preferida en Google El irlandés Alex Dunne es campeón de Fórmula 2. (Clive Mason/Getty Images) Alex Dunne tiene 21 años y un sueño: ser piloto de la Fórmula 1 . Cada paso caminado por el irlandés ha sido parte de ese proceso: dominador en suelos británico e italiano en la F4 y talento descollante en la F3, su unión con McLaren en 2023 lo impulsó a subirse al MCL139 hegemónico en la Máxima edición 2025 . Solo fue por dos prácticas. Quiso más y huyó hacia Alpine, que en sus filas ya tenía a Franco Colapinto . Un año después fue campeón de la Fórmula 2. Pero la puerta no se abrió y deberá hacer escalas en el IndyCar. En Estados Unidos, seguirá cultivando su ambición .\n\nA Dale Coyne Racing , equipo intermedio en el motorsport estadounidense con sede en Illinois, lo sedujo su acotada aunque ya muy laureada trayectoria. Y a Dunne, sin espacio entre los mejores veintidós del mundo y sus estructuras, el cambio a \"un estilo de carrera distinto, circuitos nuevos y la oportunidad de competir en algunas de las pruebas más importantes del automovilismo, incluida la Indy 500\" . También el apoyo de Kingspan, multinacional irlandesa de materiales de construcción.\n\nSi Lando Norris y Oscar Piastri ejercieron como barricadas en Woking, el binomio Pierre Gasly-Colapinto no le permitió a Dunne seguir su ascenso escalado . Es el cuarto piloto en los últimos cinco años que sufre de esta malaria a pesar de integrar una academia de F1 : Felipe Drugovich en 2022, Theo Pourchaire en 2023 y Leonardo Fornaroli en 2025 forman parte del taponamiento del tale",
+          "language": "es",
+          "publishedAt": "2026-12-18T14:10:23.000Z",
+          "addedAt": "2026-12-18T15:42:04.739Z",
           "category": "argentino",
           "tag": "Franco"
         }
