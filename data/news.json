@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T00:37:41.513Z",
-  "checkedAt": "2026-12-26T00:37:41.513Z",
+  "updatedAt": "2026-12-26T06:44:13.887Z",
+  "checkedAt": "2026-12-26T06:44:13.887Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,36 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-el-ano-de-werner-mas-victorias-y-menos-abandonos-pero-lejos-en-los-puntos",
-      "title": "El año de Werner: más victorias y menos abandonos, pero lejos en los puntos | Campeones",
-      "summary": "El de Paraná ganó más carreras que el año pasado tanto en Turismo Carretera con en TC Pick Up y ya no padece los problemas en el motor que lo aquejaron en 2025. Asimismo, llega a las dos definiciones por la corona lejos desde los puntos. Un repaso estadístico y comparativo de ambas temporadas,",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/el-ano-de-werner-mas-victorias-y-menos-abandonos-pero-lejos-en-los-puntos/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/Mariano-Werner-TC-Rio-Cuarto-1-de-espaldas.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-26T18:49:02.000Z",
-      "addedAt": "2026-11-30T10:04:15.228Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-moto3-morelli-culmino-6-y-perrone-16-en-la-clausura-en-valencia",
-      "title": "Moto3: Morelli culminó 6° y Perrone 16° en la clausura en Valencia",
-      "summary": "Los jóvenes hispano-argentinos produjeron interesantes escaladas, tras arrancar 11° y 23°, respectivamente. En una carrera muy entretenida, al podio fueron Almansa, Carpe y Quiles.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/moto3-morelli-culmino-6-y-perrone-16-en-la-clausura-en-valencia/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/morelli-valencia-moto3-bis-bis.webp",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-29T11:01:15.000Z",
-      "addedAt": "2026-11-29T19:09:10.211Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
     {
       "id": "campeones-com-ar-f1-red-bull-marco-el-ritmo-en-el-test-de-abu-dhabi",
       "title": "F1: Red Bull marcó el ritmo en el test de Abu Dhabi",
@@ -2738,12 +2708,42 @@
       "addedAt": "2026-12-26T00:37:49.497Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-wec-entrenamientos-completados-para-pechito-en-monza",
+      "title": "WEC: entrenamientos completados para \"Pechito\" en Monza | Campeones",
+      "summary": "La categoría cierra su campeonato en Italia, donde la primera tanda fue con piso mojado y el Lexus RC F LMGT3 cumplió con 33 giros, mientras que en la segunda dió 37.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/wec-entrenamientos-completados-para-pechito-en-monza/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/886081837_18416835166082854_6569061543763221324_n-e1793991491784.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-06T18:59:55.000Z",
+      "addedAt": "2026-12-26T06:44:19.475Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-tcr-europa-pernia-termino-11-en-montmelo-tras-recuperarse-de-un-roce-en-la-partida",
+      "title": "TCR Europa: Pernía terminó 11.° en Montmeló, tras recuperarse de un roce en la partida",
+      "summary": "En la competencia sabatina, el piloto de Squadra Martino debió remontar posiciones tras un incidente que lo relegó al último puesto.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/tcr-europa-pernia-termino-11-en-montmelo-tras-recuperarse-de-un-roce-en-la-partida/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/10/261024-TCR-Pernia.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-10-24T17:24:05.000Z",
+      "addedAt": "2026-12-26T06:44:18.381Z",
+      "category": "argentino",
+      "tag": "Argentino"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-26T00:37:49.514Z",
+      "createdAt": "2026-12-26T06:44:20.220Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-sorpresa-el-piloto-de-alpine-que-eligio-correr-en-indycar-antes-que-ser-suplente-de-cola",
@@ -2941,36 +2941,6 @@
           "tag": "Franco"
         },
         {
-          "id": "www-tycsports-com-automovilismo-colapinto-acompano-a-probar-a-un-piloto-amigo-que-debutara-en-el-tc-con-el-43-en-el-auto",
-          "title": "Colapinto acompañó a probar a un piloto amigo que debutará en el TC con el 43 en el auto",
-          "summary": "El piloto de Alpine estuvo en San Nicolás y aconsejó a Gabriel Gandulia, que ensayó con el Ford Mustang con el que debutará en la categoría en 2027.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/colapinto-acompano-a-probar-a-un-piloto-amigo-que-debutara-en-el-tc-con-el-43-en-el-auto-id776175.html",
-          "image": "https://media.tycsports.com/files/2026/12/22/1013062/colapinto-visita-gandulia_1440x810.webp",
-          "body": "El piloto de Alpine estuvo en San Nicolás y aconsejó a Gabriel Gandulia, que ensayó con el Ford Mustang con el que debutará en la categoría en 2027.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto aprovechó su estadía en Buenos Aires para aconsejar a Gabriel Gandulia, quien debutará en el TC con el número 43. Franco Colapinto aprovechó su estadía en Argentina para acercarse este martes al autódromo de San Nicolás, donde acompañó a su amigo Gabriel Gandulia en una prueba con el Ford Mustang del Moriatis Competición con el que hará su estreno en el Turismo Carretera durante la temporada 2027 .\n\nSegún informó Carburando , el piloto de Alpine, que asistió junto a su padre, Aníbal, y a Emiliano Caratozzolo, otro de sus amigos, siguió de cerca el ensayo, revisó las imágenes de las cámaras a bordo y le acercó a Gandulia algunas recomendaciones sobre el manejo.\n\nEmanuel Moriatis contó, en un video que difundió la ACTC, que el representante argentino en la Fórmula 1 estuvo \" aconsejándolo en algunas curvas y disfrutando desde afuera lo que es un Turismo Carretera \", en una jornada en la que le tocó vivir la actividad lejos del volante.\n\nEl auto, además, dejó un guiño que no pasó inadvertido, ya que l levó en sus laterales el número 43, el mismo con el que Colapinto se identifica en la máxima categoría del automovilismo mundial .",
-          "language": "es",
-          "publishedAt": "2026-12-23T02:05:59.000Z",
-          "addedAt": "2026-12-23T07:30:03.375Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-leandro-paredes-no-dudo-definir-franco-colapinto-tras-verlo-la-bombonera-como-futbolista",
-          "title": "Leandro Paredes no dudó al definir a Franco Colapinto tras verlo en La Bombonera: \"Como futbolista es un...\"",
-          "summary": "El capitán de Boca compartió campo de juego con el piloto Fórmula 1 y se refirió con humor a su performance con la pelotita.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/leandro-paredes-no-dudo-definir-franco-colapinto-tras-verlo-la-bombonera-como-futbolista-es-id776170.html",
-          "image": "https://media.tycsports.com/files/2026/12/21/1012613/la-chance-clara-de-colapinto-en-la-despedida-de-tevez_862x485.webp",
-          "body": "El capitán de Boca compartió campo de juego con el piloto Fórmula 1 y se refirió con humor a su performance con la pelotita.\n\nAgregar a TyC Sports como fuente preferida en Google El piloto de la F1 definió mordido y cruzado tras un pase de Messi. Unos últimos días a puro cierre de año unieron a figuras del deporte en eventos tan relevantes como dispares: Leandro Paredes dijo presente tanto el domingo en el partido despedida de Carlos Tevez como el lunes llevándose el Olimpia de Oro de la entrega de estatuillas organizada por el Círculo de Periodistas Deportivos. Y en la gala de premiación se explayó sobre Franco Colapinto jugando al fútbol en La Bombonera. ¿Cuál fue el veredicto del capitán de Boca?\n\n“Ayer hablamos un rato, es bostero como yo así que tuvimos una charla muy buena”, introdujo el mediocampista de la Selección Argentina quien, a la hora de definir las cualidades futbolísticas del pilarense, fue menos amable ante la pregunta de Carburando : “Como jugador, es un buen piloto”. Más allá de las risas, Paredes bancó totalmente las actuaciones de Colapinto en la máxima categoría del automovilismo mundial : “Empecé a seguir la Fórmula 1 cuando arrancó Franco, antes miraba pero me aburría un poco. Hoy en día estamos pendientes de cómo le va a él”.\n\nAdemás de adueñarse del reconocimiento al mejor deportista argentino del año en un 2026 con otros grandes candidatos, el volante compartió el Olimpia de Plata con Lionel Messi, mientras que Colapinto volvió a llevarse la terna de automovilismo.",
-          "language": "es",
-          "publishedAt": "2026-12-23T01:04:44.000Z",
-          "addedAt": "2026-12-23T01:15:17.284Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-se-puso-al-mando-de-un-avion-privado-el-video-como-copiloto-que-sorpren",
           "title": "Colapinto sorprendió a sus seguidores con un video piloteando un avión",
           "summary": "La experiencia ocurrió durante sus vacaciones en México, antes del Gran Premio de México. El argentino compartió las imágenes y dejó una divertida advertencia durante el vuelo.",
@@ -3014,13 +2984,7 @@
           "addedAt": "2026-12-05T16:36:43.210Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "createdAt": "2026-12-26T00:37:49.514Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-esperemos-cerrar-la-temporada-de-la-mejor-manera-posible-franco-colapinto-en-la-previa-d",
           "title": "\"Cerrar la temporada de la mejor manera posible\": el deseo de Colapinto en la previa de Abu Dhabi",
@@ -3050,7 +3014,13 @@
           "addedAt": "2026-11-30T01:17:30.539Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "createdAt": "2026-12-26T06:44:20.220Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-ya-piensa-en-el-gran-premio-de-qatar-una-carrera-un-poco-mas-aburrida-i",
           "title": "Franco Colapinto ya piensa en el Gran Premio de Qatar: \"Una carrera un poco más aburrida\"",
@@ -3063,6 +3033,36 @@
           "language": "es",
           "publishedAt": "2026-11-26T17:15:27.000Z",
           "addedAt": "2026-11-26T23:20:15.761Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-colapinto-acompano-a-probar-a-un-piloto-amigo-que-debutara-en-el-tc-con-el-43-en-el-auto",
+          "title": "Colapinto acompañó a probar a un piloto amigo que debutará en el TC con el 43 en el auto",
+          "summary": "El piloto de Alpine estuvo en San Nicolás y aconsejó a Gabriel Gandulia, que ensayó con el Ford Mustang con el que debutará en la categoría en 2027.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/colapinto-acompano-a-probar-a-un-piloto-amigo-que-debutara-en-el-tc-con-el-43-en-el-auto-id776175.html",
+          "image": "https://media.tycsports.com/files/2026/12/22/1013062/colapinto-visita-gandulia_1440x810.webp",
+          "body": "El piloto de Alpine estuvo en San Nicolás y aconsejó a Gabriel Gandulia, que ensayó con el Ford Mustang con el que debutará en la categoría en 2027.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto aprovechó su estadía en Buenos Aires para aconsejar a Gabriel Gandulia, quien debutará en el TC con el número 43. Franco Colapinto aprovechó su estadía en Argentina para acercarse este martes al autódromo de San Nicolás, donde acompañó a su amigo Gabriel Gandulia en una prueba con el Ford Mustang del Moriatis Competición con el que hará su estreno en el Turismo Carretera durante la temporada 2027 .\n\nSegún informó Carburando , el piloto de Alpine, que asistió junto a su padre, Aníbal, y a Emiliano Caratozzolo, otro de sus amigos, siguió de cerca el ensayo, revisó las imágenes de las cámaras a bordo y le acercó a Gandulia algunas recomendaciones sobre el manejo.\n\nEmanuel Moriatis contó, en un video que difundió la ACTC, que el representante argentino en la Fórmula 1 estuvo \" aconsejándolo en algunas curvas y disfrutando desde afuera lo que es un Turismo Carretera \", en una jornada en la que le tocó vivir la actividad lejos del volante.\n\nEl auto, además, dejó un guiño que no pasó inadvertido, ya que l levó en sus laterales el número 43, el mismo con el que Colapinto se identifica en la máxima categoría del automovilismo mundial .",
+          "language": "es",
+          "publishedAt": "2026-12-23T02:05:59.000Z",
+          "addedAt": "2026-12-23T07:30:03.375Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-leandro-paredes-no-dudo-definir-franco-colapinto-tras-verlo-la-bombonera-como-futbolista",
+          "title": "Leandro Paredes no dudó al definir a Franco Colapinto tras verlo en La Bombonera: \"Como futbolista es un...\"",
+          "summary": "El capitán de Boca compartió campo de juego con el piloto Fórmula 1 y se refirió con humor a su performance con la pelotita.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/leandro-paredes-no-dudo-definir-franco-colapinto-tras-verlo-la-bombonera-como-futbolista-es-id776170.html",
+          "image": "https://media.tycsports.com/files/2026/12/21/1012613/la-chance-clara-de-colapinto-en-la-despedida-de-tevez_862x485.webp",
+          "body": "El capitán de Boca compartió campo de juego con el piloto Fórmula 1 y se refirió con humor a su performance con la pelotita.\n\nAgregar a TyC Sports como fuente preferida en Google El piloto de la F1 definió mordido y cruzado tras un pase de Messi. Unos últimos días a puro cierre de año unieron a figuras del deporte en eventos tan relevantes como dispares: Leandro Paredes dijo presente tanto el domingo en el partido despedida de Carlos Tevez como el lunes llevándose el Olimpia de Oro de la entrega de estatuillas organizada por el Círculo de Periodistas Deportivos. Y en la gala de premiación se explayó sobre Franco Colapinto jugando al fútbol en La Bombonera. ¿Cuál fue el veredicto del capitán de Boca?\n\n“Ayer hablamos un rato, es bostero como yo así que tuvimos una charla muy buena”, introdujo el mediocampista de la Selección Argentina quien, a la hora de definir las cualidades futbolísticas del pilarense, fue menos amable ante la pregunta de Carburando : “Como jugador, es un buen piloto”. Más allá de las risas, Paredes bancó totalmente las actuaciones de Colapinto en la máxima categoría del automovilismo mundial : “Empecé a seguir la Fórmula 1 cuando arrancó Franco, antes miraba pero me aburría un poco. Hoy en día estamos pendientes de cómo le va a él”.\n\nAdemás de adueñarse del reconocimiento al mejor deportista argentino del año en un 2026 con otros grandes candidatos, el volante compartió el Olimpia de Plata con Lionel Messi, mientras que Colapinto volvió a llevarse la terna de automovilismo.",
+          "language": "es",
+          "publishedAt": "2026-12-23T01:04:44.000Z",
+          "addedAt": "2026-12-23T01:15:17.284Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3295,7 +3295,7 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-26T00:37:49.514Z",
+      "createdAt": "2026-12-26T06:44:20.220Z",
       "items": [
         {
           "id": "campeones-com-ar-que-cambios-se-veran-en-la-parrilla-de-la-f1-2027",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-26T00:37:49.514Z",
+      "createdAt": "2026-12-26T06:44:20.220Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-f1-cerrara-su-temporada-en-catar-y-abu-dabi-id771013-html",
@@ -3847,7 +3847,7 @@
     },
     {
       "page": 5,
-      "createdAt": "2026-12-26T00:37:49.514Z",
+      "createdAt": "2026-12-26T06:44:20.220Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-como-quedo-campeonato-de-destructores-despues-qatar-gran-dierencia-entre-franco-colapint",
