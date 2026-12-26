@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T06:44:13.887Z",
-  "checkedAt": "2026-12-26T06:44:13.887Z",
+  "updatedAt": "2026-12-26T13:45:44.483Z",
+  "checkedAt": "2026-12-26T13:45:44.483Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,36 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-f1-red-bull-marco-el-ritmo-en-el-test-de-abu-dhabi",
-      "title": "F1: Red Bull marcó el ritmo en el test de Abu Dhabi",
-      "summary": "Hadjar lideró el día de entrenamientos que cierra la actividad de la Fórmula 1 del 2026 con Colapinto en el 10mo lugar.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/f1-red-bull-marco-el-ritmo-en-el-test-de-abu-dhabi/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Red-Bull-Abu-Dhabi-Test.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-08T16:09:52.000Z",
-      "addedAt": "2026-12-09T00:20:57.336Z",
-      "category": "argentino",
-      "tag": "Franco"
-    },
-    {
-      "id": "campeones-com-ar-colapinto-comenzo-las-pruebas-de-f1-en-abu-dhabi-siendo-4-en-la-manana",
-      "title": "Colapinto comenzó las pruebas de F1 en Abu Dhabi siendo 4.° en la mañana",
-      "summary": "Oscar Piastri marcó el mejor tiempo al terminar la sesión matutina de las pruebas de Fórmula 1, seguido por Leclerc, Fornaroli y Colapinto.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/colapinto-comenzo-las-pruebas-de-f1-en-abu-dhabi-siendo-4-en-la-manana/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Franco-Colapinto-Abu-Dhabi-01.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-08T13:44:48.000Z",
-      "addedAt": "2026-12-09T00:20:58.150Z",
-      "category": "argentino",
-      "tag": "Franco"
-    },
     {
       "id": "campeones-com-ar-en-la-ultima-clasificacion-del-ano-de-f1-colapinto-se-ubico-en-el-13-puesto",
       "title": "En la última clasificación del año de F1, Colapinto se ubicó en el 13.° puesto",
@@ -113,21 +83,6 @@
       "addedAt": "2026-11-28T21:41:10.844Z",
       "category": "argentino",
       "tag": "Franco"
-    },
-    {
-      "id": "campeones-com-ar-con-mayor-potencia-mejoraran-las-carreras-de-turismo-carretera",
-      "title": "Con mayor potencia, ¿mejorarán las carreras de Turismo Carretera?",
-      "summary": "Rody Agut visitó a los \"Grandes Campeones\" y se refirió a las modificaciones que deberían hacer en la mecánica de los autos para aprovechar los 800hp que se pretenden desde 2028.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/con-mayor-potencia-mejoraran-las-carreras-de-turismo-carretera/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261222-TC-Motores-2028.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-23T11:24:16.000Z",
-      "addedAt": "2026-12-23T15:14:10.741Z",
-      "category": "general",
-      "tag": "Carrera"
     },
     {
       "id": "campeones-com-ar-agustin-canapino-decidio-el-numero-que-usara-en-tc",
@@ -231,6 +186,21 @@
       "language": "es",
       "publishedAt": "2026-12-03T22:07:20.000Z",
       "addedAt": "2026-12-04T08:16:15.706Z",
+      "category": "general",
+      "tag": "Carrera"
+    },
+    {
+      "id": "campeones-com-ar-con-mayor-potencia-mejoraran-las-carreras-de-turismo-carretera",
+      "title": "Con mayor potencia, ¿mejorarán las carreras de Turismo Carretera?",
+      "summary": "Rody Agut visitó a los \"Grandes Campeones\" y se refirió a las modificaciones que deberían hacer en la mecánica de los autos para aprovechar los 800hp que se pretenden desde 2028.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/con-mayor-potencia-mejoraran-las-carreras-de-turismo-carretera/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261222-TC-Motores-2028.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-23T11:24:16.000Z",
+      "addedAt": "2026-12-23T15:14:10.741Z",
       "category": "general",
       "tag": "Carrera"
     },
@@ -846,21 +816,6 @@
       "language": "es",
       "publishedAt": "2026-12-03T22:27:31.000Z",
       "addedAt": "2026-12-04T08:16:15.667Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "www-tycsports-com-automovilismo-oliver-bearman-pilotos-temporada-2027-formula-1-butacas-pilotos-id772988-html",
-      "title": "Se confirmó la última butaca de F1: así quedó la grilla de pilotos para la temporada 2027",
-      "summary": "La escudería estadounidense confirmó este jueves que el británico seguirá compitiendo el año próximo, por lo que ya quedó definida la lista de corredores de la temporada.",
-      "source": "TyC Sports",
-      "sourceLabel": "TyC Sports",
-      "url": "https://www.tycsports.com/automovilismo/oliver-bearman-pilotos-temporada-2027-formula-1-butacas-pilotos-id772988.html",
-      "image": "https://media.tycsports.com/files/2026/11/26/1007584/formula-1_1440x810.webp",
-      "body": "La escudería estadounidense confirmó este jueves que el británico seguirá compitiendo el año próximo, por lo que ya quedó definida la lista de corredores de la temporada.\n\nHaas renovó el contrato de Oliver Bearman para 2027 (Jayce Illman/Getty Images) + Seguinos en Después de varias semanas de incertidumbre respecto a su futuro, Oliver Bearman tiene asegurado su lugar en la próxima temporada de la Fórmula 1 porque así lo oficializó Haas este jueves. El británico logró la extensión de su vínculo un año más y de esta manera quedaron confirmadas todas las butacas para el 2027.\n\nLa confirmación llegó en la previa del Gran Premio de Qatar , correspondiente a la vigesimosegunda fecha del campeonato, y terminó de definir la composición de la grilla para el próximo calendario de la máxima categoría del automovilismo mundial. La demora en la resolución de su situación contractual había generado malestar en el joven corredor, quien, antes de disputar la carrera nocturna en las calles de Las Vegas, había manifestado públicamente su decepción por la falta de novedades.\n\nTras conocerse la noticia, Ayao Komatsu, director de la escudería estadounidense, explicó los motivos detrás de la renovación: \"Continuar con Ollie en 2027 fue una decisión natural para nosotros\". A su vez, aseguró: \"Hemos sido testigos de su crecimiento, su compromiso y la calidad que aporta al equipo, tanto dentro como fuera de la pista. Posee una ética de trabajo excepcional y un gran deseo de superación personal y profesional, y en mi opinión, no hay mejor persona para liderar este equipo \" .\n\nAdemás, el dirigente japonés destacó el potencial de su dupla de corredores, que la completa Rafa Camara: \"El equipo TGR Haas F1 cuenta con una de las parejas de pilotos más prometedoras de la parrilla, y estoy deseando ve",
-      "language": "es",
-      "publishedAt": "2026-11-26T11:04:52.000Z",
-      "addedAt": "2026-11-26T14:30:18.778Z",
       "category": "general",
       "tag": "F1"
     },
@@ -2620,6 +2575,21 @@
       "tag": "Argentino"
     },
     {
+      "id": "www-tycsports-com-automovilismo-oliver-bearman-pilotos-temporada-2027-formula-1-butacas-pilotos-id772988-html",
+      "title": "Se confirmó la última butaca de F1: así quedó la grilla de pilotos para la temporada 2027",
+      "summary": "La escudería estadounidense confirmó este jueves que el británico seguirá compitiendo el año próximo, por lo que ya quedó definida la lista de corredores de la temporada.",
+      "source": "TyC Sports",
+      "sourceLabel": "TyC Sports",
+      "url": "https://www.tycsports.com/automovilismo/oliver-bearman-pilotos-temporada-2027-formula-1-butacas-pilotos-id772988.html",
+      "image": "https://media.tycsports.com/files/2026/11/26/1007584/formula-1_1440x810.webp",
+      "body": "La escudería estadounidense confirmó este jueves que el británico seguirá compitiendo el año próximo, por lo que ya quedó definida la lista de corredores de la temporada.\n\nHaas renovó el contrato de Oliver Bearman para 2027 (Jayce Illman/Getty Images) + Seguinos en Después de varias semanas de incertidumbre respecto a su futuro, Oliver Bearman tiene asegurado su lugar en la próxima temporada de la Fórmula 1 porque así lo oficializó Haas este jueves. El británico logró la extensión de su vínculo un año más y de esta manera quedaron confirmadas todas las butacas para el 2027.\n\nLa confirmación llegó en la previa del Gran Premio de Qatar , correspondiente a la vigesimosegunda fecha del campeonato, y terminó de definir la composición de la grilla para el próximo calendario de la máxima categoría del automovilismo mundial. La demora en la resolución de su situación contractual había generado malestar en el joven corredor, quien, antes de disputar la carrera nocturna en las calles de Las Vegas, había manifestado públicamente su decepción por la falta de novedades.\n\nTras conocerse la noticia, Ayao Komatsu, director de la escudería estadounidense, explicó los motivos detrás de la renovación: \"Continuar con Ollie en 2027 fue una decisión natural para nosotros\". A su vez, aseguró: \"Hemos sido testigos de su crecimiento, su compromiso y la calidad que aporta al equipo, tanto dentro como fuera de la pista. Posee una ética de trabajo excepcional y un gran deseo de superación personal y profesional, y en mi opinión, no hay mejor persona para liderar este equipo \" .\n\nAdemás, el dirigente japonés destacó el potencial de su dupla de corredores, que la completa Rafa Camara: \"El equipo TGR Haas F1 cuenta con una de las parejas de pilotos más prometedoras de la parrilla, y estoy deseando ve",
+      "language": "es",
+      "publishedAt": "2026-11-26T11:04:52.000Z",
+      "addedAt": "2026-11-26T14:30:18.778Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
       "id": "campeones-com-ar-agustin-canapino-probo-el-cruze-de-tn-previo-a-la-definicion",
       "title": "Agustín Canapino probó el Cruze de TN previo al Coronación | Campeones",
       "summary": "En San Nicolás, el \"Titán\" completó un extenso día de ensayos junto a Bautista Roqueta y al Salvita Racing, previo a viajar a Viedma para cerrar la temporada 2026 de la categoría.",
@@ -2738,12 +2708,42 @@
       "addedAt": "2026-12-26T06:44:18.381Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-tcr-europa-top10-de-tiago-pernia-en-las-practicas-de-barcelona",
+      "title": "TCR Europa: Top10 de Tiago Pernía en las prácticas de Barcelona",
+      "summary": "A bordo del Honda de Squadra Martino cierra su primera temporada internacional en la serie continental, que visita el trazado catalán este fin de semana.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/tcr-europa-top10-de-tiago-pernia-en-las-practicas-de-barcelona/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/10/261023-TCR-Europa-T-Pernia.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-10-23T16:55:54.000Z",
+      "addedAt": "2026-12-26T13:45:50.364Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "carburando-com-ar-blog-turismo-carretera-la-copa-de-oro-arranca-en-san-luis-con-12-pilotos",
+      "title": "Turismo Carretera 2026. Santero ganó la Copa de Oro y Fritzler la final",
+      "summary": "Los puntos finales de la Copa de Oro del TC, el podio de La Plata y cómo cambió el torneo desde la primera fecha en San Luis.",
+      "source": "Carburando",
+      "sourceLabel": "Carburando",
+      "url": "https://carburando.com.ar/blog/turismo-carretera-la-copa-de-oro-arranca-en-san-luis-con-12-pilotos",
+      "image": "https://carburando.com.ar/covers/22/turismo-carretera-la-copa-de-oro-arranca-en-san-luis-con-12-22662.webp",
+      "body": "Los puntos finales de la Copa de Oro del TC, el podio de La Plata y cómo cambió el torneo desde la primera fecha en San Luis.\n\nPublicado el 8 de septiembre de 2026, 22:00 hs · Información vigente al 12 de diciembre de 2026\n\nJulián Santero ganó la Copa de Oro 2026 del Turismo Carretera con 207,5 puntos , 14,5 más que Agustín Canapino. Otto Fritzler se impuso en la última carrera, el Gran Premio Coronación de La Plata, y terminó tercero en el campeonato.\n\nLa clasificación de la ACTC del 7 de diciembre incluye a 16 pilotos. La última columna muestra cuántos puntos separaron a cada uno del campeón. Es un cálculo de la redacción a partir de los totales del organizador.\n\nEl domingo 6 de diciembre, Fritzler ganó con Mercedes-Benz. Santero llegó segundo con BMW y Matías Rossi completó el podio con Toyota. La crónica del Gran Premio Coronación de la ACTC destaca dos hitos. Fue el primer título de BMW en la categoría y el primero de un piloto que llegó a la pelea por el campeonato mediante el sistema de último minuto.",
+      "language": "es",
+      "publishedAt": "2026-09-09T01:00:25.000Z",
+      "addedAt": "2026-12-26T13:45:45.311Z",
+      "category": "argentino",
+      "tag": "Argentino"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-26T06:44:20.220Z",
+      "createdAt": "2026-12-26T13:45:54.391Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-sorpresa-el-piloto-de-alpine-que-eligio-correr-en-indycar-antes-que-ser-suplente-de-cola",
@@ -3019,7 +3019,7 @@
     },
     {
       "page": 2,
-      "createdAt": "2026-12-26T06:44:20.220Z",
+      "createdAt": "2026-12-26T13:45:54.391Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-ya-piensa-en-el-gran-premio-de-qatar-una-carrera-un-poco-mas-aburrida-i",
@@ -3295,7 +3295,7 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-26T06:44:20.220Z",
+      "createdAt": "2026-12-26T13:45:54.391Z",
       "items": [
         {
           "id": "campeones-com-ar-que-cambios-se-veran-en-la-parrilla-de-la-f1-2027",
@@ -3311,21 +3311,6 @@
           "addedAt": "2026-12-25T20:43:18.608Z",
           "category": "general",
           "tag": "Reglamento"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-luto-en-el-automovilismo-muerto-a-expiloto-tc-pista-ricardo-degoumois-id776191-html",
-          "title": "Luto en el automovilismo: encontraron muerto a un expiloto de TC Pista",
-          "summary": "Ricardo Degoumois fue hallado sin vida en su domicilio de Reconquista, Santa Fe. Tenía 27 años.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/luto-en-el-automovilismo-muerto-a-expiloto-tc-pista-ricardo-degoumois-id776191.html",
-          "image": "https://media.tycsports.com/files/2026/12/23/1013073/ricardo-ruben-degoumois_1440x810.webp",
-          "body": "Ricardo Degoumois fue hallado sin vida en su domicilio de Reconquista, Santa Fe. Tenía 27 años.\n\nAgregar a TyC Sports como fuente preferida en Google Ricardo Rubén Degoumois, expiloto de TC Pista, fue encontrado sin vida en su casa; tenia 27 años Ricardo Rubén Degoumois, expiloto de TC Pista, fue hallado sin vida en su casaquinta del barrio La Loma de Reconquista, Santa Fe, durante el martes a la noche y dejó de luto a todo el automovilismo argentino. Tenía solo 27 años.\n\nSu fallecimiento aún está en investigación por parte de personal de Criminalística, integrantes de la Policía de Investigaciones y un médico policial, que trabajaron en el lugar donde encontraron el cuerpo, aunque las primeras averiguaciones señalan un posible suicidio.\n\nNacido el 17 de febrero de 1999, Degoumois inició su camino en el karting antes de pasar a los monopostos. Ahí logró ser campeón de la Fórmula Metropolitana en 2016 con apenas 17 años.\n\nSu trayectoria continuó en las categorías fiscalizadas por la Asociación Corredores Turismo Carretera (ACTC), en las que compitió en el TC Mouras y en el TC Pista al volante de Ford, Torino y Dodge.",
-          "language": "es",
-          "publishedAt": "2026-12-23T11:06:53.000Z",
-          "addedAt": "2026-12-23T15:14:08.479Z",
-          "category": "general",
-          "tag": "F1"
         },
         {
           "id": "www-tycsports-com-automovilismo-adrian-sutil-de-piloto-de-f1-a-juicio-por-fraude-en-alemania-con-hulkenberg-y-zverev-com",
@@ -3358,17 +3343,17 @@
           "tag": "F1"
         },
         {
-          "id": "campeones-com-ar-la-caf-comunico-la-unificacion-de-tc-pick-up-y-tc-mouras",
-          "title": "Ya es oficial la unificación de TC Pick Up y TC Mouras | Campeones",
-          "summary": "Tal cual anticipó Campeones, el bajo parque automotor motivó a que las divisionales \"teloneras\" desaparezcan y se unan a las principales.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/la-caf-comunico-la-unificacion-de-tc-pick-up-y-tc-mouras/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-actc.jpg",
-          "body": "",
+          "id": "www-tycsports-com-automovilismo-luto-en-el-automovilismo-muerto-a-expiloto-tc-pista-ricardo-degoumois-id776191-html",
+          "title": "Luto en el automovilismo: encontraron muerto a un expiloto de TC Pista",
+          "summary": "Ricardo Degoumois fue hallado sin vida en su domicilio de Reconquista, Santa Fe. Tenía 27 años.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/luto-en-el-automovilismo-muerto-a-expiloto-tc-pista-ricardo-degoumois-id776191.html",
+          "image": "https://media.tycsports.com/files/2026/12/23/1013073/ricardo-ruben-degoumois_1440x810.webp",
+          "body": "Ricardo Degoumois fue hallado sin vida en su domicilio de Reconquista, Santa Fe. Tenía 27 años.\n\nAgregar a TyC Sports como fuente preferida en Google Ricardo Rubén Degoumois, expiloto de TC Pista, fue encontrado sin vida en su casa; tenia 27 años Ricardo Rubén Degoumois, expiloto de TC Pista, fue hallado sin vida en su casaquinta del barrio La Loma de Reconquista, Santa Fe, durante el martes a la noche y dejó de luto a todo el automovilismo argentino. Tenía solo 27 años.\n\nSu fallecimiento aún está en investigación por parte de personal de Criminalística, integrantes de la Policía de Investigaciones y un médico policial, que trabajaron en el lugar donde encontraron el cuerpo, aunque las primeras averiguaciones señalan un posible suicidio.\n\nNacido el 17 de febrero de 1999, Degoumois inició su camino en el karting antes de pasar a los monopostos. Ahí logró ser campeón de la Fórmula Metropolitana en 2016 con apenas 17 años.\n\nSu trayectoria continuó en las categorías fiscalizadas por la Asociación Corredores Turismo Carretera (ACTC), en las que compitió en el TC Mouras y en el TC Pista al volante de Ford, Torino y Dodge.",
           "language": "es",
-          "publishedAt": "2026-12-23T13:29:51.000Z",
-          "addedAt": "2026-12-23T15:14:09.398Z",
+          "publishedAt": "2026-12-23T11:06:53.000Z",
+          "addedAt": "2026-12-23T15:14:08.479Z",
           "category": "general",
           "tag": "F1"
         },
@@ -3388,21 +3373,6 @@
           "tag": "F1"
         },
         {
-          "id": "campeones-com-ar-general-motors-cuenta-con-un-nuevo-edificio-para-su-division-motores",
-          "title": "General Motors cuenta con un nuevo edificio para su división motores",
-          "summary": "La flamante sede está en Charlotte y allí se realizará el desarrollo de la unidad de potencia para el motor V8 que usará Cadillac en F1 desde 2030.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/general-motors-cuenta-con-un-nuevo-edificio-para-su-division-motores/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261219-F1-GM-Cadillac-F1-sede-motor-V8.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-19T13:30:56.000Z",
-          "addedAt": "2026-12-19T14:42:20.202Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-cambio-historico-en-la-f1-vuelven-los-v8-id774806-html",
           "title": "Cambio histórico en la F1: el regreso de los V8 ya tiene fecha",
           "summary": "El Consejo Mundial del Deporte Motor de la FIA ratificó la propuesta para que la Máxima adopte este cambio en las unidades de potencia a partir de 2030.",
@@ -3416,6 +3386,21 @@
           "addedAt": "2026-12-11T08:00:23.748Z",
           "category": "general",
           "tag": "Reglamento"
+        },
+        {
+          "id": "campeones-com-ar-la-caf-comunico-la-unificacion-de-tc-pick-up-y-tc-mouras",
+          "title": "Ya es oficial la unificación de TC Pick Up y TC Mouras | Campeones",
+          "summary": "Tal cual anticipó Campeones, el bajo parque automotor motivó a que las divisionales \"teloneras\" desaparezcan y se unan a las principales.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/la-caf-comunico-la-unificacion-de-tc-pick-up-y-tc-mouras/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-actc.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-23T13:29:51.000Z",
+          "addedAt": "2026-12-23T15:14:09.398Z",
+          "category": "general",
+          "tag": "F1"
         },
         {
           "id": "www-tycsports-com-automovilismo-checo-perez-anticipo-la-fecha-en-la-que-se-retirara-de-la-formula-1-id774837-html",
@@ -3489,6 +3474,21 @@
           "language": "es",
           "publishedAt": "2026-12-12T15:11:26.000Z",
           "addedAt": "2026-12-12T15:47:10.950Z",
+          "category": "general",
+          "tag": "F1"
+        },
+        {
+          "id": "campeones-com-ar-general-motors-cuenta-con-un-nuevo-edificio-para-su-division-motores",
+          "title": "General Motors cuenta con un nuevo edificio para su división motores",
+          "summary": "La flamante sede está en Charlotte y allí se realizará el desarrollo de la unidad de potencia para el motor V8 que usará Cadillac en F1 desde 2030.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/general-motors-cuenta-con-un-nuevo-edificio-para-su-division-motores/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261219-F1-GM-Cadillac-F1-sede-motor-V8.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-19T13:30:56.000Z",
+          "addedAt": "2026-12-19T14:42:20.202Z",
           "category": "general",
           "tag": "F1"
         },
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-26T06:44:20.220Z",
+      "createdAt": "2026-12-26T13:45:54.391Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-f1-cerrara-su-temporada-en-catar-y-abu-dabi-id771013-html",
@@ -3847,7 +3847,7 @@
     },
     {
       "page": 5,
-      "createdAt": "2026-12-26T06:44:20.220Z",
+      "createdAt": "2026-12-26T13:45:54.391Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-como-quedo-campeonato-de-destructores-despues-qatar-gran-dierencia-entre-franco-colapint",
@@ -3891,21 +3891,6 @@
           "language": "es",
           "publishedAt": "2026-12-23T20:48:10.000Z",
           "addedAt": "2026-12-23T20:48:49.134Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-colapinto-acompano-a-gabriel-gandulia-en-su-primer-test-con-un-mustang-de-tc",
-          "title": "Colapinto acompañó a Gabriel Gandulia en su primer test con un Mustang de TC | Campeones",
-          "summary": "Fue en el circuito de San Nicolás, en donde el piloto de F1 aconsejó a su amigo, quien estará debutando en la categoría más popular del país en 2027 con el equipo Moriatis Competición.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/colapinto-acompano-a-gabriel-gandulia-en-su-primer-test-con-un-mustang-de-tc/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261223-TC-F1-Colapinto-Gandulia.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-23T10:32:50.000Z",
-          "addedAt": "2026-12-23T15:14:09.726Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -4041,6 +4026,21 @@
           "language": "es",
           "publishedAt": "2026-12-05T16:08:08.000Z",
           "addedAt": "2026-12-05T16:36:44.226Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-colapinto-acompano-a-gabriel-gandulia-en-su-primer-test-con-un-mustang-de-tc",
+          "title": "Colapinto acompañó a Gabriel Gandulia en su primer test con un Mustang de TC | Campeones",
+          "summary": "Fue en el circuito de San Nicolás, en donde el piloto de F1 aconsejó a su amigo, quien estará debutando en la categoría más popular del país en 2027 con el equipo Moriatis Competición.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/colapinto-acompano-a-gabriel-gandulia-en-su-primer-test-con-un-mustang-de-tc/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261223-TC-F1-Colapinto-Gandulia.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-23T10:32:50.000Z",
+          "addedAt": "2026-12-23T15:14:09.726Z",
           "category": "argentino",
           "tag": "Franco"
         },
