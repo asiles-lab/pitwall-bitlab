@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T13:45:44.483Z",
-  "checkedAt": "2026-12-26T13:45:44.483Z",
+  "updatedAt": "2026-12-26T18:26:48.392Z",
+  "checkedAt": "2026-12-26T18:26:48.392Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,21 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-en-la-ultima-clasificacion-del-ano-de-f1-colapinto-se-ubico-en-el-13-puesto",
-      "title": "En la última clasificación del año de F1, Colapinto se ubicó en el 13.° puesto",
-      "summary": "Con el Alpine no superó la segunda ronda eliminatoria y quedó detrás de su compañero Gasly en la tabla de tiempos.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/en-la-ultima-clasificacion-del-ano-de-f1-colapinto-se-ubico-en-el-13-puesto/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261205-F1-FColapinto-A526-clas.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-05T14:52:51.000Z",
-      "addedAt": "2026-12-05T16:36:44.071Z",
-      "category": "argentino",
-      "tag": "Franco"
-    },
     {
       "id": "campeones-com-ar-la-complejidad-que-restringe-a-los-alpine-de-formula-1",
       "title": "La complejidad que restringe a los Alpine de Colapinto y Gasly en los GG. PP. de F1",
@@ -366,6 +351,21 @@
       "language": "es",
       "publishedAt": "2026-12-17T19:48:14.000Z",
       "addedAt": "2026-12-24T07:19:30.569Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-el-tcr-south-america-visitara-argentina-en-la-primera-mitad-del-2027",
+      "title": "El TCR South America visitará Argentina en la primera mitad del 2027",
+      "summary": "Brasil gana lugar con las cinco fechas correspondientes a la segunda mitad del calendario, mientras que Panamá se perfila para abrir el certamen.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/el-tcr-south-america-visitara-argentina-en-la-primera-mitad-del-2027/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/TCR-EL-PINAR-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-17T17:54:34.000Z",
+      "addedAt": "2026-12-26T18:26:52.533Z",
       "category": "argentino",
       "tag": "Argentino"
     },
@@ -730,36 +730,6 @@
       "tag": "F1"
     },
     {
-      "id": "campeones-com-ar-es-urgente-recuperar-la-credibilidad-en-el-tc",
-      "title": "Es urgente recuperar la credibilidad en el TC",
-      "summary": "La técnica del Turismo Carretera estuvo en el centro de la escena durante buena parte del 2026, donde los rumores fueron casi una constante. En Mesa de Campeones se debatió.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/es-urgente-recuperar-la-credibilidad-en-el-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/TURISMO-CARRETERA-2026-LA-PLATA.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-23T18:10:22.000Z",
-      "addedAt": "2026-12-23T20:48:52.091Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-los-costos-y-el-nivel-de-las-divisionales-actc-otra-vez-en-discusion",
-      "title": "Los costos y el nivel de las divisionales ACTC otra vez en discusión | Campeones",
-      "summary": "Mauro Medina, director del Rus Med Team, dialogó con Campeones y analizó la unificación del TC Pick Up y el TC Mouras. Además, las medidas a tomar para mejorar el nivel, aumentar el parque y recobrar la transparencia.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-costos-y-el-nivel-de-las-divisionales-actc-otra-vez-en-discusion/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/tc-mouras-actc.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-23T14:58:05.000Z",
-      "addedAt": "2026-12-23T15:14:09.895Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-la-fia-ratifico-los-cinco-segundos-de-sancion-a-norris-y-mclaren-cayo-al-cuarto-puesto-d",
       "title": "La FIA ratificó los cinco segundos de sanción a Norris y McLaren cayó al cuarto puesto de Constructores de la F1",
       "summary": "Los comisarios rechazaron el reclamo de la escudería británica por la defensa del piloto sobre George Russell, el equipo perdió el tercer puesto y quedó un punto detrás de Red Bull.",
@@ -816,6 +786,36 @@
       "language": "es",
       "publishedAt": "2026-12-03T22:27:31.000Z",
       "addedAt": "2026-12-04T08:16:15.667Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-es-urgente-recuperar-la-credibilidad-en-el-tc",
+      "title": "Es urgente recuperar la credibilidad en el TC",
+      "summary": "La técnica del Turismo Carretera estuvo en el centro de la escena durante buena parte del 2026, donde los rumores fueron casi una constante. En Mesa de Campeones se debatió.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/es-urgente-recuperar-la-credibilidad-en-el-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/TURISMO-CARRETERA-2026-LA-PLATA.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-23T18:10:22.000Z",
+      "addedAt": "2026-12-23T20:48:52.091Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-los-costos-y-el-nivel-de-las-divisionales-actc-otra-vez-en-discusion",
+      "title": "Los costos y el nivel de las divisionales ACTC otra vez en discusión | Campeones",
+      "summary": "Mauro Medina, director del Rus Med Team, dialogó con Campeones y analizó la unificación del TC Pick Up y el TC Mouras. Además, las medidas a tomar para mejorar el nivel, aumentar el parque y recobrar la transparencia.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-costos-y-el-nivel-de-las-divisionales-actc-otra-vez-en-discusion/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/tc-mouras-actc.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-23T14:58:05.000Z",
+      "addedAt": "2026-12-23T15:14:09.895Z",
       "category": "general",
       "tag": "F1"
     },
@@ -1975,6 +1975,21 @@
       "tag": "Carrera"
     },
     {
+      "id": "campeones-com-ar-tcr-wt-urrutia-gana-la-1a-carrera-en-macao-y-girolami-llega-4",
+      "title": "TCR WT: Urrutia gana la 1ª carrera en Macao y Girolami llega 4°",
+      "summary": "El uruguayo se impuso de punta a punta en el intrincado circuito chino, donde lo escoltaron Azcona y Michelisz. El argentino, que largó 5° con el Hyundai, quedó a un paso del podio.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/tcr-wt-urrutia-gana-la-1a-carrera-en-macao-y-girolami-llega-4/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/urrutia-macao-carrera1.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-21T16:18:47.000Z",
+      "addedAt": "2026-12-26T18:26:56.656Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
       "id": "campeones-com-ar-cierre-con-sabor-a-poco-de-tiago-pernia-en-la-temporada-de-tcr-europeo",
       "title": "Cierre con sabor a poco de Tiago Pernía en la temporada de TCR Europeo",
       "summary": "El representante argentino no pudo completar la Carrera 2 por un toque con Adam Shepard cuando intentaba escalar posiciones con el Honda de Squadra Martino. Marco Butti se coronó campeón.",
@@ -2530,6 +2545,21 @@
       "tag": "Argentino"
     },
     {
+      "id": "campeones-com-ar-tcr-wt-ma-gano-en-macao-girolami-llego-5-y-el-titulo-fue-para-azcona",
+      "title": "TCR WT: Ma ganó en Macao, Girolami llegó 5° y el título fue para Azcona",
+      "summary": "El piloto chino se impuso en la carrera del domingo, secundado por Björk y Michelisz. Al español le alcanzó con el 10° puesto para coronarse sobre el oriental Urrutia, que llegó 7°.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/tcr-wt-ma-gano-en-macao-girolami-llego-5-y-el-titulo-fue-para-azcona/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/azcona-macao-tcr-wt.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-22T10:08:24.000Z",
+      "addedAt": "2026-12-26T18:26:52.240Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
       "id": "campeones-com-ar-girolami-clasifico-5-en-macao-donde-urrutia-marco-la-pole-del-tcr-world-tour",
       "title": "Girolami clasificó 5.° en Macao donde Urrutia marcó la 'pole' del TCR World Tour",
       "summary": "Santiago Urrutia se impuso en la clasificación del TCR World Tour en el Circuito da Guia, donde el argentino Néstor Girolami acabó 5to.",
@@ -2708,42 +2738,12 @@
       "addedAt": "2026-12-26T06:44:18.381Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-tcr-europa-top10-de-tiago-pernia-en-las-practicas-de-barcelona",
-      "title": "TCR Europa: Top10 de Tiago Pernía en las prácticas de Barcelona",
-      "summary": "A bordo del Honda de Squadra Martino cierra su primera temporada internacional en la serie continental, que visita el trazado catalán este fin de semana.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/tcr-europa-top10-de-tiago-pernia-en-las-practicas-de-barcelona/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/10/261023-TCR-Europa-T-Pernia.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-10-23T16:55:54.000Z",
-      "addedAt": "2026-12-26T13:45:50.364Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
-      "id": "carburando-com-ar-blog-turismo-carretera-la-copa-de-oro-arranca-en-san-luis-con-12-pilotos",
-      "title": "Turismo Carretera 2026. Santero ganó la Copa de Oro y Fritzler la final",
-      "summary": "Los puntos finales de la Copa de Oro del TC, el podio de La Plata y cómo cambió el torneo desde la primera fecha en San Luis.",
-      "source": "Carburando",
-      "sourceLabel": "Carburando",
-      "url": "https://carburando.com.ar/blog/turismo-carretera-la-copa-de-oro-arranca-en-san-luis-con-12-pilotos",
-      "image": "https://carburando.com.ar/covers/22/turismo-carretera-la-copa-de-oro-arranca-en-san-luis-con-12-22662.webp",
-      "body": "Los puntos finales de la Copa de Oro del TC, el podio de La Plata y cómo cambió el torneo desde la primera fecha en San Luis.\n\nPublicado el 8 de septiembre de 2026, 22:00 hs · Información vigente al 12 de diciembre de 2026\n\nJulián Santero ganó la Copa de Oro 2026 del Turismo Carretera con 207,5 puntos , 14,5 más que Agustín Canapino. Otto Fritzler se impuso en la última carrera, el Gran Premio Coronación de La Plata, y terminó tercero en el campeonato.\n\nLa clasificación de la ACTC del 7 de diciembre incluye a 16 pilotos. La última columna muestra cuántos puntos separaron a cada uno del campeón. Es un cálculo de la redacción a partir de los totales del organizador.\n\nEl domingo 6 de diciembre, Fritzler ganó con Mercedes-Benz. Santero llegó segundo con BMW y Matías Rossi completó el podio con Toyota. La crónica del Gran Premio Coronación de la ACTC destaca dos hitos. Fue el primer título de BMW en la categoría y el primero de un piloto que llegó a la pelea por el campeonato mediante el sistema de último minuto.",
-      "language": "es",
-      "publishedAt": "2026-09-09T01:00:25.000Z",
-      "addedAt": "2026-12-26T13:45:45.311Z",
-      "category": "argentino",
-      "tag": "Argentino"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-26T13:45:54.391Z",
+      "createdAt": "2026-12-26T18:27:03.983Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-sorpresa-el-piloto-de-alpine-que-eligio-correr-en-indycar-antes-que-ser-suplente-de-cola",
@@ -3019,23 +3019,8 @@
     },
     {
       "page": 2,
-      "createdAt": "2026-12-26T13:45:54.391Z",
+      "createdAt": "2026-12-26T18:27:03.983Z",
       "items": [
-        {
-          "id": "www-tycsports-com-automovilismo-franco-colapinto-ya-piensa-en-el-gran-premio-de-qatar-una-carrera-un-poco-mas-aburrida-i",
-          "title": "Franco Colapinto ya piensa en el Gran Premio de Qatar: \"Una carrera un poco más aburrida\"",
-          "summary": "El argentino explicó porqué considera que el próximo Gran Premio no tendrá tantas emociones.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/franco-colapinto-ya-piensa-en-el-gran-premio-de-qatar-una-carrera-un-poco-mas-aburrida-id773055.html",
-          "image": "https://media.tycsports.com/files/2026/11/26/1007697/colapinto_1440x810.webp",
-          "body": "El argentino explicó porqué considera que el próximo Gran Premio no tendrá tantas emociones.\n\nColapinto palpitó el GP de Qatar (Getty Images) + Seguinos en Franco Colapinto se prepara para el Gran Premio de este fin de semana en Qatar, la anteúltima fecha del calendario 2026 de la Fórmula 1. El argentino adelantó que la estrategia de los neumáticos y el circuito no ayudarán a la carrera: \"Va a ser un poco más aburrida\".\n\nEn el Media Day de este jueves en el circuito internacional de Lusail, el piloto de Alpine palpitó la próxima carrera y destacó las diferencias con el GP de Las Vegas, del que viene de quedar 6° y su compañero Pierre Gasly. 5° . En este último, el trazado se caracterizaba por rectas largas y curvas lentas, mientras que en Medio Oriente, habrá mucho calor y curvas veloces.\n\n“ Normalmente son las pistas en las que sufrimos un poco más. Es donde normalmente quedan un poco más expuestas nuestras debilidades. El calor, las velocidades muy altas, exigir mucho al neumático \", expresó .\n\nAdemás, valoró que haya más tiempo hasta la carrera: \"Tenemos que ver qué pasa. Este año hay tres sesiones de entrenamientos, lo que va a ayudar a entender un poco más el auto. Esperemos llegar en buenas condiciones a la clasificación”.",
-          "language": "es",
-          "publishedAt": "2026-11-26T17:15:27.000Z",
-          "addedAt": "2026-11-26T23:20:15.761Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
         {
           "id": "www-tycsports-com-automovilismo-colapinto-acompano-a-probar-a-un-piloto-amigo-que-debutara-en-el-tc-con-el-43-en-el-auto",
           "title": "Colapinto acompañó a probar a un piloto amigo que debutará en el TC con el 43 en el auto",
@@ -3093,21 +3078,6 @@
           "language": "es",
           "publishedAt": "2026-12-21T12:01:38.000Z",
           "addedAt": "2026-12-21T19:29:01.457Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-el-nuevo-destino-de-jack-doohan-el-piloto-al-que-franco-colapinto-reemplazo-en-alpine-id",
-          "title": "El nuevo destino de Jack Doohan, el piloto al que Franco Colapinto reemplazó en Alpine",
-          "summary": "El australiano, que durante 2026 fue reserva de Haas, llegó a un acuerdo con Toyota para volver a competir a tiempo completo en Japón.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/el-nuevo-destino-de-jack-doohan-el-piloto-al-que-franco-colapinto-reemplazo-en-alpine-id775851.html",
-          "image": "https://media.tycsports.com/files/2026/12/19/1012319/jack-doohan_1440x810.webp",
-          "body": "El australiano, que durante 2026 fue reserva de Haas, llegó a un acuerdo con Toyota para volver a competir a tiempo completo en Japón.\n\nAgregar a TyC Sports como fuente preferida en Google Jack Doohan fue piloto de reserva de Haas y correrá el campeonato japonés de Super GT. (Clive Mason/Getty Images) Después de una temporada sin un lugar asegurado en la grilla de la Fórmula 1, Jack Doohan tendrá una nueva oportunidad como piloto titular en 2027. El australiano, que perdió su butaca en Alpine a manos de Franco Colapinto, fue confirmado por Toyota para disputar el campeonato japonés de Super GT.\n\nA los 23 años, se incorporará al TR Team SARD para competir en la división GT500, la más importante del certamen. Estará al volante del Toyota GR Supra número 39 y compartirá el vehículo con Yuhi Sekiguchi, quien se consagró campeón de la categoría en 2021. \"Estoy feliz y orgulloso de formar parte del programa de Toyota\", manifestó tras el anuncio de la compañía. El desembarco en territorio asiático le permitirá afrontar una temporada completa por primera vez desde su salida de la máxima categoría del automovilismo.\n\nDoohan había conseguido su ascenso a la Fórmula 1 tras integrar la academia de la escudería francesa y debutar en el cierre de 2024. Sin embargo, apenas disputó seis Grandes Premios en 2025 antes de que la estructura decidiera reemplazarlo por el argentino, quien había llegado desde Williams. Si bien inicialmente el cambio se anunció por cinco fechas, a partir del GP de Emilia-Romaña, Colapinto se mantuvo como compañero de Pierre Gasly durante el resto del campeonato. En enero de 2026, el australiano oficializó su desvinculación de Alpine y posteriormente se incorporó a Haas como reserva.\n\nEn paralelo a sus obligaciones con la escudería estadounidense, el expiloto d",
-          "language": "es",
-          "publishedAt": "2026-12-19T14:31:15.000Z",
-          "addedAt": "2026-12-19T14:42:18.611Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3202,6 +3172,21 @@
           "tag": "Argentino"
         },
         {
+          "id": "campeones-com-ar-bautista-panetta-y-joaquin-gorlero-pizarro-competiran-en-estados-unidos",
+          "title": "Bautista Panetta y Joaquín Gorlero Pizarro competirán en Estados Unidos",
+          "summary": "Ambos pilotos argentinos fueron convocados por el equipo Lupo Kart para correr a mediados de enero Skusa Winter Series, que se llevará a cabo en Orlando, Florida.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/bautista-panetta-y-joaquin-gorlero-pizarro-competiran-en-estados-unidos/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_945398071_18098139500660967_2031430270200365809_n.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-26T13:45:56.000Z",
+          "addedAt": "2026-12-26T18:26:50.425Z",
+          "category": "argentino",
+          "tag": "Argentino"
+        },
+        {
           "id": "www-tycsports-com-automovilismo-colapinto-tevez-despedida-messi-bombonera-id775784-html",
           "title": "Colapinto palpitó la despedida de Tevez y se ilusionó con cruzarse a Messi: “Que me meta...\"",
           "summary": "El piloto argentino estará presente en el partido homenaje al Apache y bromeó sobre la posibilidad de compartir cancha con el astro rosarino.",
@@ -3290,12 +3275,27 @@
           "addedAt": "2026-12-16T02:54:24.013Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-alpine-valoro-impacto-road-show-franco-colapinto-buenos-aires-parte-importante-temporada",
+          "title": "Alpine valoró el impacto del Road Show de Franco Colapinto en Buenos Aires: \"Una parte importante de la temporada\"",
+          "summary": "Guy Martin, director de marketing de la escudería de Fórmula 1, remarcó la importancia de la multitud que acompañó al argentino en la exhibición de abril: \"La oportunidad de mostrar el potencial sin explotar del público latinoamericano\".",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/alpine-valoro-impacto-road-show-franco-colapinto-buenos-aires-parte-importante-temporada-id775343.html",
+          "image": "https://media.tycsports.com/files/2026/12/15/1011611/colapinto-buenos-aires_1440x810.webp",
+          "body": "Guy Martin, director de marketing de la escudería de Fórmula 1, remarcó la importancia de la multitud que acompañó al argentino en la exhibición de abril: \"La oportunidad de mostrar el potencial sin explotar del público latinoamericano\".\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto demostró que Buenos Aires tiene una gran plaza de público paa el regreso de la F1 (Alpine). Con la temporada 2026 terminada, es hora de balances en la Fórmula 1 y para Franco Colapinto hay más buenas que malas tras su primer año completo en la Máxima. Ahora, desde Alpine le reconocieron la impresionante masa de público que fue capaz de mover en Buenos Aires en su Road Show de abril como una muestra de la potencial plaza de aficionados tanto al equipo como a la categoría.\n\nQuien se refirió al suceso fue Guy Martin, director de marketing global de la firma, quien no pudo soslayar las 600 mil personas presentes en el evento. “Los aficionados argentinos se volcaron con el equipo, Franco y la Fórmula 1 y fue fantástico ver tanto apoyo y pasión por este deporte en un país que no ha albergado una carrera en casi 30 años” , le dijo a la revista Sector. “Me di cuenta de lo verdaderamente global que es este deporte y del potencial que tiene en diferentes regiones donde ya existen bases de aficionados\" , remarcó, destacando que por estas latitudes el producto ya está presentado y ampliamente aceptado: \"No hace falta decir ‘¿qué es la Fórmula 1?, ¿quiénes son Alpine y Franco Colapinto?’; el amor y la pasión están ahí, esperando ser recompensados”.\n\nTambién, el directivo elogió la buena voluntad del equipo y los patrocinadores para hacer posible el espectáculo aprovechando el parate por la postergación de la carrera de Baréin y la suspensión de la de Arabia Saudita: “En lugar de tener q",
+          "language": "es",
+          "publishedAt": "2026-12-15T03:07:47.000Z",
+          "addedAt": "2026-12-15T07:05:48.056Z",
+          "category": "argentino",
+          "tag": "Franco"
         }
       ]
     },
     {
       "page": 3,
-      "createdAt": "2026-12-26T13:45:54.391Z",
+      "createdAt": "2026-12-26T18:27:03.983Z",
       "items": [
         {
           "id": "campeones-com-ar-que-cambios-se-veran-en-la-parrilla-de-la-f1-2027",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-26T13:45:54.391Z",
+      "createdAt": "2026-12-26T18:27:03.983Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-f1-cerrara-su-temporada-en-catar-y-abu-dabi-id771013-html",
@@ -3662,21 +3662,6 @@
           "addedAt": "2026-10-27T02:27:21.510Z",
           "category": "general",
           "tag": "F1"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-alpine-valoro-impacto-road-show-franco-colapinto-buenos-aires-parte-importante-temporada",
-          "title": "Alpine valoró el impacto del Road Show de Franco Colapinto en Buenos Aires: \"Una parte importante de la temporada\"",
-          "summary": "Guy Martin, director de marketing de la escudería de Fórmula 1, remarcó la importancia de la multitud que acompañó al argentino en la exhibición de abril: \"La oportunidad de mostrar el potencial sin explotar del público latinoamericano\".",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/alpine-valoro-impacto-road-show-franco-colapinto-buenos-aires-parte-importante-temporada-id775343.html",
-          "image": "https://media.tycsports.com/files/2026/12/15/1011611/colapinto-buenos-aires_1440x810.webp",
-          "body": "Guy Martin, director de marketing de la escudería de Fórmula 1, remarcó la importancia de la multitud que acompañó al argentino en la exhibición de abril: \"La oportunidad de mostrar el potencial sin explotar del público latinoamericano\".\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto demostró que Buenos Aires tiene una gran plaza de público paa el regreso de la F1 (Alpine). Con la temporada 2026 terminada, es hora de balances en la Fórmula 1 y para Franco Colapinto hay más buenas que malas tras su primer año completo en la Máxima. Ahora, desde Alpine le reconocieron la impresionante masa de público que fue capaz de mover en Buenos Aires en su Road Show de abril como una muestra de la potencial plaza de aficionados tanto al equipo como a la categoría.\n\nQuien se refirió al suceso fue Guy Martin, director de marketing global de la firma, quien no pudo soslayar las 600 mil personas presentes en el evento. “Los aficionados argentinos se volcaron con el equipo, Franco y la Fórmula 1 y fue fantástico ver tanto apoyo y pasión por este deporte en un país que no ha albergado una carrera en casi 30 años” , le dijo a la revista Sector. “Me di cuenta de lo verdaderamente global que es este deporte y del potencial que tiene en diferentes regiones donde ya existen bases de aficionados\" , remarcó, destacando que por estas latitudes el producto ya está presentado y ampliamente aceptado: \"No hace falta decir ‘¿qué es la Fórmula 1?, ¿quiénes son Alpine y Franco Colapinto?’; el amor y la pasión están ahí, esperando ser recompensados”.\n\nTambién, el directivo elogió la buena voluntad del equipo y los patrocinadores para hacer posible el espectáculo aprovechando el parate por la postergación de la carrera de Baréin y la suspensión de la de Arabia Saudita: “En lugar de tener q",
-          "language": "es",
-          "publishedAt": "2026-12-15T03:07:47.000Z",
-          "addedAt": "2026-12-15T07:05:48.056Z",
-          "category": "argentino",
-          "tag": "Franco"
         },
         {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-kush-maini-alpine-id775314-html",
@@ -3842,13 +3827,7 @@
           "addedAt": "2026-12-04T08:16:15.632Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-26T13:45:54.391Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-como-quedo-campeonato-de-destructores-despues-qatar-gran-dierencia-entre-franco-colapint",
           "title": "Cómo quedó el Campeonato de Destructores después de Qatar: la gran diferencia entre Franco Colapinto y Pierre Gasly",
@@ -3863,7 +3842,13 @@
           "addedAt": "2026-12-02T10:43:08.020Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-26T18:27:03.983Z",
+      "items": [
         {
           "id": "campeones-com-ar-el-campeonato-de-rally-argentino-delinea-sus-carreras-de-2027",
           "title": "El campeonato de Rally Argentino delinea sus carreras de 2027",
@@ -3925,21 +3910,6 @@
           "tag": "Franco"
         },
         {
-          "id": "campeones-com-ar-ricardo-juncos-deja-su-equipo-de-indycar-en-manos-de-brad-hollinger",
-          "title": "Ricardo Juncos deja su equipo de IndyCar en manos de Brad Hollinger",
-          "summary": "El empresario estadounidense asume la propiedad total de la escuadra que el argentino creó en 2003 y que ahora pasará a llamarse Hollinger Motorsport. “Ya compartiré a su debido tiempo lo que viene para mí”, señaló Juncos.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/ricardo-juncos-deja-su-equipo-de-indycar-en-manos-de-brad-hollinger/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Ricardo-Juncos-Hollinger.png",
-          "body": "Mauro Medina, director del Rus Med Team, dialogó con Campeones y analizó la unificación del TC Pick Up y el TC Mouras. Además, las medidas a tomar para mejorar el nivel, aumentar el parque y recobrar la transparencia.",
-          "language": "es",
-          "publishedAt": "2026-12-19T15:40:35.000Z",
-          "addedAt": "2026-12-19T18:52:33.739Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
           "id": "campeones-com-ar-fin-de-semana-de-campeones-con-franco-colapinto-en-la-f1-2",
           "title": "Fin de semana de CAMPEONES con Franco COLAPINTO",
           "summary": "Cobertura especial del GP de Abu Dhabi de Fórmula 1 junto a Franco Colapinto, y toda la información del deporte motor en Argentina y el mundo, por nuestras plataformas y radio Continental.",
@@ -3985,6 +3955,21 @@
           "tag": "Franco"
         },
         {
+          "id": "campeones-com-ar-formula-1-cuando-la-realidad-desmiente-a-la-estadistica",
+          "title": "Fórmula 1: Cuando la realidad desmiente a la estadística",
+          "summary": "Al analizar y evaluar la temporada que Franco Colapinto hizo en Fórmula 1, se destaca su performance en comparación con Pierre Gasly, su precisión para largar y la gestión sobre el Alpine A526, aunque hay ciertos intereses en denostar esto y relegarlo en el ranking anual.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/formula-1-cuando-la-realidad-desmiente-a-la-estadistica/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261224-F1-Colapinto-Alpine.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-25T00:10:51.000Z",
+          "addedAt": "2026-12-24T14:58:22.973Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
           "id": "campeones-com-ar-franco-colapinto-manejo-un-tc-en-san-nicolas",
           "title": "VIDEO: Franco Colapinto manejó un TC en San Nicolás | Campeones",
           "summary": "En el marco del \"Sponsor Day\" de su amigo Gabriel Gandulia, el piloto de Fórmula 1 estuvo al volante del Ford Mustang y se divirtió en el \"Juan María Traverso\".",
@@ -3996,21 +3981,6 @@
           "language": "es",
           "publishedAt": "2026-12-24T14:14:29.000Z",
           "addedAt": "2026-12-24T14:58:22.504Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-formula-1-cuando-la-realidad-desmiente-a-la-estadistica",
-          "title": "Fórmula 1: Cuando la realidad desmiente a la estadística",
-          "summary": "Al analizar y evaluar la temporada que Franco Colapinto hizo en Fórmula 1, se destaca su performance en comparación con Pierre Gasly, su precisión para largar y la gestión sobre el Alpine A526, aunque hay ciertos intereses en denostar esto y relegarlo en el ranking anual.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/formula-1-cuando-la-realidad-desmiente-a-la-estadistica/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261224-F1-Colapinto-Alpine.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-24T14:10:51.000Z",
-          "addedAt": "2026-12-24T14:58:22.973Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -4105,6 +4075,21 @@
           "tag": "Franco"
         },
         {
+          "id": "www-tycsports-com-automovilismo-el-nuevo-destino-de-jack-doohan-el-piloto-al-que-franco-colapinto-reemplazo-en-alpine-id",
+          "title": "El nuevo destino de Jack Doohan, el piloto al que Franco Colapinto reemplazó en Alpine",
+          "summary": "El australiano, que durante 2026 fue reserva de Haas, llegó a un acuerdo con Toyota para volver a competir a tiempo completo en Japón.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/el-nuevo-destino-de-jack-doohan-el-piloto-al-que-franco-colapinto-reemplazo-en-alpine-id775851.html",
+          "image": "https://media.tycsports.com/files/2026/12/19/1012319/jack-doohan_1440x810.webp",
+          "body": "El australiano, que durante 2026 fue reserva de Haas, llegó a un acuerdo con Toyota para volver a competir a tiempo completo en Japón.\n\nAgregar a TyC Sports como fuente preferida en Google Jack Doohan fue piloto de reserva de Haas y correrá el campeonato japonés de Super GT. (Clive Mason/Getty Images) Después de una temporada sin un lugar asegurado en la grilla de la Fórmula 1, Jack Doohan tendrá una nueva oportunidad como piloto titular en 2027. El australiano, que perdió su butaca en Alpine a manos de Franco Colapinto, fue confirmado por Toyota para disputar el campeonato japonés de Super GT.\n\nA los 23 años, se incorporará al TR Team SARD para competir en la división GT500, la más importante del certamen. Estará al volante del Toyota GR Supra número 39 y compartirá el vehículo con Yuhi Sekiguchi, quien se consagró campeón de la categoría en 2021. \"Estoy feliz y orgulloso de formar parte del programa de Toyota\", manifestó tras el anuncio de la compañía. El desembarco en territorio asiático le permitirá afrontar una temporada completa por primera vez desde su salida de la máxima categoría del automovilismo.\n\nDoohan había conseguido su ascenso a la Fórmula 1 tras integrar la academia de la escudería francesa y debutar en el cierre de 2024. Sin embargo, apenas disputó seis Grandes Premios en 2025 antes de que la estructura decidiera reemplazarlo por el argentino, quien había llegado desde Williams. Si bien inicialmente el cambio se anunció por cinco fechas, a partir del GP de Emilia-Romaña, Colapinto se mantuvo como compañero de Pierre Gasly durante el resto del campeonato. En enero de 2026, el australiano oficializó su desvinculación de Alpine y posteriormente se incorporó a Haas como reserva.\n\nEn paralelo a sus obligaciones con la escudería estadounidense, el expiloto d",
+          "language": "es",
+          "publishedAt": "2026-12-19T14:31:15.000Z",
+          "addedAt": "2026-12-19T14:42:18.611Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
           "id": "campeones-com-ar-mas-de-medio-millon-de-personas-siguio-al-automovilismo-argentino-en-2026",
           "title": "Más de medio millón de personas siguió al automovilismo argentino en 2026",
           "summary": "De acuerdo al relevamiento del equipo Campeones, presente en las principales competencias de la actividad nacional, el TC sigue siendo la categoría con mayor afluencia y que duplica a TN y TC2000.",
@@ -4118,6 +4103,21 @@
           "addedAt": "2026-12-25T20:43:18.880Z",
           "category": "argentino",
           "tag": "Argentino"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-franco-colapinto-ya-piensa-en-el-gran-premio-de-qatar-una-carrera-un-poco-mas-aburrida-i",
+          "title": "Franco Colapinto ya piensa en el Gran Premio de Qatar: \"Una carrera un poco más aburrida\"",
+          "summary": "El argentino explicó porqué considera que el próximo Gran Premio no tendrá tantas emociones.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/franco-colapinto-ya-piensa-en-el-gran-premio-de-qatar-una-carrera-un-poco-mas-aburrida-id773055.html",
+          "image": "https://media.tycsports.com/files/2026/11/26/1007697/colapinto_1440x810.webp",
+          "body": "El argentino explicó porqué considera que el próximo Gran Premio no tendrá tantas emociones.\n\nColapinto palpitó el GP de Qatar (Getty Images) + Seguinos en Franco Colapinto se prepara para el Gran Premio de este fin de semana en Qatar, la anteúltima fecha del calendario 2026 de la Fórmula 1. El argentino adelantó que la estrategia de los neumáticos y el circuito no ayudarán a la carrera: \"Va a ser un poco más aburrida\".\n\nEn el Media Day de este jueves en el circuito internacional de Lusail, el piloto de Alpine palpitó la próxima carrera y destacó las diferencias con el GP de Las Vegas, del que viene de quedar 6° y su compañero Pierre Gasly. 5° . En este último, el trazado se caracterizaba por rectas largas y curvas lentas, mientras que en Medio Oriente, habrá mucho calor y curvas veloces.\n\n“ Normalmente son las pistas en las que sufrimos un poco más. Es donde normalmente quedan un poco más expuestas nuestras debilidades. El calor, las velocidades muy altas, exigir mucho al neumático \", expresó .\n\nAdemás, valoró que haya más tiempo hasta la carrera: \"Tenemos que ver qué pasa. Este año hay tres sesiones de entrenamientos, lo que va a ayudar a entender un poco más el auto. Esperemos llegar en buenas condiciones a la clasificación”.",
+          "language": "es",
+          "publishedAt": "2026-11-26T17:15:27.000Z",
+          "addedAt": "2026-11-26T23:20:15.761Z",
+          "category": "argentino",
+          "tag": "Franco"
         }
       ]
     }
