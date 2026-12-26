@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T18:26:48.392Z",
-  "checkedAt": "2026-12-26T18:26:48.392Z",
+  "updatedAt": "2026-12-26T22:14:34.778Z",
+  "checkedAt": "2026-12-26T22:14:34.778Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,6 +39,21 @@
     "fallbackPerRun": 1
   },
   "backlog": [
+    {
+      "id": "campeones-com-ar-el-elantra-n-de-hyundai-se-lleva-la-distincion-al-auto-del-ano-en-el-tcr",
+      "title": "El Elantra N de Hyundai se lleva la distinción al auto del año en el TCR",
+      "summary": "Con seis títulos y 72 victorias en 17 campeonatos bajo este reglamento, el modelo surcoreano recibió el galardón por primera vez.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/el-elantra-n-de-hyundai-se-lleva-la-distincion-al-auto-del-ano-en-el-tcr/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/HYUNDAI-ELANTRA-N-TCR.jpeg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-26T19:00:52.000Z",
+      "addedAt": "2026-12-26T22:14:36.847Z",
+      "category": "general",
+      "tag": "F1"
+    },
     {
       "id": "campeones-com-ar-la-complejidad-que-restringe-a-los-alpine-de-formula-1",
       "title": "La complejidad que restringe a los Alpine de Colapinto y Gasly en los GG. PP. de F1",
@@ -83,21 +98,6 @@
       "addedAt": "2026-12-23T01:15:19.118Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-scalabroni-encuentra-la-virtud-en-briatore-le-cambio-la-cabeza-a-colapinto",
-      "title": "Scalabroni encuentra la virtud en Briatore: \"Le cambió la cabeza a Colapinto\"",
-      "summary": "El reconocido diseñador encontró en el asesor ejecutivo de Alpine la explicación a los cambios de actitud del pilarense.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/scalabroni-encuentra-la-virtud-en-briatore-le-cambio-la-cabeza-a-colapinto/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/08/260808-F1-Colapinto-Briatore.webp",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-26T20:31:30.000Z",
-      "addedAt": "2026-11-26T23:20:18.375Z",
-      "category": "argentino",
-      "tag": "Franco"
     },
     {
       "id": "www-tycsports-com-automovilismo-corrio-una-sola-carrera-en-la-f1-y-le-arruino-la-temporada-perfecta-a-senna-y-mclaren-id",
@@ -906,21 +906,6 @@
       "language": "es",
       "publishedAt": "2026-12-20T12:33:15.000Z",
       "addedAt": "2026-12-20T16:15:39.236Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-tc-a-50-anos-del-tricampeonato-de-hector-luis-gradassi",
-      "title": "TC: a 50 años del tricampeonato de Héctor Luis Gradassi",
-      "summary": "El cordobés conquistaba su cuarta y última corona y se convertía en el tercer tricampeón en años consecutivos en la historia del Turismo Carretera en una temporada signada por el dominio del “7 de Oro” de Roberto Mouras hasta que un trágico accidente lo cambió todo.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/tc-a-50-anos-del-tricampeonato-de-hector-luis-gradassi/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Gradassi-TC-1976.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-19T21:30:43.000Z",
-      "addedAt": "2026-12-19T22:00:27.162Z",
       "category": "general",
       "tag": "F1"
     },
@@ -1870,21 +1855,6 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-ford-presenta-el-gt41-el-hypercar-con-el-que-correra-en-el-wec-en-2027",
-      "title": "Ford presenta el GT41, el Hypercar con el que correrá en el WEC en 2027",
-      "summary": "El vehículo cuenta con un motor V8 atmosférico de 5,4 litros. \"Está destinado a continuar el legado del famoso GT40\" reseñaron.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/ford-presenta-el-gt41-el-hypercar-con-el-que-correra-en-el-wec-en-2027/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/FORD-GT41-WEC.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-26T21:40:33.000Z",
-      "addedAt": "2026-11-26T23:20:19.504Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-agustin-canapino-gano-la-final-del-turismo-carretera-en-neuquen-en-una-carrera-accidenta",
       "title": "Agustín Canapino ganó la final del Turismo Carretera en Neuquén en una carrera accidentada",
       "summary": "El Titán de Arrecifes aprovechó el problema que tuvo Matías Rossi y se convirtió en el primer piloto en ganar dos veces en ese autódromo.",
@@ -2020,6 +1990,21 @@
       "tag": "Argentino"
     },
     {
+      "id": "campeones-com-ar-scalabroni-encuentra-la-virtud-en-briatore-le-cambio-la-cabeza-a-colapinto",
+      "title": "Scalabroni encuentra la virtud en Briatore: \"Le cambió la cabeza a Colapinto\"",
+      "summary": "El reconocido diseñador encontró en el asesor ejecutivo de Alpine la explicación a los cambios de actitud del pilarense.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/scalabroni-encuentra-la-virtud-en-briatore-le-cambio-la-cabeza-a-colapinto/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/08/260808-F1-Colapinto-Briatore.webp",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-26T20:31:30.000Z",
+      "addedAt": "2026-11-26T23:20:18.375Z",
+      "category": "argentino",
+      "tag": "Franco"
+    },
+    {
       "id": "www-tycsports-com-automovilismo-por-que-colapinto-no-corre-riesgo-en-alpine-pese-a-los-rumores-sobre-bearman-id772496-ht",
       "title": "Por qué Colapinto no corre riesgo en Alpine pese a los rumores sobre Bearman",
       "summary": "Un portal aseguró que el británico analiza salir de Haas e insinuó que la escudería francesa es una opción, a pesar de que ya tiene la dupla confirmada para 2027.",
@@ -2138,6 +2123,21 @@
       "addedAt": "2026-11-21T21:44:49.543Z",
       "category": "argentino",
       "tag": "Franco"
+    },
+    {
+      "id": "campeones-com-ar-tc-a-50-anos-del-tricampeonato-de-hector-luis-gradassi",
+      "title": "TC: a 50 años del tricampeonato de Héctor Luis Gradassi",
+      "summary": "El cordobés conquistaba su cuarta y última corona y se convertía en el tercer tricampeón en años consecutivos en la historia del Turismo Carretera en una temporada signada por el dominio del “7 de Oro” de Roberto Mouras hasta que un trágico accidente lo cambió todo.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/tc-a-50-anos-del-tricampeonato-de-hector-luis-gradassi/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Gradassi-TC-1976.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-19T21:30:43.000Z",
+      "addedAt": "2026-12-19T22:00:27.162Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-los-movimientos-confirmados-dentro-del-turismo-carreteta",
@@ -2620,6 +2620,21 @@
       "tag": "F1"
     },
     {
+      "id": "campeones-com-ar-ford-presenta-el-gt41-el-hypercar-con-el-que-correra-en-el-wec-en-2027",
+      "title": "Ford presenta el GT41, el Hypercar con el que correrá en el WEC en 2027",
+      "summary": "El vehículo cuenta con un motor V8 atmosférico de 5,4 litros. \"Está destinado a continuar el legado del famoso GT40\" reseñaron.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/ford-presenta-el-gt41-el-hypercar-con-el-que-correra-en-el-wec-en-2027/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/FORD-GT41-WEC.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-26T21:40:33.000Z",
+      "addedAt": "2026-11-26T23:20:19.504Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
       "id": "campeones-com-ar-agustin-canapino-probo-el-cruze-de-tn-previo-a-la-definicion",
       "title": "Agustín Canapino probó el Cruze de TN previo al Coronación | Campeones",
       "summary": "En San Nicolás, el \"Titán\" completó un extenso día de ensayos junto a Bautista Roqueta y al Salvita Racing, previo a viajar a Viedma para cerrar la temporada 2026 de la categoría.",
@@ -2723,28 +2738,28 @@
       "addedAt": "2026-12-26T06:44:19.475Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-tcr-europa-pernia-termino-11-en-montmelo-tras-recuperarse-de-un-roce-en-la-partida",
-      "title": "TCR Europa: Pernía terminó 11.° en Montmeló, tras recuperarse de un roce en la partida",
-      "summary": "En la competencia sabatina, el piloto de Squadra Martino debió remontar posiciones tras un incidente que lo relegó al último puesto.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/tcr-europa-pernia-termino-11-en-montmelo-tras-recuperarse-de-un-roce-en-la-partida/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/10/261024-TCR-Pernia.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-10-24T17:24:05.000Z",
-      "addedAt": "2026-12-26T06:44:18.381Z",
-      "category": "argentino",
-      "tag": "Argentino"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-26T18:27:03.983Z",
+      "createdAt": "2026-12-26T22:14:43.450Z",
       "items": [
+        {
+          "id": "www-tycsports-com-automovilismo-en-que-consiste-la-prohibicion-de-la-f1-por-la-que-alpine-no-puede-trabajar-en-el-auto-d",
+          "title": "En qué consiste la prohibición de la F1 por la que Alpine no puede trabajar en el auto de Colapinto",
+          "summary": "De manera obligatoria, las diferentes escuderías no pueden realizar determinados trabajos en sus autos: cuáles son y qué está permitido.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/en-que-consiste-la-prohibicion-de-la-f1-por-la-que-alpine-no-puede-trabajar-en-el-auto-de-colapinto-id776427.html",
+          "image": "https://media.tycsports.com/files/2026/11/11/1004351/alpine_1440x810.webp?v=1",
+          "body": "De manera obligatoria, las diferentes escuderías no pueden realizar determinados trabajos en sus autos: cuáles son y qué está permitido.\n\nAgregar a TyC Sports como fuente preferida en Google Alpine terminó sexto en el Campeonato de Constructores 2026. (@AlpineF1Team) Así como Franco Colapinto disfruta de unos días de descanso en Argentina a la espera de comenzar la preparación para la temporada 2027 de la Fórmula 1, Alpine también puso en pausa los trabajos hasta el año que viene.\n\nLa escudería francesa, al igual que las otras 10 que tiene la parrilla de la F1, ya entró en el período de prohibición impuesto por la Federación Internacional del Automóvil (FIA) en el que no puede realizar trabajos en la evolución de los autos.\n\n¿De cuántos días consiste esta pausa? La interrupción comenzó el pasado 24 de diciembre y la actividad recién se podrá reanudar el próximo 2 de enero . La medida, según explica Carburando , está contemplada en el artículo F3.1.1 del reglamento.\n\nDe esta manera, Alpine no podrá realizar pruebas aerodinámicas en los autos de Colapinto y Pierre Gasly, como tampoco fabricar componentes ni avanzar en el ensamblaje de su nuevo monoplaza. La prohibición, además, alcanza a los proveedores externos, por lo que no pueden delegar estas tareas a otras empresas.",
+          "language": "es",
+          "publishedAt": "2026-12-26T22:01:32.000Z",
+          "addedAt": "2026-12-26T22:14:35.539Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
         {
           "id": "www-tycsports-com-automovilismo-sorpresa-el-piloto-de-alpine-que-eligio-correr-en-indycar-antes-que-ser-suplente-de-cola",
           "title": "Sorpresa: el piloto de Alpine que eligió correr en IndyCar antes que ser suplente de Colapinto en la F1",
@@ -2802,21 +2817,6 @@
           "language": "es",
           "publishedAt": "2026-12-20T16:02:19.000Z",
           "addedAt": "2026-12-20T16:15:37.700Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-uno-de-mis-idolos-mas-grandes-el-elogio-de-franco-colapinto-a-fernando-belasteguin-antes",
-          "title": "\"Es uno de mis ídolos más grandes\": la emotiva declaración de Colapinto sobre una leyenda del deporte argentino",
-          "summary": "El piloto de Alpine asistió al estreno del documental sobre el exnúmero uno del pádel, que lo acompaña en su preparación desde 2025. Este domingo compartirá la despedida del Apache en La Bombonera.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/uno-de-mis-idolos-mas-grandes-el-elogio-de-franco-colapinto-a-fernando-belasteguin-antes-de-la-despedida-de-tevez-id775869.html",
-          "image": "https://media.tycsports.com/files/2026/11/19/1005964/franco-colapinto_1440x810.webp",
-          "body": "El piloto de Alpine asistió al estreno del documental sobre el exnúmero uno del pádel, que lo acompaña en su preparación desde 2025. Este domingo compartirá la despedida del Apache en La Bombonera.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto palpitó el GP de Las Vegas de la Fórmula 1. (Kym Illman/Getty Images) Franco Colapinto volvió a la Argentina después de completar su primera temporada íntegra en la Fórmula 1 y eligió una aparición pública a su estilo. Llegó al estreno del documental sobre Fernando Belasteguín con un bóxer que tenía estampado el rostro del exnúmero uno del pádel , que enseguida se puso uno igual para posar juntos en la alfombra roja. La escena resume una relación que mezcla amistad y trabajo y que tendrá un nuevo capítulo este domingo, cuando los dos sean invitados especiales en la despedida de Carlos Tevez en La Bombonera, donde el piloto de Alpine compartirá cancha con Lionel Messi.\n\nLejos de las bromas, Colapinto explicó en diálogo con ESPN qué significa Belasteguín para él . \"Para mí es un orgullo. Yo lo dije hace mucho tiempo, pero él es uno de mis ídolos más grandes en el deporte y una de las personas que yo seguí desde chiquito antes de conocerlo. Después tuve la gran suerte de conocerlo y soy un privilegiado y un afortunado que él me abrió las puertas de su casa, de su familia. Me trató muy bien y me hizo crecer mucho como deportista\", afirmó, con el propio Bela a su lado. El pilarense destacó lo que aprendió del pádel en estos dos años: \"Esa experiencia de haber sido el número uno tantos años y haber sido un ejemplo en el deporte mundial. Creo yo, una de las leyendas del deporte en general\" . También encontró puntos en común: \"Haber llegado a lo que llegó, pero basado en muchísimo esfuerzo, en muchísimo empuje día",
-          "language": "es",
-          "publishedAt": "2026-12-19T20:00:56.000Z",
-          "addedAt": "2026-12-19T22:00:21.996Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2926,21 +2926,6 @@
           "tag": "Franco"
         },
         {
-          "id": "www-tycsports-com-automovilismo-colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074-html",
-          "title": "Colapinto reveló por qué se subió al avión con el casco de F1 en la mano",
-          "summary": "En la previa del Gran Premio de Catar, el argentino brindó detalles sobre las imágenes que se viralizaron en redes en las que se lo veía en un vuelo comercial para retirarse de Las Vegas.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074.html",
-          "image": "https://media.tycsports.com/files/2026/11/26/1007727/franco_862x485.webp?v=1",
-          "body": "En la previa del Gran Premio de Catar, el argentino brindó detalles sobre las imágenes que se viralizaron en redes en las que se lo veía en un vuelo comercial para retirarse de Las Vegas.\n\nColapinto reveló por qué se subió al avión con el casco de F1 (@ESPN) + Seguinos en Tras su sobresaliente actuación en el Gran Premio de Las Vegas de Fórmula 1 , en el que cruzó la meta en el sexto lugar e igualó su mejor resultado histórico en la Máxima, Franco Colapinto se volvió viral por una insólita situación. El piloto argentino fue filmado por una influencer viajando en un vuelo de línea y con su casco en la mano. Por eso, en la previa de la cita en Catar de este fin de semana, el #43 explicó los motivos detrás de aquella desopilante secuencia.\n\nCon su habitual tono relajado y espontáneo, el pilarense reveló que decidió llevar el casco con él durante el vuelo para no pagar el exceso de equipaje ni que le manipulen un objeto vital para su trabajo.\n\n“Si lo despacho, me lo rompen, le rayan la pintura, te rompen el alerón de atrás o de adelante, entonces no podes despacharlo” , manifestó el corredor de Alpine, entre risas, en diálogo con ESPN. “Voy con tres cosas y no me dejan pasar... Por eso pasé con el casco puesto y después me lo saqué”, agregó como explicación a su imagen viral con el casco puesto antes de abordar.\n\nEnseguida, Colapinto contó los malabares que tuvo que hacer para poder abordar con todas sus pertenencias y la ayuda que recibió de sus compatriotas. “Les pedí a los argentinos que estaban en mi fila si me podían llevar la matera, pero no podían porque ya tenían otras dos cosas. Entonces hicimos fuerza, movimos y sacamos cosas y metieron todo dentro de su valija” , recordó y añadió que “otro argentino llevó la funda del casco”.",
-          "language": "es",
-          "publishedAt": "2026-11-26T18:47:36.000Z",
-          "addedAt": "2026-11-26T23:20:15.605Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-se-puso-al-mando-de-un-avion-privado-el-video-como-copiloto-que-sorpren",
           "title": "Colapinto sorprendió a sus seguidores con un video piloteando un avión",
           "summary": "La experiencia ocurrió durante sus vacaciones en México, antes del Gran Premio de México. El argentino compartió las imágenes y dejó una divertida advertencia durante el vuelo.",
@@ -3014,13 +2999,7 @@
           "addedAt": "2026-11-30T01:17:30.539Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "createdAt": "2026-12-26T18:27:03.983Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-colapinto-acompano-a-probar-a-un-piloto-amigo-que-debutara-en-el-tc-con-el-43-en-el-auto",
           "title": "Colapinto acompañó a probar a un piloto amigo que debutará en el TC con el 43 en el auto",
@@ -3035,7 +3014,13 @@
           "addedAt": "2026-12-23T07:30:03.375Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "createdAt": "2026-12-26T22:14:43.450Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-leandro-paredes-no-dudo-definir-franco-colapinto-tras-verlo-la-bombonera-como-futbolista",
           "title": "Leandro Paredes no dudó al definir a Franco Colapinto tras verlo en La Bombonera: \"Como futbolista es un...\"",
@@ -3187,6 +3172,21 @@
           "tag": "Argentino"
         },
         {
+          "id": "www-tycsports-com-automovilismo-uno-de-mis-idolos-mas-grandes-el-elogio-de-franco-colapinto-a-fernando-belasteguin-antes",
+          "title": "\"Es uno de mis ídolos más grandes\": la emotiva declaración de Colapinto sobre una leyenda del deporte argentino",
+          "summary": "El piloto de Alpine asistió al estreno del documental sobre el exnúmero uno del pádel, que lo acompaña en su preparación desde 2025. Este domingo compartirá la despedida del Apache en La Bombonera.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/uno-de-mis-idolos-mas-grandes-el-elogio-de-franco-colapinto-a-fernando-belasteguin-antes-de-la-despedida-de-tevez-id775869.html",
+          "image": "https://media.tycsports.com/files/2026/11/19/1005964/franco-colapinto_1440x810.webp",
+          "body": "El piloto de Alpine asistió al estreno del documental sobre el exnúmero uno del pádel, que lo acompaña en su preparación desde 2025. Este domingo compartirá la despedida del Apache en La Bombonera.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto palpitó el GP de Las Vegas de la Fórmula 1. (Kym Illman/Getty Images) Franco Colapinto volvió a la Argentina después de completar su primera temporada íntegra en la Fórmula 1 y eligió una aparición pública a su estilo. Llegó al estreno del documental sobre Fernando Belasteguín con un bóxer que tenía estampado el rostro del exnúmero uno del pádel , que enseguida se puso uno igual para posar juntos en la alfombra roja. La escena resume una relación que mezcla amistad y trabajo y que tendrá un nuevo capítulo este domingo, cuando los dos sean invitados especiales en la despedida de Carlos Tevez en La Bombonera, donde el piloto de Alpine compartirá cancha con Lionel Messi.\n\nLejos de las bromas, Colapinto explicó en diálogo con ESPN qué significa Belasteguín para él . \"Para mí es un orgullo. Yo lo dije hace mucho tiempo, pero él es uno de mis ídolos más grandes en el deporte y una de las personas que yo seguí desde chiquito antes de conocerlo. Después tuve la gran suerte de conocerlo y soy un privilegiado y un afortunado que él me abrió las puertas de su casa, de su familia. Me trató muy bien y me hizo crecer mucho como deportista\", afirmó, con el propio Bela a su lado. El pilarense destacó lo que aprendió del pádel en estos dos años: \"Esa experiencia de haber sido el número uno tantos años y haber sido un ejemplo en el deporte mundial. Creo yo, una de las leyendas del deporte en general\" . También encontró puntos en común: \"Haber llegado a lo que llegó, pero basado en muchísimo esfuerzo, en muchísimo empuje día",
+          "language": "es",
+          "publishedAt": "2026-12-19T20:00:56.000Z",
+          "addedAt": "2026-12-19T22:00:21.996Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
           "id": "www-tycsports-com-automovilismo-colapinto-tevez-despedida-messi-bombonera-id775784-html",
           "title": "Colapinto palpitó la despedida de Tevez y se ilusionó con cruzarse a Messi: “Que me meta...\"",
           "summary": "El piloto argentino estará presente en el partido homenaje al Apache y bromeó sobre la posibilidad de compartir cancha con el astro rosarino.",
@@ -3295,8 +3295,23 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-26T18:27:03.983Z",
+      "createdAt": "2026-12-26T22:14:43.450Z",
       "items": [
+        {
+          "id": "campeones-com-ar-la-inusual-alternancia-de-equipos-campeones-en-el-turismo-carretera",
+          "title": "La inusual alternancia de equipos campeones en el Turismo Carretera",
+          "summary": "En las últimas 8 temporadas del TC, hubo 4 pilotos que lograron el título pero entre las escuadras curiosamente no hubo ninguna que repitiera. Incluso, hubo quienes cambiaron de taller durante el año en el que se consagraron.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/la-inusual-alternancia-de-equipos-campeones-en-el-turismo-carretera/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Santero-Boxes-TC-2026.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-26T20:47:04.000Z",
+          "addedAt": "2026-12-26T22:14:36.398Z",
+          "category": "general",
+          "tag": "F1"
+        },
         {
           "id": "campeones-com-ar-que-cambios-se-veran-en-la-parrilla-de-la-f1-2027",
           "title": "¿Qué cambios se verán en la parrilla de la F1 2027?",
@@ -3311,36 +3326,6 @@
           "addedAt": "2026-12-25T20:43:18.608Z",
           "category": "general",
           "tag": "Reglamento"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-adrian-sutil-de-piloto-de-f1-a-juicio-por-fraude-en-alemania-con-hulkenberg-y-zverev-com",
-          "title": "Adrian Sutil, de piloto de F1 a juicio por fraude en Alemania con Hulkenberg y Zverev como víctimas",
-          "summary": "Comenzó en Stuttgart el juicio al expiloto por una estafa con autos de lujo de hasta 48 millones de euros: el piloto de Audi y el tenista, entre los afectados",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/adrian-sutil-de-piloto-de-f1-a-juicio-por-fraude-en-alemania-con-hulkenberg-y-zverev-como-victimas-id775872.html",
-          "image": "https://media.tycsports.com/files/2026/12/19/1012369/adrian-sutil_1440x810.webp",
-          "body": "El expiloto, detenido hace más de un año, enfrenta cargos por una maniobra con autos de lujo que alcanzaría los 48 millones de euros.\n\nAgregar a TyC Sports como fuente preferida en Google Adrian Sutil, el expiloto de F1 acusado de defraudar a Hulkenberg y Zverev, entre otros. El juicio contra Adrian Sutil, el ex piloto de Fórmula 1 que lleva más de un año en prisión preventiva, comenzó el miércoles en el Tribunal Regional de Stuttgart, Alemania, y sumó un dato que amplió la repercusión del caso: entre los presuntos perjudicados por la maniobra con autos de lujo figurarían dos estrellas del deporte, el piloto de Audi Nico Hülkenberg y el tenista alemán Alexander Zverev , según informó el diario Bild.\n\nDe acuerdo con Bild, la mayoría de las víctimas fueron empresas de leasing y bancos, aunque también aparecen inversores privados, entre ellos los dos deportistas . La acusación indica que Zverev prestó 2.805.000 euros a cambio de un Koenigsegg Jesko, un superdeportivo sueco de edición limitada que nunca llegó a sus manos , ya que tras la detención de Sutil y el congelamiento de sus activos el ex piloto quedó sin posibilidad de cumplir con el acuerdo.\n\nEl caso de Hülkenberg tiene un componente más personal, porque conoce a Sutil desde joven, lo reemplazó como titular de Force India en 2012 y ambos coincidieron en la Máxima entre 2013 y 2014 . Esa relación derivó en un negocio: el alemán pagó 1.750.000 euros por un Bugatti Veyron Grand Sport Vitesse que, según el medio, jamás recibió . Hülkenberg se negó a hablar del proceso en curso y, de acuerdo con Bild, no volvió a tener contacto con Sutil desde su arresto.\n\nSegún la cadena Sky Deutschland, la Justicia investiga si Sutil, con la ayuda de cómplices, tomó préstamos para comprar vehículos de lujo, de colección e hipercoches ",
-          "language": "es",
-          "publishedAt": "2026-12-19T21:05:09.000Z",
-          "addedAt": "2026-12-19T22:00:22.092Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
-          "id": "campeones-com-ar-trosset-ya-tiene-equipo-para-su-continuidad-en-el-tc",
-          "title": "Trosset ya tiene equipo para su continuidad en el TC",
-          "summary": "Luego de haberse conocido la salida del Savino Sport, el arrecifeño confirmó su llegada al Azar Motorsports para la próxima temporada.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/trosset-ya-tiene-equipo-para-su-continuidad-en-el-tc/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2023/12/Trosset.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-23T19:36:16.000Z",
-          "addedAt": "2026-12-23T20:48:50.933Z",
-          "category": "general",
-          "tag": "F1"
         },
         {
           "id": "www-tycsports-com-automovilismo-luto-en-el-automovilismo-muerto-a-expiloto-tc-pista-ricardo-degoumois-id776191-html",
@@ -3388,6 +3373,21 @@
           "tag": "Reglamento"
         },
         {
+          "id": "campeones-com-ar-trosset-ya-tiene-equipo-para-su-continuidad-en-el-tc",
+          "title": "Trosset ya tiene equipo para su continuidad en el TC",
+          "summary": "Luego de haberse conocido la salida del Savino Sport, el arrecifeño confirmó su llegada al Azar Motorsports para la próxima temporada.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/trosset-ya-tiene-equipo-para-su-continuidad-en-el-tc/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2023/12/Trosset.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-23T19:36:16.000Z",
+          "addedAt": "2026-12-23T20:48:50.933Z",
+          "category": "general",
+          "tag": "F1"
+        },
+        {
           "id": "campeones-com-ar-la-caf-comunico-la-unificacion-de-tc-pick-up-y-tc-mouras",
           "title": "Ya es oficial la unificación de TC Pick Up y TC Mouras | Campeones",
           "summary": "Tal cual anticipó Campeones, el bajo parque automotor motivó a que las divisionales \"teloneras\" desaparezcan y se unan a las principales.",
@@ -3431,6 +3431,21 @@
           "addedAt": "2026-12-10T15:59:51.421Z",
           "category": "general",
           "tag": "Carrera"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-adrian-sutil-de-piloto-de-f1-a-juicio-por-fraude-en-alemania-con-hulkenberg-y-zverev-com",
+          "title": "Adrian Sutil, de piloto de F1 a juicio por fraude en Alemania con Hulkenberg y Zverev como víctimas",
+          "summary": "Comenzó en Stuttgart el juicio al expiloto por una estafa con autos de lujo de hasta 48 millones de euros: el piloto de Audi y el tenista, entre los afectados",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/adrian-sutil-de-piloto-de-f1-a-juicio-por-fraude-en-alemania-con-hulkenberg-y-zverev-como-victimas-id775872.html",
+          "image": "https://media.tycsports.com/files/2026/12/19/1012369/adrian-sutil_1440x810.webp",
+          "body": "El expiloto, detenido hace más de un año, enfrenta cargos por una maniobra con autos de lujo que alcanzaría los 48 millones de euros.\n\nAgregar a TyC Sports como fuente preferida en Google Adrian Sutil, el expiloto de F1 acusado de defraudar a Hulkenberg y Zverev, entre otros. El juicio contra Adrian Sutil, el ex piloto de Fórmula 1 que lleva más de un año en prisión preventiva, comenzó el miércoles en el Tribunal Regional de Stuttgart, Alemania, y sumó un dato que amplió la repercusión del caso: entre los presuntos perjudicados por la maniobra con autos de lujo figurarían dos estrellas del deporte, el piloto de Audi Nico Hülkenberg y el tenista alemán Alexander Zverev , según informó el diario Bild.\n\nDe acuerdo con Bild, la mayoría de las víctimas fueron empresas de leasing y bancos, aunque también aparecen inversores privados, entre ellos los dos deportistas . La acusación indica que Zverev prestó 2.805.000 euros a cambio de un Koenigsegg Jesko, un superdeportivo sueco de edición limitada que nunca llegó a sus manos , ya que tras la detención de Sutil y el congelamiento de sus activos el ex piloto quedó sin posibilidad de cumplir con el acuerdo.\n\nEl caso de Hülkenberg tiene un componente más personal, porque conoce a Sutil desde joven, lo reemplazó como titular de Force India en 2012 y ambos coincidieron en la Máxima entre 2013 y 2014 . Esa relación derivó en un negocio: el alemán pagó 1.750.000 euros por un Bugatti Veyron Grand Sport Vitesse que, según el medio, jamás recibió . Hülkenberg se negó a hablar del proceso en curso y, de acuerdo con Bild, no volvió a tener contacto con Sutil desde su arresto.\n\nSegún la cadena Sky Deutschland, la Justicia investiga si Sutil, con la ayuda de cómplices, tomó préstamos para comprar vehículos de lujo, de colección e hipercoches ",
+          "language": "es",
+          "publishedAt": "2026-12-19T21:05:09.000Z",
+          "addedAt": "2026-12-19T22:00:22.092Z",
+          "category": "general",
+          "tag": "F1"
         },
         {
           "id": "www-tycsports-com-automovilismo-condenaron-a-un-piloto-amigo-de-mick-schumacher-por-abuso-sexual-contra-una-enfermera-qu",
@@ -3551,7 +3566,13 @@
           "addedAt": "2026-10-31T23:18:12.134Z",
           "category": "general",
           "tag": "F1"
-        },
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "createdAt": "2026-12-26T22:14:43.450Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-ricciardo-revelo-la-humillacion-que-llevo-a-su-retiro-de-la-f1-me-estaban-dando-una-pali",
           "title": "El histórico de la F1 que reveló la \"humillación\" que llevó a su retiro: \"Me estaban dando una paliza\"",
@@ -3566,13 +3587,7 @@
           "addedAt": "2026-11-17T00:20:51.568Z",
           "category": "general",
           "tag": "F1"
-        }
-      ]
-    },
-    {
-      "page": 4,
-      "createdAt": "2026-12-26T18:27:03.983Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-f1-cerrara-su-temporada-en-catar-y-abu-dabi-id771013-html",
           "title": "La decisión de la F1 de cara al final del campeonato 2026",
@@ -3647,21 +3662,6 @@
           "addedAt": "2026-10-27T14:45:19.647Z",
           "category": "general",
           "tag": "Clima"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-la-confesion-de-russell-sobre-su-fallida-lucha-con-antonelli-por-ser-campeon-de-la-f1-mi",
-          "title": "La confesión de Russell sobre su fallida lucha por ser campeón de la F1: \"Mi visión tuvo altibajos\"",
-          "summary": "Tras un complejo Gran Premio de Estados Unidos donde Kimi Antonelli quedó a las puertas de la coronación, el piloto británico de Mercedes se sinceró sobre lo que fue su temporada.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/la-confesion-de-russell-sobre-su-fallida-lucha-con-antonelli-por-ser-campeon-de-la-f1-mi-vision-tuvo-altibajos-id768764.html",
-          "image": "https://media.tycsports.com/files/2026/10/26/1000089/george-russell-mercedes-_1440x810.webp?v=1",
-          "body": "Tras un complejo Gran Premio de Estados Unidos donde Kimi Antonelli quedó a las puertas de la coronación, el piloto británico de Mercedes se sinceró sobre lo que fue su temporada.\n\nGeorge Russell se sinceró sobre lo que fue su fallida puja por ganar el Campeonato de Pilotos de la Fórmula 1 en 2026. (Jayce Illman/Getty Images) + Seguinos en Kimi Antonelli quedó a las puertas de coronarse como campeón del Campeonato de Pilotos de la Fórmula 1 en la temporada 2026 tras imponerse el Gran Premio de Estados Unidos , carrera en la cual George Russell tuvo una floja actuación tras la cual entró en detalles sobre el dolor de estar muy cerca de quedar oficialmente sin chances.\n\n\"Supongo que en cuanto a mi mentalidad esta temporada, mi visión del campeonato ha tenido altibajos. A principios de año, cuando tenía un gran déficit de puntos, lo que me quitaba el sueño era mi falta de rendimiento y pensar: '¿Cómo voy a mejorar mi rendimiento? ¿Qué necesito del coche? ¿Qué necesita el coche de mi pilotaje?' Más que pensar en que quizá se me estuviera escapando la oportunidad\" , inició tras el octavo puesto en el Circuito de las Américas que dejó a su compañero de equipo a solo dos puntos de ser campeón.\n\n\"Y luego pasé de estar 70 puntos por detrás a quedar a 25 puntos después de Silverstone, y luego la diferencia aumentó, y entonces ocurrió Bakú. Eso pareció bastante importante de nuevo en cuanto a mis opciones. Una semana después, volvió a bajar en cierto modo y se añadió sal a la herida con la penalización en parrilla en Singapur. Así que esta temporada simplemente no estaba destinada a ser. No estoy amargado por ello, no lo estoy\", completó.\n\nDe cara a la próxima campaña, el ex-Williams trató de trazar las zonas a mejorar para poder conseguir su primera corona, al depender de un mila",
-          "language": "es",
-          "publishedAt": "2026-10-27T01:17:13.000Z",
-          "addedAt": "2026-10-27T02:27:21.510Z",
-          "category": "general",
-          "tag": "F1"
         },
         {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-kush-maini-alpine-id775314-html",
@@ -3847,7 +3847,7 @@
     },
     {
       "page": 5,
-      "createdAt": "2026-12-26T18:27:03.983Z",
+      "createdAt": "2026-12-26T22:14:43.450Z",
       "items": [
         {
           "id": "campeones-com-ar-el-campeonato-de-rally-argentino-delinea-sus-carreras-de-2027",
@@ -3863,21 +3863,6 @@
           "addedAt": "2026-12-24T20:34:32.452Z",
           "category": "argentino",
           "tag": "Argentino"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-el-amigo-invisible-de-la-f1-que-regalo-recibio-colapinto-de-stroll-y-el-obsequio-para-an",
-          "title": "El amigo invisible de la F1: qué regaló recibió Colapinto de Stroll y el obsequio para Antonelli",
-          "summary": "El piloto de Alpine fue el 'Secret Santa' del flamante campeón del mundo de la Fórmula 1, quien agradeció el obsequio y le hizo una divertida advertencia.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/el-amigo-invisible-de-la-f1-que-regalo-recibio-colapinto-de-stroll-y-el-obsequio-para-antonelli-id776249.html",
-          "image": "https://media.tycsports.com/files/2026/12/23/1013176/los-regalos-bien-argentos-de-colapinto-en-el-amigo-invisible-de-la-formula-2_1440x810.webp",
-          "body": "El piloto de Alpine fue el 'Secret Santa' del flamante campeón del mundo de la Fórmula 1, quien agradeció el obsequio y le hizo una divertida advertencia.\n\nAgregar a TyC Sports como fuente preferida en Google Los regalos bien argentos de Colapinto en el amigo invisible de la Fórmula 1 Franco Colapinto fue uno de los protagonistas del tradicional amigo invisible (Secret Santa) que organiza la Fórmula 1 cada fin de año. El argentino tuvo que hacerle un regalo a Andrea Kimi Antonelli, reciente campeón del mundo, y lo sorprendió con varios productos típicos de nuestro país.\n\nAntes de enviar sus presentes, el pilarense abrió los obsequios que le mandó Lance Stroll: recibió un mate con su número (43), un paquete de yerba y una botella con \"algo canadiense\".\n\nColapinto y Stroll tiene un historial de cruces picantes. A fines de 2025, el argentino había acusado al canadiense porque \" siempre está sacando gente de la pista, no mira los espejos, no deja espacio; y mandó a Gabi (Bortoletto) contra el muro”\n\nLa respuesta de Stroll fue tan rápida como irónica. En diálogo con la prensa, incluido Motorsport, afirmó: “Escuché sobre eso. No sé, tal vez está frustrado y enojado con la vida” . Cuando le recordaron que el piloto de Alpine no sumó puntos esta temporada, fue más lejos: “Tiene cero puntos. Probablemente debería concentrarse en lo suyo y tratar de sumar algunos ”. Y cerró: “Necesita hablar de otras cosas irrelevantes. Mi consejo es que se enfoque en sumar un punto” .",
-          "language": "es",
-          "publishedAt": "2026-12-23T20:48:10.000Z",
-          "addedAt": "2026-12-23T20:48:49.134Z",
-          "category": "argentino",
-          "tag": "Franco"
         },
         {
           "id": "campeones-com-ar-franco-colapinto-intentara-cerrar-la-temporada-de-f1-sumando-en-el-gp-de-abu-dhabi",
@@ -4000,6 +3985,21 @@
           "tag": "Franco"
         },
         {
+          "id": "www-tycsports-com-automovilismo-el-amigo-invisible-de-la-f1-que-regalo-recibio-colapinto-de-stroll-y-el-obsequio-para-an",
+          "title": "El amigo invisible de la F1: qué regaló recibió Colapinto de Stroll y el obsequio para Antonelli",
+          "summary": "El piloto de Alpine fue el 'Secret Santa' del flamante campeón del mundo de la Fórmula 1, quien agradeció el obsequio y le hizo una divertida advertencia.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/el-amigo-invisible-de-la-f1-que-regalo-recibio-colapinto-de-stroll-y-el-obsequio-para-antonelli-id776249.html",
+          "image": "https://media.tycsports.com/files/2026/12/23/1013176/los-regalos-bien-argentos-de-colapinto-en-el-amigo-invisible-de-la-formula-2_1440x810.webp",
+          "body": "El piloto de Alpine fue el 'Secret Santa' del flamante campeón del mundo de la Fórmula 1, quien agradeció el obsequio y le hizo una divertida advertencia.\n\nAgregar a TyC Sports como fuente preferida en Google Los regalos bien argentos de Colapinto en el amigo invisible de la Fórmula 1 Franco Colapinto fue uno de los protagonistas del tradicional amigo invisible (Secret Santa) que organiza la Fórmula 1 cada fin de año. El argentino tuvo que hacerle un regalo a Andrea Kimi Antonelli, reciente campeón del mundo, y lo sorprendió con varios productos típicos de nuestro país.\n\nAntes de enviar sus presentes, el pilarense abrió los obsequios que le mandó Lance Stroll: recibió un mate con su número (43), un paquete de yerba y una botella con \"algo canadiense\".\n\nColapinto y Stroll tiene un historial de cruces picantes. A fines de 2025, el argentino había acusado al canadiense porque \" siempre está sacando gente de la pista, no mira los espejos, no deja espacio; y mandó a Gabi (Bortoletto) contra el muro”\n\nLa respuesta de Stroll fue tan rápida como irónica. En diálogo con la prensa, incluido Motorsport, afirmó: “Escuché sobre eso. No sé, tal vez está frustrado y enojado con la vida” . Cuando le recordaron que el piloto de Alpine no sumó puntos esta temporada, fue más lejos: “Tiene cero puntos. Probablemente debería concentrarse en lo suyo y tratar de sumar algunos ”. Y cerró: “Necesita hablar de otras cosas irrelevantes. Mi consejo es que se enfoque en sumar un punto” .",
+          "language": "es",
+          "publishedAt": "2026-12-23T20:48:10.000Z",
+          "addedAt": "2026-12-23T20:48:49.134Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
           "id": "campeones-com-ar-colapinto-acompano-a-gabriel-gandulia-en-su-primer-test-con-un-mustang-de-tc",
           "title": "Colapinto acompañó a Gabriel Gandulia en su primer test con un Mustang de TC | Campeones",
           "summary": "Fue en el circuito de San Nicolás, en donde el piloto de F1 aconsejó a su amigo, quien estará debutando en la categoría más popular del país en 2027 con el equipo Moriatis Competición.",
@@ -4105,17 +4105,17 @@
           "tag": "Argentino"
         },
         {
-          "id": "www-tycsports-com-automovilismo-franco-colapinto-ya-piensa-en-el-gran-premio-de-qatar-una-carrera-un-poco-mas-aburrida-i",
-          "title": "Franco Colapinto ya piensa en el Gran Premio de Qatar: \"Una carrera un poco más aburrida\"",
-          "summary": "El argentino explicó porqué considera que el próximo Gran Premio no tendrá tantas emociones.",
+          "id": "www-tycsports-com-automovilismo-colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074-html",
+          "title": "Colapinto reveló por qué se subió al avión con el casco de F1 en la mano",
+          "summary": "En la previa del Gran Premio de Catar, el argentino brindó detalles sobre las imágenes que se viralizaron en redes en las que se lo veía en un vuelo comercial para retirarse de Las Vegas.",
           "source": "TyC Sports",
           "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/franco-colapinto-ya-piensa-en-el-gran-premio-de-qatar-una-carrera-un-poco-mas-aburrida-id773055.html",
-          "image": "https://media.tycsports.com/files/2026/11/26/1007697/colapinto_1440x810.webp",
-          "body": "El argentino explicó porqué considera que el próximo Gran Premio no tendrá tantas emociones.\n\nColapinto palpitó el GP de Qatar (Getty Images) + Seguinos en Franco Colapinto se prepara para el Gran Premio de este fin de semana en Qatar, la anteúltima fecha del calendario 2026 de la Fórmula 1. El argentino adelantó que la estrategia de los neumáticos y el circuito no ayudarán a la carrera: \"Va a ser un poco más aburrida\".\n\nEn el Media Day de este jueves en el circuito internacional de Lusail, el piloto de Alpine palpitó la próxima carrera y destacó las diferencias con el GP de Las Vegas, del que viene de quedar 6° y su compañero Pierre Gasly. 5° . En este último, el trazado se caracterizaba por rectas largas y curvas lentas, mientras que en Medio Oriente, habrá mucho calor y curvas veloces.\n\n“ Normalmente son las pistas en las que sufrimos un poco más. Es donde normalmente quedan un poco más expuestas nuestras debilidades. El calor, las velocidades muy altas, exigir mucho al neumático \", expresó .\n\nAdemás, valoró que haya más tiempo hasta la carrera: \"Tenemos que ver qué pasa. Este año hay tres sesiones de entrenamientos, lo que va a ayudar a entender un poco más el auto. Esperemos llegar en buenas condiciones a la clasificación”.",
+          "url": "https://www.tycsports.com/automovilismo/colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074.html",
+          "image": "https://media.tycsports.com/files/2026/11/26/1007727/franco_862x485.webp?v=1",
+          "body": "En la previa del Gran Premio de Catar, el argentino brindó detalles sobre las imágenes que se viralizaron en redes en las que se lo veía en un vuelo comercial para retirarse de Las Vegas.\n\nColapinto reveló por qué se subió al avión con el casco de F1 (@ESPN) + Seguinos en Tras su sobresaliente actuación en el Gran Premio de Las Vegas de Fórmula 1 , en el que cruzó la meta en el sexto lugar e igualó su mejor resultado histórico en la Máxima, Franco Colapinto se volvió viral por una insólita situación. El piloto argentino fue filmado por una influencer viajando en un vuelo de línea y con su casco en la mano. Por eso, en la previa de la cita en Catar de este fin de semana, el #43 explicó los motivos detrás de aquella desopilante secuencia.\n\nCon su habitual tono relajado y espontáneo, el pilarense reveló que decidió llevar el casco con él durante el vuelo para no pagar el exceso de equipaje ni que le manipulen un objeto vital para su trabajo.\n\n“Si lo despacho, me lo rompen, le rayan la pintura, te rompen el alerón de atrás o de adelante, entonces no podes despacharlo” , manifestó el corredor de Alpine, entre risas, en diálogo con ESPN. “Voy con tres cosas y no me dejan pasar... Por eso pasé con el casco puesto y después me lo saqué”, agregó como explicación a su imagen viral con el casco puesto antes de abordar.\n\nEnseguida, Colapinto contó los malabares que tuvo que hacer para poder abordar con todas sus pertenencias y la ayuda que recibió de sus compatriotas. “Les pedí a los argentinos que estaban en mi fila si me podían llevar la matera, pero no podían porque ya tenían otras dos cosas. Entonces hicimos fuerza, movimos y sacamos cosas y metieron todo dentro de su valija” , recordó y añadió que “otro argentino llevó la funda del casco”.",
           "language": "es",
-          "publishedAt": "2026-11-26T17:15:27.000Z",
-          "addedAt": "2026-11-26T23:20:15.761Z",
+          "publishedAt": "2026-11-26T18:47:36.000Z",
+          "addedAt": "2026-11-26T23:20:15.605Z",
           "category": "argentino",
           "tag": "Franco"
         }
