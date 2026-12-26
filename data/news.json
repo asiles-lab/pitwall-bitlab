@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T20:43:15.734Z",
-  "checkedAt": "2026-12-25T20:43:15.734Z",
+  "updatedAt": "2026-12-26T00:37:41.513Z",
+  "checkedAt": "2026-12-26T00:37:41.513Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,36 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-franco-colapinto-proyecta-el-ano-2027-de-alpine-en-la-formula-1",
-      "title": "Franco Colapinto proyecta el año 2027 de Alpine en la Fórmula 1",
-      "summary": "El argentino señaló los puntos fuertes que tuvo el auto y qué pretende del coche para ser protagonista junto a Pierre Gasly en 2027.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/franco-colapinto-proyecta-el-ano-2027-de-alpine-en-la-formula-1/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Alpine-Colapinto-Gasly-Abu-Dhabi.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-03T14:25:22.000Z",
-      "addedAt": "2026-12-04T08:16:16.241Z",
-      "category": "argentino",
-      "tag": "Franco"
-    },
-    {
-      "id": "campeones-com-ar-tc-pick-up-en-la-plata-werner-no-se-rinde-y-se-impone-en-la-serie",
-      "title": "TC Pick Up en La Plata: Werner fue recargado y Santero se llevó la serie",
-      "summary": "El piloto oficial Foton había doblegado a Agustín Canapino (Chevrolet S10) en la largada pero resultó penalizado con 4 puestos y el mendocino heredó la victoria con la Ford Ranger del DBG Motorsport. El “Titán” finalmente terminó 2º.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/tc-pick-up-en-la-plata-werner-no-se-rinde-y-se-impone-en-la-serie/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Santero-TCPK-2026.jpeg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-13T13:55:52.000Z",
-      "addedAt": "2026-12-20T20:12:41.163Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
     {
       "id": "campeones-com-ar-el-ano-de-werner-mas-victorias-y-menos-abandonos-pero-lejos-en-los-puntos",
       "title": "El año de Werner: más victorias y menos abandonos, pero lejos en los puntos | Campeones",
@@ -2738,12 +2708,42 @@
       "addedAt": "2026-12-25T15:13:24.500Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-wec-cadillac-gana-en-monza-y-toyota-obtiene-el-titulo-de-pilotos",
+      "title": "WEC: Cadillac gana en Monza y Toyota obtiene el título de pilotos",
+      "summary": "Aitken-Bourdais-Bamber vencieron en la última fecha en Hypercar y Buemi-Hirakawa-Hartley se adjudicaron el Campeonato. En LMGT3, José María “Pechito” López abandonó con el Lexus.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/wec-cadillac-gana-en-monza-y-toyota-obtiene-el-titulo-de-pilotos/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/toyota-campeon-wec-26.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-08T18:01:31.000Z",
+      "addedAt": "2026-12-26T00:37:48.319Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-wec-antonio-fuoco-pone-a-ferrari-en-la-hyperpole-en-monza",
+      "title": "WEC: Antonio Fuoco pone a Ferrari en la “Hyperpole” en Monza",
+      "summary": "Al volante de la 499P del equipo AF Corse, el piloto local hizo delirar a los miles de “tifosi” en el mítico autódromo italiano. En LMGT3, el Lexus de “Pechito” López partirá desde el 5° puesto.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/wec-antonio-fuoco-pone-a-ferrari-en-la-hyperpole-en-monza/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/fuoco-ferrari-wec.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-07T21:04:03.000Z",
+      "addedAt": "2026-12-26T00:37:49.497Z",
+      "category": "argentino",
+      "tag": "Argentino"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-25T20:43:24.146Z",
+      "createdAt": "2026-12-26T00:37:49.514Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-sorpresa-el-piloto-de-alpine-que-eligio-correr-en-indycar-antes-que-ser-suplente-de-cola",
@@ -2791,21 +2791,6 @@
           "tag": "Franco"
         },
         {
-          "id": "www-tycsports-com-automovilismo-fia-f1-2027-numeros-equipos-pilotos-colapinto-antonelli-campeon-id776328-html",
-          "title": "Qué número usará cada piloto de la F1 en 2027: por qué Antonelli rechazó el 1 y qué cambió en Alpine",
-          "summary": "El campeón mantendrá el 12 en el Mercedes, Colapinto sigue con el 43 y un par de pilotos modificarán el de este 2026.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/fia-f1-2027-numeros-equipos-pilotos-colapinto-antonelli-campeon-id776328.html",
-          "image": "https://media.tycsports.com/files/2026/10/30/1001314/kimi-antonelli-kym-illmangetty-images_1440x810.webp",
-          "body": "El campeón mantendrá el 12 en el Mercedes, Colapinto sigue con el 43 y un par de pilotos modificarán el de este 2026.\n\nAgregar a TyC Sports como fuente preferida en Google Kimi Antonelli rechazó el 1 tras ser campeón en la F1 (Kym Illman/Getty Images) La FIA confirmó la inscripción de los 11 equipos que formarán parte de la próxima temporada de la Fórmula 1 -los mismos que este año- y junto a ello el número que utilizará cada piloto. El argentino Franco Colapinto mantendrá en el Alpine el 43 que tiene su origen en una situación familiar.\n\nUna de las situaciones más destacadas es la decisión que tomó el piloto italiano Kimi Antonelli, quien después de consagrarse campeón optó por rechazar llevar el número 1 en su Mercedes.\n\nEl motivo por el que Antonelli mantendrá el 12 y no utilizará el 1 tiene que ver con la superstición: \"Cada vez que lo he utilizado en alguna categoría, la siguiente prueba fue un desastre, por lo que seguiré con el que tengo\".\n\nLa última vez que la F1 no tuvo el N°1 en su parrilla fue en la temporada 2021 y se debió a que el inglés Lewis Hamilton, campeón en 2020 también con Mercedes, decidió mantener el 44 en su auto.",
-          "language": "es",
-          "publishedAt": "2026-12-24T20:51:58.000Z",
-          "addedAt": "2026-12-25T00:50:16.079Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-la-sorprendente-maniobra-de-colapinto-que-la-formula-1-eligio-como-la-mejor-del-ano-id77",
           "title": "La sorprendente maniobra de Colapinto que la Fórmula 1 eligió como la mejor del año",
           "summary": "La Máxima publicó un video en sus redes sociales de las acciones más impactantes de la temporada y eligió en primer lugar la del argentino, que evitó un choque gracias a sus reflejos en el GP de Australia.",
@@ -2847,6 +2832,21 @@
           "language": "es",
           "publishedAt": "2026-11-28T23:53:38.000Z",
           "addedAt": "2026-11-29T02:38:57.347Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-fia-f1-2027-numeros-equipos-pilotos-colapinto-antonelli-campeon-id776328-html",
+          "title": "Qué número usará cada piloto de la F1 en 2027: por qué Antonelli rechazó el 1 y qué cambió en Alpine",
+          "summary": "El campeón mantendrá el 12 en el Mercedes, Colapinto sigue con el 43 y un par de pilotos modificarán el de este 2026.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/fia-f1-2027-numeros-equipos-pilotos-colapinto-antonelli-campeon-id776328.html",
+          "image": "https://media.tycsports.com/files/2026/10/30/1001314/kimi-antonelli-kym-illmangetty-images_1440x810.webp",
+          "body": "El campeón mantendrá el 12 en el Mercedes, Colapinto sigue con el 43 y un par de pilotos modificarán el de este 2026.\n\nAgregar a TyC Sports como fuente preferida en Google Kimi Antonelli rechazó el 1 tras ser campeón en la F1 (Kym Illman/Getty Images) La FIA confirmó la inscripción de los 11 equipos que formarán parte de la próxima temporada de la Fórmula 1 -los mismos que este año- y junto a ello el número que utilizará cada piloto. El argentino Franco Colapinto mantendrá en el Alpine el 43 que tiene su origen en una situación familiar.\n\nUna de las situaciones más destacadas es la decisión que tomó el piloto italiano Kimi Antonelli, quien después de consagrarse campeón optó por rechazar llevar el número 1 en su Mercedes.\n\nEl motivo por el que Antonelli mantendrá el 12 y no utilizará el 1 tiene que ver con la superstición: \"Cada vez que lo he utilizado en alguna categoría, la siguiente prueba fue un desastre, por lo que seguiré con el que tengo\".\n\nLa última vez que la F1 no tuvo el N°1 en su parrilla fue en la temporada 2021 y se debió a que el inglés Lewis Hamilton, campeón en 2020 también con Mercedes, decidió mantener el 44 en su auto.",
+          "language": "es",
+          "publishedAt": "2026-12-24T20:51:58.000Z",
+          "addedAt": "2026-12-25T00:50:16.079Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3019,7 +3019,7 @@
     },
     {
       "page": 2,
-      "createdAt": "2026-12-25T20:43:24.146Z",
+      "createdAt": "2026-12-26T00:37:49.514Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-esperemos-cerrar-la-temporada-de-la-mejor-manera-posible-franco-colapinto-en-la-previa-d",
@@ -3295,7 +3295,7 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-25T20:43:24.146Z",
+      "createdAt": "2026-12-26T00:37:49.514Z",
       "items": [
         {
           "id": "campeones-com-ar-que-cambios-se-veran-en-la-parrilla-de-la-f1-2027",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-25T20:43:24.146Z",
+      "createdAt": "2026-12-26T00:37:49.514Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-f1-cerrara-su-temporada-en-catar-y-abu-dabi-id771013-html",
@@ -3847,7 +3847,7 @@
     },
     {
       "page": 5,
-      "createdAt": "2026-12-25T20:43:24.146Z",
+      "createdAt": "2026-12-26T00:37:49.514Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-como-quedo-campeonato-de-destructores-despues-qatar-gran-dierencia-entre-franco-colapint",
@@ -4000,21 +4000,6 @@
           "tag": "Franco"
         },
         {
-          "id": "campeones-com-ar-mas-de-medio-millon-de-personas-siguio-al-automovilismo-argentino-en-2026",
-          "title": "Más de medio millón de personas siguió al automovilismo argentino en 2026",
-          "summary": "De acuerdo al relevamiento del equipo Campeones, presente en las principales competencias de la actividad nacional, el TC sigue siendo la categoría con mayor afluencia y que duplica a TN y TC2000.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/mas-de-medio-millon-de-personas-siguio-al-automovilismo-argentino-en-2026/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261219-TC-Publico.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-25T00:31:57.000Z",
-          "addedAt": "2026-12-25T20:43:18.880Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
           "id": "campeones-com-ar-franco-colapinto-manejo-un-tc-en-san-nicolas",
           "title": "VIDEO: Franco Colapinto manejó un TC en San Nicolás | Campeones",
           "summary": "En el marco del \"Sponsor Day\" de su amigo Gabriel Gandulia, el piloto de Fórmula 1 estuvo al volante del Ford Mustang y se divirtió en el \"Juan María Traverso\".",
@@ -4118,6 +4103,21 @@
           "addedAt": "2026-12-25T07:38:31.166Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-mas-de-medio-millon-de-personas-siguio-al-automovilismo-argentino-en-2026",
+          "title": "Más de medio millón de personas siguió al automovilismo argentino en 2026",
+          "summary": "De acuerdo al relevamiento del equipo Campeones, presente en las principales competencias de la actividad nacional, el TC sigue siendo la categoría con mayor afluencia y que duplica a TN y TC2000.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/mas-de-medio-millon-de-personas-siguio-al-automovilismo-argentino-en-2026/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261219-TC-Publico.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-25T00:31:57.000Z",
+          "addedAt": "2026-12-25T20:43:18.880Z",
+          "category": "argentino",
+          "tag": "Argentino"
         }
       ]
     }
