@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T14:51:28.010Z",
-  "checkedAt": "2026-12-27T14:51:28.010Z",
+  "updatedAt": "2026-12-27T19:37:42.199Z",
+  "checkedAt": "2026-12-27T19:37:42.199Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,6 +39,36 @@
     "fallbackPerRun": 1
   },
   "backlog": [
+    {
+      "id": "campeones-com-ar-ebarlin-se-ilusiona-con-su-nuevo-proyecto-en-el-tc",
+      "title": "Ebarlín se ilusiona con su nuevo proyecto en el TC",
+      "summary": "El piloto de Benito Juárez protagoniza apenas su segundo cambio de equipo desde que llegó al Turismo Carretera en 2016: correrá con un Chevrolet Camaro en el Hnos. Álvarez Motor Sports, con el que planea probar antes de la 1ª fecha.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/ebarlin-se-ilusiona-con-su-nuevo-proyecto-en-el-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Ebarlin-TC-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-27T15:21:54.000Z",
+      "addedAt": "2026-12-27T19:37:44.917Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-el-balance-de-tobias-martinez-que-en-2026-celebro-sus-triunfos-en-tc-y-tc-pick-up",
+      "title": "El balance de Tobías Martínez: en 2026 celebró sus triunfos en TC y TC Pick Up",
+      "summary": "Con el respaldo de RUS Med Team, el sanjuanino tuvo resultados victoriosos en ambas categorías y proyecta un 2027 con el objetivo de repetirlos.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/el-balance-de-tobias-martinez-que-en-2026-celebro-sus-triunfos-en-tc-y-tc-pick-up/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261227-TC-Tobias-Martinez.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-27T17:53:16.000Z",
+      "addedAt": "2026-12-27T19:37:45.365Z",
+      "category": "general",
+      "tag": "F1"
+    },
     {
       "id": "www-tycsports-com-automovilismo-corrio-una-sola-carrera-en-la-f1-y-le-arruino-la-temporada-perfecta-a-senna-y-mclaren-id",
       "title": "Corrió una sola carrera en la F1 y le arruinó la temporada perfecta a Senna y McLaren",
@@ -816,21 +846,6 @@
       "language": "es",
       "publishedAt": "2026-12-21T15:52:34.000Z",
       "addedAt": "2026-12-21T19:29:04.779Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-di-meglio-y-la-necesidad-de-encontrar-pilotos-para-el-2027-de-tc",
-      "title": "Di Meglio y la necesidad de encontrar pilotos para el 2027 de TC | Campeones",
-      "summary": "El histórico preparador pasó por Campeones y contó la difícil situación en la que se encuentra, sin pilotos confirmados de cara a la próxima temporada y con dos autos parados.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/di-meglio-y-la-necesidad-de-encontrar-pilotos-para-el-2027-de-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/260821-Di-Meglio-2-780x470-1.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-20T17:13:00.000Z",
-      "addedAt": "2026-12-20T20:12:31.645Z",
       "category": "general",
       "tag": "F1"
     },
@@ -2035,6 +2050,21 @@
       "tag": "Franco"
     },
     {
+      "id": "campeones-com-ar-di-meglio-y-la-necesidad-de-encontrar-pilotos-para-el-2027-de-tc",
+      "title": "Di Meglio y la necesidad de encontrar pilotos para el 2027 de TC | Campeones",
+      "summary": "El histórico preparador pasó por Campeones y contó la difícil situación en la que se encuentra, sin pilotos confirmados de cara a la próxima temporada y con dos autos parados.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/di-meglio-y-la-necesidad-de-encontrar-pilotos-para-el-2027-de-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/260821-Di-Meglio-2-780x470-1.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-20T17:13:00.000Z",
+      "addedAt": "2026-12-20T20:12:31.645Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
       "id": "campeones-com-ar-teti-detallo-como-se-apresta-su-equipo-en-tc-y-tn",
       "title": "Teti detalló cómo se apresta su equipo en TC y TN",
       "summary": "El loberense planifica la próxima temporada con dos pilotos de fuste en su escuadra: Lambiris en TC y Urcera en Clase 3. Además se refirió sobre los ajustes técnicos de ambas categorías.",
@@ -2708,42 +2738,12 @@
       "addedAt": "2026-12-27T07:48:52.763Z",
       "category": "general",
       "tag": "Carrera"
-    },
-    {
-      "id": "carburando-com-ar-blog-formula-1-confirma-fecha-para-el-gp-de-mexico-2027-y-un-calendario-de-24",
-      "title": "Fórmula 1 confirma fecha para el GP de México 2027 y un calendario de 24 carreras",
-      "summary": "La categoría reveló el calendario 2027 con el Gran Premio de México en su lugar habitual de octubre. Analizamos cómo se estructura un año récord de 24…",
-      "source": "Carburando",
-      "sourceLabel": "Carburando",
-      "url": "https://carburando.com.ar/blog/formula-1-confirma-fecha-para-el-gp-de-mexico-2027-y-un-calendario-de-24",
-      "image": "https://carburando.com.ar/covers/22/formula-1-confirma-fecha-para-el-gp-de-mexico-2027-y-un-cale-24882.webp",
-      "body": "La categoría reveló el calendario 2027 con el Gran Premio de México en su lugar habitual de octubre. Analizamos cómo se estructura un año récord de 24 fechas y qué significa para el equilibrio técnico y logístico.\n\nLa Fórmula 1 oficializó el calendario para la temporada 2027, que alcanzará un récord de 24 Grandes Premios. Entre las confirmaciones más esperadas por el público latinoamericano está la fecha del Gran Premio de México, que mantendrá su tradicional ubicación en el mes de octubre.\n\nEste anuncio llega en un momento en que la categoría busca equilibrar el crecimiento global con la sostenibilidad y la exigencia física sobre pilotos, equipos y logística. Un calendario de semejante extensión no es solo una lista de fechas: es un desafío de ingeniería y estrategia que impacta directamente en el desarrollo de los autos y en cómo se preparan las escuderías.\n\nEl Autódromo Hermanos Rodríguez volverá a recibir a la categoría en la segunda mitad de la temporada, manteniendo el esquema que ha funcionado bien en los últimos años. Ubicado después de las carreras asiáticas y antes del cierre en América y Oriente Medio, México sirve como puente natural entre continentes y permite optimizar los traslados transatlánticos.\n\nDesde el punto de vista técnico, el circuito mexicano es uno de los más exigentes en cuanto a altitud. Los 2.240 metros sobre el nivel del mar reducen la densidad del aire, lo que afecta de manera directa el rendimiento aerodinámico y la refrigeración de los motores. Los equipos deben preparar paquetes específicos de alas, difusores y radiadores para compensar la pérdida de carga y la menor eficiencia de los turbo. Esa adaptación es uno de los laboratorios más interesantes que luego se traduce, aunque diluido, en los autos de calle que se venden en mercados co",
-      "language": "es",
-      "publishedAt": "2026-09-25T21:30:58.000Z",
-      "addedAt": "2026-12-27T07:48:47.189Z",
-      "category": "general",
-      "tag": "Carrera"
-    },
-    {
-      "id": "carburando-com-ar-blog-madrid-suena-con-la-formula-1-un-circuito-tecnico-y-exigente-que-retara",
-      "title": "Madrid sueña con la Fórmula 1: un circuito técnico y exigente que retará a los pilotos",
-      "summary": "La capital española avanza en su proyecto para tener un Gran Premio propio. El trazado promete características únicas que combinan exigencia técnica…",
-      "source": "Carburando",
-      "sourceLabel": "Carburando",
-      "url": "https://carburando.com.ar/blog/madrid-suena-con-la-formula-1-un-circuito-tecnico-y-exigente-que-retara",
-      "image": "https://carburando.com.ar/covers/22/madrid-suena-con-la-formula-1-un-circuito-tecnico-y-exigente-23018.webp",
-      "body": "La capital española avanza en su proyecto para tener un Gran Premio propio. El trazado promete características únicas que combinan exigencia técnica, seguridad y espectáculo, en línea con el reglamento actual de la categoría.\n\nMadrid ya tiene sobre la mesa el diseño de lo que podría ser su primer circuito de Fórmula 1. Según los responsables del proyecto, el trazado se destaca por rasgos únicos que lo convertirán en un desafío real para los pilotos: un mix de sectores técnicos, zonas de alta velocidad y una configuración que prioriza la exigencia sobre el puro espectáculo.\n\nDesde el punto de vista técnico, el circuito combina sectores estrechos y revirados con rectas lo suficientemente largas como para permitir maniobras de sobrepaso. La ingeniería del diseño busca aprovechar la topografía existente de la zona elegida, incorporando cambios de elevación que agregan una capa extra de complejidad. Esto no solo obliga a los pilotos a ser precisos en la frenada y la trazada, sino que también pone a prueba las capacidades aerodinámicas de los autos actuales.\n\nEl reglamento técnico vigente de la Fórmula 1, con sus autos de efecto suelo y alerones simplificados, favorece circuitos que premien la eficiencia aerodinámica y la tracción. En ese sentido, el proyecto madrileño parece alinearse bien: se espera que los monoplazas generen mucho downforce en las curvas lentas mientras mantienen velocidad en las rápidas. El DRS tendrá puntos estratégicos, probablemente en las dos rectas principales, para facilitar el espectáculo sin comprometer la integridad del desafío técnico.\n\nUno de los puntos más interesantes es la integración urbana. A diferencia de circuitos permanentes como Silverstone o Spa, este trazado combinará sectores de calle con zonas especialmente construidas. Eso genera ",
-      "language": "es",
-      "publishedAt": "2026-09-11T14:40:24.000Z",
-      "addedAt": "2026-12-27T14:51:30.681Z",
-      "category": "general",
-      "tag": "F1"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-27T14:51:40.083Z",
+      "createdAt": "2026-12-27T19:37:59.024Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-sorpresa-el-piloto-de-alpine-que-eligio-correr-en-indycar-antes-que-ser-suplente-de-cola",
@@ -2806,21 +2806,6 @@
           "tag": "Franco"
         },
         {
-          "id": "www-tycsports-com-automovilismo-la-sorprendente-maniobra-de-colapinto-que-la-formula-1-eligio-como-la-mejor-del-ano-id77",
-          "title": "La sorprendente maniobra de Colapinto que la Fórmula 1 eligió como la mejor del año",
-          "summary": "La Máxima publicó un video en sus redes sociales de las acciones más impactantes de la temporada y eligió en primer lugar la del argentino, que evitó un choque gracias a sus reflejos en el GP de Australia.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/la-sorprendente-maniobra-de-colapinto-que-la-formula-1-eligio-como-la-mejor-del-ano-id775911.html",
-          "image": "https://media.tycsports.com/files/2026/12/20/1012471/la-impactante-maniobra-de-colapinto-que-fue-elegida-como-la-mejor-del-ano-por-la-f1-1_1440x810.webp",
-          "body": "La Máxima publicó un video en sus redes sociales de las acciones más impactantes de la temporada y eligió en primer lugar la del argentino, que evitó un choque gracias a sus reflejos en el GP de Australia.\n\nAgregar a TyC Sports como fuente preferida en Google La impactante maniobra de Colapinto que fue elegida como la mejor del año por la F1 Después de cerrar su mejor año en la Fórmula 1 , el argentino Franco Colapinto recibió otra gran noticia que vale como reconocimiento. La Fórmula 1 eligió una de sus maniobras como la mejor de la temporada , tras una publicación que realizó la organización en las redes sociales con recortes de acciones memorables durante los diferentes Grandes Premios y entre las que se destaca la del hombre de Alpine.\n\n“Momentos de control del coche en 2026, pero cada vez más locos... ¿Acertamos con el ranking?” , publicó la cuenta de la Máxima en un posteo que hizo en sus redes y en el que adjuntó un video. Allí se ven distintas acciones, pero la primera es elocuente: una increíble salvada de Colapinto tras la largada del Gran Premio de Australia, que fue la primera carrera del calendario.\n\nAquel día, el pilarense tuvo que mostrar su talento al volante cuando el Racing Bulls de Liam Lawson quedó detenido en su cajón y el argentino debió esquivarlo con un margen mínimo para evitar un accidente en la parte trasera del pelotón. Gracias a los reflejos, Colapinto lo esquivó y pudo seguir en la carrera en la que terminó 14°.\n\nLa Fórmula 1 también destacó lo que hizo el de Alpine durante una sesión en el Gran Premio de España durante la Q2 de la clasificación , cuando perdió la parte trasera de su A526 en La Monumental, una curva rápida, y logró recuperar el control cuando circulaba a máxima velocidad. La cuenta oficial de la Fórmula 1 difundió distintas",
-          "language": "es",
-          "publishedAt": "2026-12-20T16:02:19.000Z",
-          "addedAt": "2026-12-20T16:15:37.700Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-f1-qatar-gran-premio-grilla-partida-sancion-camara-bortoleto-id773408-html",
           "title": "Sanción y cambio en la grilla de partida para el GP de Qatar de F1: quiénes se beneficiaron",
           "summary": "El brasileño Camara fue penalizado con tres lugares por una \"obstrucción indebida\" a Bortoletto, en la clasificación de este sábado. Colapinto largará 14&ordm; con el Alpine.",
@@ -2832,6 +2817,21 @@
           "language": "es",
           "publishedAt": "2026-11-28T23:53:38.000Z",
           "addedAt": "2026-11-29T02:38:57.347Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-franco-colapinto-tiene-su-mural-solidario-en-san-andres-de-giles",
+          "title": "Inauguran un mural solidario en homenaje a Colapinto en San Andrés de Giles",
+          "summary": "La inauguración contó con espectáculos artísticos en vivo, exposiciones y más funciones a beneficio del merendero \"Pies Descalzos\" del barrio El Esfuerzo.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/franco-colapinto-tiene-su-mural-solidario-en-san-andres-de-giles/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/MURAL-COLAPINTO-GILES.png",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-27T16:51:32.000Z",
+          "addedAt": "2026-12-27T19:37:44.922Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3001,6 +3001,27 @@
           "tag": "Franco"
         },
         {
+          "id": "campeones-com-ar-el-reglamento-del-tc-bajo-la-lupa-de-guillermo-cruzzetti",
+          "title": "El reglamento del TC, bajo la lupa de Guillermo Cruzzetti",
+          "summary": "El ingeniero del Canning Motorsports ponderó el trabajo del equipo y de Agustín Canapino en un contexto donde Chevrolet es “el auto al que más le cuesta” y en el que “las nuevas marcas entraron con un reglamento bastante generoso”.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/el-reglamento-del-tc-bajo-la-lupa-de-guillermo-cruzzetti/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Cruzzetti-TN-2026.png",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-27T17:52:35.000Z",
+          "addedAt": "2026-12-27T19:37:45.763Z",
+          "category": "argentino",
+          "tag": "Argentino"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "createdAt": "2026-12-27T19:37:59.024Z",
+      "items": [
+        {
           "id": "www-tycsports-com-automovilismo-colapinto-acompano-a-probar-a-un-piloto-amigo-que-debutara-en-el-tc-con-el-43-en-el-auto",
           "title": "Colapinto acompañó a probar a un piloto amigo que debutará en el TC con el 43 en el auto",
           "summary": "El piloto de Alpine estuvo en San Nicolás y aconsejó a Gabriel Gandulia, que ensayó con el Ford Mustang con el que debutará en la categoría en 2027.",
@@ -3014,13 +3035,7 @@
           "addedAt": "2026-12-23T07:30:03.375Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "createdAt": "2026-12-27T14:51:40.083Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-leandro-paredes-no-dudo-definir-franco-colapinto-tras-verlo-la-bombonera-como-futbolista",
           "title": "Leandro Paredes no dudó al definir a Franco Colapinto tras verlo en La Bombonera: \"Como futbolista es un...\"",
@@ -3157,6 +3172,21 @@
           "tag": "Argentino"
         },
         {
+          "id": "www-tycsports-com-automovilismo-la-sorprendente-maniobra-de-colapinto-que-la-formula-1-eligio-como-la-mejor-del-ano-id77",
+          "title": "La sorprendente maniobra de Colapinto que la Fórmula 1 eligió como la mejor del año",
+          "summary": "La Máxima publicó un video en sus redes sociales de las acciones más impactantes de la temporada y eligió en primer lugar la del argentino, que evitó un choque gracias a sus reflejos en el GP de Australia.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/la-sorprendente-maniobra-de-colapinto-que-la-formula-1-eligio-como-la-mejor-del-ano-id775911.html",
+          "image": "https://media.tycsports.com/files/2026/12/20/1012471/la-impactante-maniobra-de-colapinto-que-fue-elegida-como-la-mejor-del-ano-por-la-f1-1_1440x810.webp",
+          "body": "La Máxima publicó un video en sus redes sociales de las acciones más impactantes de la temporada y eligió en primer lugar la del argentino, que evitó un choque gracias a sus reflejos en el GP de Australia.\n\nAgregar a TyC Sports como fuente preferida en Google La impactante maniobra de Colapinto que fue elegida como la mejor del año por la F1 Después de cerrar su mejor año en la Fórmula 1 , el argentino Franco Colapinto recibió otra gran noticia que vale como reconocimiento. La Fórmula 1 eligió una de sus maniobras como la mejor de la temporada , tras una publicación que realizó la organización en las redes sociales con recortes de acciones memorables durante los diferentes Grandes Premios y entre las que se destaca la del hombre de Alpine.\n\n“Momentos de control del coche en 2026, pero cada vez más locos... ¿Acertamos con el ranking?” , publicó la cuenta de la Máxima en un posteo que hizo en sus redes y en el que adjuntó un video. Allí se ven distintas acciones, pero la primera es elocuente: una increíble salvada de Colapinto tras la largada del Gran Premio de Australia, que fue la primera carrera del calendario.\n\nAquel día, el pilarense tuvo que mostrar su talento al volante cuando el Racing Bulls de Liam Lawson quedó detenido en su cajón y el argentino debió esquivarlo con un margen mínimo para evitar un accidente en la parte trasera del pelotón. Gracias a los reflejos, Colapinto lo esquivó y pudo seguir en la carrera en la que terminó 14°.\n\nLa Fórmula 1 también destacó lo que hizo el de Alpine durante una sesión en el Gran Premio de España durante la Q2 de la clasificación , cuando perdió la parte trasera de su A526 en La Monumental, una curva rápida, y logró recuperar el control cuando circulaba a máxima velocidad. La cuenta oficial de la Fórmula 1 difundió distintas",
+          "language": "es",
+          "publishedAt": "2026-12-20T16:02:19.000Z",
+          "addedAt": "2026-12-20T16:15:37.700Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
           "id": "www-tycsports-com-automovilismo-uno-de-mis-idolos-mas-grandes-el-elogio-de-franco-colapinto-a-fernando-belasteguin-antes",
           "title": "\"Es uno de mis ídolos más grandes\": la emotiva declaración de Colapinto sobre una leyenda del deporte argentino",
           "summary": "El piloto de Alpine asistió al estreno del documental sobre el exnúmero uno del pádel, que lo acompaña en su preparación desde 2025. Este domingo compartirá la despedida del Apache en La Bombonera.",
@@ -3260,42 +3290,12 @@
           "addedAt": "2026-12-16T02:54:24.013Z",
           "category": "argentino",
           "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-alpine-valoro-impacto-road-show-franco-colapinto-buenos-aires-parte-importante-temporada",
-          "title": "Alpine valoró el impacto del Road Show de Franco Colapinto en Buenos Aires: \"Una parte importante de la temporada\"",
-          "summary": "Guy Martin, director de marketing de la escudería de Fórmula 1, remarcó la importancia de la multitud que acompañó al argentino en la exhibición de abril: \"La oportunidad de mostrar el potencial sin explotar del público latinoamericano\".",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/alpine-valoro-impacto-road-show-franco-colapinto-buenos-aires-parte-importante-temporada-id775343.html",
-          "image": "https://media.tycsports.com/files/2026/12/15/1011611/colapinto-buenos-aires_1440x810.webp",
-          "body": "Guy Martin, director de marketing de la escudería de Fórmula 1, remarcó la importancia de la multitud que acompañó al argentino en la exhibición de abril: \"La oportunidad de mostrar el potencial sin explotar del público latinoamericano\".\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto demostró que Buenos Aires tiene una gran plaza de público paa el regreso de la F1 (Alpine). Con la temporada 2026 terminada, es hora de balances en la Fórmula 1 y para Franco Colapinto hay más buenas que malas tras su primer año completo en la Máxima. Ahora, desde Alpine le reconocieron la impresionante masa de público que fue capaz de mover en Buenos Aires en su Road Show de abril como una muestra de la potencial plaza de aficionados tanto al equipo como a la categoría.\n\nQuien se refirió al suceso fue Guy Martin, director de marketing global de la firma, quien no pudo soslayar las 600 mil personas presentes en el evento. “Los aficionados argentinos se volcaron con el equipo, Franco y la Fórmula 1 y fue fantástico ver tanto apoyo y pasión por este deporte en un país que no ha albergado una carrera en casi 30 años” , le dijo a la revista Sector. “Me di cuenta de lo verdaderamente global que es este deporte y del potencial que tiene en diferentes regiones donde ya existen bases de aficionados\" , remarcó, destacando que por estas latitudes el producto ya está presentado y ampliamente aceptado: \"No hace falta decir ‘¿qué es la Fórmula 1?, ¿quiénes son Alpine y Franco Colapinto?’; el amor y la pasión están ahí, esperando ser recompensados”.\n\nTambién, el directivo elogió la buena voluntad del equipo y los patrocinadores para hacer posible el espectáculo aprovechando el parate por la postergación de la carrera de Baréin y la suspensión de la de Arabia Saudita: “En lugar de tener q",
-          "language": "es",
-          "publishedAt": "2026-12-15T03:07:47.000Z",
-          "addedAt": "2026-12-15T07:05:48.056Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-franco-colapinto-kush-maini-alpine-id775314-html",
-          "title": "Cómo es el trabajo silencioso de un piloto de Alpine que ayuda a Colapinto",
-          "summary": "El indio explicó cómo prueba distintas configuraciones para que el argentino tenga más alternativas en pista ante posibles complicaciones.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/franco-colapinto-kush-maini-alpine-id775314.html",
-          "image": "https://media.tycsports.com/files/2026/12/14/1011558/kush-maini-y-colapinto_1440x810.webp",
-          "body": "El indio explicó cómo prueba distintas configuraciones para que el argentino tenga más alternativas en pista ante posibles complicaciones.\n\nAgregar a TyC Sports como fuente preferida en Google Kush Maini finalizó su etapa en la Fórmula 2 luego de cuatro años. La preparación de Franco Colapinto en Alpine también tiene una parte importante fuera de los circuitos . Mientras el argentino afronta cada fin de semana de Fórmula 1 con un tiempo limitado de actividad en pista, el equipo trabaja en distintas áreas para encontrar la mejor puesta a punto del monoplaza. En ese proceso participa Kush Maini, piloto indio que forma parte de la estructura de la escudería y cumple funciones en el simulador.\n\nEn diálogo con Grande Prêmio en español, Maini contó cómo es su vínculo con Colapinto y de qué manera colabora con su preparación. Ambos se conocen desde sus etapas en la Fórmula 3 y, según explicó, mantiene una buena relación con el argentino, a quien definió como \"un piloto muy competitivo\".\n\nSin embargo, su tarea no consiste en trabajar directamente sobre el auto durante las sesiones, sino en anticipar posibles soluciones desde el simulador. Allí prueba las configuraciones que Colapinto y sus ingenieros consideran que podrían resultar útiles durante un GP. “Como en la F1 no hay mucho tiempo, mi labor consiste principalmente en probar cosas que él y su ingeniero consideran que deberían probar durante el fin de semana” , explicó.\n\nEl objetivo es que el equipo pueda evaluar diferentes alternativas antes de llevarlas a la pista. De esa manera, si Colapinto tiene inconvenientes con el equilibrio del monoplaza durante alguna práctica, cuenta con otras opciones que ya fueron analizadas previamente.",
-          "language": "es",
-          "publishedAt": "2026-12-14T19:50:29.000Z",
-          "addedAt": "2026-12-15T07:05:47.678Z",
-          "category": "argentino",
-          "tag": "Franco"
         }
       ]
     },
     {
       "page": 3,
-      "createdAt": "2026-12-27T14:51:40.083Z",
+      "createdAt": "2026-12-27T19:37:59.024Z",
       "items": [
         {
           "id": "campeones-com-ar-piloto-de-motogp-fue-denunciado-por-provocar-un-choque-contra-media-docena-de-vehiculos",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-27T14:51:40.083Z",
+      "createdAt": "2026-12-27T19:37:59.024Z",
       "items": [
         {
           "id": "campeones-com-ar-facundo-chapur-con-motorista-confirmado-para-el-mustang-de-tc",
@@ -3662,6 +3662,36 @@
           "addedAt": "2026-10-31T19:54:12.154Z",
           "category": "general",
           "tag": "Carrera"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-alpine-valoro-impacto-road-show-franco-colapinto-buenos-aires-parte-importante-temporada",
+          "title": "Alpine valoró el impacto del Road Show de Franco Colapinto en Buenos Aires: \"Una parte importante de la temporada\"",
+          "summary": "Guy Martin, director de marketing de la escudería de Fórmula 1, remarcó la importancia de la multitud que acompañó al argentino en la exhibición de abril: \"La oportunidad de mostrar el potencial sin explotar del público latinoamericano\".",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/alpine-valoro-impacto-road-show-franco-colapinto-buenos-aires-parte-importante-temporada-id775343.html",
+          "image": "https://media.tycsports.com/files/2026/12/15/1011611/colapinto-buenos-aires_1440x810.webp",
+          "body": "Guy Martin, director de marketing de la escudería de Fórmula 1, remarcó la importancia de la multitud que acompañó al argentino en la exhibición de abril: \"La oportunidad de mostrar el potencial sin explotar del público latinoamericano\".\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto demostró que Buenos Aires tiene una gran plaza de público paa el regreso de la F1 (Alpine). Con la temporada 2026 terminada, es hora de balances en la Fórmula 1 y para Franco Colapinto hay más buenas que malas tras su primer año completo en la Máxima. Ahora, desde Alpine le reconocieron la impresionante masa de público que fue capaz de mover en Buenos Aires en su Road Show de abril como una muestra de la potencial plaza de aficionados tanto al equipo como a la categoría.\n\nQuien se refirió al suceso fue Guy Martin, director de marketing global de la firma, quien no pudo soslayar las 600 mil personas presentes en el evento. “Los aficionados argentinos se volcaron con el equipo, Franco y la Fórmula 1 y fue fantástico ver tanto apoyo y pasión por este deporte en un país que no ha albergado una carrera en casi 30 años” , le dijo a la revista Sector. “Me di cuenta de lo verdaderamente global que es este deporte y del potencial que tiene en diferentes regiones donde ya existen bases de aficionados\" , remarcó, destacando que por estas latitudes el producto ya está presentado y ampliamente aceptado: \"No hace falta decir ‘¿qué es la Fórmula 1?, ¿quiénes son Alpine y Franco Colapinto?’; el amor y la pasión están ahí, esperando ser recompensados”.\n\nTambién, el directivo elogió la buena voluntad del equipo y los patrocinadores para hacer posible el espectáculo aprovechando el parate por la postergación de la carrera de Baréin y la suspensión de la de Arabia Saudita: “En lugar de tener q",
+          "language": "es",
+          "publishedAt": "2026-12-15T03:07:47.000Z",
+          "addedAt": "2026-12-15T07:05:48.056Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-franco-colapinto-kush-maini-alpine-id775314-html",
+          "title": "Cómo es el trabajo silencioso de un piloto de Alpine que ayuda a Colapinto",
+          "summary": "El indio explicó cómo prueba distintas configuraciones para que el argentino tenga más alternativas en pista ante posibles complicaciones.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/franco-colapinto-kush-maini-alpine-id775314.html",
+          "image": "https://media.tycsports.com/files/2026/12/14/1011558/kush-maini-y-colapinto_1440x810.webp",
+          "body": "El indio explicó cómo prueba distintas configuraciones para que el argentino tenga más alternativas en pista ante posibles complicaciones.\n\nAgregar a TyC Sports como fuente preferida en Google Kush Maini finalizó su etapa en la Fórmula 2 luego de cuatro años. La preparación de Franco Colapinto en Alpine también tiene una parte importante fuera de los circuitos . Mientras el argentino afronta cada fin de semana de Fórmula 1 con un tiempo limitado de actividad en pista, el equipo trabaja en distintas áreas para encontrar la mejor puesta a punto del monoplaza. En ese proceso participa Kush Maini, piloto indio que forma parte de la estructura de la escudería y cumple funciones en el simulador.\n\nEn diálogo con Grande Prêmio en español, Maini contó cómo es su vínculo con Colapinto y de qué manera colabora con su preparación. Ambos se conocen desde sus etapas en la Fórmula 3 y, según explicó, mantiene una buena relación con el argentino, a quien definió como \"un piloto muy competitivo\".\n\nSin embargo, su tarea no consiste en trabajar directamente sobre el auto durante las sesiones, sino en anticipar posibles soluciones desde el simulador. Allí prueba las configuraciones que Colapinto y sus ingenieros consideran que podrían resultar útiles durante un GP. “Como en la F1 no hay mucho tiempo, mi labor consiste principalmente en probar cosas que él y su ingeniero consideran que deberían probar durante el fin de semana” , explicó.\n\nEl objetivo es que el equipo pueda evaluar diferentes alternativas antes de llevarlas a la pista. De esa manera, si Colapinto tiene inconvenientes con el equilibrio del monoplaza durante alguna práctica, cuenta con otras opciones que ya fueron analizadas previamente.",
+          "language": "es",
+          "publishedAt": "2026-12-14T19:50:29.000Z",
+          "addedAt": "2026-12-15T07:05:47.678Z",
+          "category": "argentino",
+          "tag": "Franco"
         },
         {
           "id": "www-tycsports-com-automovilismo-mattia-colnaghi-el-europibe-que-sigue-los-pasos-de-franco-colapinto-en-2027-quiero-ser-c",
@@ -3812,7 +3842,13 @@
           "addedAt": "2026-12-04T08:16:15.632Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-27T19:37:59.024Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-como-quedo-campeonato-de-destructores-despues-qatar-gran-dierencia-entre-franco-colapint",
           "title": "Cómo quedó el Campeonato de Destructores después de Qatar: la gran diferencia entre Franco Colapinto y Pierre Gasly",
@@ -3828,27 +3864,6 @@
           "category": "argentino",
           "tag": "Franco"
         },
-        {
-          "id": "campeones-com-ar-el-campeonato-de-rally-argentino-delinea-sus-carreras-de-2027",
-          "title": "El campeonato de Rally Argentino delinea sus carreras de 2027",
-          "summary": "La categoría afrontará su 48.ª temporada y va confirmando los lugares de las 9 fechas programadas; su apertura será con la competencia que será válida por certamen sudamericano y test para el futuro Rally de Argentina.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/el-campeonato-de-rally-argentino-delinea-sus-carreras-de-2027/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261217-Rally-Argentino.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-24T15:45:30.000Z",
-          "addedAt": "2026-12-24T20:34:32.452Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-27T14:51:40.083Z",
-      "items": [
         {
           "id": "campeones-com-ar-franco-colapinto-intentara-cerrar-la-temporada-de-f1-sumando-en-el-gp-de-abu-dhabi",
           "title": "Franco Colapinto intentará cerrar la temporada de F1, sumando en el GP de Abu Dhabi",
@@ -3938,6 +3953,21 @@
           "addedAt": "2026-12-24T14:58:22.973Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-el-campeonato-de-rally-argentino-delinea-sus-carreras-de-2027",
+          "title": "El campeonato de Rally Argentino delinea sus carreras de 2027",
+          "summary": "La categoría afrontará su 48.ª temporada y va confirmando los lugares de las 9 fechas programadas; su apertura será con la competencia que será válida por certamen sudamericano y test para el futuro Rally de Argentina.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/el-campeonato-de-rally-argentino-delinea-sus-carreras-de-2027/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261217-Rally-Argentino.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-24T15:45:30.000Z",
+          "addedAt": "2026-12-24T20:34:32.452Z",
+          "category": "argentino",
+          "tag": "Argentino"
         },
         {
           "id": "campeones-com-ar-colapinto-era-muy-dificil-pasar-al-ultimo-corte-clasificatorio",
@@ -4088,36 +4118,6 @@
           "addedAt": "2026-12-26T18:26:50.425Z",
           "category": "argentino",
           "tag": "Argentino"
-        },
-        {
-          "id": "campeones-com-ar-mas-de-medio-millon-de-personas-siguio-al-automovilismo-argentino-en-2026",
-          "title": "Más de medio millón de personas siguió al automovilismo argentino en 2026",
-          "summary": "De acuerdo al relevamiento del equipo Campeones, presente en las principales competencias de la actividad nacional, el TC sigue siendo la categoría con mayor afluencia y que duplica a TN y TC2000.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/mas-de-medio-millon-de-personas-siguio-al-automovilismo-argentino-en-2026/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261219-TC-Publico.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-25T00:31:57.000Z",
-          "addedAt": "2026-12-25T20:43:18.880Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074-html",
-          "title": "Colapinto reveló por qué se subió al avión con el casco de F1 en la mano",
-          "summary": "En la previa del Gran Premio de Catar, el argentino brindó detalles sobre las imágenes que se viralizaron en redes en las que se lo veía en un vuelo comercial para retirarse de Las Vegas.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/colapinto-revelo-por-que-se-subio-con-el-casco-al-avion-id773074.html",
-          "image": "https://media.tycsports.com/files/2026/11/26/1007727/franco_862x485.webp?v=1",
-          "body": "En la previa del Gran Premio de Catar, el argentino brindó detalles sobre las imágenes que se viralizaron en redes en las que se lo veía en un vuelo comercial para retirarse de Las Vegas.\n\nColapinto reveló por qué se subió al avión con el casco de F1 (@ESPN) + Seguinos en Tras su sobresaliente actuación en el Gran Premio de Las Vegas de Fórmula 1 , en el que cruzó la meta en el sexto lugar e igualó su mejor resultado histórico en la Máxima, Franco Colapinto se volvió viral por una insólita situación. El piloto argentino fue filmado por una influencer viajando en un vuelo de línea y con su casco en la mano. Por eso, en la previa de la cita en Catar de este fin de semana, el #43 explicó los motivos detrás de aquella desopilante secuencia.\n\nCon su habitual tono relajado y espontáneo, el pilarense reveló que decidió llevar el casco con él durante el vuelo para no pagar el exceso de equipaje ni que le manipulen un objeto vital para su trabajo.\n\n“Si lo despacho, me lo rompen, le rayan la pintura, te rompen el alerón de atrás o de adelante, entonces no podes despacharlo” , manifestó el corredor de Alpine, entre risas, en diálogo con ESPN. “Voy con tres cosas y no me dejan pasar... Por eso pasé con el casco puesto y después me lo saqué”, agregó como explicación a su imagen viral con el casco puesto antes de abordar.\n\nEnseguida, Colapinto contó los malabares que tuvo que hacer para poder abordar con todas sus pertenencias y la ayuda que recibió de sus compatriotas. “Les pedí a los argentinos que estaban en mi fila si me podían llevar la matera, pero no podían porque ya tenían otras dos cosas. Entonces hicimos fuerza, movimos y sacamos cosas y metieron todo dentro de su valija” , recordó y añadió que “otro argentino llevó la funda del casco”.",
-          "language": "es",
-          "publishedAt": "2026-11-26T18:47:36.000Z",
-          "addedAt": "2026-11-26T23:20:15.605Z",
-          "category": "argentino",
-          "tag": "Franco"
         }
       ]
     }
