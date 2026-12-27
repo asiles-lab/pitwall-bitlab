@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T07:48:45.736Z",
-  "checkedAt": "2026-12-27T07:48:45.736Z",
+  "updatedAt": "2026-12-27T14:51:28.010Z",
+  "checkedAt": "2026-12-27T14:51:28.010Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,21 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-agustin-canapino-decidio-el-numero-que-usara-en-tc",
-      "title": "Agustín Canapino decidió el número que usará en TC | Campeones",
-      "summary": "El Titán lucirá el N°2 por primera vez en su historia en el Turismo Carretera, en lo que será su décimo número distinto.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/agustin-canapino-decidio-el-numero-que-usara-en-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/Canapino-TC-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-21T20:47:16.000Z",
-      "addedAt": "2026-12-23T01:15:19.118Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
     {
       "id": "www-tycsports-com-automovilismo-corrio-una-sola-carrera-en-la-f1-y-le-arruino-la-temporada-perfecta-a-senna-y-mclaren-id",
       "title": "Corrió una sola carrera en la F1 y le arruinó la temporada perfecta a Senna y McLaren",
@@ -670,21 +655,6 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-el-tc2000-presento-su-calendario-2027",
-      "title": "El TC2000 presentó su calendario 2027 | Campeones",
-      "summary": "Sin sedes confirmadas, la categoría iniciará su camino el 21 de marzo y lo cerrará el 5 de diciembre. Qué fecha es la tentativa para la visita al \"Gálvez\".",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/el-tc2000-presento-su-calendario-2027/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/tc2000-1.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-24T13:58:33.000Z",
-      "addedAt": "2026-12-24T14:58:22.961Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-la-fia-ratifico-los-cinco-segundos-de-sancion-a-norris-y-mclaren-cayo-al-cuarto-puesto-d",
       "title": "La FIA ratificó los cinco segundos de sanción a Norris y McLaren cayó al cuarto puesto de Constructores de la F1",
       "summary": "Los comisarios rechazaron el reclamo de la escudería británica por la defensa del piloto sobre George Russell, el equipo perdió el tercer puesto y quedó un punto detrás de Red Bull.",
@@ -741,6 +711,21 @@
       "language": "es",
       "publishedAt": "2026-12-03T22:27:31.000Z",
       "addedAt": "2026-12-04T08:16:15.667Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-el-tc2000-presento-su-calendario-2027",
+      "title": "El TC2000 presentó su calendario 2027 | Campeones",
+      "summary": "Sin sedes confirmadas, la categoría iniciará su camino el 21 de marzo y lo cerrará el 5 de diciembre. Qué fecha es la tentativa para la visita al \"Gálvez\".",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/el-tc2000-presento-su-calendario-2027/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/tc2000-1.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-24T13:58:33.000Z",
+      "addedAt": "2026-12-24T14:58:22.961Z",
       "category": "general",
       "tag": "F1"
     },
@@ -846,21 +831,6 @@
       "language": "es",
       "publishedAt": "2026-12-20T17:13:00.000Z",
       "addedAt": "2026-12-20T20:12:31.645Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-teti-detallo-como-se-apresta-su-equipo-en-tc-y-tn",
-      "title": "Teti detalló cómo se apresta su equipo en TC y TN",
-      "summary": "El loberense planifica la próxima temporada con dos pilotos de fuste en su escuadra: Lambiris en TC y Urcera en Clase 3. Además se refirió sobre los ajustes técnicos de ambas categorías.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/teti-detallo-como-se-apresta-su-equipo-en-tc-y-tn/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261220-Jeronimo-Teti.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-20T12:33:15.000Z",
-      "addedAt": "2026-12-20T16:15:39.236Z",
       "category": "general",
       "tag": "F1"
     },
@@ -1795,21 +1765,6 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-canapino-vs-santero-el-primer-mano-a-mano-en-el-tn-clase-3-desde-2019",
-      "title": "Canapino vs. Santero: el primer “mano a mano” en el TN Clase 3 desde 2019",
-      "summary": "Antes de llegar a La Plata como principales candidatos al campeonato de Turismo Carretera, el arrecifeño y el mendocino coincidirán en la definición de un título por primera vez en los 12 años que llevan como rivales.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/canapino-vs-santero-el-primer-mano-a-mano-en-el-tn-clase-3-desde-2019/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/Santero-Canapino-TN-Obera-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-27T12:44:14.000Z",
-      "addedAt": "2026-11-27T15:24:27.675Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-agustin-canapino-gano-la-final-del-turismo-carretera-en-neuquen-en-una-carrera-accidenta",
       "title": "Agustín Canapino ganó la final del Turismo Carretera en Neuquén en una carrera accidentada",
       "summary": "El Titán de Arrecifes aprovechó el problema que tuvo Matías Rossi y se convirtió en el primer piloto en ganar dos veces en ese autódromo.",
@@ -2078,6 +2033,21 @@
       "addedAt": "2026-11-21T21:44:49.543Z",
       "category": "argentino",
       "tag": "Franco"
+    },
+    {
+      "id": "campeones-com-ar-teti-detallo-como-se-apresta-su-equipo-en-tc-y-tn",
+      "title": "Teti detalló cómo se apresta su equipo en TC y TN",
+      "summary": "El loberense planifica la próxima temporada con dos pilotos de fuste en su escuadra: Lambiris en TC y Urcera en Clase 3. Además se refirió sobre los ajustes técnicos de ambas categorías.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/teti-detallo-como-se-apresta-su-equipo-en-tc-y-tn/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261220-Jeronimo-Teti.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-20T12:33:15.000Z",
+      "addedAt": "2026-12-20T16:15:39.236Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-tc-a-50-anos-del-tricampeonato-de-hector-luis-gradassi",
@@ -2575,6 +2545,21 @@
       "tag": "F1"
     },
     {
+      "id": "campeones-com-ar-canapino-vs-santero-el-primer-mano-a-mano-en-el-tn-clase-3-desde-2019",
+      "title": "Canapino vs. Santero: el primer “mano a mano” en el TN Clase 3 desde 2019",
+      "summary": "Antes de llegar a La Plata como principales candidatos al campeonato de Turismo Carretera, el arrecifeño y el mendocino coincidirán en la definición de un título por primera vez en los 12 años que llevan como rivales.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/canapino-vs-santero-el-primer-mano-a-mano-en-el-tn-clase-3-desde-2019/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/Santero-Canapino-TN-Obera-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-27T12:44:14.000Z",
+      "addedAt": "2026-11-27T15:24:27.675Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
       "id": "campeones-com-ar-ford-presenta-el-gt41-el-hypercar-con-el-que-correra-en-el-wec-en-2027",
       "title": "Ford presenta el GT41, el Hypercar con el que correrá en el WEC en 2027",
       "summary": "El vehículo cuenta con un motor V8 atmosférico de 5,4 litros. \"Está destinado a continuar el legado del famoso GT40\" reseñaron.",
@@ -2738,12 +2723,27 @@
       "addedAt": "2026-12-27T07:48:47.189Z",
       "category": "general",
       "tag": "Carrera"
+    },
+    {
+      "id": "carburando-com-ar-blog-madrid-suena-con-la-formula-1-un-circuito-tecnico-y-exigente-que-retara",
+      "title": "Madrid sueña con la Fórmula 1: un circuito técnico y exigente que retará a los pilotos",
+      "summary": "La capital española avanza en su proyecto para tener un Gran Premio propio. El trazado promete características únicas que combinan exigencia técnica…",
+      "source": "Carburando",
+      "sourceLabel": "Carburando",
+      "url": "https://carburando.com.ar/blog/madrid-suena-con-la-formula-1-un-circuito-tecnico-y-exigente-que-retara",
+      "image": "https://carburando.com.ar/covers/22/madrid-suena-con-la-formula-1-un-circuito-tecnico-y-exigente-23018.webp",
+      "body": "La capital española avanza en su proyecto para tener un Gran Premio propio. El trazado promete características únicas que combinan exigencia técnica, seguridad y espectáculo, en línea con el reglamento actual de la categoría.\n\nMadrid ya tiene sobre la mesa el diseño de lo que podría ser su primer circuito de Fórmula 1. Según los responsables del proyecto, el trazado se destaca por rasgos únicos que lo convertirán en un desafío real para los pilotos: un mix de sectores técnicos, zonas de alta velocidad y una configuración que prioriza la exigencia sobre el puro espectáculo.\n\nDesde el punto de vista técnico, el circuito combina sectores estrechos y revirados con rectas lo suficientemente largas como para permitir maniobras de sobrepaso. La ingeniería del diseño busca aprovechar la topografía existente de la zona elegida, incorporando cambios de elevación que agregan una capa extra de complejidad. Esto no solo obliga a los pilotos a ser precisos en la frenada y la trazada, sino que también pone a prueba las capacidades aerodinámicas de los autos actuales.\n\nEl reglamento técnico vigente de la Fórmula 1, con sus autos de efecto suelo y alerones simplificados, favorece circuitos que premien la eficiencia aerodinámica y la tracción. En ese sentido, el proyecto madrileño parece alinearse bien: se espera que los monoplazas generen mucho downforce en las curvas lentas mientras mantienen velocidad en las rápidas. El DRS tendrá puntos estratégicos, probablemente en las dos rectas principales, para facilitar el espectáculo sin comprometer la integridad del desafío técnico.\n\nUno de los puntos más interesantes es la integración urbana. A diferencia de circuitos permanentes como Silverstone o Spa, este trazado combinará sectores de calle con zonas especialmente construidas. Eso genera ",
+      "language": "es",
+      "publishedAt": "2026-09-11T14:40:24.000Z",
+      "addedAt": "2026-12-27T14:51:30.681Z",
+      "category": "general",
+      "tag": "F1"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-27T07:48:54.228Z",
+      "createdAt": "2026-12-27T14:51:40.083Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-sorpresa-el-piloto-de-alpine-que-eligio-correr-en-indycar-antes-que-ser-suplente-de-cola",
@@ -2761,21 +2761,6 @@
           "tag": "Franco"
         },
         {
-          "id": "www-tycsports-com-automovilismo-en-que-consiste-la-prohibicion-de-la-f1-por-la-que-alpine-no-puede-trabajar-en-el-auto-d",
-          "title": "En qué consiste la prohibición de la F1 por la que Alpine no puede trabajar en el auto de Colapinto",
-          "summary": "De manera obligatoria, las diferentes escuderías no pueden realizar determinados trabajos en sus autos: cuáles son y qué está permitido.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/en-que-consiste-la-prohibicion-de-la-f1-por-la-que-alpine-no-puede-trabajar-en-el-auto-de-colapinto-id776427.html",
-          "image": "https://media.tycsports.com/files/2026/11/11/1004351/alpine_1440x810.webp?v=1",
-          "body": "De manera obligatoria, las diferentes escuderías no pueden realizar determinados trabajos en sus autos: cuáles son y qué está permitido.\n\nAgregar a TyC Sports como fuente preferida en Google Alpine terminó sexto en el Campeonato de Constructores 2026. (@AlpineF1Team) Así como Franco Colapinto disfruta de unos días de descanso en Argentina a la espera de comenzar la preparación para la temporada 2027 de la Fórmula 1, Alpine también puso en pausa los trabajos hasta el año que viene.\n\nLa escudería francesa, al igual que las otras 10 que tiene la parrilla de la F1, ya entró en el período de prohibición impuesto por la Federación Internacional del Automóvil (FIA) en el que no puede realizar trabajos en la evolución de los autos.\n\n¿De cuántos días consiste esta pausa? La interrupción comenzó el pasado 24 de diciembre y la actividad recién se podrá reanudar el próximo 2 de enero . La medida, según explica Carburando , está contemplada en el artículo F3.1.1 del reglamento.\n\nDe esta manera, Alpine no podrá realizar pruebas aerodinámicas en los autos de Colapinto y Pierre Gasly, como tampoco fabricar componentes ni avanzar en el ensamblaje de su nuevo monoplaza. La prohibición, además, alcanza a los proveedores externos, por lo que no pueden delegar estas tareas a otras empresas.",
-          "language": "es",
-          "publishedAt": "2026-12-26T22:01:32.000Z",
-          "addedAt": "2026-12-26T22:14:35.539Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-lucas-benamo-f1-carrera-coach-deportivo-id776325-html",
           "title": "Franco Colapinto no olvida: \"Llegué a ser unos de los pilotos de la F1 gracias a vos\"",
           "summary": "El pilarense le dedicó un emotivo mensaje a Lucas Benamo, ex piloto y coach del argentino: \"Estuviste en cada uno de ellos cuando quedan pocos ahí\".",
@@ -2787,6 +2772,21 @@
           "language": "es",
           "publishedAt": "2026-12-24T19:43:40.000Z",
           "addedAt": "2026-12-24T20:34:30.193Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-en-que-consiste-la-prohibicion-de-la-f1-por-la-que-alpine-no-puede-trabajar-en-el-auto-d",
+          "title": "En qué consiste la prohibición de la F1 por la que Alpine no puede trabajar en el auto de Colapinto",
+          "summary": "De manera obligatoria, las diferentes escuderías no pueden realizar determinados trabajos en sus autos: cuáles son y qué está permitido.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/en-que-consiste-la-prohibicion-de-la-f1-por-la-que-alpine-no-puede-trabajar-en-el-auto-de-colapinto-id776427.html",
+          "image": "https://media.tycsports.com/files/2026/11/11/1004351/alpine_1440x810.webp?v=1",
+          "body": "De manera obligatoria, las diferentes escuderías no pueden realizar determinados trabajos en sus autos: cuáles son y qué está permitido.\n\nAgregar a TyC Sports como fuente preferida en Google Alpine terminó sexto en el Campeonato de Constructores 2026. (@AlpineF1Team) Así como Franco Colapinto disfruta de unos días de descanso en Argentina a la espera de comenzar la preparación para la temporada 2027 de la Fórmula 1, Alpine también puso en pausa los trabajos hasta el año que viene.\n\nLa escudería francesa, al igual que las otras 10 que tiene la parrilla de la F1, ya entró en el período de prohibición impuesto por la Federación Internacional del Automóvil (FIA) en el que no puede realizar trabajos en la evolución de los autos.\n\n¿De cuántos días consiste esta pausa? La interrupción comenzó el pasado 24 de diciembre y la actividad recién se podrá reanudar el próximo 2 de enero . La medida, según explica Carburando , está contemplada en el artículo F3.1.1 del reglamento.\n\nDe esta manera, Alpine no podrá realizar pruebas aerodinámicas en los autos de Colapinto y Pierre Gasly, como tampoco fabricar componentes ni avanzar en el ensamblaje de su nuevo monoplaza. La prohibición, además, alcanza a los proveedores externos, por lo que no pueden delegar estas tareas a otras empresas.",
+          "language": "es",
+          "publishedAt": "2026-12-26T22:01:32.000Z",
+          "addedAt": "2026-12-26T22:14:35.539Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3019,7 +3019,7 @@
     },
     {
       "page": 2,
-      "createdAt": "2026-12-27T07:48:54.228Z",
+      "createdAt": "2026-12-27T14:51:40.083Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-leandro-paredes-no-dudo-definir-franco-colapinto-tras-verlo-la-bombonera-como-futbolista",
@@ -3295,8 +3295,23 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-27T07:48:54.228Z",
+      "createdAt": "2026-12-27T14:51:40.083Z",
       "items": [
+        {
+          "id": "campeones-com-ar-piloto-de-motogp-fue-denunciado-por-provocar-un-choque-contra-media-docena-de-vehiculos",
+          "title": "Piloto de MotoGP fue denunciado por provocar un choque contra media docena de vehículos",
+          "summary": "El brasileño Diogo Moreira protagonizó el incidente vial en las horas previas a la Nochebuena en España, siendo demorado al test de alcoholemia.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/piloto-de-motogp-fue-denunciado-por-provocar-un-choque-contra-media-docena-de-vehiculos/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261227-MotoGP-Moreiro-Pro-Honda-LCR.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-27T14:40:52.000Z",
+          "addedAt": "2026-12-27T14:51:31.215Z",
+          "category": "general",
+          "tag": "Previa"
+        },
         {
           "id": "campeones-com-ar-gianini-completo-una-temporada-con-avatares-en-turismo-carretera",
           "title": "Gianini completó una temporada con avatares en Turismo Carretera",
@@ -3326,21 +3341,6 @@
           "addedAt": "2026-12-25T20:43:18.608Z",
           "category": "general",
           "tag": "Reglamento"
-        },
-        {
-          "id": "campeones-com-ar-la-inusual-alternancia-de-equipos-campeones-en-el-turismo-carretera",
-          "title": "La inusual alternancia de equipos campeones en el Turismo Carretera",
-          "summary": "En las últimas 8 temporadas del TC, hubo 4 pilotos que lograron el título pero entre las escuadras curiosamente no hubo ninguna que repitiera. Incluso, hubo quienes cambiaron de taller durante el año en el que se consagraron.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/la-inusual-alternancia-de-equipos-campeones-en-el-turismo-carretera/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Santero-Boxes-TC-2026.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-26T20:47:04.000Z",
-          "addedAt": "2026-12-26T22:14:36.398Z",
-          "category": "general",
-          "tag": "F1"
         },
         {
           "id": "www-tycsports-com-automovilismo-luto-en-el-automovilismo-muerto-a-expiloto-tc-pista-ricardo-degoumois-id776191-html",
@@ -3448,6 +3448,21 @@
           "tag": "Carrera"
         },
         {
+          "id": "campeones-com-ar-la-inusual-alternancia-de-equipos-campeones-en-el-turismo-carretera",
+          "title": "La inusual alternancia de equipos campeones en el Turismo Carretera",
+          "summary": "En las últimas 8 temporadas del TC, hubo 4 pilotos que lograron el título pero entre las escuadras curiosamente no hubo ninguna que repitiera. Incluso, hubo quienes cambiaron de taller durante el año en el que se consagraron.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/la-inusual-alternancia-de-equipos-campeones-en-el-turismo-carretera/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Santero-Boxes-TC-2026.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-26T20:47:04.000Z",
+          "addedAt": "2026-12-26T22:14:36.398Z",
+          "category": "general",
+          "tag": "F1"
+        },
+        {
           "id": "campeones-com-ar-el-elantra-n-de-hyundai-se-lleva-la-distincion-al-auto-del-ano-en-el-tcr",
           "title": "El Elantra N de Hyundai se lleva la distinción al auto del año en el TCR",
           "summary": "Con seis títulos y 72 victorias en 17 campeonatos bajo este reglamento, el modelo surcoreano recibió el galardón por primera vez.",
@@ -3551,7 +3566,13 @@
           "addedAt": "2026-11-22T17:03:17.168Z",
           "category": "general",
           "tag": "Carrera"
-        },
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "createdAt": "2026-12-27T14:51:40.083Z",
+      "items": [
         {
           "id": "campeones-com-ar-facundo-chapur-con-motorista-confirmado-para-el-mustang-de-tc",
           "title": "Facundo Chapur, con motorista confirmado para el Mustang de TC",
@@ -3566,13 +3587,7 @@
           "addedAt": "2026-12-18T15:42:08.634Z",
           "category": "general",
           "tag": "F1"
-        }
-      ]
-    },
-    {
-      "page": 4,
-      "createdAt": "2026-12-27T07:48:54.228Z",
-      "items": [
+        },
         {
           "id": "campeones-com-ar-avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras",
           "title": "Avanzan las unificaciones de TC Pick Up y TC Mouras",
@@ -3647,21 +3662,6 @@
           "addedAt": "2026-10-31T19:54:12.154Z",
           "category": "general",
           "tag": "Carrera"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-era-una-sensacion-de-la-f1-pero-murio-tragicamente-durante-un-gran-premio-como-vaticino-",
-          "title": "Era una sensación de la F1, pero murió trágicamente durante un Gran Premio como vaticinó una vidente",
-          "summary": "Fran&ccedil;ois Cevert fue uno de los nombres más importantes de la Máxima en su época, brilló en Tyrell pero murió en 1973 en un accidente durante un entrenamiento.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/era-una-sensacion-de-la-f1-pero-murio-tragicamente-durante-un-gran-premio-como-vaticino-una-vidente--id768687.html",
-          "image": "https://media.tycsports.com/files/2026/10/26/999939/cevert_862x485.webp",
-          "body": "François Cevert fue uno de los nombres más importantes de la Máxima en su época, brilló en Tyrell pero murió en 1973 en un accidente durante un entrenamiento.\n\nMcCarthy/Express/Hulton Archive/Getty Images) + Seguinos en Un día, una mujer francesa que estaba casada visitó a una vidente, quien le dijo que conocería a un hombre de ojos azules en el mar, que se dedicaría al automovilismo, que el éxito se interpondría en la relación y que no llegaría a cumplir los 30 . Esa mujer era Anne \"Nanou\" Van Malderen, que en 1964 se topó con François Cevert , cuya vida estaría marcada por cada una de las cosas que anticipó la futuróloga.\n\nCevert fue uno de los grandes nombres de la Fórmula 1 en su época . El piloto francés deslumbraba por su velocidad, su estilo al volante y su personalidad, características que lo habían convertido en una de las figuras con mayor proyección de la categoría. Sin embargo, su prometedora trayectoria terminó de manera abrupta en 1973, durante un fin de semana que quedó grabado en la historia del automovilismo .\n\nNacido el 25 de febrero de 1944 en París, el corredor \"con los ojos más lindos de la F1\" llevaba el apellido materno porque su padre, Charles Goldenberg, era un judío que había escapado de Rusia en la Segunda Guerra Mundial. Cevert encontró su oportunidad en la máxima categoría de la mano de Tyrrell. Su llegada al equipo le permitió compartir estructura con Jackie Stewart, tricampeón mundial y una de las grandes referencias de aquella época . Con el respaldo del escocés, se consolidó como uno de los talentos más destacados de su generación.\n\nEl francés, que se volvió una figura de los paparazzi por su romance con Brigitte Bardot, consiguió su primera y única victoria en la Fórmula 1 en el Gran Premio de Estados Unidos de 1971, disputado en Watkin",
-          "language": "es",
-          "publishedAt": "2026-10-27T14:13:29.000Z",
-          "addedAt": "2026-10-27T14:45:19.524Z",
-          "category": "general",
-          "tag": "Estrategia"
         },
         {
           "id": "www-tycsports-com-automovilismo-mattia-colnaghi-el-europibe-que-sigue-los-pasos-de-franco-colapinto-en-2027-quiero-ser-c",
@@ -3847,7 +3847,7 @@
     },
     {
       "page": 5,
-      "createdAt": "2026-12-27T07:48:54.228Z",
+      "createdAt": "2026-12-27T14:51:40.083Z",
       "items": [
         {
           "id": "campeones-com-ar-franco-colapinto-intentara-cerrar-la-temporada-de-f1-sumando-en-el-gp-de-abu-dhabi",
@@ -3925,21 +3925,6 @@
           "tag": "Franco"
         },
         {
-          "id": "campeones-com-ar-bautista-panetta-y-joaquin-gorlero-pizarro-competiran-en-estados-unidos",
-          "title": "Bautista Panetta y Joaquín Gorlero Pizarro competirán en Estados Unidos",
-          "summary": "Ambos pilotos argentinos fueron convocados por el equipo Lupo Kart para correr a mediados de enero Skusa Winter Series, que se llevará a cabo en Orlando, Florida.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/bautista-panetta-y-joaquin-gorlero-pizarro-competiran-en-estados-unidos/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_945398071_18098139500660967_2031430270200365809_n.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-26T13:45:56.000Z",
-          "addedAt": "2026-12-26T18:26:50.425Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
           "id": "campeones-com-ar-formula-1-cuando-la-realidad-desmiente-a-la-estadistica",
           "title": "Fórmula 1: Cuando la realidad desmiente a la estadística",
           "summary": "Al analizar y evaluar la temporada que Franco Colapinto hizo en Fórmula 1, se destaca su performance en comparación con Pierre Gasly, su precisión para largar y la gestión sobre el Alpine A526, aunque hay ciertos intereses en denostar esto y relegarlo en el ranking anual.",
@@ -3951,21 +3936,6 @@
           "language": "es",
           "publishedAt": "2026-12-25T00:10:51.000Z",
           "addedAt": "2026-12-24T14:58:22.973Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-franco-colapinto-manejo-un-tc-en-san-nicolas",
-          "title": "VIDEO: Franco Colapinto manejó un TC en San Nicolás | Campeones",
-          "summary": "En el marco del \"Sponsor Day\" de su amigo Gabriel Gandulia, el piloto de Fórmula 1 estuvo al volante del Ford Mustang y se divirtió en el \"Juan María Traverso\".",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/franco-colapinto-manejo-un-tc-en-san-nicolas/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_966321444_18676989871048190_5384519466905066987_n-e1798121466392.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-24T14:14:29.000Z",
-          "addedAt": "2026-12-24T14:58:22.504Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -4045,6 +4015,21 @@
           "tag": "Franco"
         },
         {
+          "id": "campeones-com-ar-franco-colapinto-manejo-un-tc-en-san-nicolas",
+          "title": "VIDEO: Franco Colapinto manejó un TC en San Nicolás | Campeones",
+          "summary": "En el marco del \"Sponsor Day\" de su amigo Gabriel Gandulia, el piloto de Fórmula 1 estuvo al volante del Ford Mustang y se divirtió en el \"Juan María Traverso\".",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/franco-colapinto-manejo-un-tc-en-san-nicolas/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_966321444_18676989871048190_5384519466905066987_n-e1798121466392.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-24T14:14:29.000Z",
+          "addedAt": "2026-12-24T14:58:22.504Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
           "id": "campeones-com-ar-colapinto-ganador-del-olimpia-de-plata-y-fangio-distinguido-con-el-olimpia-infinito",
           "title": "Colapinto, ganador del Olimpia de Plata y Fangio distinguido con el Olimpia Infinito",
           "summary": "El pilarense, que este año completó su primera temporada completa dentro de la Fórmula 1 siendo 12°, se quedó con la presea. Por su parte, el quíntuple recibió la distinción en la nueva terna.",
@@ -4088,6 +4073,21 @@
           "addedAt": "2026-12-19T14:42:18.611Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-bautista-panetta-y-joaquin-gorlero-pizarro-competiran-en-estados-unidos",
+          "title": "Bautista Panetta y Joaquín Gorlero Pizarro competirán en Estados Unidos",
+          "summary": "Ambos pilotos argentinos fueron convocados por el equipo Lupo Kart para correr a mediados de enero Skusa Winter Series, que se llevará a cabo en Orlando, Florida.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/bautista-panetta-y-joaquin-gorlero-pizarro-competiran-en-estados-unidos/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_945398071_18098139500660967_2031430270200365809_n.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-26T13:45:56.000Z",
+          "addedAt": "2026-12-26T18:26:50.425Z",
+          "category": "argentino",
+          "tag": "Argentino"
         },
         {
           "id": "campeones-com-ar-mas-de-medio-millon-de-personas-siguio-al-automovilismo-argentino-en-2026",
