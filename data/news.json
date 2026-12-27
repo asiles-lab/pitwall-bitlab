@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T19:37:42.199Z",
-  "checkedAt": "2026-12-27T19:37:42.199Z",
+  "updatedAt": "2026-12-27T23:17:19.488Z",
+  "checkedAt": "2026-12-27T23:17:19.488Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,36 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-ebarlin-se-ilusiona-con-su-nuevo-proyecto-en-el-tc",
-      "title": "Ebarlín se ilusiona con su nuevo proyecto en el TC",
-      "summary": "El piloto de Benito Juárez protagoniza apenas su segundo cambio de equipo desde que llegó al Turismo Carretera en 2016: correrá con un Chevrolet Camaro en el Hnos. Álvarez Motor Sports, con el que planea probar antes de la 1ª fecha.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/ebarlin-se-ilusiona-con-su-nuevo-proyecto-en-el-tc/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Ebarlin-TC-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-27T15:21:54.000Z",
-      "addedAt": "2026-12-27T19:37:44.917Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-el-balance-de-tobias-martinez-que-en-2026-celebro-sus-triunfos-en-tc-y-tc-pick-up",
-      "title": "El balance de Tobías Martínez: en 2026 celebró sus triunfos en TC y TC Pick Up",
-      "summary": "Con el respaldo de RUS Med Team, el sanjuanino tuvo resultados victoriosos en ambas categorías y proyecta un 2027 con el objetivo de repetirlos.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/el-balance-de-tobias-martinez-que-en-2026-celebro-sus-triunfos-en-tc-y-tc-pick-up/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261227-TC-Tobias-Martinez.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-27T17:53:16.000Z",
-      "addedAt": "2026-12-27T19:37:45.365Z",
-      "category": "general",
-      "tag": "F1"
-    },
     {
       "id": "www-tycsports-com-automovilismo-corrio-una-sola-carrera-en-la-f1-y-le-arruino-la-temporada-perfecta-a-senna-y-mclaren-id",
       "title": "Corrió una sola carrera en la F1 y le arruinó la temporada perfecta a Senna y McLaren",
@@ -2738,12 +2708,42 @@
       "addedAt": "2026-12-27T07:48:52.763Z",
       "category": "general",
       "tag": "Carrera"
+    },
+    {
+      "id": "carburando-com-ar-blog-formula-1-confirma-fecha-para-el-gp-de-mexico-2027-y-un-calendario-de-24",
+      "title": "Fórmula 1 confirma fecha para el GP de México 2027 y un calendario de 24 carreras",
+      "summary": "La categoría reveló el calendario 2027 con el Gran Premio de México en su lugar habitual de octubre. Analizamos cómo se estructura un año récord de 24…",
+      "source": "Carburando",
+      "sourceLabel": "Carburando",
+      "url": "https://carburando.com.ar/blog/formula-1-confirma-fecha-para-el-gp-de-mexico-2027-y-un-calendario-de-24",
+      "image": "https://carburando.com.ar/covers/22/formula-1-confirma-fecha-para-el-gp-de-mexico-2027-y-un-cale-24882.webp",
+      "body": "La categoría reveló el calendario 2027 con el Gran Premio de México en su lugar habitual de octubre. Analizamos cómo se estructura un año récord de 24 fechas y qué significa para el equilibrio técnico y logístico.\n\nLa Fórmula 1 oficializó el calendario para la temporada 2027, que alcanzará un récord de 24 Grandes Premios. Entre las confirmaciones más esperadas por el público latinoamericano está la fecha del Gran Premio de México, que mantendrá su tradicional ubicación en el mes de octubre.\n\nEste anuncio llega en un momento en que la categoría busca equilibrar el crecimiento global con la sostenibilidad y la exigencia física sobre pilotos, equipos y logística. Un calendario de semejante extensión no es solo una lista de fechas: es un desafío de ingeniería y estrategia que impacta directamente en el desarrollo de los autos y en cómo se preparan las escuderías.\n\nEl Autódromo Hermanos Rodríguez volverá a recibir a la categoría en la segunda mitad de la temporada, manteniendo el esquema que ha funcionado bien en los últimos años. Ubicado después de las carreras asiáticas y antes del cierre en América y Oriente Medio, México sirve como puente natural entre continentes y permite optimizar los traslados transatlánticos.\n\nDesde el punto de vista técnico, el circuito mexicano es uno de los más exigentes en cuanto a altitud. Los 2.240 metros sobre el nivel del mar reducen la densidad del aire, lo que afecta de manera directa el rendimiento aerodinámico y la refrigeración de los motores. Los equipos deben preparar paquetes específicos de alas, difusores y radiadores para compensar la pérdida de carga y la menor eficiencia de los turbo. Esa adaptación es uno de los laboratorios más interesantes que luego se traduce, aunque diluido, en los autos de calle que se venden en mercados co",
+      "language": "es",
+      "publishedAt": "2026-09-25T21:30:58.000Z",
+      "addedAt": "2026-12-27T23:17:20.589Z",
+      "category": "general",
+      "tag": "Carrera"
+    },
+    {
+      "id": "carburando-com-ar-blog-madrid-suena-con-la-formula-1-un-circuito-tecnico-y-exigente-que-retara",
+      "title": "Madrid sueña con la Fórmula 1: un circuito técnico y exigente que retará a los pilotos",
+      "summary": "La capital española avanza en su proyecto para tener un Gran Premio propio. El trazado promete características únicas que combinan exigencia técnica…",
+      "source": "Carburando",
+      "sourceLabel": "Carburando",
+      "url": "https://carburando.com.ar/blog/madrid-suena-con-la-formula-1-un-circuito-tecnico-y-exigente-que-retara",
+      "image": "https://carburando.com.ar/covers/22/madrid-suena-con-la-formula-1-un-circuito-tecnico-y-exigente-23018.webp",
+      "body": "La capital española avanza en su proyecto para tener un Gran Premio propio. El trazado promete características únicas que combinan exigencia técnica, seguridad y espectáculo, en línea con el reglamento actual de la categoría.\n\nMadrid ya tiene sobre la mesa el diseño de lo que podría ser su primer circuito de Fórmula 1. Según los responsables del proyecto, el trazado se destaca por rasgos únicos que lo convertirán en un desafío real para los pilotos: un mix de sectores técnicos, zonas de alta velocidad y una configuración que prioriza la exigencia sobre el puro espectáculo.\n\nDesde el punto de vista técnico, el circuito combina sectores estrechos y revirados con rectas lo suficientemente largas como para permitir maniobras de sobrepaso. La ingeniería del diseño busca aprovechar la topografía existente de la zona elegida, incorporando cambios de elevación que agregan una capa extra de complejidad. Esto no solo obliga a los pilotos a ser precisos en la frenada y la trazada, sino que también pone a prueba las capacidades aerodinámicas de los autos actuales.\n\nEl reglamento técnico vigente de la Fórmula 1, con sus autos de efecto suelo y alerones simplificados, favorece circuitos que premien la eficiencia aerodinámica y la tracción. En ese sentido, el proyecto madrileño parece alinearse bien: se espera que los monoplazas generen mucho downforce en las curvas lentas mientras mantienen velocidad en las rápidas. El DRS tendrá puntos estratégicos, probablemente en las dos rectas principales, para facilitar el espectáculo sin comprometer la integridad del desafío técnico.\n\nUno de los puntos más interesantes es la integración urbana. A diferencia de circuitos permanentes como Silverstone o Spa, este trazado combinará sectores de calle con zonas especialmente construidas. Eso genera ",
+      "language": "es",
+      "publishedAt": "2026-09-11T14:40:24.000Z",
+      "addedAt": "2026-12-27T23:17:20.424Z",
+      "category": "general",
+      "tag": "F1"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-27T19:37:59.024Z",
+      "createdAt": "2026-12-27T23:17:31.398Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-sorpresa-el-piloto-de-alpine-que-eligio-correr-en-indycar-antes-que-ser-suplente-de-cola",
@@ -2772,21 +2772,6 @@
           "language": "es",
           "publishedAt": "2026-12-24T19:43:40.000Z",
           "addedAt": "2026-12-24T20:34:30.193Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-en-que-consiste-la-prohibicion-de-la-f1-por-la-que-alpine-no-puede-trabajar-en-el-auto-d",
-          "title": "En qué consiste la prohibición de la F1 por la que Alpine no puede trabajar en el auto de Colapinto",
-          "summary": "De manera obligatoria, las diferentes escuderías no pueden realizar determinados trabajos en sus autos: cuáles son y qué está permitido.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/en-que-consiste-la-prohibicion-de-la-f1-por-la-que-alpine-no-puede-trabajar-en-el-auto-de-colapinto-id776427.html",
-          "image": "https://media.tycsports.com/files/2026/11/11/1004351/alpine_1440x810.webp?v=1",
-          "body": "De manera obligatoria, las diferentes escuderías no pueden realizar determinados trabajos en sus autos: cuáles son y qué está permitido.\n\nAgregar a TyC Sports como fuente preferida en Google Alpine terminó sexto en el Campeonato de Constructores 2026. (@AlpineF1Team) Así como Franco Colapinto disfruta de unos días de descanso en Argentina a la espera de comenzar la preparación para la temporada 2027 de la Fórmula 1, Alpine también puso en pausa los trabajos hasta el año que viene.\n\nLa escudería francesa, al igual que las otras 10 que tiene la parrilla de la F1, ya entró en el período de prohibición impuesto por la Federación Internacional del Automóvil (FIA) en el que no puede realizar trabajos en la evolución de los autos.\n\n¿De cuántos días consiste esta pausa? La interrupción comenzó el pasado 24 de diciembre y la actividad recién se podrá reanudar el próximo 2 de enero . La medida, según explica Carburando , está contemplada en el artículo F3.1.1 del reglamento.\n\nDe esta manera, Alpine no podrá realizar pruebas aerodinámicas en los autos de Colapinto y Pierre Gasly, como tampoco fabricar componentes ni avanzar en el ensamblaje de su nuevo monoplaza. La prohibición, además, alcanza a los proveedores externos, por lo que no pueden delegar estas tareas a otras empresas.",
-          "language": "es",
-          "publishedAt": "2026-12-26T22:01:32.000Z",
-          "addedAt": "2026-12-26T22:14:35.539Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2821,32 +2806,17 @@
           "tag": "Franco"
         },
         {
-          "id": "campeones-com-ar-franco-colapinto-tiene-su-mural-solidario-en-san-andres-de-giles",
-          "title": "Inauguran un mural solidario en homenaje a Colapinto en San Andrés de Giles",
-          "summary": "La inauguración contó con espectáculos artísticos en vivo, exposiciones y más funciones a beneficio del merendero \"Pies Descalzos\" del barrio El Esfuerzo.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/franco-colapinto-tiene-su-mural-solidario-en-san-andres-de-giles/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/MURAL-COLAPINTO-GILES.png",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-27T16:51:32.000Z",
-          "addedAt": "2026-12-27T19:37:44.922Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-fia-f1-2027-numeros-equipos-pilotos-colapinto-antonelli-campeon-id776328-html",
-          "title": "Qué número usará cada piloto de la F1 en 2027: por qué Antonelli rechazó el 1 y qué cambió en Alpine",
-          "summary": "El campeón mantendrá el 12 en el Mercedes, Colapinto sigue con el 43 y un par de pilotos modificarán el de este 2026.",
+          "id": "www-tycsports-com-automovilismo-en-que-consiste-la-prohibicion-de-la-f1-por-la-que-alpine-no-puede-trabajar-en-el-auto-d",
+          "title": "En qué consiste la prohibición de la F1 por la que Alpine no puede trabajar en el auto de Colapinto",
+          "summary": "De manera obligatoria, las diferentes escuderías no pueden realizar determinados trabajos en sus autos: cuáles son y qué está permitido.",
           "source": "TyC Sports",
           "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/fia-f1-2027-numeros-equipos-pilotos-colapinto-antonelli-campeon-id776328.html",
-          "image": "https://media.tycsports.com/files/2026/10/30/1001314/kimi-antonelli-kym-illmangetty-images_1440x810.webp",
-          "body": "El campeón mantendrá el 12 en el Mercedes, Colapinto sigue con el 43 y un par de pilotos modificarán el de este 2026.\n\nAgregar a TyC Sports como fuente preferida en Google Kimi Antonelli rechazó el 1 tras ser campeón en la F1 (Kym Illman/Getty Images) La FIA confirmó la inscripción de los 11 equipos que formarán parte de la próxima temporada de la Fórmula 1 -los mismos que este año- y junto a ello el número que utilizará cada piloto. El argentino Franco Colapinto mantendrá en el Alpine el 43 que tiene su origen en una situación familiar.\n\nUna de las situaciones más destacadas es la decisión que tomó el piloto italiano Kimi Antonelli, quien después de consagrarse campeón optó por rechazar llevar el número 1 en su Mercedes.\n\nEl motivo por el que Antonelli mantendrá el 12 y no utilizará el 1 tiene que ver con la superstición: \"Cada vez que lo he utilizado en alguna categoría, la siguiente prueba fue un desastre, por lo que seguiré con el que tengo\".\n\nLa última vez que la F1 no tuvo el N°1 en su parrilla fue en la temporada 2021 y se debió a que el inglés Lewis Hamilton, campeón en 2020 también con Mercedes, decidió mantener el 44 en su auto.",
+          "url": "https://www.tycsports.com/automovilismo/en-que-consiste-la-prohibicion-de-la-f1-por-la-que-alpine-no-puede-trabajar-en-el-auto-de-colapinto-id776427.html",
+          "image": "https://media.tycsports.com/files/2026/11/11/1004351/alpine_1440x810.webp?v=1",
+          "body": "De manera obligatoria, las diferentes escuderías no pueden realizar determinados trabajos en sus autos: cuáles son y qué está permitido.\n\nAgregar a TyC Sports como fuente preferida en Google Alpine terminó sexto en el Campeonato de Constructores 2026. (@AlpineF1Team) Así como Franco Colapinto disfruta de unos días de descanso en Argentina a la espera de comenzar la preparación para la temporada 2027 de la Fórmula 1, Alpine también puso en pausa los trabajos hasta el año que viene.\n\nLa escudería francesa, al igual que las otras 10 que tiene la parrilla de la F1, ya entró en el período de prohibición impuesto por la Federación Internacional del Automóvil (FIA) en el que no puede realizar trabajos en la evolución de los autos.\n\n¿De cuántos días consiste esta pausa? La interrupción comenzó el pasado 24 de diciembre y la actividad recién se podrá reanudar el próximo 2 de enero . La medida, según explica Carburando , está contemplada en el artículo F3.1.1 del reglamento.\n\nDe esta manera, Alpine no podrá realizar pruebas aerodinámicas en los autos de Colapinto y Pierre Gasly, como tampoco fabricar componentes ni avanzar en el ensamblaje de su nuevo monoplaza. La prohibición, además, alcanza a los proveedores externos, por lo que no pueden delegar estas tareas a otras empresas.",
           "language": "es",
-          "publishedAt": "2026-12-24T20:51:58.000Z",
-          "addedAt": "2026-12-25T00:50:16.079Z",
+          "publishedAt": "2026-12-26T22:01:32.000Z",
+          "addedAt": "2026-12-26T22:14:35.539Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3001,26 +2971,35 @@
           "tag": "Franco"
         },
         {
-          "id": "campeones-com-ar-el-reglamento-del-tc-bajo-la-lupa-de-guillermo-cruzzetti",
-          "title": "El reglamento del TC, bajo la lupa de Guillermo Cruzzetti",
-          "summary": "El ingeniero del Canning Motorsports ponderó el trabajo del equipo y de Agustín Canapino en un contexto donde Chevrolet es “el auto al que más le cuesta” y en el que “las nuevas marcas entraron con un reglamento bastante generoso”.",
+          "id": "www-tycsports-com-automovilismo-fia-f1-2027-numeros-equipos-pilotos-colapinto-antonelli-campeon-id776328-html",
+          "title": "Qué número usará cada piloto de la F1 en 2027: por qué Antonelli rechazó el 1 y qué cambió en Alpine",
+          "summary": "El campeón mantendrá el 12 en el Mercedes, Colapinto sigue con el 43 y un par de pilotos modificarán el de este 2026.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/fia-f1-2027-numeros-equipos-pilotos-colapinto-antonelli-campeon-id776328.html",
+          "image": "https://media.tycsports.com/files/2026/10/30/1001314/kimi-antonelli-kym-illmangetty-images_1440x810.webp",
+          "body": "El campeón mantendrá el 12 en el Mercedes, Colapinto sigue con el 43 y un par de pilotos modificarán el de este 2026.\n\nAgregar a TyC Sports como fuente preferida en Google Kimi Antonelli rechazó el 1 tras ser campeón en la F1 (Kym Illman/Getty Images) La FIA confirmó la inscripción de los 11 equipos que formarán parte de la próxima temporada de la Fórmula 1 -los mismos que este año- y junto a ello el número que utilizará cada piloto. El argentino Franco Colapinto mantendrá en el Alpine el 43 que tiene su origen en una situación familiar.\n\nUna de las situaciones más destacadas es la decisión que tomó el piloto italiano Kimi Antonelli, quien después de consagrarse campeón optó por rechazar llevar el número 1 en su Mercedes.\n\nEl motivo por el que Antonelli mantendrá el 12 y no utilizará el 1 tiene que ver con la superstición: \"Cada vez que lo he utilizado en alguna categoría, la siguiente prueba fue un desastre, por lo que seguiré con el que tengo\".\n\nLa última vez que la F1 no tuvo el N°1 en su parrilla fue en la temporada 2021 y se debió a que el inglés Lewis Hamilton, campeón en 2020 también con Mercedes, decidió mantener el 44 en su auto.",
+          "language": "es",
+          "publishedAt": "2026-12-24T20:51:58.000Z",
+          "addedAt": "2026-12-25T00:50:16.079Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-franco-colapinto-tiene-su-mural-solidario-en-san-andres-de-giles",
+          "title": "Inauguran un mural solidario en homenaje a Colapinto en San Andrés de Giles",
+          "summary": "La inauguración contó con espectáculos artísticos en vivo, exposiciones y más funciones a beneficio del merendero \"Pies Descalzos\" del barrio El Esfuerzo.",
           "source": "Campeones",
           "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/el-reglamento-del-tc-bajo-la-lupa-de-guillermo-cruzzetti/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Cruzzetti-TN-2026.png",
+          "url": "https://campeones.com.ar/franco-colapinto-tiene-su-mural-solidario-en-san-andres-de-giles/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/MURAL-COLAPINTO-GILES.png",
           "body": "",
           "language": "es",
-          "publishedAt": "2026-12-27T17:52:35.000Z",
-          "addedAt": "2026-12-27T19:37:45.763Z",
+          "publishedAt": "2026-12-27T16:51:32.000Z",
+          "addedAt": "2026-12-27T19:37:44.922Z",
           "category": "argentino",
-          "tag": "Argentino"
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "createdAt": "2026-12-27T19:37:59.024Z",
-      "items": [
+          "tag": "Franco"
+        },
         {
           "id": "www-tycsports-com-automovilismo-colapinto-acompano-a-probar-a-un-piloto-amigo-que-debutara-en-el-tc-con-el-43-en-el-auto",
           "title": "Colapinto acompañó a probar a un piloto amigo que debutará en el TC con el 43 en el auto",
@@ -3035,7 +3014,13 @@
           "addedAt": "2026-12-23T07:30:03.375Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "createdAt": "2026-12-27T23:17:31.398Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-leandro-paredes-no-dudo-definir-franco-colapinto-tras-verlo-la-bombonera-como-futbolista",
           "title": "Leandro Paredes no dudó al definir a Franco Colapinto tras verlo en La Bombonera: \"Como futbolista es un...\"",
@@ -3155,6 +3140,21 @@
           "addedAt": "2026-11-26T14:30:18.741Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-el-reglamento-del-tc-bajo-la-lupa-de-guillermo-cruzzetti",
+          "title": "El reglamento del TC, bajo la lupa de Guillermo Cruzzetti",
+          "summary": "El ingeniero del Canning Motorsports ponderó el trabajo del equipo y de Agustín Canapino en un contexto donde Chevrolet es “el auto al que más le cuesta” y en el que “las nuevas marcas entraron con un reglamento bastante generoso”.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/el-reglamento-del-tc-bajo-la-lupa-de-guillermo-cruzzetti/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Cruzzetti-TN-2026.png",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-27T17:52:35.000Z",
+          "addedAt": "2026-12-27T19:37:45.763Z",
+          "category": "argentino",
+          "tag": "Argentino"
         },
         {
           "id": "www-tycsports-com-automovilismo-nicolas-varrone-seguira-en-corvette-y-disputara-el-imsa-en-2027-id773840-html",
@@ -3295,8 +3295,23 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-27T19:37:59.024Z",
+      "createdAt": "2026-12-27T23:17:31.398Z",
       "items": [
+        {
+          "id": "campeones-com-ar-ebarlin-se-ilusiona-con-su-nuevo-proyecto-en-el-tc",
+          "title": "Ebarlín se ilusiona con su nuevo proyecto en el TC",
+          "summary": "El piloto de Benito Juárez protagoniza apenas su segundo cambio de equipo desde que llegó al Turismo Carretera en 2016: correrá con un Chevrolet Camaro en el Hnos. Álvarez Motor Sports, con el que planea probar antes de la 1ª fecha.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/ebarlin-se-ilusiona-con-su-nuevo-proyecto-en-el-tc/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Ebarlin-TC-2026.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-27T15:21:54.000Z",
+          "addedAt": "2026-12-27T19:37:44.917Z",
+          "category": "general",
+          "tag": "F1"
+        },
         {
           "id": "campeones-com-ar-piloto-de-motogp-fue-denunciado-por-provocar-un-choque-contra-media-docena-de-vehiculos",
           "title": "Piloto de MotoGP fue denunciado por provocar un choque contra media docena de vehículos",
@@ -3313,21 +3328,6 @@
           "tag": "Previa"
         },
         {
-          "id": "campeones-com-ar-gianini-completo-una-temporada-con-avatares-en-turismo-carretera",
-          "title": "Gianini completó una temporada con avatares en Turismo Carretera",
-          "summary": "Con el Mustang que alista su equipo en Salto (Buenos Aires) fue evolucionando durante las 15 fechas y pudo clasificar a la \"Copa de Oro\" tras ser el mejor de las carreras especiales.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/gianini-completo-una-temporada-con-avatares-en-turismo-carretera/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261226-TC-JP-Gianini-Mustang.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-26T22:53:03.000Z",
-          "addedAt": "2026-12-27T01:44:40.860Z",
-          "category": "general",
-          "tag": "Carrera"
-        },
-        {
           "id": "campeones-com-ar-que-cambios-se-veran-en-la-parrilla-de-la-f1-2027",
           "title": "¿Qué cambios se verán en la parrilla de la F1 2027?",
           "summary": "La FIA subió la lista de entrada donde aparecen todos los datos de los once equipos que estarán presentes en la temporada 2027.",
@@ -3341,6 +3341,21 @@
           "addedAt": "2026-12-25T20:43:18.608Z",
           "category": "general",
           "tag": "Reglamento"
+        },
+        {
+          "id": "campeones-com-ar-el-balance-de-tobias-martinez-que-en-2026-celebro-sus-triunfos-en-tc-y-tc-pick-up",
+          "title": "El balance de Tobías Martínez: en 2026 celebró sus triunfos en TC y TC Pick Up",
+          "summary": "Con el respaldo de RUS Med Team, el sanjuanino tuvo resultados victoriosos en ambas categorías y proyecta un 2027 con el objetivo de repetirlos.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/el-balance-de-tobias-martinez-que-en-2026-celebro-sus-triunfos-en-tc-y-tc-pick-up/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261227-TC-Tobias-Martinez.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-27T17:53:16.000Z",
+          "addedAt": "2026-12-27T19:37:45.365Z",
+          "category": "general",
+          "tag": "F1"
         },
         {
           "id": "www-tycsports-com-automovilismo-luto-en-el-automovilismo-muerto-a-expiloto-tc-pista-ricardo-degoumois-id776191-html",
@@ -3371,6 +3386,21 @@
           "addedAt": "2026-12-22T15:46:44.906Z",
           "category": "general",
           "tag": "F1"
+        },
+        {
+          "id": "campeones-com-ar-gianini-completo-una-temporada-con-avatares-en-turismo-carretera",
+          "title": "Gianini completó una temporada con avatares en Turismo Carretera",
+          "summary": "Con el Mustang que alista su equipo en Salto (Buenos Aires) fue evolucionando durante las 15 fechas y pudo clasificar a la \"Copa de Oro\" tras ser el mejor de las carreras especiales.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/gianini-completo-una-temporada-con-avatares-en-turismo-carretera/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261226-TC-JP-Gianini-Mustang.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-26T22:53:03.000Z",
+          "addedAt": "2026-12-27T01:44:40.860Z",
+          "category": "general",
+          "tag": "Carrera"
         },
         {
           "id": "www-tycsports-com-automovilismo-cambio-historico-en-la-f1-vuelven-los-v8-id774806-html",
@@ -3536,7 +3566,13 @@
           "addedAt": "2026-12-12T15:47:10.950Z",
           "category": "general",
           "tag": "F1"
-        },
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "createdAt": "2026-12-27T23:17:31.398Z",
+      "items": [
         {
           "id": "campeones-com-ar-general-motors-cuenta-con-un-nuevo-edificio-para-su-division-motores",
           "title": "General Motors cuenta con un nuevo edificio para su división motores",
@@ -3566,13 +3602,7 @@
           "addedAt": "2026-11-22T17:03:17.168Z",
           "category": "general",
           "tag": "Carrera"
-        }
-      ]
-    },
-    {
-      "page": 4,
-      "createdAt": "2026-12-27T19:37:59.024Z",
-      "items": [
+        },
         {
           "id": "campeones-com-ar-facundo-chapur-con-motorista-confirmado-para-el-mustang-de-tc",
           "title": "Facundo Chapur, con motorista confirmado para el Mustang de TC",
@@ -3632,36 +3662,6 @@
           "addedAt": "2026-11-17T00:20:51.568Z",
           "category": "general",
           "tag": "F1"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-f1-cerrara-su-temporada-en-catar-y-abu-dabi-id771013-html",
-          "title": "La decisión de la F1 de cara al final del campeonato 2026",
-          "summary": "El presidente de la FIA, Mohammed Ben Sulayem, confirmó que las dos últimas carreras en Medio Oriente se celebrarán con normalidad, como estaba previsto originalmente.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/f1-cerrara-su-temporada-en-catar-y-abu-dabi-id771013.html",
-          "image": "https://media.tycsports.com/files/2026/11/10/1004059/f11_1440x810.webp?v=1",
-          "body": "El presidente de la FIA, Mohammed Ben Sulayem, confirmó que las dos últimas carreras en Medio Oriente se celebrarán con normalidad, como estaba previsto originalmente.\n\nLa Fórmula 1 cerrará su temporada en Catar y Abu Dabi. (Getty Images) + Seguinos en El presidente de la FIA, Mohammed Ben Sulayem, confirmó que la Fórmula 1 cerrará su temporada 2026 con los Grandes Premios de Catar y de Abu Dabi, tal como estaba previsto originalmente en el calendario, pese al conflicto bélico que atravesó Medio Oriente en el último tiempo.\n\n“Estamos listos” , expresó el mandamás de la FIA a través de un posteo en su cuenta de Instagram con respecto a las carreras que se celebrarán el 29 de noviembre en el Circuito Internacional de Lusail y el 6 de diciembre en Yas Marina.\n\n“Estamos plenamente preparados y comprometidos a ofrecer dos fines de semana de Gran Premio excepcionales y un desenlace espectacular para el Campeonato Mundial de Fórmula 1 de la FIA” , aseguró el dirigente emiratí, quien descartó definitivamente los rumores de las últimas semanas respecto a que el calendario podría sufrir modificaciones debido al conflicto bélico que se desarrolla en la región.\n\nPor último, Ben Sulayem dejó un mensaje optimista de cara al cierre de la temporada: “Esperamos dar la bienvenida a pilotos, equipos y aficionados en dos circuitos emblemáticos para un cierre de temporada inolvidable. Nos vemos en la parrilla”.",
-          "language": "es",
-          "publishedAt": "2026-11-10T19:13:30.000Z",
-          "addedAt": "2026-11-10T21:27:08.923Z",
-          "category": "general",
-          "tag": "Carrera"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-sorpresa-en-la-f1-esteban-ocon-no-correra-el-resto-del-gran-premio-de-mexico-en-haas-id7",
-          "title": "Sorpresa en la F1 por un cambio de pilotos que despertó todo tipo de rumores",
-          "summary": "Sin previo aviso, la escudería estadounidense anunció que Ryo Hirakawa sustituirá al francés en la última práctica libre, la clasificación y la carrera en el Autódromo Hermanos Rodríguez.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/sorpresa-en-la-f1-esteban-ocon-no-correra-el-resto-del-gran-premio-de-mexico-en-haas-id769611.html",
-          "image": "https://media.tycsports.com/files/2026/10/31/1001490/esteban-ocon_1440x810.webp",
-          "body": "Sin previo aviso, la escudería estadounidense anunció que Ryo Hirakawa sustituirá al francés en la última práctica libre, la clasificación y la carrera en el Autódromo Hermanos Rodríguez.\n\nEsteban Ocon, piloto francés de Haas que fue reemplazado sin previo aviso. + Seguinos en Algo anda mal en Haas, y no es solo su situación deportiva . Con un séptimo puesto que lo tiene en la medianía baja del Campeonato de Constructores de la Fórmula 1, la escudería estadounidense sorprendió esta mañana al mundo del motorsport con una noticia inesperada: Esteban Ocon, piloto de carrera experimentada pero de presente adverso, será reemplazado por el reserva Ryo Hirakawa \"por el resto del Gran Premio de México\" , sin detallar los motivos de esta decisión. La rumorología ya se aprovecha de la poca transparencia .\n\nSe sabe, Ocon no continuará en Haas la temporada que viene . Su reemplazante ya tiene nombre y es brasileño; también, inexperimentado: Rafael Cámara. Es lo contrario a Hirakawa, quien fue compañero de Franco Colapinto en las reservas de Alpine y que, tras ser bicampeón del Mundial de Resistencia (2022 y 2023) y ganador de las 24 Horas de Le Mans (2022), tendrá su tan ansiado debut en la F1 a sus 32 años. Lo hará a bordo del VF-26, que bajo la conducción del francés cosechó siete de los treinta puntos de su equipo, 23 de ellos gracias al joven Ollie Bearman.\n\nEn el anuncio del enroque de pilotos para este Gran Premio, Haas comunicó que \"no se emitirán más declaraciones en este momento\" . La noticia aún continúa en desarrollo; por lo pronto, el gesto de los empleados de la escudería despegando los números del piloto francés del paddock parecen indicar un final acelerado de una relación que, a lo largo de 42 carreras en dos años, no quedará entre las mejores .",
-          "language": "es",
-          "publishedAt": "2026-10-31T16:32:02.000Z",
-          "addedAt": "2026-10-31T19:54:12.154Z",
-          "category": "general",
-          "tag": "Carrera"
         },
         {
           "id": "www-tycsports-com-automovilismo-alpine-valoro-impacto-road-show-franco-colapinto-buenos-aires-parte-importante-temporada",
@@ -3847,7 +3847,7 @@
     },
     {
       "page": 5,
-      "createdAt": "2026-12-27T19:37:59.024Z",
+      "createdAt": "2026-12-27T23:17:31.398Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-como-quedo-campeonato-de-destructores-despues-qatar-gran-dierencia-entre-franco-colapint",
