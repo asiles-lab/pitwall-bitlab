@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T11:11:46.920Z",
-  "checkedAt": "2026-12-28T11:11:46.920Z",
+  "updatedAt": "2026-12-28T21:36:46.625Z",
+  "checkedAt": "2026-12-28T21:36:46.625Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,6 +39,66 @@
     "fallbackPerRun": 1
   },
   "backlog": [
+    {
+      "id": "campeones-com-ar-ben-sulayem-y-un-pedido-a-f1-necesitamos-mas-pilotos-mas-equipos-y-menos-carreras",
+      "title": "Ben Sulayem y un pedido a F1: «Necesitamos más pilotos, más equipos y menos carreras»",
+      "summary": "El presidente de la FIA ratificó su posición sobre el contar con más participantes en los Grandes Premios y reducir el calendario.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/ben-sulayem-y-un-pedido-a-f1-necesitamos-mas-pilotos-mas-equipos-y-menos-carreras/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-F1-Ben-Sulayem-Domenicali.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-28T18:52:13.000Z",
+      "addedAt": "2026-12-28T21:36:49.498Z",
+      "category": "general",
+      "tag": "Carrera"
+    },
+    {
+      "id": "campeones-com-ar-los-tc-que-se-alistan-en-catalan-magni-motorsports",
+      "title": "Los TC que se alistan en Catalán Magni Motorsports",
+      "summary": "Julio César Catalán Magni habló con Campeones sobre cómo se enfocará la preparación en el taller de Arrecifes, con miras a la próxima temporada.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-tc-que-se-alistan-en-catalan-magni-motorsports/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-TC-Catalan-Magni.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-28T16:12:43.000Z",
+      "addedAt": "2026-12-28T21:36:49.333Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-trotta-se-rearma-y-engrosa-la-presencia-de-torino-en-el-tc",
+      "title": "Trotta se rearma y engrosa la presencia de Torino en el TC",
+      "summary": "Esta semana, el conjunto anunciará a dos pilotos que ocuparán los autos que dejaron vacantes Marcelo Agrelo e Ignacio Fain.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/trotta-se-rearma-y-engrosa-la-presencia-de-torino-en-el-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/07/Torino-Trotta-Racing-1.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-28T13:48:55.000Z",
+      "addedAt": "2026-12-28T21:36:48.802Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-en-que-pueden-trabajar-los-equipos-de-formula-1-durante-el-receso",
+      "title": "¿En qué pueden trabajar los equipos de Fórmula 1 durante el receso?",
+      "summary": "Si bien la temporada terminó, las escuderías continúan trabajando para dejar listo el coche para el próximo campeonato. Aunque, la FIA limita las actividades durante las fiestas.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/en-que-pueden-trabajar-los-equipos-de-formula-1-durante-el-receso/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-F1-Start.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-28T17:09:55.000Z",
+      "addedAt": "2026-12-28T21:36:49.061Z",
+      "category": "general",
+      "tag": "Reglamento"
+    },
     {
       "id": "www-tycsports-com-automovilismo-el-fuerte-mensaje-interno-de-briatore-en-alpine-antes-de-la-ultima-carrera-del-ano-id774",
       "title": "El fuerte mensaje interno de Briatore en Alpine antes de la última carrera del año",
@@ -565,21 +625,6 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-moto3-morelli-y-perrone-clasificaron-13-y-14-en-el-cierre-en-valencia",
-      "title": "Moto3: Morelli y Perrone clasificaron 13° y 14° en el cierre en Valencia",
-      "summary": "Los pilotos hispano-argentinos arrancarán hacia la mitad de la grilla mañana en el último GP del año. La “pole” fue para Brian Uriarte, seguido por Almansa y Quiles, todos con KTM.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/moto3-morelli-y-perrone-clasificaron-13-y-14-en-el-cierre-en-valencia/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/morelli-valencia-moto3-bis.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-28T13:12:31.000Z",
-      "addedAt": "2026-11-28T21:41:11.163Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-la-fia-ratifico-los-cinco-segundos-de-sancion-a-norris-y-mclaren-cayo-al-cuarto-puesto-d",
       "title": "La FIA ratificó los cinco segundos de sanción a Norris y McLaren cayó al cuarto puesto de Constructores de la F1",
       "summary": "Los comisarios rechazaron el reclamo de la escudería británica por la defensa del piloto sobre George Russell, el equipo perdió el tercer puesto y quedó un punto detrás de Red Bull.",
@@ -726,21 +771,6 @@
       "language": "es",
       "publishedAt": "2026-12-21T21:41:10.000Z",
       "addedAt": "2026-12-22T01:44:52.765Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-los-cambios-deportivos-y-tecnicos-que-se-vienen-en-tc-pick-up",
-      "title": "Los cambios deportivos y técnicos que se vienen en TC Pick Up",
-      "summary": "Rodolfo Di Meglio contó la reunión que hubo entre equipos y la ACTC, para mejorar a la categoría desde varios aspectos. Recuperar inscriptos, mejorar la imagen y más.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-cambios-deportivos-y-tecnicos-que-se-vienen-en-tc-pick-up/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/06/260623-TC-Pick-Up-5ta-fecha.jpeg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-21T15:52:34.000Z",
-      "addedAt": "2026-12-21T19:29:04.779Z",
       "category": "general",
       "tag": "F1"
     },
@@ -953,6 +983,21 @@
       "addedAt": "2026-12-18T08:51:46.674Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras",
+      "title": "Avanzan las unificaciones de TC Pick Up y TC Mouras",
+      "summary": "La ACTC eliminaría las \"teloneras\" para dejar divisionales mayores y fuertes, en un año con bajo parque automotor en la mayoría de las mismas.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/avanzan-las-unificaciones-de-tc-pick-up-y-tc-mouras/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-foto-actc-la-plata.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-17T02:42:46.000Z",
+      "addedAt": "2026-12-28T21:36:55.731Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-el-canning-arma-un-mercedes-benz-de-tc",
@@ -1645,21 +1690,6 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-tn-santero-al-tope-del-segundo-ensayo-rionegrino-de-la-clase-3",
-      "title": "TN: Santero, al tope del segundo ensayo rionegrino de la Clase 3",
-      "summary": "El piloto del Ambrogio Racing encabezó el último entrenamiento en Viedma, donde se desarrolla la 12ª y última fecha del Campeonato 2026. Agustín Canapino (Chevrolet Cruze), quien lidera el torneo con 22 puntos de ventaja sobre el mendocino, fue 4º.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/tn-santero-al-tope-del-segundo-ensayo-rionegrino-de-la-clase-3/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/Santero-TN-C3-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-28T16:25:41.000Z",
-      "addedAt": "2026-11-28T21:41:10.453Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-agustin-canapino-gano-la-final-del-turismo-carretera-en-neuquen-en-una-carrera-accidenta",
       "title": "Agustín Canapino ganó la final del Turismo Carretera en Neuquén en una carrera accidentada",
       "summary": "El Titán de Arrecifes aprovechó el problema que tuvo Matías Rossi y se convirtió en el primer piloto en ganar dos veces en ese autódromo.",
@@ -1928,6 +1958,21 @@
       "addedAt": "2026-11-21T21:44:49.543Z",
       "category": "argentino",
       "tag": "Franco"
+    },
+    {
+      "id": "campeones-com-ar-los-cambios-deportivos-y-tecnicos-que-se-vienen-en-tc-pick-up",
+      "title": "Los cambios deportivos y técnicos que se vienen en TC Pick Up",
+      "summary": "Rodolfo Di Meglio contó la reunión que hubo entre equipos y la ACTC, para mejorar a la categoría desde varios aspectos. Recuperar inscriptos, mejorar la imagen y más.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-cambios-deportivos-y-tecnicos-que-se-vienen-en-tc-pick-up/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/06/260623-TC-Pick-Up-5ta-fecha.jpeg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-21T15:52:34.000Z",
+      "addedAt": "2026-12-21T19:29:04.779Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-di-meglio-y-la-necesidad-de-encontrar-pilotos-para-el-2027-de-tc",
@@ -2335,6 +2380,21 @@
       "tag": "F1"
     },
     {
+      "id": "campeones-com-ar-moto3-morelli-y-perrone-clasificaron-13-y-14-en-el-cierre-en-valencia",
+      "title": "Moto3: Morelli y Perrone clasificaron 13° y 14° en el cierre en Valencia",
+      "summary": "Los pilotos hispano-argentinos arrancarán hacia la mitad de la grilla mañana en el último GP del año. La “pole” fue para Brian Uriarte, seguido por Almansa y Quiles, todos con KTM.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/moto3-morelli-y-perrone-clasificaron-13-y-14-en-el-cierre-en-valencia/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/morelli-valencia-moto3-bis.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-28T13:12:31.000Z",
+      "addedAt": "2026-11-28T21:41:11.163Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
       "id": "campeones-com-ar-moto3-perrone-y-morelli-fueron-13-y-24-antes-de-clasificar-en-valencia",
       "title": "Moto3: Perrone y Morelli fueron 13° y 24° antes de clasificar en Valencia",
       "summary": "Los representantes argentinos, que compiten con KTM, disputaron en el “Ricardo Tormo” los libres 2, instancia que quedó en poder de Álvaro Carpe, escoltado por Almansa y Quiles.",
@@ -2468,6 +2528,21 @@
       "addedAt": "2026-11-26T14:30:18.778Z",
       "category": "general",
       "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-tn-santero-al-tope-del-segundo-ensayo-rionegrino-de-la-clase-3",
+      "title": "TN: Santero, al tope del segundo ensayo rionegrino de la Clase 3",
+      "summary": "El piloto del Ambrogio Racing encabezó el último entrenamiento en Viedma, donde se desarrolla la 12ª y última fecha del Campeonato 2026. Agustín Canapino (Chevrolet Cruze), quien lidera el torneo con 22 puntos de ventaja sobre el mendocino, fue 4º.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/tn-santero-al-tope-del-segundo-ensayo-rionegrino-de-la-clase-3/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/Santero-TN-C3-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-28T16:25:41.000Z",
+      "addedAt": "2026-11-28T21:41:10.453Z",
+      "category": "argentino",
+      "tag": "Argentino"
     },
     {
       "id": "campeones-com-ar-los-ingenieros-palpitan-la-gran-definicion-del-tn",
@@ -2663,58 +2738,28 @@
       "addedAt": "2026-12-27T23:17:20.589Z",
       "category": "general",
       "tag": "Carrera"
-    },
-    {
-      "id": "carburando-com-ar-blog-madrid-suena-con-la-formula-1-un-circuito-tecnico-y-exigente-que-retara",
-      "title": "Madrid sueña con la Fórmula 1: un circuito técnico y exigente que retará a los pilotos",
-      "summary": "La capital española avanza en su proyecto para tener un Gran Premio propio. El trazado promete características únicas que combinan exigencia técnica…",
-      "source": "Carburando",
-      "sourceLabel": "Carburando",
-      "url": "https://carburando.com.ar/blog/madrid-suena-con-la-formula-1-un-circuito-tecnico-y-exigente-que-retara",
-      "image": "https://carburando.com.ar/covers/22/madrid-suena-con-la-formula-1-un-circuito-tecnico-y-exigente-23018.webp",
-      "body": "La capital española avanza en su proyecto para tener un Gran Premio propio. El trazado promete características únicas que combinan exigencia técnica, seguridad y espectáculo, en línea con el reglamento actual de la categoría.\n\nMadrid ya tiene sobre la mesa el diseño de lo que podría ser su primer circuito de Fórmula 1. Según los responsables del proyecto, el trazado se destaca por rasgos únicos que lo convertirán en un desafío real para los pilotos: un mix de sectores técnicos, zonas de alta velocidad y una configuración que prioriza la exigencia sobre el puro espectáculo.\n\nDesde el punto de vista técnico, el circuito combina sectores estrechos y revirados con rectas lo suficientemente largas como para permitir maniobras de sobrepaso. La ingeniería del diseño busca aprovechar la topografía existente de la zona elegida, incorporando cambios de elevación que agregan una capa extra de complejidad. Esto no solo obliga a los pilotos a ser precisos en la frenada y la trazada, sino que también pone a prueba las capacidades aerodinámicas de los autos actuales.\n\nEl reglamento técnico vigente de la Fórmula 1, con sus autos de efecto suelo y alerones simplificados, favorece circuitos que premien la eficiencia aerodinámica y la tracción. En ese sentido, el proyecto madrileño parece alinearse bien: se espera que los monoplazas generen mucho downforce en las curvas lentas mientras mantienen velocidad en las rápidas. El DRS tendrá puntos estratégicos, probablemente en las dos rectas principales, para facilitar el espectáculo sin comprometer la integridad del desafío técnico.\n\nUno de los puntos más interesantes es la integración urbana. A diferencia de circuitos permanentes como Silverstone o Spa, este trazado combinará sectores de calle con zonas especialmente construidas. Eso genera ",
-      "language": "es",
-      "publishedAt": "2026-09-11T14:40:24.000Z",
-      "addedAt": "2026-12-27T23:17:20.424Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-mario-valle-el-lider-de-la-tarde-rafaelina-en-el-turismo-carretera-2000",
-      "title": "Mario Valle, el líder de la tarde rafaelina en el Turismo Carretera 2000 | Campeones",
-      "summary": "La categoría entrenó por duplicado en el \"Óvalo\" con las tres chicanas, donde se presenta por primera vez.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/mario-valle-el-lider-de-la-tarde-rafaelina-en-el-turismo-carretera-2000/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/IMG_0784.jpeg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-20T21:06:31.000Z",
-      "addedAt": "2026-12-28T03:00:26.530Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "carburando-com-ar-blog-turismo-carretera-el-misil-es-el-mas-ganador-en-san-luis-y-busca",
-      "title": "Turismo Carretera: el Misil es el más ganador en San Luis y busca la victoria para pelear el título",
-      "summary": "Facundo Ardusso llega como el piloto con más triunfos en el Autódromo Rosendo Hernández y necesita sumar fuerte este fin de semana para meterse de lleno…",
-      "source": "Carburando",
-      "sourceLabel": "Carburando",
-      "url": "https://carburando.com.ar/blog/turismo-carretera-el-misil-es-el-mas-ganador-en-san-luis-y-busca",
-      "image": "https://carburando.com.ar/covers/22/turismo-carretera-el-misil-es-el-mas-ganador-en-san-luis-y-b-23884.webp",
-      "body": "Facundo Ardusso llega como el piloto con más triunfos en el Autódromo Rosendo Hernández y necesita sumar fuerte este fin de semana para meterse de lleno en la definición del campeonato 2026.\n\nEl Turismo Carretera encara una de las fechas más importantes del calendario 2026 en el Autódromo Rosendo Hernández de San Luis. Allí, el “Misil” Facundo Ardusso se presenta como el piloto más ganador de la historia reciente del circuito puntano y con la obligación de conseguir un buen resultado que lo acerque a los líderes del campeonato.\n\nArdusso acumula cuatro victorias en San Luis, un número que ningún otro piloto iguala en la era moderna del TC. Esa estadística no es casualidad: el chaqueño siempre encontró en ese trazado un escenario donde su manejo y la puesta a punto de su Ford se complementan de manera ideal. El Rosendo Hernández, con sus 4.277 metros de extensión, sus curvas rápidas y el largo curvón que exige precisión, parece hecho a su medida.\n\nDesde el punto de vista técnico, el reglamento actual del Turismo Carretera permite a los motores una cilindrada de hasta 5800 cm³ con un peso mínimo de 1.380 kilos para los Ford y Chevrolet. En el caso de los Dodge y Torino, el lastre aerodinámico y las diferencias de trompa y cola buscan equilibrar las prestaciones. Ardusso sabe que en San Luis el motor y la suspensión trasera son claves: el sector final del circuito premia la tracción y la estabilidad bajo frenada.\n\nEl campeonato 2026 entra en su recta final y la diferencia entre los primeros puestos es ajustada. Una victoria en San Luis no solo permitiría a Ardusso sumar los 47 puntos que entrega el triunfo más la pole, sino que además le daría el envión anímico necesario para atacar las fechas restantes con chances reales de título. El Misil ya demostró en varias oportunida",
-      "language": "es",
-      "publishedAt": "2026-09-18T21:25:30.000Z",
-      "addedAt": "2026-12-28T03:00:18.153Z",
-      "category": "general",
-      "tag": "F1"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-28T11:11:52.823Z",
+      "createdAt": "2026-12-28T21:36:56.447Z",
       "items": [
+        {
+          "id": "www-tycsports-com-automovilismo-alpine-dos-cambios-clave-auto-de-colapinto-temporada-2027-de-la-formula-1-id776568-html",
+          "title": "Los cambios clave que prepara Alpine en el auto de Colapinto para la temporada 2027 de la F1",
+          "summary": "La escudería francesa trabaja en modificaciones en las llantas y los pontones del A527, con el objetivo de solucionar algunos de los problemas de rendimiento que sufrió durante 2026 y dar un salto de calidad.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/alpine-dos-cambios-clave-auto-de-colapinto-temporada-2027-de-la-formula-1-id776568.html",
+          "image": "https://media.tycsports.com/files/2026/12/28/1013760/auto-de-colapinto_1440x810.webp",
+          "body": "La escudería francesa trabaja en modificaciones en las llantas y los pontones del A527, con el objetivo de solucionar algunos de los problemas de rendimiento que sufrió durante 2026 y dar un salto de calidad.\n\nAgregar a TyC Sports como fuente preferida en Google Los autos de Colapinto y Gasly tendrán modificaciones clave en 2027. (Alex Bierens de Haan/Getty Images) Alpine ya trabaja en el desarrollo del auto con el que afrontará la temporada 2027 de la Fórmula 1 y tiene identificados algunos aspectos que buscará mejorar. Después de un campeonato en el que no consiguió alcanzar el rendimiento esperado, la escudería de Enstone proyecta una serie de cambios en el A527 que tendrán a disposición Franco Colapinto y Pierre Gasly.\n\nDe acuerdo con información publicada por el medio especializado Sports Auto Moto, una de las principales novedades estaría en el diseño de las llantas . Se trata de un componente que habría condicionado el funcionamiento del monoplaza durante la última temporada y sobre el que los ingenieros buscarían trabajar para mejorar el comportamiento de los neumáticos traseros.\n\nEl objetivo de la modificación sería conseguir un control más eficiente de las temperaturas, disminuir la degradación de las cubiertas y lograr un rendimiento más constante a lo largo de las carreras. Una dificultad que quedó en evidencia durante el Gran Premio de Singapur de 2026 , cuando Gasly reconoció los problemas que tenía el equipo para administrar el calor de los neumáticos y encontrar una buena tracción a la salida de las curvas.\n\nPero los cambios no terminarían allí. Alpine también tendría previsto modificar los pontones del A527, con una propuesta de diseño más curvada y agresiva . La intención sería optimizar el recorrido del flujo de aire hacia la parte trasera del vehícul",
+          "language": "es",
+          "publishedAt": "2026-12-28T20:48:57.000Z",
+          "addedAt": "2026-12-28T21:36:47.394Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
         {
           "id": "www-tycsports-com-automovilismo-sorpresa-el-piloto-de-alpine-que-eligio-correr-en-indycar-antes-que-ser-suplente-de-cola",
           "title": "Sorpresa: el piloto de Alpine que eligió correr en IndyCar antes que ser suplente de Colapinto en la F1",
@@ -2744,6 +2789,21 @@
           "addedAt": "2026-12-24T20:34:30.193Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-guia-practica-del-automovil-club-argentino-aca-para-las-vacaciones",
+          "title": "Guía práctica del Automóvil Club Argentino (ACA) para las vacaciones",
+          "summary": "Asociarse con anticipación permite viajar con respaldo mecánico, auxilio en todo el país, seguro automotor y una red de descuentos en combustibles, hotelería, campings y entretenimiento.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/guia-practica-del-automovil-club-argentino-aca-para-las-vacaciones/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-ACA-Verano.jpg",
+          "body": "Asociarse con anticipación permite viajar con respaldo mecánico, auxilio en todo el país, seguro automotor y una red de descuentos en combustibles, hotelería, campings y entretenimiento.",
+          "language": "es",
+          "publishedAt": "2026-12-28T20:18:41.000Z",
+          "addedAt": "2026-12-28T21:36:48.803Z",
+          "category": "argentino",
+          "tag": "Argentino"
         },
         {
           "id": "www-tycsports-com-automovilismo-colapinto-manejo-un-tc-en-san-nicolas-y-no-pudo-ocultar-su-felicidad-al-fin-id776282-htm",
@@ -2954,7 +3014,13 @@
           "addedAt": "2026-12-25T00:50:16.079Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "createdAt": "2026-12-28T21:36:56.447Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-acompano-a-probar-a-un-piloto-amigo-que-debutara-en-el-tc-con-el-43-en-el-auto",
           "title": "Colapinto acompañó a probar a un piloto amigo que debutará en el TC con el 43 en el auto",
@@ -2984,57 +3050,6 @@
           "addedAt": "2026-12-23T01:15:17.284Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "createdAt": "2026-12-28T11:11:52.823Z",
-      "items": [
-        {
-          "id": "www-tycsports-com-automovilismo-el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyend",
-          "title": "El posteo de Alpine después del partido de Colapinto en la despedida de Tevez: \"Las leyendas se unen\"",
-          "summary": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyendas-se-unen-id775966.html",
-          "image": "https://media.tycsports.com/files/2026/12/21/1012614/colapinto_862x485.webp?v=1",
-          "body": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto La relación de Franco Colapinto con el fútbol siempre ha sido periférica . Conocido es su fanatismo por Boca y palpable la pasión que despierta en sus seguidores. Por ambas cuestiones se explica su invitación a la emotiva despedida que Carlos Tevez organizó en la Bombonera , en la que disputó diez minutos del segundo tiempo del 7-5 de Boca contra Amigos de Tevez. Entre todo lo que dejó la noche, Alpine se pronunció a través de una postal . Carlitos y Lionel Messi, sus protagonistas .\n\n\"Las leyendas se unen: Franco Colapinto se unió a Lionel Messi y a otras leyendas del deporte en el partido despedida de Carlos Tevez\" , anunció la escudería francesa a través de sus redes sociales. En la foto, el piloto pilarense está de espaldas y abrazado a Tevez, su pareja ofensiva durante el complemento. La Pulga, a la izquierda del Apache, figura cerca de Colapinto como otras veces. El \"10\" los hermana a los tres.\n\n\"Hoy cumplí otro sueño… gracias Carlitos!!!!!! gracias bocaaaaaaa\" , se había manifestado previamente Colapinto, con su efusividad y naturalidad habituales. Misma postal, distinto mensaje. La gratitud por ser habilitado por Messi con un pase filtrado sobre la derecha. Y por acompañar a Tevez en el contragolpe del último gol, del partido y de Carlitos en el Templo.\n\nLa despedida de Tevez fue una fiesta. En ella, además de destacadas figuras y amigos del jugador del pueblo, estuvo presente la lógica comercial . Que Colapinto haya jugado un partido de fútbol se explica desde este factor . Ya nada podrá quitarle este cameo acompañado por Messi",
-          "language": "es",
-          "publishedAt": "2026-12-21T14:43:19.000Z",
-          "addedAt": "2026-12-21T19:29:01.485Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-partido-colapinto-despedida-de-tevez-hoy-cumpli-un-sueno-id775949-html",
-          "title": "Así fue el partido de Colapinto en la despedida de Tevez: la ovación de La Bombonera, el abrazo con Messi y el emotivo posteo",
-          "summary": "El piloto de la Fórmula 1 se bajó de su monoplaza, fue ovacionado por La Bombonera y jugó diez minutos en el partido homenaje a Carlitos. Se asoció bien con Messi y estuvo cerca de convertir un gol.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/partido-colapinto-despedida-de-tevez-hoy-cumpli-un-sueno-id775949.html",
-          "image": "https://media.tycsports.com/files/2026/12/21/1012614/colapinto_862x485.webp?v=1",
-          "body": "El piloto de la Fórmula 1 se bajó de su monoplaza, fue ovacionado por La Bombonera y jugó diez minutos en el partido homenaje a Carlitos. Se asoció bien con Messi y estuvo cerca de convertir un gol.\n\nAgregar a TyC Sports como fuente preferida en Google La chance clara de Colapinto en la despedida de Tevez Franco Colapinto dejó por un rato el mundo de los fierros y cumplió uno de sus grandes sueños: jugar por un rato a ser futbolista profesional, nada menos que en La Bombonera y en la despedida de Carlos Tevez . Apenas puso un pie en el campo de juego, fue ovacionado por los hinchas de Boca y se dio el lujo de tener diez minutos de acción durante el complemento y tirar alguna pared con Lionel Messi.\n\nEl piloto de la Fórmula 1 había fantaseado con que Leo le tirara un caño, pero finalmente fueron compañeros e intercambiaron varias palabras amistosamente mientras rodaba la pelota de un lado al otro . De los pies del crack rosarino nació la chance más clara que tuvo para marcar un gol: como si fuese el circuito de un Gran Premio, el pilarense vio un espacio y empezó a acelerar.\n\nCasi sin darse cuenta, el pase de zurda y de primera de Messi ya estaba en sus pies. Solo tuvo que hacer valer su ritmo atlético y pisar el área grande, aunque llegó con el tanque de reserva y terminó definiendo con un derechazo débil y mordido . Entre risas, a la pasada, Nicolás Burdisso lo felicitó por el pique y estrecharon las manos.\n\nMinutos después, acompañó a Carlitos en un contraataque letal, con el anhelo de que mirara hacia su derecha y tocara al medio . Finalmente, el homenajeado apostó por la acción personal y se despachó con un hat trick. El festejo quedará por siempre en la memoria de Colapinto, que se fundió en un abrazo con el ídolo de Fuerte Apache y con Leo.",
-          "language": "es",
-          "publishedAt": "2026-12-21T12:01:38.000Z",
-          "addedAt": "2026-12-21T19:29:01.457Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-el-sorpresivo-ranking-de-mejores-pilotos-de-la-historia-de-f1-el-puesto-de-fangio-y-una-",
-          "title": "El sorpresivo ranking de mejores pilotos de la historia de F1: el puesto de Fangio y una increíble ausencia",
-          "summary": "Un estudio estadístico de un medio británico ubicó al quíntuple campeón argentino segundo en su ranking histórico solo por detrás de Max Verstappen.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/el-sorpresivo-ranking-de-mejores-pilotos-de-la-historia-de-f1-el-puesto-de-fangio-y-una-increible-ausencia-id776018.html",
-          "image": "https://media.tycsports.com/files/2025/08/01/867877/juan-manuel-fangio-1957-gran-premio-de-alemania_1440x810.webp?v=35",
-          "body": "Un estudio estadístico de un medio británico ubicó al quíntuple campeón argentino segundo en su ranking histórico solo por detrás de Max Verstappen.\n\nAgregar a TyC Sports como fuente preferida en Google Fangio, segundo en el ranking de los mejores pilotos de la historia de un medio británico (Bernard Cahier/Getty Images). Juan Manuel Fangio quedó en el segundo puesto del ranking de los mejores pilotos de la historia de la Fórmula 1 elaborado por un medio británico. El Chueco alcanzó los 2067 puntos y solo fue superado por Max Verstappen, que sumó 2088.\n\nPara armar el Top 10, el medio Planet F1 adaptó el sistema Elo , creado originalmente para el ajedrez. Todos los pilotos arrancaron con 1500 puntos y se fue modificando según sus actuaciones a lo largo de sus carreras. El estudio tuvo en cuenta el rendimiento frente a los compañeros de equipo, la fiabilidad mecánica y las diferencias entre épocas. El de Balcarce consiguió su máxima puntuación en el Gran Premio de Italia de 1957, año en el que ganó su quinto y último título mundial. Además, se mantuvo por encima de los 2000 puntos desde el GP de Bélgica de 1955 hasta su retiro , en Francia 1958.\n\nVerstappen, por su parte, logró su mejor registro en el Gran Premio de Abu Dhabi de 2025. A casi setenta años de su última consagración, Fangio quedó apenas 21 unidades por debajo del neerlandés.\n\nEntre las grandes sorpresas, Ayrton Senna no apareció entre los diez primeros . Según PlanetF1, en la valoración del brasileño incidieron la exigente rivalidad con Alain Prost en McLaren y las diferencias entre sus actuaciones en clasificación y en carrera.",
-          "language": "es",
-          "publishedAt": "2026-12-21T19:51:16.000Z",
-          "addedAt": "2026-12-22T01:44:51.146Z",
-          "category": "argentino",
-          "tag": "Argentino"
         },
         {
           "id": "www-tycsports-com-automovilismo-sensaciones-encontradas-franco-colapinto-tras-probar-neumaticos-2027-vas-patinando-mas-i",
@@ -3078,36 +3093,6 @@
           "language": "es",
           "publishedAt": "2026-12-03T21:51:03.000Z",
           "addedAt": "2026-12-04T08:16:15.429Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-qatar-id772757-ht",
-          "title": "F1: horario y dónde ver en vivo la práctica libre de Colapinto en el GP de Qatar 2026",
-          "summary": "El argentino no pudo superar su 12&ordm; puesto de la primera práctica. Ahora, su actividad continuará con la clasificación.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-qatar-id772757.html",
-          "image": "https://media.tycsports.com/files/2026/11/27/1007902/colapinto-se-ubico-12-en-la-fp1-del-gp-de-qatar_1440x810.webp?v=1",
-          "body": "El argentino no pudo superar su 12º puesto de la primera práctica. Ahora, su actividad continuará con la clasificación.\n\nColapinto, se ubicó 12 en la FP1 del GP de Qatar (Getty Images) + Seguinos en Franco Colapinto finalizó 16º en la tercera práctica libre Gran Premio de Qatar, tras haber conseguido un 15° lugar en la sesión anterior. Pierre Gasly, su compañero, fue 0.535s más rápido en la FP1 y terminó 10°. En el último entrenamiento del sábado, el francés debió finalizó dos puestos por encima del argentino. Mirá también\n\nEn la última sesión de entrenamiento, Colapinto terminó 16°. El argentino marcó 1:25.638 en Lusail y quedó dos puestos por detrás de su compañero de Alpine, Pierre Gasly, que fue 14°. Kimi Antonelli lideró con 1:22.400 y completó el pleno en los entrenamientos antes de la clasificación, prevista para las 15 de Argentina.\n\nEl más rápido del viernes fue el campeón Kimi Antonelli , que firmó una vuelta de 1m23s077 con el Mercedes en la FP2. Por detrás de él se ubicaron su compañero George Russell y Lando Norris, a +0.127s y +0.445s , respectivamente. La sesión fue frenada dos veces con bandera roja: una para limpiar la pista y otra luego del despiste de Gasly.\n\nEl Circuito Internacional de Lusail, ubicado en las afueras de la capital, Doha, donde se corre el Gran Premio de Qatar fue levantado inicialmente para recibir al Moto GP, competencia que desembarcó en 2004. Su construcción se terminó en un año y en 2021 llegó la Fórmula 1 allí. Dos años más tarde se firmó un contrato para que sea habitual sede por diez años, hasta 2033.",
-          "language": "es",
-          "publishedAt": "2026-11-28T17:16:04.000Z",
-          "addedAt": "2026-11-26T14:30:18.741Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-franco-colapinto-tiene-su-mural-solidario-en-san-andres-de-giles",
-          "title": "Inauguran un mural solidario en homenaje a Colapinto en San Andrés de Giles",
-          "summary": "La inauguración contó con espectáculos artísticos en vivo, exposiciones y más funciones a beneficio del merendero \"Pies Descalzos\" del barrio El Esfuerzo.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/franco-colapinto-tiene-su-mural-solidario-en-san-andres-de-giles/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/MURAL-COLAPINTO-GILES.png",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-27T16:51:32.000Z",
-          "addedAt": "2026-12-27T19:37:44.922Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3260,12 +3245,57 @@
           "addedAt": "2026-12-15T07:05:48.056Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-franco-colapinto-kush-maini-alpine-id775314-html",
+          "title": "Cómo es el trabajo silencioso de un piloto de Alpine que ayuda a Colapinto",
+          "summary": "El indio explicó cómo prueba distintas configuraciones para que el argentino tenga más alternativas en pista ante posibles complicaciones.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/franco-colapinto-kush-maini-alpine-id775314.html",
+          "image": "https://media.tycsports.com/files/2026/12/14/1011558/kush-maini-y-colapinto_1440x810.webp",
+          "body": "El indio explicó cómo prueba distintas configuraciones para que el argentino tenga más alternativas en pista ante posibles complicaciones.\n\nAgregar a TyC Sports como fuente preferida en Google Kush Maini finalizó su etapa en la Fórmula 2 luego de cuatro años. La preparación de Franco Colapinto en Alpine también tiene una parte importante fuera de los circuitos . Mientras el argentino afronta cada fin de semana de Fórmula 1 con un tiempo limitado de actividad en pista, el equipo trabaja en distintas áreas para encontrar la mejor puesta a punto del monoplaza. En ese proceso participa Kush Maini, piloto indio que forma parte de la estructura de la escudería y cumple funciones en el simulador.\n\nEn diálogo con Grande Prêmio en español, Maini contó cómo es su vínculo con Colapinto y de qué manera colabora con su preparación. Ambos se conocen desde sus etapas en la Fórmula 3 y, según explicó, mantiene una buena relación con el argentino, a quien definió como \"un piloto muy competitivo\".\n\nSin embargo, su tarea no consiste en trabajar directamente sobre el auto durante las sesiones, sino en anticipar posibles soluciones desde el simulador. Allí prueba las configuraciones que Colapinto y sus ingenieros consideran que podrían resultar útiles durante un GP. “Como en la F1 no hay mucho tiempo, mi labor consiste principalmente en probar cosas que él y su ingeniero consideran que deberían probar durante el fin de semana” , explicó.\n\nEl objetivo es que el equipo pueda evaluar diferentes alternativas antes de llevarlas a la pista. De esa manera, si Colapinto tiene inconvenientes con el equilibrio del monoplaza durante alguna práctica, cuenta con otras opciones que ya fueron analizadas previamente.",
+          "language": "es",
+          "publishedAt": "2026-12-14T19:50:29.000Z",
+          "addedAt": "2026-12-15T07:05:47.678Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-mattia-colnaghi-el-europibe-que-sigue-los-pasos-de-franco-colapinto-en-2027-quiero-ser-c",
+          "title": "Mattia Colnaghi, el \"europibe\" que sigue los pasos de Franco Colapinto: \"En 2027 quiero ser campeón\"",
+          "summary": "Después de su primer año en la Fórmula 3, el piloto ítalo-argentino de 18 años estará representado por la misma agencia que el pilarense y correrá para Campos Racing, equipo líder en las categorías formativas europeas. Sus expectativas, en exclusiva con TyCSports.com.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/mattia-colnaghi-el-europibe-que-sigue-los-pasos-de-franco-colapinto-en-2027-quiero-ser-campeon-id774919.html",
+          "image": "https://media.tycsports.com/files/2026/12/10/1010843/mattia-colnaghi_1440x810.webp?v=1",
+          "body": "Después de su primer año en la Fórmula 3, el piloto ítalo-argentino de 18 años estará representado por la misma agencia que el pilarense y correrá para Campos Racing, equipo líder en las categorías formativas europeas. Sus expectativas, en exclusiva con TyCSports.com.\n\nAgregar a TyC Sports como fuente preferida en Google Mattia Colnaghi, piloto argentino de F3, en exclusiva con TyCSports.com. En la sede de la Asociación Argentina de Volantes (AAV), rincón fronterizo y coqueto entre Palermo y Almagro, Juan María Traverso es Superman: no pocos de los 48 cuadros que llenan las paredes blancas de la sala corresponden al Flaco . Un busto de la leyenda descansa elevado, justo a la derecha de Mattia Colnaghi —18 años, \"europibe\" criado en Italia y bajo el paraguas de Red Bull pero \"hecho argentino\" —. En la pista, Colnaghi (que se define como un \"piloto calculador\", que \"prefiere las curvas medio veloces\") hace valer su fanatismo por Kimi Räikkönen, Hombre de Hielo; en el escenario, la timidez lo lleva a preguntar si puede darse alas con una lata de bebida energizante. El pleno del auditorio agobiaría a cualquiera.\n\nAntes de charlar con TyCSports.com , Colnaghi responde preguntas y escucha una cita de Juan Manuel Fangio: \"Siempre hay que tratar de ser el mejor, pero nunca creerse el mejor\" . El pibe-piloto, que en su cuenta de Instagram cierra su biografía con la consigna \"#stayhumble\" , asiente y adhiere. A la viveza criolla le incorpora el método europeo. Y respeta el legado. \"En casa somos todos muy fanáticos, así que mi padre me enseñó la cultura y la historia del deporte\" , reconoce, en receso después del fin de su primer año en la Fórmula 3 y de su etapa en MP Motorsport. Y antes del debut en Campos Racing, verdadero salto de calidad con acento español que despierta su a",
+          "language": "es",
+          "publishedAt": "2026-12-11T14:36:00.000Z",
+          "addedAt": "2026-12-12T01:25:07.493Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-importante-estadistica-formula-1-que-pone-franco-colapinto-entre-tres-mejores-ano-id7748",
+          "title": "La importante estadística de la Fórmula 1 que pone a Franco Colapinto entre los tres mejores del año",
+          "summary": "Un relevamiento comparó los ingresos estimados de los competidores con sus resultados deportivos y ubicó al argentino en el podio de la efectividad.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/importante-estadistica-formula-1-que-pone-franco-colapinto-entre-tres-mejores-ano-id774832.html",
+          "image": "https://media.tycsports.com/files/2026/11/19/1006062/franco-colapinto_416x234.webp?v=1",
+          "body": "Un relevamiento comparó los ingresos estimados de los competidores con sus resultados deportivos y ubicó al argentino en el podio de la efectividad.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto. Un ranking que puso bajo la lupa la relación entre los ingresos y el rendimiento deportivo en la Fórmula 1 dejó a Franco Colapinto en una posición nada despreciable. El piloto argentino de Alpine terminó tercero entre los competidores más eficientes de la temporada 2026, con un costo estimado de 21 mil dólares por cada punto conseguido.\n\nLa clasificación fue elaborada a partir de los ingresos de cada competidor, incluidos salarios y bonificaciones, en relación con las unidades obtenidas durante el campeonato. La metodología, atribuida a Forbes, permite medir cuánto dinero representó cada punto sumado. Cuanto menor es la cifra, más favorable resulta la relación costo-beneficio. El primer lugar quedó en manos de Liam Lawson, de Racing Bulls, con apenas 11 mil dólares por unidad, luego de conseguir 91 puntos. Su compañero de equipo, Arvid Lindblad, ocupó el segundo escalón con 20 mil por punto y 38 unidades acumuladas. Con 35 puntos y un costo de 21 mil dólares por cada uno, el argentino completó el podio y se metió entre los tres pilotos con mejores números de toda la grilla bajo este criterio.\n\nDetrás del representante de Alpine aparecen Isack Hadjar, con 38 mil dólares, y Oliver Bearman, con 42 mil. También integran los primeros puestos Kimi Antonelli (66 mil), Oscar Piastri (85 mil), George Russell (100 mil), Charles Leclerc (120 mil) y Gabriel Bortoleto (133 mil).\n\nMás atrás figuran nombres de peso como Lando Norris, Max Verstappen y Pierre Gasly , compañero del pilarense, cuyos costos por unidad se ubicaron entre los 157 mil y los 231 mil dólares.",
+          "language": "es",
+          "publishedAt": "2026-12-10T21:07:15.000Z",
+          "addedAt": "2026-12-11T08:00:23.384Z",
+          "category": "argentino",
+          "tag": "Franco"
         }
       ]
     },
     {
       "page": 3,
-      "createdAt": "2026-12-28T11:11:52.823Z",
+      "createdAt": "2026-12-28T21:36:56.447Z",
       "items": [
         {
           "id": "campeones-com-ar-ebarlin-se-ilusiona-con-su-nuevo-proyecto-en-el-tc",
@@ -3281,36 +3311,6 @@
           "addedAt": "2026-12-27T19:37:44.917Z",
           "category": "general",
           "tag": "F1"
-        },
-        {
-          "id": "campeones-com-ar-piloto-de-motogp-fue-denunciado-por-provocar-un-choque-contra-media-docena-de-vehiculos",
-          "title": "Piloto de MotoGP fue denunciado por provocar un choque contra media docena de vehículos",
-          "summary": "El brasileño Diogo Moreira protagonizó el incidente vial en las horas previas a la Nochebuena en España, siendo demorado al test de alcoholemia.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/piloto-de-motogp-fue-denunciado-por-provocar-un-choque-contra-media-docena-de-vehiculos/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261227-MotoGP-Moreiro-Pro-Honda-LCR.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-27T14:40:52.000Z",
-          "addedAt": "2026-12-27T14:51:31.215Z",
-          "category": "general",
-          "tag": "Previa"
-        },
-        {
-          "id": "campeones-com-ar-que-cambios-se-veran-en-la-parrilla-de-la-f1-2027",
-          "title": "¿Qué cambios se verán en la parrilla de la F1 2027?",
-          "summary": "La FIA subió la lista de entrada donde aparecen todos los datos de los once equipos que estarán presentes en la temporada 2027.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/que-cambios-se-veran-en-la-parrilla-de-la-f1-2027/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261225-F1-2027.jpeg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-25T19:24:42.000Z",
-          "addedAt": "2026-12-25T20:43:18.608Z",
-          "category": "general",
-          "tag": "Reglamento"
         },
         {
           "id": "www-tycsports-com-automovilismo-luto-en-el-automovilismo-muerto-a-expiloto-tc-pista-ricardo-degoumois-id776191-html",
@@ -3343,6 +3343,21 @@
           "tag": "F1"
         },
         {
+          "id": "campeones-com-ar-piloto-de-motogp-fue-denunciado-por-provocar-un-choque-contra-media-docena-de-vehiculos",
+          "title": "Piloto de MotoGP fue denunciado por provocar un choque contra media docena de vehículos",
+          "summary": "El brasileño Diogo Moreira protagonizó el incidente vial en las horas previas a la Nochebuena en España, siendo demorado al test de alcoholemia.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/piloto-de-motogp-fue-denunciado-por-provocar-un-choque-contra-media-docena-de-vehiculos/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261227-MotoGP-Moreiro-Pro-Honda-LCR.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-27T14:40:52.000Z",
+          "addedAt": "2026-12-27T14:51:31.215Z",
+          "category": "general",
+          "tag": "Previa"
+        },
+        {
           "id": "campeones-com-ar-gianini-completo-una-temporada-con-avatares-en-turismo-carretera",
           "title": "Gianini completó una temporada con avatares en Turismo Carretera",
           "summary": "Con el Mustang que alista su equipo en Salto (Buenos Aires) fue evolucionando durante las 15 fechas y pudo clasificar a la \"Copa de Oro\" tras ser el mejor de las carreras especiales.",
@@ -3356,6 +3371,21 @@
           "addedAt": "2026-12-27T01:44:40.860Z",
           "category": "general",
           "tag": "Carrera"
+        },
+        {
+          "id": "campeones-com-ar-que-cambios-se-veran-en-la-parrilla-de-la-f1-2027",
+          "title": "¿Qué cambios se verán en la parrilla de la F1 2027?",
+          "summary": "La FIA subió la lista de entrada donde aparecen todos los datos de los once equipos que estarán presentes en la temporada 2027.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/que-cambios-se-veran-en-la-parrilla-de-la-f1-2027/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261225-F1-2027.jpeg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-25T19:24:42.000Z",
+          "addedAt": "2026-12-25T20:43:18.608Z",
+          "category": "general",
+          "tag": "Reglamento"
         },
         {
           "id": "www-tycsports-com-automovilismo-cambio-historico-en-la-f1-vuelven-los-v8-id774806-html",
@@ -3541,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2026-12-28T11:11:52.823Z",
+      "createdAt": "2026-12-28T21:36:56.447Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-adrian-sutil-de-piloto-de-f1-a-juicio-por-fraude-en-alemania-con-hulkenberg-y-zverev-com",
@@ -3632,51 +3662,6 @@
           "addedAt": "2026-11-22T17:03:17.168Z",
           "category": "general",
           "tag": "Carrera"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-franco-colapinto-kush-maini-alpine-id775314-html",
-          "title": "Cómo es el trabajo silencioso de un piloto de Alpine que ayuda a Colapinto",
-          "summary": "El indio explicó cómo prueba distintas configuraciones para que el argentino tenga más alternativas en pista ante posibles complicaciones.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/franco-colapinto-kush-maini-alpine-id775314.html",
-          "image": "https://media.tycsports.com/files/2026/12/14/1011558/kush-maini-y-colapinto_1440x810.webp",
-          "body": "El indio explicó cómo prueba distintas configuraciones para que el argentino tenga más alternativas en pista ante posibles complicaciones.\n\nAgregar a TyC Sports como fuente preferida en Google Kush Maini finalizó su etapa en la Fórmula 2 luego de cuatro años. La preparación de Franco Colapinto en Alpine también tiene una parte importante fuera de los circuitos . Mientras el argentino afronta cada fin de semana de Fórmula 1 con un tiempo limitado de actividad en pista, el equipo trabaja en distintas áreas para encontrar la mejor puesta a punto del monoplaza. En ese proceso participa Kush Maini, piloto indio que forma parte de la estructura de la escudería y cumple funciones en el simulador.\n\nEn diálogo con Grande Prêmio en español, Maini contó cómo es su vínculo con Colapinto y de qué manera colabora con su preparación. Ambos se conocen desde sus etapas en la Fórmula 3 y, según explicó, mantiene una buena relación con el argentino, a quien definió como \"un piloto muy competitivo\".\n\nSin embargo, su tarea no consiste en trabajar directamente sobre el auto durante las sesiones, sino en anticipar posibles soluciones desde el simulador. Allí prueba las configuraciones que Colapinto y sus ingenieros consideran que podrían resultar útiles durante un GP. “Como en la F1 no hay mucho tiempo, mi labor consiste principalmente en probar cosas que él y su ingeniero consideran que deberían probar durante el fin de semana” , explicó.\n\nEl objetivo es que el equipo pueda evaluar diferentes alternativas antes de llevarlas a la pista. De esa manera, si Colapinto tiene inconvenientes con el equilibrio del monoplaza durante alguna práctica, cuenta con otras opciones que ya fueron analizadas previamente.",
-          "language": "es",
-          "publishedAt": "2026-12-14T19:50:29.000Z",
-          "addedAt": "2026-12-15T07:05:47.678Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-mattia-colnaghi-el-europibe-que-sigue-los-pasos-de-franco-colapinto-en-2027-quiero-ser-c",
-          "title": "Mattia Colnaghi, el \"europibe\" que sigue los pasos de Franco Colapinto: \"En 2027 quiero ser campeón\"",
-          "summary": "Después de su primer año en la Fórmula 3, el piloto ítalo-argentino de 18 años estará representado por la misma agencia que el pilarense y correrá para Campos Racing, equipo líder en las categorías formativas europeas. Sus expectativas, en exclusiva con TyCSports.com.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/mattia-colnaghi-el-europibe-que-sigue-los-pasos-de-franco-colapinto-en-2027-quiero-ser-campeon-id774919.html",
-          "image": "https://media.tycsports.com/files/2026/12/10/1010843/mattia-colnaghi_1440x810.webp?v=1",
-          "body": "Después de su primer año en la Fórmula 3, el piloto ítalo-argentino de 18 años estará representado por la misma agencia que el pilarense y correrá para Campos Racing, equipo líder en las categorías formativas europeas. Sus expectativas, en exclusiva con TyCSports.com.\n\nAgregar a TyC Sports como fuente preferida en Google Mattia Colnaghi, piloto argentino de F3, en exclusiva con TyCSports.com. En la sede de la Asociación Argentina de Volantes (AAV), rincón fronterizo y coqueto entre Palermo y Almagro, Juan María Traverso es Superman: no pocos de los 48 cuadros que llenan las paredes blancas de la sala corresponden al Flaco . Un busto de la leyenda descansa elevado, justo a la derecha de Mattia Colnaghi —18 años, \"europibe\" criado en Italia y bajo el paraguas de Red Bull pero \"hecho argentino\" —. En la pista, Colnaghi (que se define como un \"piloto calculador\", que \"prefiere las curvas medio veloces\") hace valer su fanatismo por Kimi Räikkönen, Hombre de Hielo; en el escenario, la timidez lo lleva a preguntar si puede darse alas con una lata de bebida energizante. El pleno del auditorio agobiaría a cualquiera.\n\nAntes de charlar con TyCSports.com , Colnaghi responde preguntas y escucha una cita de Juan Manuel Fangio: \"Siempre hay que tratar de ser el mejor, pero nunca creerse el mejor\" . El pibe-piloto, que en su cuenta de Instagram cierra su biografía con la consigna \"#stayhumble\" , asiente y adhiere. A la viveza criolla le incorpora el método europeo. Y respeta el legado. \"En casa somos todos muy fanáticos, así que mi padre me enseñó la cultura y la historia del deporte\" , reconoce, en receso después del fin de su primer año en la Fórmula 3 y de su etapa en MP Motorsport. Y antes del debut en Campos Racing, verdadero salto de calidad con acento español que despierta su a",
-          "language": "es",
-          "publishedAt": "2026-12-11T14:36:00.000Z",
-          "addedAt": "2026-12-12T01:25:07.493Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-importante-estadistica-formula-1-que-pone-franco-colapinto-entre-tres-mejores-ano-id7748",
-          "title": "La importante estadística de la Fórmula 1 que pone a Franco Colapinto entre los tres mejores del año",
-          "summary": "Un relevamiento comparó los ingresos estimados de los competidores con sus resultados deportivos y ubicó al argentino en el podio de la efectividad.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/importante-estadistica-formula-1-que-pone-franco-colapinto-entre-tres-mejores-ano-id774832.html",
-          "image": "https://media.tycsports.com/files/2026/11/19/1006062/franco-colapinto_416x234.webp?v=1",
-          "body": "Un relevamiento comparó los ingresos estimados de los competidores con sus resultados deportivos y ubicó al argentino en el podio de la efectividad.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto. Un ranking que puso bajo la lupa la relación entre los ingresos y el rendimiento deportivo en la Fórmula 1 dejó a Franco Colapinto en una posición nada despreciable. El piloto argentino de Alpine terminó tercero entre los competidores más eficientes de la temporada 2026, con un costo estimado de 21 mil dólares por cada punto conseguido.\n\nLa clasificación fue elaborada a partir de los ingresos de cada competidor, incluidos salarios y bonificaciones, en relación con las unidades obtenidas durante el campeonato. La metodología, atribuida a Forbes, permite medir cuánto dinero representó cada punto sumado. Cuanto menor es la cifra, más favorable resulta la relación costo-beneficio. El primer lugar quedó en manos de Liam Lawson, de Racing Bulls, con apenas 11 mil dólares por unidad, luego de conseguir 91 puntos. Su compañero de equipo, Arvid Lindblad, ocupó el segundo escalón con 20 mil por punto y 38 unidades acumuladas. Con 35 puntos y un costo de 21 mil dólares por cada uno, el argentino completó el podio y se metió entre los tres pilotos con mejores números de toda la grilla bajo este criterio.\n\nDetrás del representante de Alpine aparecen Isack Hadjar, con 38 mil dólares, y Oliver Bearman, con 42 mil. También integran los primeros puestos Kimi Antonelli (66 mil), Oscar Piastri (85 mil), George Russell (100 mil), Charles Leclerc (120 mil) y Gabriel Bortoleto (133 mil).\n\nMás atrás figuran nombres de peso como Lando Norris, Max Verstappen y Pierre Gasly , compañero del pilarense, cuyos costos por unidad se ubicaron entre los 157 mil y los 231 mil dólares.",
-          "language": "es",
-          "publishedAt": "2026-12-10T21:07:15.000Z",
-          "addedAt": "2026-12-11T08:00:23.384Z",
-          "category": "argentino",
-          "tag": "Franco"
         },
         {
           "id": "www-tycsports-com-automovilismo-formula-1-pierre-gasly-destaco-sintonia-franco-colapinto-2027-en-la-misma-direccion-id77",
@@ -3812,13 +3797,7 @@
           "addedAt": "2026-12-02T10:43:08.020Z",
           "category": "argentino",
           "tag": "Franco"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-28T11:11:52.823Z",
-      "items": [
+        },
         {
           "id": "campeones-com-ar-franco-colapinto-intentara-cerrar-la-temporada-de-f1-sumando-en-el-gp-de-abu-dhabi",
           "title": "Franco Colapinto intentará cerrar la temporada de F1, sumando en el GP de Abu Dhabi",
@@ -3850,21 +3829,6 @@
           "tag": "Franco"
         },
         {
-          "id": "campeones-com-ar-el-reglamento-del-tc-bajo-la-lupa-de-guillermo-cruzzetti",
-          "title": "El reglamento del TC, bajo la lupa de Guillermo Cruzzetti",
-          "summary": "El ingeniero del Canning Motorsports ponderó el trabajo del equipo y de Agustín Canapino en un contexto donde Chevrolet es “el auto al que más le cuesta” y en el que “las nuevas marcas entraron con un reglamento bastante generoso”.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/el-reglamento-del-tc-bajo-la-lupa-de-guillermo-cruzzetti/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Cruzzetti-TN-2026.png",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-27T17:52:35.000Z",
-          "addedAt": "2026-12-27T19:37:45.763Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
           "id": "campeones-com-ar-fin-de-semana-de-campeones-con-franco-colapinto-en-la-f1-2",
           "title": "Fin de semana de CAMPEONES con Franco COLAPINTO",
           "summary": "Cobertura especial del GP de Abu Dhabi de Fórmula 1 junto a Franco Colapinto, y toda la información del deporte motor en Argentina y el mundo, por nuestras plataformas y radio Continental.",
@@ -3878,7 +3842,13 @@
           "addedAt": "2026-11-28T21:41:18.039Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-28T21:36:56.447Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-clasificacion-de-colapinto-en-el-gp-de-las-vegas-id771970",
           "title": "Antonelli fue el más rápido, Verstappen largará primero y Colapinto terminó 10° en la clasificación del GP de Las Vegas",
@@ -3906,6 +3876,21 @@
           "language": "es",
           "publishedAt": "2026-11-21T02:46:39.000Z",
           "addedAt": "2026-11-21T08:12:15.021Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-franco-colapinto-tiene-su-mural-solidario-en-san-andres-de-giles",
+          "title": "Inauguran un mural solidario en homenaje a Colapinto en San Andrés de Giles",
+          "summary": "La inauguración contó con espectáculos artísticos en vivo, exposiciones y más funciones a beneficio del merendero \"Pies Descalzos\" del barrio El Esfuerzo.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/franco-colapinto-tiene-su-mural-solidario-en-san-andres-de-giles/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/MURAL-COLAPINTO-GILES.png",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-27T16:51:32.000Z",
+          "addedAt": "2026-12-27T19:37:44.922Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -4045,6 +4030,51 @@
           "tag": "Franco"
         },
         {
+          "id": "campeones-com-ar-el-reglamento-del-tc-bajo-la-lupa-de-guillermo-cruzzetti",
+          "title": "El reglamento del TC, bajo la lupa de Guillermo Cruzzetti",
+          "summary": "El ingeniero del Canning Motorsports ponderó el trabajo del equipo y de Agustín Canapino en un contexto donde Chevrolet es “el auto al que más le cuesta” y en el que “las nuevas marcas entraron con un reglamento bastante generoso”.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/el-reglamento-del-tc-bajo-la-lupa-de-guillermo-cruzzetti/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Cruzzetti-TN-2026.png",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-27T17:52:35.000Z",
+          "addedAt": "2026-12-27T19:37:45.763Z",
+          "category": "argentino",
+          "tag": "Argentino"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyend",
+          "title": "El posteo de Alpine después del partido de Colapinto en la despedida de Tevez: \"Las leyendas se unen\"",
+          "summary": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/el-posteo-de-alpine-despues-del-partido-de-colapinto-en-la-despedida-de-tevez-las-leyendas-se-unen-id775966.html",
+          "image": "https://media.tycsports.com/files/2026/12/21/1012614/colapinto_862x485.webp?v=1",
+          "body": "La escudería francesa se sumó a las repercusiones del emotivo evento organizado en La Bombonera, en el que el piloto pilarense tuvo minutos junto al Apache y a Lionel Messi.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto La relación de Franco Colapinto con el fútbol siempre ha sido periférica . Conocido es su fanatismo por Boca y palpable la pasión que despierta en sus seguidores. Por ambas cuestiones se explica su invitación a la emotiva despedida que Carlos Tevez organizó en la Bombonera , en la que disputó diez minutos del segundo tiempo del 7-5 de Boca contra Amigos de Tevez. Entre todo lo que dejó la noche, Alpine se pronunció a través de una postal . Carlitos y Lionel Messi, sus protagonistas .\n\n\"Las leyendas se unen: Franco Colapinto se unió a Lionel Messi y a otras leyendas del deporte en el partido despedida de Carlos Tevez\" , anunció la escudería francesa a través de sus redes sociales. En la foto, el piloto pilarense está de espaldas y abrazado a Tevez, su pareja ofensiva durante el complemento. La Pulga, a la izquierda del Apache, figura cerca de Colapinto como otras veces. El \"10\" los hermana a los tres.\n\n\"Hoy cumplí otro sueño… gracias Carlitos!!!!!! gracias bocaaaaaaa\" , se había manifestado previamente Colapinto, con su efusividad y naturalidad habituales. Misma postal, distinto mensaje. La gratitud por ser habilitado por Messi con un pase filtrado sobre la derecha. Y por acompañar a Tevez en el contragolpe del último gol, del partido y de Carlitos en el Templo.\n\nLa despedida de Tevez fue una fiesta. En ella, además de destacadas figuras y amigos del jugador del pueblo, estuvo presente la lógica comercial . Que Colapinto haya jugado un partido de fútbol se explica desde este factor . Ya nada podrá quitarle este cameo acompañado por Messi",
+          "language": "es",
+          "publishedAt": "2026-12-21T14:43:19.000Z",
+          "addedAt": "2026-12-21T19:29:01.485Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-partido-colapinto-despedida-de-tevez-hoy-cumpli-un-sueno-id775949-html",
+          "title": "Así fue el partido de Colapinto en la despedida de Tevez: la ovación de La Bombonera, el abrazo con Messi y el emotivo posteo",
+          "summary": "El piloto de la Fórmula 1 se bajó de su monoplaza, fue ovacionado por La Bombonera y jugó diez minutos en el partido homenaje a Carlitos. Se asoció bien con Messi y estuvo cerca de convertir un gol.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/partido-colapinto-despedida-de-tevez-hoy-cumpli-un-sueno-id775949.html",
+          "image": "https://media.tycsports.com/files/2026/12/21/1012614/colapinto_862x485.webp?v=1",
+          "body": "El piloto de la Fórmula 1 se bajó de su monoplaza, fue ovacionado por La Bombonera y jugó diez minutos en el partido homenaje a Carlitos. Se asoció bien con Messi y estuvo cerca de convertir un gol.\n\nAgregar a TyC Sports como fuente preferida en Google La chance clara de Colapinto en la despedida de Tevez Franco Colapinto dejó por un rato el mundo de los fierros y cumplió uno de sus grandes sueños: jugar por un rato a ser futbolista profesional, nada menos que en La Bombonera y en la despedida de Carlos Tevez . Apenas puso un pie en el campo de juego, fue ovacionado por los hinchas de Boca y se dio el lujo de tener diez minutos de acción durante el complemento y tirar alguna pared con Lionel Messi.\n\nEl piloto de la Fórmula 1 había fantaseado con que Leo le tirara un caño, pero finalmente fueron compañeros e intercambiaron varias palabras amistosamente mientras rodaba la pelota de un lado al otro . De los pies del crack rosarino nació la chance más clara que tuvo para marcar un gol: como si fuese el circuito de un Gran Premio, el pilarense vio un espacio y empezó a acelerar.\n\nCasi sin darse cuenta, el pase de zurda y de primera de Messi ya estaba en sus pies. Solo tuvo que hacer valer su ritmo atlético y pisar el área grande, aunque llegó con el tanque de reserva y terminó definiendo con un derechazo débil y mordido . Entre risas, a la pasada, Nicolás Burdisso lo felicitó por el pique y estrecharon las manos.\n\nMinutos después, acompañó a Carlitos en un contraataque letal, con el anhelo de que mirara hacia su derecha y tocara al medio . Finalmente, el homenajeado apostó por la acción personal y se despachó con un hat trick. El festejo quedará por siempre en la memoria de Colapinto, que se fundió en un abrazo con el ídolo de Fuerte Apache y con Leo.",
+          "language": "es",
+          "publishedAt": "2026-12-21T12:01:38.000Z",
+          "addedAt": "2026-12-21T19:29:01.457Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
           "id": "www-tycsports-com-automovilismo-el-nuevo-destino-de-jack-doohan-el-piloto-al-que-franco-colapinto-reemplazo-en-alpine-id",
           "title": "El nuevo destino de Jack Doohan, el piloto al que Franco Colapinto reemplazó en Alpine",
           "summary": "El australiano, que durante 2026 fue reserva de Haas, llegó a un acuerdo con Toyota para volver a competir a tiempo completo en Japón.",
@@ -4075,19 +4105,19 @@
           "tag": "Argentino"
         },
         {
-          "id": "campeones-com-ar-franco-colapinto-dijo-presente-en-la-bombonera",
-          "title": "Franco Colapinto dijo presente en La Bombonera",
-          "summary": "El pilarense comenzó sus vacaciones de la mejor manera: jugando en el partido de despedida de Carlos Tevez junto a Lionel Messi.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/franco-colapinto-dijo-presente-en-la-bombonera/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/FRANCO-COLAPINTO.webp",
-          "body": "",
+          "id": "www-tycsports-com-automovilismo-el-sorpresivo-ranking-de-mejores-pilotos-de-la-historia-de-f1-el-puesto-de-fangio-y-una-",
+          "title": "El sorpresivo ranking de mejores pilotos de la historia de F1: el puesto de Fangio y una increíble ausencia",
+          "summary": "Un estudio estadístico de un medio británico ubicó al quíntuple campeón argentino segundo en su ranking histórico solo por detrás de Max Verstappen.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/el-sorpresivo-ranking-de-mejores-pilotos-de-la-historia-de-f1-el-puesto-de-fangio-y-una-increible-ausencia-id776018.html",
+          "image": "https://media.tycsports.com/files/2025/08/01/867877/juan-manuel-fangio-1957-gran-premio-de-alemania_1440x810.webp?v=35",
+          "body": "Un estudio estadístico de un medio británico ubicó al quíntuple campeón argentino segundo en su ranking histórico solo por detrás de Max Verstappen.\n\nAgregar a TyC Sports como fuente preferida en Google Fangio, segundo en el ranking de los mejores pilotos de la historia de un medio británico (Bernard Cahier/Getty Images). Juan Manuel Fangio quedó en el segundo puesto del ranking de los mejores pilotos de la historia de la Fórmula 1 elaborado por un medio británico. El Chueco alcanzó los 2067 puntos y solo fue superado por Max Verstappen, que sumó 2088.\n\nPara armar el Top 10, el medio Planet F1 adaptó el sistema Elo , creado originalmente para el ajedrez. Todos los pilotos arrancaron con 1500 puntos y se fue modificando según sus actuaciones a lo largo de sus carreras. El estudio tuvo en cuenta el rendimiento frente a los compañeros de equipo, la fiabilidad mecánica y las diferencias entre épocas. El de Balcarce consiguió su máxima puntuación en el Gran Premio de Italia de 1957, año en el que ganó su quinto y último título mundial. Además, se mantuvo por encima de los 2000 puntos desde el GP de Bélgica de 1955 hasta su retiro , en Francia 1958.\n\nVerstappen, por su parte, logró su mejor registro en el Gran Premio de Abu Dhabi de 2025. A casi setenta años de su última consagración, Fangio quedó apenas 21 unidades por debajo del neerlandés.\n\nEntre las grandes sorpresas, Ayrton Senna no apareció entre los diez primeros . Según PlanetF1, en la valoración del brasileño incidieron la exigente rivalidad con Alain Prost en McLaren y las diferencias entre sus actuaciones en clasificación y en carrera.",
           "language": "es",
-          "publishedAt": "2026-12-20T23:23:15.000Z",
-          "addedAt": "2026-12-25T07:38:31.166Z",
+          "publishedAt": "2026-12-21T19:51:16.000Z",
+          "addedAt": "2026-12-22T01:44:51.146Z",
           "category": "argentino",
-          "tag": "Franco"
+          "tag": "Argentino"
         }
       ]
     }
