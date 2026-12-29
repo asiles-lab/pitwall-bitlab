@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T04:01:22.891Z",
-  "checkedAt": "2026-12-29T04:01:22.891Z",
+  "updatedAt": "2026-12-29T12:19:11.439Z",
+  "checkedAt": "2026-12-29T12:19:11.439Z",
   "pageSize": 18,
   "sources": [
     {
@@ -40,21 +40,6 @@
   },
   "backlog": [
     {
-      "id": "campeones-com-ar-los-tc-que-se-alistan-en-catalan-magni-motorsports",
-      "title": "Los TC que se alistan en Catalán Magni Motorsports",
-      "summary": "Julio César Catalán Magni habló con Campeones sobre cómo se enfocará la preparación en el taller de Arrecifes, con miras a la próxima temporada.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-tc-que-se-alistan-en-catalan-magni-motorsports/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-TC-Catalan-Magni.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-28T16:12:43.000Z",
-      "addedAt": "2026-12-28T21:36:49.333Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
       "id": "campeones-com-ar-trotta-se-rearma-y-engrosa-la-presencia-de-torino-en-el-tc",
       "title": "Trotta se rearma y engrosa la presencia de Torino en el TC",
       "summary": "Esta semana, el conjunto anunciará a dos pilotos que ocuparán los autos que dejaron vacantes Marcelo Agrelo e Ignacio Fain.",
@@ -70,21 +55,6 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-en-que-pueden-trabajar-los-equipos-de-formula-1-durante-el-receso",
-      "title": "¿En qué pueden trabajar los equipos de Fórmula 1 durante el receso?",
-      "summary": "Si bien la temporada terminó, las escuderías continúan trabajando para dejar listo el coche para el próximo campeonato. Aunque, la FIA limita las actividades durante las fiestas.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/en-que-pueden-trabajar-los-equipos-de-formula-1-durante-el-receso/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-F1-Start.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-28T17:09:55.000Z",
-      "addedAt": "2026-12-28T21:36:49.061Z",
-      "category": "general",
-      "tag": "Reglamento"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-el-fuerte-mensaje-interno-de-briatore-en-alpine-antes-de-la-ultima-carrera-del-ano-id774",
       "title": "El fuerte mensaje interno de Briatore en Alpine antes de la última carrera del año",
       "summary": "El asesor ejecutivo le agradeció a todos los integrantes de la escudería por \"el compromiso y dedicación\" a lo largo de la temporada. La F1 finaliza con el GP de Abu Dabi este domingo.",
@@ -98,6 +68,21 @@
       "addedAt": "2026-12-04T08:16:15.706Z",
       "category": "general",
       "tag": "Carrera"
+    },
+    {
+      "id": "campeones-com-ar-en-que-pueden-trabajar-los-equipos-de-formula-1-durante-el-receso",
+      "title": "¿En qué pueden trabajar los equipos de Fórmula 1 durante el receso?",
+      "summary": "Si bien la temporada terminó, las escuderías continúan trabajando para dejar listo el coche para el próximo campeonato. Aunque, la FIA limita las actividades durante las fiestas.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/en-que-pueden-trabajar-los-equipos-de-formula-1-durante-el-receso/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-F1-Start.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-28T17:09:55.000Z",
+      "addedAt": "2026-12-28T21:36:49.061Z",
+      "category": "general",
+      "tag": "Reglamento"
     },
     {
       "id": "campeones-com-ar-con-mayor-potencia-mejoraran-las-carreras-de-turismo-carretera",
@@ -1645,21 +1630,6 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-ambrogio-santero-no-pudo-hablar-con-los-comisarios-deportivos-porque-se-fueron-al-hotel",
-      "title": "Ambrogio: «Santero no pudo hablar con los comisarios deportivos, porque se fueron al hotel»",
-      "summary": "Al conocerse la sanción que le impusieron a Julián Santero, al cabo de la clasificación de la Clase 3 de TN, explicó en Campeones que intentaron charlar con las autoridades y esto no se concretó.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/ambrogio-santero-no-pudo-hablar-con-los-comisarios-deportivos-porque-se-fueron-al-hotel/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/261129-TN-Santero-Canapino.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-29T10:13:25.000Z",
-      "addedAt": "2026-11-29T19:09:10.718Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-agustin-canapino-gano-la-final-del-turismo-carretera-en-neuquen-en-una-carrera-accidenta",
       "title": "Agustín Canapino ganó la final del Turismo Carretera en Neuquén en una carrera accidentada",
       "summary": "El Titán de Arrecifes aprovechó el problema que tuvo Matías Rossi y se convirtió en el primer piloto en ganar dos veces en ese autódromo.",
@@ -2515,6 +2485,21 @@
       "tag": "F1"
     },
     {
+      "id": "campeones-com-ar-ambrogio-santero-no-pudo-hablar-con-los-comisarios-deportivos-porque-se-fueron-al-hotel",
+      "title": "Ambrogio: «Santero no pudo hablar con los comisarios deportivos, porque se fueron al hotel»",
+      "summary": "Al conocerse la sanción que le impusieron a Julián Santero, al cabo de la clasificación de la Clase 3 de TN, explicó en Campeones que intentaron charlar con las autoridades y esto no se concretó.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/ambrogio-santero-no-pudo-hablar-con-los-comisarios-deportivos-porque-se-fueron-al-hotel/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/261129-TN-Santero-Canapino.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-29T10:13:25.000Z",
+      "addedAt": "2026-11-29T19:09:10.718Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
       "id": "campeones-com-ar-tn-santero-al-tope-del-segundo-ensayo-rionegrino-de-la-clase-3",
       "title": "TN: Santero, al tope del segundo ensayo rionegrino de la Clase 3",
       "summary": "El piloto del Ambrogio Racing encabezó el último entrenamiento en Viedma, donde se desarrolla la 12ª y última fecha del Campeonato 2026. Agustín Canapino (Chevrolet Cruze), quien lidera el torneo con 22 puntos de ventaja sobre el mendocino, fue 4º.",
@@ -2738,12 +2723,27 @@
       "addedAt": "2026-12-29T04:01:24.079Z",
       "category": "general",
       "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-mario-valle-el-lider-de-la-tarde-rafaelina-en-el-turismo-carretera-2000",
+      "title": "Mario Valle, el líder de la tarde rafaelina en el Turismo Carretera 2000 | Campeones",
+      "summary": "La categoría entrenó por duplicado en el \"Óvalo\" con las tres chicanas, donde se presenta por primera vez.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/mario-valle-el-lider-de-la-tarde-rafaelina-en-el-turismo-carretera-2000/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/IMG_0784.jpeg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-20T21:06:31.000Z",
+      "addedAt": "2026-12-29T12:19:19.491Z",
+      "category": "general",
+      "tag": "F1"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-29T04:01:32.176Z",
+      "createdAt": "2026-12-29T12:19:19.986Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-pierre-gasly-menciono-una-gran-actuacion-de-franco-colapinto-como-uno-de-los-mejores-mom",
@@ -2911,21 +2911,6 @@
           "tag": "Franco"
         },
         {
-          "id": "campeones-com-ar-guia-practica-del-automovil-club-argentino-aca-para-las-vacaciones",
-          "title": "Guía práctica del Automóvil Club Argentino (ACA) para las vacaciones",
-          "summary": "Asociarse con anticipación permite viajar con respaldo mecánico, auxilio en todo el país, seguro automotor y una red de descuentos en combustibles, hotelería, campings y entretenimiento.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/guia-practica-del-automovil-club-argentino-aca-para-las-vacaciones/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-ACA-Verano.jpg",
-          "body": "Asociarse con anticipación permite viajar con respaldo mecánico, auxilio en todo el país, seguro automotor y una red de descuentos en combustibles, hotelería, campings y entretenimiento.",
-          "language": "es",
-          "publishedAt": "2026-12-28T20:18:41.000Z",
-          "addedAt": "2026-12-28T21:36:48.803Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-se-puso-al-mando-de-un-avion-privado-el-video-como-copiloto-que-sorpren",
           "title": "Colapinto sorprendió a sus seguidores con un video piloteando un avión",
           "summary": "La experiencia ocurrió durante sus vacaciones en México, antes del Gran Premio de México. El argentino compartió las imágenes y dejó una divertida advertencia durante el vuelo.",
@@ -3014,12 +2999,27 @@
           "addedAt": "2026-12-25T00:50:16.079Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-guia-practica-del-automovil-club-argentino-aca-para-las-vacaciones",
+          "title": "Guía práctica del Automóvil Club Argentino (ACA) para las vacaciones",
+          "summary": "Asociarse con anticipación permite viajar con respaldo mecánico, auxilio en todo el país, seguro automotor y una red de descuentos en combustibles, hotelería, campings y entretenimiento.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/guia-practica-del-automovil-club-argentino-aca-para-las-vacaciones/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-ACA-Verano.jpg",
+          "body": "Asociarse con anticipación permite viajar con respaldo mecánico, auxilio en todo el país, seguro automotor y una red de descuentos en combustibles, hotelería, campings y entretenimiento.",
+          "language": "es",
+          "publishedAt": "2026-12-28T20:18:41.000Z",
+          "addedAt": "2026-12-28T21:36:48.803Z",
+          "category": "argentino",
+          "tag": "Argentino"
         }
       ]
     },
     {
       "page": 2,
-      "createdAt": "2026-12-29T04:01:32.176Z",
+      "createdAt": "2026-12-29T12:19:19.986Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-acompano-a-probar-a-un-piloto-amigo-que-debutara-en-el-tc-con-el-43-en-el-auto",
@@ -3295,7 +3295,7 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-29T04:01:32.176Z",
+      "createdAt": "2026-12-29T12:19:19.986Z",
       "items": [
         {
           "id": "campeones-com-ar-ben-sulayem-y-un-pedido-a-f1-necesitamos-mas-pilotos-mas-equipos-y-menos-carreras",
@@ -3311,6 +3311,21 @@
           "addedAt": "2026-12-28T21:36:49.498Z",
           "category": "general",
           "tag": "Carrera"
+        },
+        {
+          "id": "campeones-com-ar-los-tc-que-se-alistan-en-catalan-magni-motorsports",
+          "title": "Los TC que se alistan en Catalán Magni Motorsports",
+          "summary": "Julio César Catalán Magni habló con Campeones sobre cómo se enfocará la preparación en el taller de Arrecifes, con miras a la próxima temporada.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/los-tc-que-se-alistan-en-catalan-magni-motorsports/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-TC-Catalan-Magni.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-28T16:12:43.000Z",
+          "addedAt": "2026-12-28T21:36:49.333Z",
+          "category": "general",
+          "tag": "F1"
         },
         {
           "id": "campeones-com-ar-ebarlin-se-ilusiona-con-su-nuevo-proyecto-en-el-tc",
@@ -3551,7 +3566,13 @@
           "addedAt": "2026-12-27T19:37:45.365Z",
           "category": "general",
           "tag": "F1"
-        },
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "createdAt": "2026-12-29T12:19:19.986Z",
+      "items": [
         {
           "id": "campeones-com-ar-la-inusual-alternancia-de-equipos-campeones-en-el-turismo-carretera",
           "title": "La inusual alternancia de equipos campeones en el Turismo Carretera",
@@ -3566,13 +3587,7 @@
           "addedAt": "2026-12-26T22:14:36.398Z",
           "category": "general",
           "tag": "F1"
-        }
-      ]
-    },
-    {
-      "page": 4,
-      "createdAt": "2026-12-29T04:01:32.176Z",
-      "items": [
+        },
         {
           "id": "campeones-com-ar-el-elantra-n-de-hyundai-se-lleva-la-distincion-al-auto-del-ano-en-el-tcr",
           "title": "El Elantra N de Hyundai se lleva la distinción al auto del año en el TCR",
@@ -3645,21 +3660,6 @@
           "language": "es",
           "publishedAt": "2026-12-12T15:11:26.000Z",
           "addedAt": "2026-12-12T15:47:10.950Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
-          "id": "campeones-com-ar-general-motors-cuenta-con-un-nuevo-edificio-para-su-division-motores",
-          "title": "General Motors cuenta con un nuevo edificio para su división motores",
-          "summary": "La flamante sede está en Charlotte y allí se realizará el desarrollo de la unidad de potencia para el motor V8 que usará Cadillac en F1 desde 2030.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/general-motors-cuenta-con-un-nuevo-edificio-para-su-division-motores/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261219-F1-GM-Cadillac-F1-sede-motor-V8.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-19T13:30:56.000Z",
-          "addedAt": "2026-12-19T14:42:20.202Z",
           "category": "general",
           "tag": "F1"
         },
@@ -3847,7 +3847,7 @@
     },
     {
       "page": 5,
-      "createdAt": "2026-12-29T04:01:32.176Z",
+      "createdAt": "2026-12-29T12:19:19.986Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-clasificacion-de-colapinto-en-el-gp-de-las-vegas-id771970",
