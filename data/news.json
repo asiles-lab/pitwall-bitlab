@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T21:36:46.625Z",
-  "checkedAt": "2026-12-28T21:36:46.625Z",
+  "updatedAt": "2026-12-29T04:01:22.891Z",
+  "checkedAt": "2026-12-29T04:01:22.891Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,21 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-ben-sulayem-y-un-pedido-a-f1-necesitamos-mas-pilotos-mas-equipos-y-menos-carreras",
-      "title": "Ben Sulayem y un pedido a F1: «Necesitamos más pilotos, más equipos y menos carreras»",
-      "summary": "El presidente de la FIA ratificó su posición sobre el contar con más participantes en los Grandes Premios y reducir el calendario.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/ben-sulayem-y-un-pedido-a-f1-necesitamos-mas-pilotos-mas-equipos-y-menos-carreras/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-F1-Ben-Sulayem-Domenicali.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-28T18:52:13.000Z",
-      "addedAt": "2026-12-28T21:36:49.498Z",
-      "category": "general",
-      "tag": "Carrera"
-    },
     {
       "id": "campeones-com-ar-los-tc-que-se-alistan-en-catalan-magni-motorsports",
       "title": "Los TC que se alistan en Catalán Magni Motorsports",
@@ -756,21 +741,6 @@
       "language": "es",
       "publishedAt": "2026-12-22T12:59:02.000Z",
       "addedAt": "2026-12-22T15:46:45.746Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-corrio-con-el-tc-en-la-ruta-armo-un-equipo-y-hoy-reina-en-el-zonal-con-un-bicampeonato",
-      "title": "Corrió con el TC en la ruta, armó un equipo y hoy reina en el zonal con un bicampeonato",
-      "summary": "Omar La Cortiglia, propietario del FF Racing, dio precisiones en Campeones sobre el título que consiguió Gastón Rossi en la Clase \"A\" del Procar, y que le valió el tricampeonato.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/corrio-con-el-tc-en-la-ruta-armo-un-equipo-y-hoy-reina-en-el-zonal-con-un-bicampeonato/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/OMAR-LA-CORTIGLIA-PROCAR-A-e1797887516248.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-21T21:41:10.000Z",
-      "addedAt": "2026-12-22T01:44:52.765Z",
       "category": "general",
       "tag": "F1"
     },
@@ -1960,6 +1930,21 @@
       "tag": "Franco"
     },
     {
+      "id": "campeones-com-ar-corrio-con-el-tc-en-la-ruta-armo-un-equipo-y-hoy-reina-en-el-zonal-con-un-bicampeonato",
+      "title": "Corrió con el TC en la ruta, armó un equipo y hoy reina en el zonal con un bicampeonato",
+      "summary": "Omar La Cortiglia, propietario del FF Racing, dio precisiones en Campeones sobre el título que consiguió Gastón Rossi en la Clase \"A\" del Procar, y que le valió el tricampeonato.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/corrio-con-el-tc-en-la-ruta-armo-un-equipo-y-hoy-reina-en-el-zonal-con-un-bicampeonato/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/OMAR-LA-CORTIGLIA-PROCAR-A-e1797887516248.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-21T21:41:10.000Z",
+      "addedAt": "2026-12-22T01:44:52.765Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
       "id": "campeones-com-ar-los-cambios-deportivos-y-tecnicos-que-se-vienen-en-tc-pick-up",
       "title": "Los cambios deportivos y técnicos que se vienen en TC Pick Up",
       "summary": "Rodolfo Di Meglio contó la reunión que hubo entre equipos y la ACTC, para mejorar a la categoría desde varios aspectos. Recuperar inscriptos, mejorar la imagen y más.",
@@ -2738,25 +2723,40 @@
       "addedAt": "2026-12-27T23:17:20.589Z",
       "category": "general",
       "tag": "Carrera"
+    },
+    {
+      "id": "carburando-com-ar-blog-madrid-suena-con-la-formula-1-un-circuito-tecnico-y-exigente-que-retara",
+      "title": "Madrid sueña con la Fórmula 1: un circuito técnico y exigente que retará a los pilotos",
+      "summary": "La capital española avanza en su proyecto para tener un Gran Premio propio. El trazado promete características únicas que combinan exigencia técnica…",
+      "source": "Carburando",
+      "sourceLabel": "Carburando",
+      "url": "https://carburando.com.ar/blog/madrid-suena-con-la-formula-1-un-circuito-tecnico-y-exigente-que-retara",
+      "image": "https://carburando.com.ar/covers/22/madrid-suena-con-la-formula-1-un-circuito-tecnico-y-exigente-23018.webp",
+      "body": "La capital española avanza en su proyecto para tener un Gran Premio propio. El trazado promete características únicas que combinan exigencia técnica, seguridad y espectáculo, en línea con el reglamento actual de la categoría.\n\nMadrid ya tiene sobre la mesa el diseño de lo que podría ser su primer circuito de Fórmula 1. Según los responsables del proyecto, el trazado se destaca por rasgos únicos que lo convertirán en un desafío real para los pilotos: un mix de sectores técnicos, zonas de alta velocidad y una configuración que prioriza la exigencia sobre el puro espectáculo.\n\nDesde el punto de vista técnico, el circuito combina sectores estrechos y revirados con rectas lo suficientemente largas como para permitir maniobras de sobrepaso. La ingeniería del diseño busca aprovechar la topografía existente de la zona elegida, incorporando cambios de elevación que agregan una capa extra de complejidad. Esto no solo obliga a los pilotos a ser precisos en la frenada y la trazada, sino que también pone a prueba las capacidades aerodinámicas de los autos actuales.\n\nEl reglamento técnico vigente de la Fórmula 1, con sus autos de efecto suelo y alerones simplificados, favorece circuitos que premien la eficiencia aerodinámica y la tracción. En ese sentido, el proyecto madrileño parece alinearse bien: se espera que los monoplazas generen mucho downforce en las curvas lentas mientras mantienen velocidad en las rápidas. El DRS tendrá puntos estratégicos, probablemente en las dos rectas principales, para facilitar el espectáculo sin comprometer la integridad del desafío técnico.\n\nUno de los puntos más interesantes es la integración urbana. A diferencia de circuitos permanentes como Silverstone o Spa, este trazado combinará sectores de calle con zonas especialmente construidas. Eso genera ",
+      "language": "es",
+      "publishedAt": "2026-09-11T14:40:24.000Z",
+      "addedAt": "2026-12-29T04:01:24.079Z",
+      "category": "general",
+      "tag": "F1"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-28T21:36:56.447Z",
+      "createdAt": "2026-12-29T04:01:32.176Z",
       "items": [
         {
-          "id": "www-tycsports-com-automovilismo-alpine-dos-cambios-clave-auto-de-colapinto-temporada-2027-de-la-formula-1-id776568-html",
-          "title": "Los cambios clave que prepara Alpine en el auto de Colapinto para la temporada 2027 de la F1",
-          "summary": "La escudería francesa trabaja en modificaciones en las llantas y los pontones del A527, con el objetivo de solucionar algunos de los problemas de rendimiento que sufrió durante 2026 y dar un salto de calidad.",
+          "id": "www-tycsports-com-automovilismo-pierre-gasly-menciono-una-gran-actuacion-de-franco-colapinto-como-uno-de-los-mejores-mom",
+          "title": "Pierre Gasly mencionó una gran actuación de Franco Colapinto como uno de los mejores momentos de 2026",
+          "summary": "El francés realizaba un balance de la temporada de Fórmula 1 cuando se centró en una de sus performances más destacadas en Alpine como equipo junto al argentino.",
           "source": "TyC Sports",
           "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/alpine-dos-cambios-clave-auto-de-colapinto-temporada-2027-de-la-formula-1-id776568.html",
-          "image": "https://media.tycsports.com/files/2026/12/28/1013760/auto-de-colapinto_1440x810.webp",
-          "body": "La escudería francesa trabaja en modificaciones en las llantas y los pontones del A527, con el objetivo de solucionar algunos de los problemas de rendimiento que sufrió durante 2026 y dar un salto de calidad.\n\nAgregar a TyC Sports como fuente preferida en Google Los autos de Colapinto y Gasly tendrán modificaciones clave en 2027. (Alex Bierens de Haan/Getty Images) Alpine ya trabaja en el desarrollo del auto con el que afrontará la temporada 2027 de la Fórmula 1 y tiene identificados algunos aspectos que buscará mejorar. Después de un campeonato en el que no consiguió alcanzar el rendimiento esperado, la escudería de Enstone proyecta una serie de cambios en el A527 que tendrán a disposición Franco Colapinto y Pierre Gasly.\n\nDe acuerdo con información publicada por el medio especializado Sports Auto Moto, una de las principales novedades estaría en el diseño de las llantas . Se trata de un componente que habría condicionado el funcionamiento del monoplaza durante la última temporada y sobre el que los ingenieros buscarían trabajar para mejorar el comportamiento de los neumáticos traseros.\n\nEl objetivo de la modificación sería conseguir un control más eficiente de las temperaturas, disminuir la degradación de las cubiertas y lograr un rendimiento más constante a lo largo de las carreras. Una dificultad que quedó en evidencia durante el Gran Premio de Singapur de 2026 , cuando Gasly reconoció los problemas que tenía el equipo para administrar el calor de los neumáticos y encontrar una buena tracción a la salida de las curvas.\n\nPero los cambios no terminarían allí. Alpine también tendría previsto modificar los pontones del A527, con una propuesta de diseño más curvada y agresiva . La intención sería optimizar el recorrido del flujo de aire hacia la parte trasera del vehícul",
+          "url": "https://www.tycsports.com/automovilismo/pierre-gasly-menciono-una-gran-actuacion-de-franco-colapinto-como-uno-de-los-mejores-momentos-de-2026-id776589.html",
+          "image": "https://media.tycsports.com/files/2026/11/20/1006122/colapinto-y-gasly_1440x810.webp?v=2",
+          "body": "El francés realizaba un balance de la temporada de Fórmula 1 cuando se centró en una de sus performances más destacadas en Alpine como equipo junto al argentino.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto y Gasly, la dupla de Alpine para la F1 en 2027. (Jayce Illman/Getty Images) El primer piloto de Alpine, Pierre Gasly, realizó un balance del año de la Fórmula 1 para la escudería y, además de destacar algunas actuaciones personales, mencionó una en conjunto con Franco Colapinto como uno de los mejores momentos del año.\n\nEn diálogo con Motorsport.com, el francés puso en primer lugar su podio en Mónaco, que tras varias idas y venidas entre sanciones y apelaciones, terminó anulado por la FIA a causa de un exceso de velocidad en la calle de boxes. Después, Gasly recordó su sorpresiva pole position en el Gran Premio de Italia, donde terminaría séptimo el día de la carrera tras conseguir el mejor tiempo en la clasificación.\n\nPero al final, el galo eligió el gran trabajo de equipo en una competencia reciente: “Y después , los buenos resultados en Las Vegas . Diría que esos son los tres momentos más destacados”, rememoró aludiendo a la carrera en la que fue quinto y el argentino, sexto.\n\nIgual, como impresion general, el galo reconoció que los problemas con el auto afectaron directamente los resultados de la temporada y lamentó: \"Creo que podríamos haber terminado un poco más arriba. Siento que dejamos bastantes puntos sobre la mesa\".",
           "language": "es",
-          "publishedAt": "2026-12-28T20:48:57.000Z",
-          "addedAt": "2026-12-28T21:36:47.394Z",
+          "publishedAt": "2026-12-29T02:17:56.000Z",
+          "addedAt": "2026-12-29T04:01:23.974Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2776,6 +2776,21 @@
           "tag": "Franco"
         },
         {
+          "id": "www-tycsports-com-automovilismo-alpine-dos-cambios-clave-auto-de-colapinto-temporada-2027-de-la-formula-1-id776568-html",
+          "title": "Los cambios clave que prepara Alpine en el auto de Colapinto para la temporada 2027 de la F1",
+          "summary": "La escudería francesa trabaja en modificaciones en las llantas y los pontones del A527, con el objetivo de solucionar algunos de los problemas de rendimiento que sufrió durante 2026 y dar un salto de calidad.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/alpine-dos-cambios-clave-auto-de-colapinto-temporada-2027-de-la-formula-1-id776568.html",
+          "image": "https://media.tycsports.com/files/2026/12/28/1013760/auto-de-colapinto_1440x810.webp",
+          "body": "La escudería francesa trabaja en modificaciones en las llantas y los pontones del A527, con el objetivo de solucionar algunos de los problemas de rendimiento que sufrió durante 2026 y dar un salto de calidad.\n\nAgregar a TyC Sports como fuente preferida en Google Los autos de Colapinto y Gasly tendrán modificaciones clave en 2027. (Alex Bierens de Haan/Getty Images) Alpine ya trabaja en el desarrollo del auto con el que afrontará la temporada 2027 de la Fórmula 1 y tiene identificados algunos aspectos que buscará mejorar. Después de un campeonato en el que no consiguió alcanzar el rendimiento esperado, la escudería de Enstone proyecta una serie de cambios en el A527 que tendrán a disposición Franco Colapinto y Pierre Gasly.\n\nDe acuerdo con información publicada por el medio especializado Sports Auto Moto, una de las principales novedades estaría en el diseño de las llantas . Se trata de un componente que habría condicionado el funcionamiento del monoplaza durante la última temporada y sobre el que los ingenieros buscarían trabajar para mejorar el comportamiento de los neumáticos traseros.\n\nEl objetivo de la modificación sería conseguir un control más eficiente de las temperaturas, disminuir la degradación de las cubiertas y lograr un rendimiento más constante a lo largo de las carreras. Una dificultad que quedó en evidencia durante el Gran Premio de Singapur de 2026 , cuando Gasly reconoció los problemas que tenía el equipo para administrar el calor de los neumáticos y encontrar una buena tracción a la salida de las curvas.\n\nPero los cambios no terminarían allí. Alpine también tendría previsto modificar los pontones del A527, con una propuesta de diseño más curvada y agresiva . La intención sería optimizar el recorrido del flujo de aire hacia la parte trasera del vehícul",
+          "language": "es",
+          "publishedAt": "2026-12-28T20:48:57.000Z",
+          "addedAt": "2026-12-28T21:36:47.394Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-lucas-benamo-f1-carrera-coach-deportivo-id776325-html",
           "title": "Franco Colapinto no olvida: \"Llegué a ser unos de los pilotos de la F1 gracias a vos\"",
           "summary": "El pilarense le dedicó un emotivo mensaje a Lucas Benamo, ex piloto y coach del argentino: \"Estuviste en cada uno de ellos cuando quedan pocos ahí\".",
@@ -2791,21 +2806,6 @@
           "tag": "Franco"
         },
         {
-          "id": "campeones-com-ar-guia-practica-del-automovil-club-argentino-aca-para-las-vacaciones",
-          "title": "Guía práctica del Automóvil Club Argentino (ACA) para las vacaciones",
-          "summary": "Asociarse con anticipación permite viajar con respaldo mecánico, auxilio en todo el país, seguro automotor y una red de descuentos en combustibles, hotelería, campings y entretenimiento.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/guia-practica-del-automovil-club-argentino-aca-para-las-vacaciones/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-ACA-Verano.jpg",
-          "body": "Asociarse con anticipación permite viajar con respaldo mecánico, auxilio en todo el país, seguro automotor y una red de descuentos en combustibles, hotelería, campings y entretenimiento.",
-          "language": "es",
-          "publishedAt": "2026-12-28T20:18:41.000Z",
-          "addedAt": "2026-12-28T21:36:48.803Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-colapinto-manejo-un-tc-en-san-nicolas-y-no-pudo-ocultar-su-felicidad-al-fin-id776282-htm",
           "title": "Colapinto manejó un TC en San Nicolás y no pudo ocultar su felicidad",
           "summary": "El piloto de Alpine aprovechó sus vacaciones en la Argentina para girar con un Ford Mustang y mostró su entusiasmo en las redes.",
@@ -2817,21 +2817,6 @@
           "language": "es",
           "publishedAt": "2026-12-24T02:17:58.000Z",
           "addedAt": "2026-12-24T07:19:28.350Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-f1-qatar-gran-premio-grilla-partida-sancion-camara-bortoleto-id773408-html",
-          "title": "Sanción y cambio en la grilla de partida para el GP de Qatar de F1: quiénes se beneficiaron",
-          "summary": "El brasileño Camara fue penalizado con tres lugares por una \"obstrucción indebida\" a Bortoletto, en la clasificación de este sábado. Colapinto largará 14&ordm; con el Alpine.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/f1-qatar-gran-premio-grilla-partida-sancion-camara-bortoleto--id773408.html",
-          "image": "https://media.tycsports.com/files/2026/10/25/999449/gabriel-bortoleto_1440x810.webp",
-          "body": "El brasileño Camara fue penalizado con tres lugares por una \"obstrucción indebida\" a Bortoletto, en la clasificación de este sábado. Colapinto largará 14º con el Alpine.\n\nEl brasileño Bortoleto sufrió una obstrucción de Camara y su compatriota fue sancionado con tres lugares en la grilla (Jayce Illman/Getty Images) + Seguinos en El Gran Premio de Qatar de Fórmula 1 que se correrá este domingo en el circuito Internacional de Lusain sufrió modificaciones en la grilla de partida por una sanción que sufrió el brasileño Rafael Cámara , a bordo del Haas, en la clasificación que dejó a Franco Colapinto en la 14ª posición.\n\nLa sanción de tres posiciones a Cámara no cambiará la posición de Colapinto, debido a el brasileño justo había terminado por detrás del argentino en la qualy.\n\nLa sanción a Camara se produjo por una \"obstrucción indebida\" sobre justamente el otro brasileño de la parrilla, Gabriel Bortoleto, quien finalizó la clasificación en el puesto 13 al bordo del Audi.\n\n\"Los comisarios escucharon al piloto del coche 51 (Rafael Camara) y al piloto del coche 5 (Gabriel Bortoleto), así como a los representantes de sus respectivos equipos; asimismo, examinaron los datos del sistema de posicionamiento y señalización, grabaciones de vídeo, telemetría, comunicaciones por radio y las imágenes captadas desde el interior de los vehículos\", explicó el comunicado de la FIA.",
-          "language": "es",
-          "publishedAt": "2026-11-28T23:53:38.000Z",
-          "addedAt": "2026-11-29T02:38:57.347Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -2924,6 +2909,21 @@
           "addedAt": "2026-11-29T19:09:08.298Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-guia-practica-del-automovil-club-argentino-aca-para-las-vacaciones",
+          "title": "Guía práctica del Automóvil Club Argentino (ACA) para las vacaciones",
+          "summary": "Asociarse con anticipación permite viajar con respaldo mecánico, auxilio en todo el país, seguro automotor y una red de descuentos en combustibles, hotelería, campings y entretenimiento.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/guia-practica-del-automovil-club-argentino-aca-para-las-vacaciones/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-ACA-Verano.jpg",
+          "body": "Asociarse con anticipación permite viajar con respaldo mecánico, auxilio en todo el país, seguro automotor y una red de descuentos en combustibles, hotelería, campings y entretenimiento.",
+          "language": "es",
+          "publishedAt": "2026-12-28T20:18:41.000Z",
+          "addedAt": "2026-12-28T21:36:48.803Z",
+          "category": "argentino",
+          "tag": "Argentino"
         },
         {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-se-puso-al-mando-de-un-avion-privado-el-video-como-copiloto-que-sorpren",
@@ -3019,7 +3019,7 @@
     },
     {
       "page": 2,
-      "createdAt": "2026-12-28T21:36:56.447Z",
+      "createdAt": "2026-12-29T04:01:32.176Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-acompano-a-probar-a-un-piloto-amigo-que-debutara-en-el-tc-con-el-43-en-el-auto",
@@ -3295,8 +3295,23 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-28T21:36:56.447Z",
+      "createdAt": "2026-12-29T04:01:32.176Z",
       "items": [
+        {
+          "id": "campeones-com-ar-ben-sulayem-y-un-pedido-a-f1-necesitamos-mas-pilotos-mas-equipos-y-menos-carreras",
+          "title": "Ben Sulayem y un pedido a F1: «Necesitamos más pilotos, más equipos y menos carreras»",
+          "summary": "El presidente de la FIA ratificó su posición sobre el contar con más participantes en los Grandes Premios y reducir el calendario.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/ben-sulayem-y-un-pedido-a-f1-necesitamos-mas-pilotos-mas-equipos-y-menos-carreras/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-F1-Ben-Sulayem-Domenicali.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-28T18:52:13.000Z",
+          "addedAt": "2026-12-28T21:36:49.498Z",
+          "category": "general",
+          "tag": "Carrera"
+        },
         {
           "id": "campeones-com-ar-ebarlin-se-ilusiona-con-su-nuevo-proyecto-en-el-tc",
           "title": "Ebarlín se ilusiona con su nuevo proyecto en el TC",
@@ -3551,7 +3566,13 @@
           "addedAt": "2026-12-26T22:14:36.398Z",
           "category": "general",
           "tag": "F1"
-        },
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "createdAt": "2026-12-29T04:01:32.176Z",
+      "items": [
         {
           "id": "campeones-com-ar-el-elantra-n-de-hyundai-se-lleva-la-distincion-al-auto-del-ano-en-el-tcr",
           "title": "El Elantra N de Hyundai se lleva la distinción al auto del año en el TCR",
@@ -3566,13 +3587,7 @@
           "addedAt": "2026-12-26T22:14:36.847Z",
           "category": "general",
           "tag": "F1"
-        }
-      ]
-    },
-    {
-      "page": 4,
-      "createdAt": "2026-12-28T21:36:56.447Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-adrian-sutil-de-piloto-de-f1-a-juicio-por-fraude-en-alemania-con-hulkenberg-y-zverev-com",
           "title": "Adrian Sutil, de piloto de F1 a juicio por fraude en Alemania con Hulkenberg y Zverev como víctimas",
@@ -3647,21 +3662,6 @@
           "addedAt": "2026-12-19T14:42:20.202Z",
           "category": "general",
           "tag": "F1"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-checo-perez-sancion-formula-1-gp-de-qatar-id772575-html",
-          "title": "Un piloto de F1 recibió una sanción y perderá cinco lugares en el próximo GP de Qatar",
-          "summary": "El mexicano recibió una penalización tras provocar un choque durante la carrera de Las Vegas y tendrá que cumplir el castigo en la próxima fecha del campeonato.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/checo-perez-sancion-formula-1-gp-de-qatar-id772575.html",
-          "image": "https://media.tycsports.com/files/2026/11/22/1006729/checo-perez-_1440x810.webp",
-          "body": "El mexicano recibió una penalización tras provocar un choque durante la carrera de Las Vegas y tendrá que cumplir el castigo en la próxima fecha del campeonato.\n\nCheco Pérez fue sancionado y largará cinco puestos más atrás en Qatar (Rudy Carezzevoli/Getty Images) + Seguinos en Sergio \"Checo\" Pérez, piloto de Cadillac, tendrá que largar cinco posiciones por detrás del lugar que consiga en la clasificación del Gran Premio de Qatar de Fórmula 1 porque fue sancionado por los comisarios deportivos luego de protagonizar un accidente con Rafael Camara, de Haas , durante la carrera en Las Vegas.\n\nEl incidente ocurrió cerca de la mitad de la competencia, cuando el mexicano buscó superar al brasileño en la llegada a la curva 14 . En plena maniobra, la rueda delantera derecha de su monoplaza impactó contra la trasera izquierda de su rival y ambos vehículos terminaron contra las barreras de contención. Las consecuencias fueron diferentes para los protagonistas. Mientras que Camara logró continuar en pista y finalizar en el 16° puesto, Pérez sufrió daños que lo obligaron a abandonar . La situación quedó bajo investigación de las autoridades, que analizaron las responsabilidades de cada corredor.\n\nTras revisar las imágenes y escuchar a los involucrados, los comisarios concluyeron que el piloto de Cadillac no tenía derecho a disputar la posición en ese sector del circuito . Por ese motivo, inicialmente le aplicaron una penalización de diez segundos.\n\nSin embargo, como el mexicano no pudo completar la carrera, el castigo se trasladó a la siguiente fecha del calendario. De esta manera, deberá retroceder cinco lugares en la parrilla de salida del GP de Qatar, independientemente de la posición que obtenga en la clasificación. En el informe oficial, las autoridades fundamentaron su decisió",
-          "language": "es",
-          "publishedAt": "2026-11-22T15:17:18.000Z",
-          "addedAt": "2026-11-22T17:03:17.168Z",
-          "category": "general",
-          "tag": "Carrera"
         },
         {
           "id": "www-tycsports-com-automovilismo-formula-1-pierre-gasly-destaco-sintonia-franco-colapinto-2027-en-la-misma-direccion-id77",
@@ -3847,7 +3847,7 @@
     },
     {
       "page": 5,
-      "createdAt": "2026-12-28T21:36:56.447Z",
+      "createdAt": "2026-12-29T04:01:32.176Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-clasificacion-de-colapinto-en-el-gp-de-las-vegas-id771970",
@@ -4090,6 +4090,21 @@
           "tag": "Franco"
         },
         {
+          "id": "www-tycsports-com-automovilismo-f1-qatar-gran-premio-grilla-partida-sancion-camara-bortoleto-id773408-html",
+          "title": "Sanción y cambio en la grilla de partida para el GP de Qatar de F1: quiénes se beneficiaron",
+          "summary": "El brasileño Camara fue penalizado con tres lugares por una \"obstrucción indebida\" a Bortoletto, en la clasificación de este sábado. Colapinto largará 14&ordm; con el Alpine.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/f1-qatar-gran-premio-grilla-partida-sancion-camara-bortoleto--id773408.html",
+          "image": "https://media.tycsports.com/files/2026/10/25/999449/gabriel-bortoleto_1440x810.webp",
+          "body": "El brasileño Camara fue penalizado con tres lugares por una \"obstrucción indebida\" a Bortoletto, en la clasificación de este sábado. Colapinto largará 14º con el Alpine.\n\nEl brasileño Bortoleto sufrió una obstrucción de Camara y su compatriota fue sancionado con tres lugares en la grilla (Jayce Illman/Getty Images) + Seguinos en El Gran Premio de Qatar de Fórmula 1 que se correrá este domingo en el circuito Internacional de Lusain sufrió modificaciones en la grilla de partida por una sanción que sufrió el brasileño Rafael Cámara , a bordo del Haas, en la clasificación que dejó a Franco Colapinto en la 14ª posición.\n\nLa sanción de tres posiciones a Cámara no cambiará la posición de Colapinto, debido a el brasileño justo había terminado por detrás del argentino en la qualy.\n\nLa sanción a Camara se produjo por una \"obstrucción indebida\" sobre justamente el otro brasileño de la parrilla, Gabriel Bortoleto, quien finalizó la clasificación en el puesto 13 al bordo del Audi.\n\n\"Los comisarios escucharon al piloto del coche 51 (Rafael Camara) y al piloto del coche 5 (Gabriel Bortoleto), así como a los representantes de sus respectivos equipos; asimismo, examinaron los datos del sistema de posicionamiento y señalización, grabaciones de vídeo, telemetría, comunicaciones por radio y las imágenes captadas desde el interior de los vehículos\", explicó el comunicado de la FIA.",
+          "language": "es",
+          "publishedAt": "2026-11-28T23:53:38.000Z",
+          "addedAt": "2026-11-29T02:38:57.347Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
           "id": "campeones-com-ar-bautista-panetta-y-joaquin-gorlero-pizarro-competiran-en-estados-unidos",
           "title": "Bautista Panetta y Joaquín Gorlero Pizarro competirán en Estados Unidos",
           "summary": "Ambos pilotos argentinos fueron convocados por el equipo Lupo Kart para correr a mediados de enero Skusa Winter Series, que se llevará a cabo en Orlando, Florida.",
@@ -4101,21 +4116,6 @@
           "language": "es",
           "publishedAt": "2026-12-26T13:45:56.000Z",
           "addedAt": "2026-12-26T18:26:50.425Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-el-sorpresivo-ranking-de-mejores-pilotos-de-la-historia-de-f1-el-puesto-de-fangio-y-una-",
-          "title": "El sorpresivo ranking de mejores pilotos de la historia de F1: el puesto de Fangio y una increíble ausencia",
-          "summary": "Un estudio estadístico de un medio británico ubicó al quíntuple campeón argentino segundo en su ranking histórico solo por detrás de Max Verstappen.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/el-sorpresivo-ranking-de-mejores-pilotos-de-la-historia-de-f1-el-puesto-de-fangio-y-una-increible-ausencia-id776018.html",
-          "image": "https://media.tycsports.com/files/2025/08/01/867877/juan-manuel-fangio-1957-gran-premio-de-alemania_1440x810.webp?v=35",
-          "body": "Un estudio estadístico de un medio británico ubicó al quíntuple campeón argentino segundo en su ranking histórico solo por detrás de Max Verstappen.\n\nAgregar a TyC Sports como fuente preferida en Google Fangio, segundo en el ranking de los mejores pilotos de la historia de un medio británico (Bernard Cahier/Getty Images). Juan Manuel Fangio quedó en el segundo puesto del ranking de los mejores pilotos de la historia de la Fórmula 1 elaborado por un medio británico. El Chueco alcanzó los 2067 puntos y solo fue superado por Max Verstappen, que sumó 2088.\n\nPara armar el Top 10, el medio Planet F1 adaptó el sistema Elo , creado originalmente para el ajedrez. Todos los pilotos arrancaron con 1500 puntos y se fue modificando según sus actuaciones a lo largo de sus carreras. El estudio tuvo en cuenta el rendimiento frente a los compañeros de equipo, la fiabilidad mecánica y las diferencias entre épocas. El de Balcarce consiguió su máxima puntuación en el Gran Premio de Italia de 1957, año en el que ganó su quinto y último título mundial. Además, se mantuvo por encima de los 2000 puntos desde el GP de Bélgica de 1955 hasta su retiro , en Francia 1958.\n\nVerstappen, por su parte, logró su mejor registro en el Gran Premio de Abu Dhabi de 2025. A casi setenta años de su última consagración, Fangio quedó apenas 21 unidades por debajo del neerlandés.\n\nEntre las grandes sorpresas, Ayrton Senna no apareció entre los diez primeros . Según PlanetF1, en la valoración del brasileño incidieron la exigente rivalidad con Alain Prost en McLaren y las diferencias entre sus actuaciones en clasificación y en carrera.",
-          "language": "es",
-          "publishedAt": "2026-12-21T19:51:16.000Z",
-          "addedAt": "2026-12-22T01:44:51.146Z",
           "category": "argentino",
           "tag": "Argentino"
         }
