@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T08:11:04.169Z",
-  "checkedAt": "2026-12-30T08:11:04.169Z",
+  "updatedAt": "2026-12-30T16:20:36.076Z",
+  "checkedAt": "2026-12-30T16:20:36.076Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,6 +39,36 @@
     "fallbackPerRun": 1
   },
   "backlog": [
+    {
+      "id": "campeones-com-ar-max-verstappen-hubiera-preferido-correr-en-f1-hace-40-anos",
+      "title": "Max Verstappen: «Hubiera preferido correr en F1 hace 40 años»",
+      "summary": "El neerlandés aseguró que con el tiempo encontró recursos para adaptarse al nuevo reglamento, aunque reconoció que no le gustó para nada.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/max-verstappen-hubiera-preferido-correr-en-f1-hace-40-anos/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/max-verstappen-red-bull-racing-2-2.webp",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-30T15:18:01.000Z",
+      "addedAt": "2026-12-30T16:20:38.453Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-trotta-se-rearma-y-engrosa-la-presencia-de-torino-en-el-tc",
+      "title": "Trotta se rearma y engrosa la presencia de Torino en el TC",
+      "summary": "Esta semana, el conjunto anunciará a dos pilotos que ocuparán los autos que dejaron vacantes Marcelo Agrelo e Ignacio Fain.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/trotta-se-rearma-y-engrosa-la-presencia-de-torino-en-el-tc/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/07/Torino-Trotta-Racing-1.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-29T02:48:55.000Z",
+      "addedAt": "2026-12-30T16:20:38.652Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
     {
       "id": "campeones-com-ar-hubo-presion-para-que-los-pilotos-de-f1-corrieran-en-qatar-y-abu-dhabi",
       "title": "¿Hubo presión para que los pilotos de F1 corrieran en Qatar y Abu Dhabi?",
@@ -98,21 +128,6 @@
       "addedAt": "2026-12-29T20:15:08.067Z",
       "category": "general",
       "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-con-mayor-potencia-mejoraran-las-carreras-de-turismo-carretera",
-      "title": "Con mayor potencia, ¿mejorarán las carreras de Turismo Carretera?",
-      "summary": "Rody Agut visitó a los \"Grandes Campeones\" y se refirió a las modificaciones que deberían hacer en la mecánica de los autos para aprovechar los 800hp que se pretenden desde 2028.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/con-mayor-potencia-mejoraran-las-carreras-de-turismo-carretera/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261222-TC-Motores-2028.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-23T11:24:16.000Z",
-      "addedAt": "2026-12-23T15:14:10.741Z",
-      "category": "general",
-      "tag": "Carrera"
     },
     {
       "id": "www-tycsports-com-automovilismo-quien-es-julian-santero-el-piloto-mendocino-que-desbanco-a-agustin-canapino-y-volvio-a-s",
@@ -711,21 +726,6 @@
       "language": "es",
       "publishedAt": "2026-12-23T18:10:22.000Z",
       "addedAt": "2026-12-23T20:48:52.091Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-los-costos-y-el-nivel-de-las-divisionales-actc-otra-vez-en-discusion",
-      "title": "Los costos y el nivel de las divisionales ACTC otra vez en discusión | Campeones",
-      "summary": "Mauro Medina, director del Rus Med Team, dialogó con Campeones y analizó la unificación del TC Pick Up y el TC Mouras. Además, las medidas a tomar para mejorar el nivel, aumentar el parque y recobrar la transparencia.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-costos-y-el-nivel-de-las-divisionales-actc-otra-vez-en-discusion/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/tc-mouras-actc.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-23T14:58:05.000Z",
-      "addedAt": "2026-12-23T15:14:09.895Z",
       "category": "general",
       "tag": "F1"
     },
@@ -1600,21 +1600,6 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-desconsuelo-de-santero-tras-perder-el-campeonato-vengo-aguantando-muchas-cosas-y-no-digo-nada",
-      "title": "Desconsuelo de Santero tras perder el campeonato: \"Vengo aguantando muchas cosas y no digo nada\"",
-      "summary": "Reveló su 'amargura' por una sanción y remarcó errores de los comisarios: \"Solo espero que estos tiempos de cambio sean para mejor\".",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/desconsuelo-de-santero-tras-perder-el-campeonato-vengo-aguantando-muchas-cosas-y-no-digo-nada/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/Julian-Santero-TN-Clase3-APAT-Viedma-2.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-30T16:00:14.000Z",
-      "addedAt": "2026-11-30T23:19:09.380Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-agustin-canapino-gano-la-final-del-turismo-carretera-en-neuquen-en-una-carrera-accidenta",
       "title": "Agustín Canapino ganó la final del Turismo Carretera en Neuquén en una carrera accidentada",
       "summary": "El Titán de Arrecifes aprovechó el problema que tuvo Matías Rossi y se convirtió en el primer piloto en ganar dos veces en ese autódromo.",
@@ -1628,6 +1613,21 @@
       "addedAt": "2026-10-18T07:11:27.980Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-con-mayor-potencia-mejoraran-las-carreras-de-turismo-carretera",
+      "title": "Con mayor potencia, ¿mejorarán las carreras de Turismo Carretera?",
+      "summary": "Rody Agut visitó a los \"Grandes Campeones\" y se refirió a las modificaciones que deberían hacer en la mecánica de los autos para aprovechar los 800hp que se pretenden desde 2028.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/con-mayor-potencia-mejoraran-las-carreras-de-turismo-carretera/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261222-TC-Motores-2028.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-23T11:24:16.000Z",
+      "addedAt": "2026-12-23T15:14:10.741Z",
+      "category": "general",
+      "tag": "Carrera"
     },
     {
       "id": "campeones-com-ar-tc2000-vuelven-los-200-km-de-buenos-aires-en-el-renovado-oscar-y-juan-galvez",
@@ -1883,6 +1883,21 @@
       "addedAt": "2026-11-21T21:44:49.543Z",
       "category": "argentino",
       "tag": "Franco"
+    },
+    {
+      "id": "campeones-com-ar-los-costos-y-el-nivel-de-las-divisionales-actc-otra-vez-en-discusion",
+      "title": "Los costos y el nivel de las divisionales ACTC otra vez en discusión | Campeones",
+      "summary": "Mauro Medina, director del Rus Med Team, dialogó con Campeones y analizó la unificación del TC Pick Up y el TC Mouras. Además, las medidas a tomar para mejorar el nivel, aumentar el parque y recobrar la transparencia.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-costos-y-el-nivel-de-las-divisionales-actc-otra-vez-en-discusion/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/tc-mouras-actc.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-23T14:58:05.000Z",
+      "addedAt": "2026-12-23T15:14:09.895Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-mas-cambios-de-equipo-en-el-turismo-carretera",
@@ -2515,6 +2530,21 @@
       "tag": "F1"
     },
     {
+      "id": "campeones-com-ar-desconsuelo-de-santero-tras-perder-el-campeonato-vengo-aguantando-muchas-cosas-y-no-digo-nada",
+      "title": "Desconsuelo de Santero tras perder el campeonato: \"Vengo aguantando muchas cosas y no digo nada\"",
+      "summary": "Reveló su 'amargura' por una sanción y remarcó errores de los comisarios: \"Solo espero que estos tiempos de cambio sean para mejor\".",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/desconsuelo-de-santero-tras-perder-el-campeonato-vengo-aguantando-muchas-cosas-y-no-digo-nada/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/Julian-Santero-TN-Clase3-APAT-Viedma-2.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-30T16:00:14.000Z",
+      "addedAt": "2026-11-30T23:19:09.380Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
       "id": "campeones-com-ar-agustin-canapino-resistio-para-coronarse-por-1a-vez-en-el-tn-clase-3",
       "title": "¡Agustín Canapino resistió para coronarse por 1ª vez en el TN Clase 3!",
       "summary": "Luego de un polémico toque de Santero en la largada, el “Titán” aprovechó los problemas de sus rivales para avanzar y conseguir el resultado que necesitaba para lograr su 19º título en el automovilismo nacional. El mendocino obtuvo su 4ª victoria del año y quedó a 7 puntos del arrecifeño.",
@@ -2708,43 +2738,43 @@
       "addedAt": "2026-12-26T00:37:49.497Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-wec-entrenamientos-completados-para-pechito-en-monza",
-      "title": "WEC: entrenamientos completados para \"Pechito\" en Monza | Campeones",
-      "summary": "La categoría cierra su campeonato en Italia, donde la primera tanda fue con piso mojado y el Lexus RC F LMGT3 cumplió con 33 giros, mientras que en la segunda dió 37.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/wec-entrenamientos-completados-para-pechito-en-monza/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/886081837_18416835166082854_6569061543763221324_n-e1793991491784.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-06T18:59:55.000Z",
-      "addedAt": "2026-12-26T06:44:19.475Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
-      "id": "carburando-com-ar-blog-turismo-carretera-la-copa-de-oro-arranca-en-san-luis-con-12-pilotos",
-      "title": "Turismo Carretera 2026. Santero ganó la Copa de Oro y Fritzler la final",
-      "summary": "Los puntos finales de la Copa de Oro del TC, el podio de La Plata y cómo cambió el torneo desde la primera fecha en San Luis.",
-      "source": "Carburando",
-      "sourceLabel": "Carburando",
-      "url": "https://carburando.com.ar/blog/turismo-carretera-la-copa-de-oro-arranca-en-san-luis-con-12-pilotos",
-      "image": "https://carburando.com.ar/covers/22/turismo-carretera-la-copa-de-oro-arranca-en-san-luis-con-12-22662.webp",
-      "body": "Los puntos finales de la Copa de Oro del TC, el podio de La Plata y cómo cambió el torneo desde la primera fecha en San Luis.\n\nPublicado el 8 de septiembre de 2026, 22:00 hs · Información vigente al 12 de diciembre de 2026\n\nJulián Santero ganó la Copa de Oro 2026 del Turismo Carretera con 207,5 puntos , 14,5 más que Agustín Canapino. Otto Fritzler se impuso en la última carrera, el Gran Premio Coronación de La Plata, y terminó tercero en el campeonato.\n\nLa clasificación de la ACTC del 7 de diciembre incluye a 16 pilotos. La última columna muestra cuántos puntos separaron a cada uno del campeón. Es un cálculo de la redacción a partir de los totales del organizador.\n\nEl domingo 6 de diciembre, Fritzler ganó con Mercedes-Benz. Santero llegó segundo con BMW y Matías Rossi completó el podio con Toyota. La crónica del Gran Premio Coronación de la ACTC destaca dos hitos. Fue el primer título de BMW en la categoría y el primero de un piloto que llegó a la pelea por el campeonato mediante el sistema de último minuto.",
-      "language": "es",
-      "publishedAt": "2026-09-09T01:00:25.000Z",
-      "addedAt": "2026-12-30T08:11:05.305Z",
-      "category": "argentino",
-      "tag": "Argentino"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-30T08:11:17.095Z",
+      "createdAt": "2026-12-30T16:20:41.821Z",
       "items": [
+        {
+          "id": "www-tycsports-com-automovilismo-records-franco-colapinto-formula-1-id776566-html",
+          "title": "Los récords que Franco Colapinto puede alcanzar en su tercera temporada en la Fórmula 1",
+          "summary": "Tras desarrollar su primera temporada completa en la Máxima a bordo del monoplaza A526 de Alpine, el piloto argentino planifica lo que será el 2027 y el panorama contempla varios registros que está cerca de romper.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/records-franco-colapinto-formula-1--id776566.html",
+          "image": "https://media.tycsports.com/files/2026/12/28/1013768/franco-colapinto_1440x810.webp?v=1",
+          "body": "Tras desarrollar su primera temporada completa en la Máxima a bordo del monoplaza A526 de Alpine, el piloto argentino planifica lo que será el 2027 y el panorama contempla varios registros que está cerca de romper.\n\nAgregar a TyC Sports como fuente preferida en Google Los récords que Franco Colapinto puede alcanzar en su tercera temporada en la Fórmula 1 (Getty Images: Clive Mason). Atrás ha quedado la temporada 2026 de la Fórmula 1 para Franco Colapinto , la cual resultó ser la primera que desarrolló en su totalidad a bordo del monoplaza A526 de Alpine. Ahora, después de acumular un total de 35 puntos repartidos en nueve Grandes Premios distintos y con la continuidad confirmada, el piloto argentino comienza a planificar el año próximo y, más allá de tener el anhelo de potenciar su rendimiento, también tiene entre ceja y ceja algunos récords que podría alcanzar.\n\nEn principio, el pilarense tendrá un reconocimiento asegurado durante el año próximo , especialmente en lo que refiere a los corredores argentinos que han participado de la Máxima en algún momento de la historia. Lo cierto es que se convertirá en el primero en disputar dos temporadas de manera consecutiva desde Carlos Reutemann , quien completó los campeonatos de 1980 y 1981, ambos con Williams Racing , la misma escudería donde debutó Franco el primero de septiembre de 2024.\n\nAdemás, durante el desarrollo de los primeros Grandes Premios de la temporada, Colapinto se adueñará del rótulo de ser el segundo argentino con más carreras en la Fórmula 1 . Hoy por hoy cuenta con 49 y, en caso de protagonizar aunque sea tres en 2027, superará el registro de Juan Manuel Fangio (51) , quien es pentacampeón de la categoría después de coronarse en 1951, 1954, 1955, 1956 y 1957. En el primer puesto, y con mucha diferencia, se",
+          "language": "es",
+          "publishedAt": "2026-12-30T15:02:44.000Z",
+          "addedAt": "2026-12-30T16:20:36.914Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-balance-repaso-temporada-2027-franco-colapinto-formula-1-id776777-html",
+          "title": "Colapinto hizo un balance de su primera temporada completa en la Fórmula 1",
+          "summary": "El argentino analizó el rendimiento de Alpine, su relación con Gasly, destacó sus actuaciones más sobresalientes y reconoció qué episodio le dejó las mayores enseñanzas.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/balance-repaso-temporada-2027-franco-colapinto-formula-1--id776777.html",
+          "image": "https://media.tycsports.com/files/2026/12/06/1009855/franco-colapinto_1440x810.webp",
+          "body": "El argentino analizó el rendimiento de Alpine, su relación con Gasly, destacó sus actuaciones más sobresalientes y reconoció qué episodio le dejó las mayores enseñanzas.\n\nAgregar a TyC Sports como fuente preferida en Google Franco Colapinto terminó 11 en el GP de Abu Dabi y cerró su temporada en la Fórmula 1. (Jayce Illman/Getty Images) Franco Colapinto cerró su primer año completo como titular en la Fórmula 1 con un balance de lo vivido junto a Alpine. En una entrevista con Motorsport, el piloto argentino analizó el rendimiento de la escudería, identificó los fines de semana que más disfrutó y reconoció cuál fue su momento más complicado de 2026.\n\nEn líneas generales, el pilarense valoró la evolución que tuvo el equipo durante el campeonato, aunque reconoció que no alcanzaron todas las metas que se habían planteado. \" El objetivo era el quinto puesto en el campeonato, pero creo que cumplimos muchas de nuestras metas. El año pasado sumamos muy pocos puntos y esta temporada estuvimos peleando de manera constante por la Q3 o por los puntos\" , explicó.\n\nA la hora de elegir sus actuaciones más destacadas, Colapinto mencionó los Grandes Premios de Miami y Canadá, además de su paso por Monza , donde consiguió un buen resultado pese a sufrir daños en su monoplaza tras salirse de pista. Sin embargo, hubo un circuito que sobresalió por encima del resto: Madrid. \"Diría que viví mi mejor fin de semana en general en la F1. No era una pista en la que esperáramos ser muy buenos y terminó siendo el más destacado del año\" , aseguró. Allí finalizó séptimo.\n\nDel otro lado de la balanza apareció el Gran Premio de Azerbaiyán, que el argentino señaló como su punto más bajo de la temporada. Una equivocación propia terminó perjudicando tanto su carrera como la de su compañero Pierre Gasly, y ",
+          "language": "es",
+          "publishedAt": "2026-12-30T14:35:59.000Z",
+          "addedAt": "2026-12-30T16:20:36.880Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
         {
           "id": "www-tycsports-com-automovilismo-sorpresa-el-piloto-de-alpine-que-eligio-correr-en-indycar-antes-que-ser-suplente-de-cola",
           "title": "Sorpresa: el piloto de Alpine que eligió correr en IndyCar antes que ser suplente de Colapinto en la F1",
@@ -2984,7 +3014,13 @@
           "addedAt": "2026-12-03T12:54:20.653Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "createdAt": "2026-12-30T16:20:41.821Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-formula-1-franco-colapinto-balance-alpine-2026-id774076-html",
           "title": "Colapinto eligió tres carreras en las que el Alpine \"fue realmente fuerte\" en la F1",
@@ -3014,13 +3050,7 @@
           "addedAt": "2026-12-03T12:54:20.997Z",
           "category": "argentino",
           "tag": "Argentino"
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "createdAt": "2026-12-30T08:11:17.095Z",
-      "items": [
+        },
         {
           "id": "campeones-com-ar-guia-practica-del-automovil-club-argentino-aca-para-las-vacaciones",
           "title": "Guía práctica del Automóvil Club Argentino (ACA) para las vacaciones",
@@ -3260,42 +3290,12 @@
           "addedAt": "2026-12-06T21:24:27.458Z",
           "category": "argentino",
           "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-bronca-y-enojo-de-colapinto-en-abu-dhabi-mala-largada-f1-formula-uno-id774351-html",
-          "title": "“¿Qué c... fue eso?\": la bronca de Colapinto tras su complicada largada en el GP de Abu Dabi",
-          "summary": "El argentino perdió cuatro posiciones en el arranque de la competencia, sufrió inconvenientes de agarre en su monoplaza y expresó su frustración por la radio con su ingeniero de Alpine. El pilarense finalizó 11°, a un pasito de los puntos.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/bronca-y-enojo-de-colapinto-en-abu-dhabi-mala-largada-f1-formula-uno-id774351.html",
-          "image": "https://media.tycsports.com/files/2026/12/06/1009840/franco-colapinto_1440x810.webp?v=1",
-          "body": "El argentino perdió cuatro posiciones en el arranque de la competencia, sufrió inconvenientes de agarre en su monoplaza y expresó su frustración por la radio con su ingeniero de Alpine. El pilarense finalizó 11°, a un pasito de los puntos.\n\nAgregar a TyC Sports como fuente preferida en Google El mejor puesto de Colapinto en esta temporada fue sexto en Canadá y Las Vegas. Franco Colapinto tuvo un inicio para el olvido en el Gran Premio de Abu Dabi, la última fecha de la temporada de la Fórmula 1 . Aunque arrancó en el 13° puesto, p erdió cuatro posiciones luego de una mala largada y cayó al 17° lugar. A pesar de eso, terminó 11°, a un paso de los puntos.\n\nANTONELLI TAKES THE LEAD OFF THE LINE! WATCH THE RACE START ð¥ #F1 #AbuDhabiGP https://t.co/Oy2ogUZ47g\n\nEn la tercera vuelta, a través de la radio, el argentino le dejó muy en claro su enojo y frustración en su charla con Stuart Barlow, su ingeniero de pista en Alpine. “¿Qué carajo fue eso? ¡Mierda! ¿Qué pasó en la salida? ¿Qué fue eso?” , expresó Colapinto. “Nada de tu lado, amigo, nada de tu lado” , respondió Barlow intentando tranquilizarlo.\n\nAdemás, la falta de agarre en la parte trasera del A526 fue otro de los inconvenientes que preocupó al piloto de Alpine. “No tengo neumáticos traseros” , advirtió por la radio. “Estamos viendo, estamos viendo, amigo”, fue la respuesta de Barlow.",
-          "language": "es",
-          "publishedAt": "2026-12-06T15:13:50.000Z",
-          "addedAt": "2026-12-06T21:24:26.993Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-colapinto-palpito-la-despedida-de-tevez-soy-medio-patadura-y-que-me-meta-un-cano-messi-i",
-          "title": "Colapinto palpitó la despedida de Tevez: \"Soy medio patadura\" y \"que me meta un caño Messi\"",
-          "summary": "Fiel a su estilo, el piloto argentino se mostró contento por ser parte de la despedida del ídolo Xeneize.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/colapinto-palpito-la-despedida-de-tevez-soy-medio-patadura-y-que-me-meta-un-cano-messi-id774348.html",
-          "image": "https://media.tycsports.com/files/2026/11/26/1007696/colapinto_1440x810.webp",
-          "body": "Fiel a su estilo, el piloto argentino se mostró contento por ser parte de la despedida del ídolo Xeneize.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto palpitó la despedida de Tevez (Getty Images) Franco Colapinto palpitó lo que será el partido de despedida de Carlos Tevez en La Bombonera el domingo 20. El piloto ya se visualizó en la cancha y adelantó que no es muy hábil con la pelota. \"Voy a estar sácandoles fotos\" , ironizó.\n\nColapinto, en diálogo con ESPN en la previa del Gran Premio de Abu Dhabi, describió su estilo de juego entre risas: \" Soy medio patadura, por algo manejo, ja . De chiquito jugaba bien, después dejé de jugar, hace mucho que no toco una pelota\".\n\nEl pilarense también se mostró con ganas y contento de ir: \" Va a ser divertido y un gran momento para la historia de Boca, del fútbol. En general, estar ahí va a ser un día único. Estoy con muchas ganas, agradecidísimo de haber sido invitado por Carlitos. Para mí es un sueño y es un ídolo. Va a ser un orgullo enorme\".\n\nFiel a su estilo, Franco deslizó que podría llegar a hacer y se imaginó un escenario: \" Capaz toco la pelota, que me meta un caño Leo (Messi), algo . Me muero de la presión si pateo un penal, encima en La Bombonera\".",
-          "language": "es",
-          "publishedAt": "2026-12-06T13:38:25.000Z",
-          "addedAt": "2026-12-06T21:24:27.383Z",
-          "category": "argentino",
-          "tag": "Franco"
         }
       ]
     },
     {
       "page": 3,
-      "createdAt": "2026-12-30T08:11:17.095Z",
+      "createdAt": "2026-12-30T16:20:41.821Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-la-formula-1-evalua-modificar-el-calendario-2027-por-los-conflictos-en-medio-oriente-id7",
@@ -3343,21 +3343,6 @@
           "tag": "Carrera"
         },
         {
-          "id": "campeones-com-ar-la-caf-de-la-actc-autorizo-el-ascenso-de-cuatro-pilotos-a-turismo-carretera-en-2027",
-          "title": "La CAF de la ACTC autorizó el ascenso de cuatro pilotos a Turismo Carretera en 2027",
-          "summary": "En su última reunión del año, el ente rector del barrio porteño de Caballito anunció quiénes son los participantes habilitados para competir en la categoría más popular del país.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/la-caf-de-la-actc-autorizo-el-ascenso-de-cuatro-pilotos-a-turismo-carretera-en-2027/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261229-TC-Ascensos-1.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-29T23:50:28.000Z",
-          "addedAt": "2026-12-30T01:25:37.168Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
           "id": "campeones-com-ar-los-tc-que-se-alistan-en-catalan-magni-motorsports",
           "title": "Los TC que se alistan en Catalán Magni Motorsports",
           "summary": "Julio César Catalán Magni habló con Campeones sobre cómo se enfocará la preparación en el taller de Arrecifes, con miras a la próxima temporada.",
@@ -3371,51 +3356,6 @@
           "addedAt": "2026-12-28T21:36:49.333Z",
           "category": "general",
           "tag": "F1"
-        },
-        {
-          "id": "campeones-com-ar-ebarlin-se-ilusiona-con-su-nuevo-proyecto-en-el-tc",
-          "title": "Ebarlín se ilusiona con su nuevo proyecto en el TC",
-          "summary": "El piloto de Benito Juárez protagoniza apenas su segundo cambio de equipo desde que llegó al Turismo Carretera en 2016: correrá con un Chevrolet Camaro en el Hnos. Álvarez Motor Sports, con el que planea probar antes de la 1ª fecha.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/ebarlin-se-ilusiona-con-su-nuevo-proyecto-en-el-tc/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Ebarlin-TC-2026.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-27T15:21:54.000Z",
-          "addedAt": "2026-12-27T19:37:44.917Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-luto-en-el-automovilismo-muerto-a-expiloto-tc-pista-ricardo-degoumois-id776191-html",
-          "title": "Luto en el automovilismo: encontraron muerto a un expiloto de TC Pista",
-          "summary": "Ricardo Degoumois fue hallado sin vida en su domicilio de Reconquista, Santa Fe. Tenía 27 años.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/luto-en-el-automovilismo-muerto-a-expiloto-tc-pista-ricardo-degoumois-id776191.html",
-          "image": "https://media.tycsports.com/files/2026/12/23/1013073/ricardo-ruben-degoumois_1440x810.webp",
-          "body": "Ricardo Degoumois fue hallado sin vida en su domicilio de Reconquista, Santa Fe. Tenía 27 años.\n\nAgregar a TyC Sports como fuente preferida en Google Ricardo Rubén Degoumois, expiloto de TC Pista, fue encontrado sin vida en su casa; tenia 27 años Ricardo Rubén Degoumois, expiloto de TC Pista, fue hallado sin vida en su casaquinta del barrio La Loma de Reconquista, Santa Fe, durante el martes a la noche y dejó de luto a todo el automovilismo argentino. Tenía solo 27 años.\n\nSu fallecimiento aún está en investigación por parte de personal de Criminalística, integrantes de la Policía de Investigaciones y un médico policial, que trabajaron en el lugar donde encontraron el cuerpo, aunque las primeras averiguaciones señalan un posible suicidio.\n\nNacido el 17 de febrero de 1999, Degoumois inició su camino en el karting antes de pasar a los monopostos. Ahí logró ser campeón de la Fórmula Metropolitana en 2016 con apenas 17 años.\n\nSu trayectoria continuó en las categorías fiscalizadas por la Asociación Corredores Turismo Carretera (ACTC), en las que compitió en el TC Mouras y en el TC Pista al volante de Ford, Torino y Dodge.",
-          "language": "es",
-          "publishedAt": "2026-12-23T11:06:53.000Z",
-          "addedAt": "2026-12-23T15:14:08.479Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
-          "id": "campeones-com-ar-piloto-de-motogp-fue-denunciado-por-provocar-un-choque-contra-media-docena-de-vehiculos",
-          "title": "Piloto de MotoGP fue denunciado por provocar un choque contra media docena de vehículos",
-          "summary": "El brasileño Diogo Moreira protagonizó el incidente vial en las horas previas a la Nochebuena en España, siendo demorado al test de alcoholemia.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/piloto-de-motogp-fue-denunciado-por-provocar-un-choque-contra-media-docena-de-vehiculos/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261227-MotoGP-Moreiro-Pro-Honda-LCR.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-27T14:40:52.000Z",
-          "addedAt": "2026-12-27T14:51:31.215Z",
-          "category": "general",
-          "tag": "Previa"
         },
         {
           "id": "campeones-com-ar-que-cambios-se-veran-en-la-parrilla-de-la-f1-2027",
@@ -3448,6 +3388,21 @@
           "tag": "Reglamento"
         },
         {
+          "id": "campeones-com-ar-ebarlin-se-ilusiona-con-su-nuevo-proyecto-en-el-tc",
+          "title": "Ebarlín se ilusiona con su nuevo proyecto en el TC",
+          "summary": "El piloto de Benito Juárez protagoniza apenas su segundo cambio de equipo desde que llegó al Turismo Carretera en 2016: correrá con un Chevrolet Camaro en el Hnos. Álvarez Motor Sports, con el que planea probar antes de la 1ª fecha.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/ebarlin-se-ilusiona-con-su-nuevo-proyecto-en-el-tc/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Ebarlin-TC-2026.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-27T15:21:54.000Z",
+          "addedAt": "2026-12-27T19:37:44.917Z",
+          "category": "general",
+          "tag": "F1"
+        },
+        {
           "id": "campeones-com-ar-trosset-ya-tiene-equipo-para-su-continuidad-en-el-tc",
           "title": "Trosset ya tiene equipo para su continuidad en el TC",
           "summary": "Luego de haberse conocido la salida del Savino Sport, el arrecifeño confirmó su llegada al Azar Motorsports para la próxima temporada.",
@@ -3459,21 +3414,6 @@
           "language": "es",
           "publishedAt": "2026-12-23T19:36:16.000Z",
           "addedAt": "2026-12-23T20:48:50.933Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
-          "id": "campeones-com-ar-la-caf-comunico-la-unificacion-de-tc-pick-up-y-tc-mouras",
-          "title": "Ya es oficial la unificación de TC Pick Up y TC Mouras | Campeones",
-          "summary": "Tal cual anticipó Campeones, el bajo parque automotor motivó a que las divisionales \"teloneras\" desaparezcan y se unan a las principales.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/la-caf-comunico-la-unificacion-de-tc-pick-up-y-tc-mouras/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-actc.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-23T13:29:51.000Z",
-          "addedAt": "2026-12-23T15:14:09.398Z",
           "category": "general",
           "tag": "F1"
         },
@@ -3566,13 +3506,37 @@
           "addedAt": "2026-12-04T23:59:35.646Z",
           "category": "general",
           "tag": "Previa"
-        }
-      ]
-    },
-    {
-      "page": 4,
-      "createdAt": "2026-12-30T08:11:17.095Z",
-      "items": [
+        },
+        {
+          "id": "campeones-com-ar-la-caf-de-la-actc-autorizo-el-ascenso-de-cuatro-pilotos-a-turismo-carretera-en-2027",
+          "title": "La CAF de la ACTC autorizó el ascenso de cuatro pilotos a Turismo Carretera en 2027",
+          "summary": "En su última reunión del año, el ente rector del barrio porteño de Caballito anunció quiénes son los participantes habilitados para competir en la categoría más popular del país.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/la-caf-de-la-actc-autorizo-el-ascenso-de-cuatro-pilotos-a-turismo-carretera-en-2027/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261229-TC-Ascensos-1.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-29T23:50:28.000Z",
+          "addedAt": "2026-12-30T01:25:37.168Z",
+          "category": "general",
+          "tag": "F1"
+        },
+        {
+          "id": "campeones-com-ar-piloto-de-motogp-fue-denunciado-por-provocar-un-choque-contra-media-docena-de-vehiculos",
+          "title": "Piloto de MotoGP fue denunciado por provocar un choque contra media docena de vehículos",
+          "summary": "El brasileño Diogo Moreira protagonizó el incidente vial en las horas previas a la Nochebuena en España, siendo demorado al test de alcoholemia.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/piloto-de-motogp-fue-denunciado-por-provocar-un-choque-contra-media-docena-de-vehiculos/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261227-MotoGP-Moreiro-Pro-Honda-LCR.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-27T14:40:52.000Z",
+          "addedAt": "2026-12-27T14:51:31.215Z",
+          "category": "general",
+          "tag": "Previa"
+        },
         {
           "id": "campeones-com-ar-gianini-completo-una-temporada-con-avatares-en-turismo-carretera",
           "title": "Gianini completó una temporada con avatares en Turismo Carretera",
@@ -3602,7 +3566,13 @@
           "addedAt": "2026-12-27T19:37:45.365Z",
           "category": "general",
           "tag": "F1"
-        },
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "createdAt": "2026-12-30T16:20:41.821Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-adrian-sutil-de-piloto-de-f1-a-juicio-por-fraude-en-alemania-con-hulkenberg-y-zverev-com",
           "title": "Adrian Sutil, de piloto de F1 a juicio por fraude en Alemania con Hulkenberg y Zverev como víctimas",
@@ -3662,6 +3632,66 @@
           "addedAt": "2026-12-12T15:47:10.950Z",
           "category": "general",
           "tag": "F1"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-luto-en-el-automovilismo-muerto-a-expiloto-tc-pista-ricardo-degoumois-id776191-html",
+          "title": "Luto en el automovilismo: encontraron muerto a un expiloto de TC Pista",
+          "summary": "Ricardo Degoumois fue hallado sin vida en su domicilio de Reconquista, Santa Fe. Tenía 27 años.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/luto-en-el-automovilismo-muerto-a-expiloto-tc-pista-ricardo-degoumois-id776191.html",
+          "image": "https://media.tycsports.com/files/2026/12/23/1013073/ricardo-ruben-degoumois_1440x810.webp",
+          "body": "Ricardo Degoumois fue hallado sin vida en su domicilio de Reconquista, Santa Fe. Tenía 27 años.\n\nAgregar a TyC Sports como fuente preferida en Google Ricardo Rubén Degoumois, expiloto de TC Pista, fue encontrado sin vida en su casa; tenia 27 años Ricardo Rubén Degoumois, expiloto de TC Pista, fue hallado sin vida en su casaquinta del barrio La Loma de Reconquista, Santa Fe, durante el martes a la noche y dejó de luto a todo el automovilismo argentino. Tenía solo 27 años.\n\nSu fallecimiento aún está en investigación por parte de personal de Criminalística, integrantes de la Policía de Investigaciones y un médico policial, que trabajaron en el lugar donde encontraron el cuerpo, aunque las primeras averiguaciones señalan un posible suicidio.\n\nNacido el 17 de febrero de 1999, Degoumois inició su camino en el karting antes de pasar a los monopostos. Ahí logró ser campeón de la Fórmula Metropolitana en 2016 con apenas 17 años.\n\nSu trayectoria continuó en las categorías fiscalizadas por la Asociación Corredores Turismo Carretera (ACTC), en las que compitió en el TC Mouras y en el TC Pista al volante de Ford, Torino y Dodge.",
+          "language": "es",
+          "publishedAt": "2026-12-23T11:06:53.000Z",
+          "addedAt": "2026-12-23T15:14:08.479Z",
+          "category": "general",
+          "tag": "F1"
+        },
+        {
+          "id": "campeones-com-ar-la-caf-comunico-la-unificacion-de-tc-pick-up-y-tc-mouras",
+          "title": "Ya es oficial la unificación de TC Pick Up y TC Mouras | Campeones",
+          "summary": "Tal cual anticipó Campeones, el bajo parque automotor motivó a que las divisionales \"teloneras\" desaparezcan y se unan a las principales.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/la-caf-comunico-la-unificacion-de-tc-pick-up-y-tc-mouras/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/pick-up-actc.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-23T13:29:51.000Z",
+          "addedAt": "2026-12-23T15:14:09.398Z",
+          "category": "general",
+          "tag": "F1"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-bronca-y-enojo-de-colapinto-en-abu-dhabi-mala-largada-f1-formula-uno-id774351-html",
+          "title": "“¿Qué c... fue eso?\": la bronca de Colapinto tras su complicada largada en el GP de Abu Dabi",
+          "summary": "El argentino perdió cuatro posiciones en el arranque de la competencia, sufrió inconvenientes de agarre en su monoplaza y expresó su frustración por la radio con su ingeniero de Alpine. El pilarense finalizó 11°, a un pasito de los puntos.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/bronca-y-enojo-de-colapinto-en-abu-dhabi-mala-largada-f1-formula-uno-id774351.html",
+          "image": "https://media.tycsports.com/files/2026/12/06/1009840/franco-colapinto_1440x810.webp?v=1",
+          "body": "El argentino perdió cuatro posiciones en el arranque de la competencia, sufrió inconvenientes de agarre en su monoplaza y expresó su frustración por la radio con su ingeniero de Alpine. El pilarense finalizó 11°, a un pasito de los puntos.\n\nAgregar a TyC Sports como fuente preferida en Google El mejor puesto de Colapinto en esta temporada fue sexto en Canadá y Las Vegas. Franco Colapinto tuvo un inicio para el olvido en el Gran Premio de Abu Dabi, la última fecha de la temporada de la Fórmula 1 . Aunque arrancó en el 13° puesto, p erdió cuatro posiciones luego de una mala largada y cayó al 17° lugar. A pesar de eso, terminó 11°, a un paso de los puntos.\n\nANTONELLI TAKES THE LEAD OFF THE LINE! WATCH THE RACE START ð¥ #F1 #AbuDhabiGP https://t.co/Oy2ogUZ47g\n\nEn la tercera vuelta, a través de la radio, el argentino le dejó muy en claro su enojo y frustración en su charla con Stuart Barlow, su ingeniero de pista en Alpine. “¿Qué carajo fue eso? ¡Mierda! ¿Qué pasó en la salida? ¿Qué fue eso?” , expresó Colapinto. “Nada de tu lado, amigo, nada de tu lado” , respondió Barlow intentando tranquilizarlo.\n\nAdemás, la falta de agarre en la parte trasera del A526 fue otro de los inconvenientes que preocupó al piloto de Alpine. “No tengo neumáticos traseros” , advirtió por la radio. “Estamos viendo, estamos viendo, amigo”, fue la respuesta de Barlow.",
+          "language": "es",
+          "publishedAt": "2026-12-06T15:13:50.000Z",
+          "addedAt": "2026-12-06T21:24:26.993Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-colapinto-palpito-la-despedida-de-tevez-soy-medio-patadura-y-que-me-meta-un-cano-messi-i",
+          "title": "Colapinto palpitó la despedida de Tevez: \"Soy medio patadura\" y \"que me meta un caño Messi\"",
+          "summary": "Fiel a su estilo, el piloto argentino se mostró contento por ser parte de la despedida del ídolo Xeneize.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/colapinto-palpito-la-despedida-de-tevez-soy-medio-patadura-y-que-me-meta-un-cano-messi-id774348.html",
+          "image": "https://media.tycsports.com/files/2026/11/26/1007696/colapinto_1440x810.webp",
+          "body": "Fiel a su estilo, el piloto argentino se mostró contento por ser parte de la despedida del ídolo Xeneize.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto palpitó la despedida de Tevez (Getty Images) Franco Colapinto palpitó lo que será el partido de despedida de Carlos Tevez en La Bombonera el domingo 20. El piloto ya se visualizó en la cancha y adelantó que no es muy hábil con la pelota. \"Voy a estar sácandoles fotos\" , ironizó.\n\nColapinto, en diálogo con ESPN en la previa del Gran Premio de Abu Dhabi, describió su estilo de juego entre risas: \" Soy medio patadura, por algo manejo, ja . De chiquito jugaba bien, después dejé de jugar, hace mucho que no toco una pelota\".\n\nEl pilarense también se mostró con ganas y contento de ir: \" Va a ser divertido y un gran momento para la historia de Boca, del fútbol. En general, estar ahí va a ser un día único. Estoy con muchas ganas, agradecidísimo de haber sido invitado por Carlitos. Para mí es un sueño y es un ídolo. Va a ser un orgullo enorme\".\n\nFiel a su estilo, Franco deslizó que podría llegar a hacer y se imaginó un escenario: \" Capaz toco la pelota, que me meta un caño Leo (Messi), algo . Me muero de la presión si pateo un penal, encima en La Bombonera\".",
+          "language": "es",
+          "publishedAt": "2026-12-06T13:38:25.000Z",
+          "addedAt": "2026-12-06T21:24:27.383Z",
+          "category": "argentino",
+          "tag": "Franco"
         },
         {
           "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-clasificacion-de-colapinto-en-el-gp-de-abu-dabi-id773851-",
@@ -3799,21 +3829,6 @@
           "tag": "Franco"
         },
         {
-          "id": "campeones-com-ar-coronados-de-gloria-los-monarcas-2026-del-automovilismo-argentino",
-          "title": "Coronados de gloria: los monarcas 2026 del automovilismo argentino",
-          "summary": "El listado de pilotos que fueron campeones de las categorías más importantes del automovilismo de nuestro país en la última temporada.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/coronados-de-gloria-los-monarcas-2026-del-automovilismo-argentino/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Campeones-ACTC-2026.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-29T13:03:08.000Z",
-          "addedAt": "2026-12-29T20:15:06.463Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
           "id": "campeones-com-ar-franco-colapinto-tiene-su-mural-solidario-en-san-andres-de-giles",
           "title": "Inauguran un mural solidario en homenaje a Colapinto en San Andrés de Giles",
           "summary": "La inauguración contó con espectáculos artísticos en vivo, exposiciones y más funciones a beneficio del merendero \"Pies Descalzos\" del barrio El Esfuerzo.",
@@ -3827,7 +3842,13 @@
           "addedAt": "2026-12-27T19:37:44.922Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2026-12-30T16:20:41.821Z",
+      "items": [
         {
           "id": "campeones-com-ar-el-campeonato-de-rally-argentino-delinea-sus-carreras-de-2027",
           "title": "El campeonato de Rally Argentino delinea sus carreras de 2027",
@@ -3842,13 +3863,7 @@
           "addedAt": "2026-12-24T20:34:32.452Z",
           "category": "argentino",
           "tag": "Argentino"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2026-12-30T08:11:17.095Z",
-      "items": [
+        },
         {
           "id": "campeones-com-ar-colapinto-era-muy-dificil-pasar-al-ultimo-corte-clasificatorio",
           "title": "Colapinto: «Era muy difícil pasar al último corte clasificatorio»",
@@ -3876,21 +3891,6 @@
           "language": "es",
           "publishedAt": "2026-12-23T20:48:10.000Z",
           "addedAt": "2026-12-23T20:48:49.134Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-colapinto-acompano-a-gabriel-gandulia-en-su-primer-test-con-un-mustang-de-tc",
-          "title": "Colapinto acompañó a Gabriel Gandulia en su primer test con un Mustang de TC | Campeones",
-          "summary": "Fue en el circuito de San Nicolás, en donde el piloto de F1 aconsejó a su amigo, quien estará debutando en la categoría más popular del país en 2027 con el equipo Moriatis Competición.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/colapinto-acompano-a-gabriel-gandulia-en-su-primer-test-con-un-mustang-de-tc/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261223-TC-F1-Colapinto-Gandulia.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-23T10:32:50.000Z",
-          "addedAt": "2026-12-23T15:14:09.726Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -4060,6 +4060,21 @@
           "tag": "Franco"
         },
         {
+          "id": "campeones-com-ar-coronados-de-gloria-los-monarcas-2026-del-automovilismo-argentino",
+          "title": "Coronados de gloria: los monarcas 2026 del automovilismo argentino",
+          "summary": "El listado de pilotos que fueron campeones de las categorías más importantes del automovilismo de nuestro país en la última temporada.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/coronados-de-gloria-los-monarcas-2026-del-automovilismo-argentino/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Campeones-ACTC-2026.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-29T13:03:08.000Z",
+          "addedAt": "2026-12-29T20:15:06.463Z",
+          "category": "argentino",
+          "tag": "Argentino"
+        },
+        {
           "id": "www-tycsports-com-automovilismo-franco-colapinto-alpine-formul-1-gp-de-qatar-id773477-html",
           "title": "La bronca de Colapinto tras el GP de Qatar de la F1: \"Perdí...\"",
           "summary": "El piloto argentino se quejó por lo mal que salió el cambio de neumáticos, que lo dejó sin puntos en el Gran Premio de Qatar de la F1.",
@@ -4101,21 +4116,6 @@
           "language": "es",
           "publishedAt": "2026-12-21T19:51:16.000Z",
           "addedAt": "2026-12-29T20:15:05.803Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
-        {
-          "id": "campeones-com-ar-bautista-panetta-y-joaquin-gorlero-pizarro-competiran-en-estados-unidos",
-          "title": "Bautista Panetta y Joaquín Gorlero Pizarro competirán en Estados Unidos",
-          "summary": "Ambos pilotos argentinos fueron convocados por el equipo Lupo Kart para correr a mediados de enero Skusa Winter Series, que se llevará a cabo en Orlando, Florida.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/bautista-panetta-y-joaquin-gorlero-pizarro-competiran-en-estados-unidos/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_945398071_18098139500660967_2031430270200365809_n.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-26T13:45:56.000Z",
-          "addedAt": "2026-12-26T18:26:50.425Z",
           "category": "argentino",
           "tag": "Argentino"
         }
