@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T10:35:16.237Z",
-  "checkedAt": "2026-12-31T10:35:16.237Z",
+  "updatedAt": "2026-12-31T18:14:30.907Z",
+  "checkedAt": "2026-12-31T18:14:30.907Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,6 +39,36 @@
     "fallbackPerRun": 1
   },
   "backlog": [
+    {
+      "id": "campeones-com-ar-chubut-confirmo-una-fecha-de-tn-en-2027-y-trabaja-para-hacerlo-con-turismo-carretera",
+      "title": "Chubut confirmó una fecha de TN en 2027 y trabaja para hacerlo con Turismo Carretera",
+      "summary": "El gobernador Ignacio Torres anunció que el 13 y 14 de marzo estarán en Trelew las clase 2 y 3, en tanto que gestiona que a la provincia retorne el TC.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/chubut-confirmo-una-fecha-de-tn-en-2027-y-trabaja-para-hacerlo-con-turismo-carretera/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2025/04/467728634_878924080692594_151746458349525646_n.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-31T14:34:53.000Z",
+      "addedAt": "2026-12-31T18:14:34.388Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "www-tycsports-com-automovilismo-el-amigo-invisible-de-la-f1-que-regalo-recibio-colapinto-de-stroll-y-el-obsequio-para-an",
+      "title": "El amigo invisible de la F1: qué regaló recibió Colapinto de Stroll y el obsequio para Antonelli",
+      "summary": "El piloto de Alpine fue el 'Secret Santa' del flamante campeón del mundo de la Fórmula 1, quien agradeció el obsequio y le hizo una divertida advertencia.",
+      "source": "TyC Sports",
+      "sourceLabel": "TyC Sports",
+      "url": "https://www.tycsports.com/automovilismo/el-amigo-invisible-de-la-f1-que-regalo-recibio-colapinto-de-stroll-y-el-obsequio-para-antonelli-id776249.html",
+      "image": "https://media.tycsports.com/files/2026/12/23/1013176/los-regalos-bien-argentos-de-colapinto-en-el-amigo-invisible-de-la-formula-2_1440x810.webp",
+      "body": "El piloto de Alpine fue el 'Secret Santa' del flamante campeón del mundo de la Fórmula 1, quien agradeció el obsequio y le hizo una divertida advertencia.\n\nAgregar a TyC Sports como fuente preferida en Google Los regalos bien argentos de Colapinto en el amigo invisible de la Fórmula 1 Franco Colapinto fue uno de los protagonistas del tradicional amigo invisible (Secret Santa) que organiza la Fórmula 1 cada fin de año. El argentino tuvo que hacerle un regalo a Andrea Kimi Antonelli, reciente campeón del mundo, y lo sorprendió con varios productos típicos de nuestro país.\n\nAntes de enviar sus presentes, el pilarense abrió los obsequios que le mandó Lance Stroll: recibió un mate con su número (43), un paquete de yerba y una botella con \"algo canadiense\".\n\nColapinto y Stroll tiene un historial de cruces picantes. A fines de 2025, el argentino había acusado al canadiense porque \" siempre está sacando gente de la pista, no mira los espejos, no deja espacio; y mandó a Gabi (Bortoletto) contra el muro”\n\nLa respuesta de Stroll fue tan rápida como irónica. En diálogo con la prensa, incluido Motorsport, afirmó: “Escuché sobre eso. No sé, tal vez está frustrado y enojado con la vida” . Cuando le recordaron que el piloto de Alpine no sumó puntos esta temporada, fue más lejos: “Tiene cero puntos. Probablemente debería concentrarse en lo suyo y tratar de sumar algunos ”. Y cerró: “Necesita hablar de otras cosas irrelevantes. Mi consejo es que se enfoque en sumar un punto” .",
+      "language": "es",
+      "publishedAt": "2026-12-23T20:48:10.000Z",
+      "addedAt": "2026-12-31T18:14:32.478Z",
+      "category": "argentino",
+      "tag": "Franco"
+    },
     {
       "id": "campeones-com-ar-colapinto-acompano-a-gabriel-gandulia-en-su-primer-test-con-un-mustang-de-tc",
       "title": "Colapinto acompañó a Gabriel Gandulia en su primer test con un Mustang de TC | Campeones",
@@ -565,21 +595,6 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-potrero-de-los-funes-el-epicentro-de-la-ultima-fecha-de-rally-argentino",
-      "title": "Potrero de los Funes, el epicentro de la última fecha de Rally Argentino",
-      "summary": "La competencia que cerrará la 47.ª temporada del certamen nacional contará con cinco divisiones que definen sus títulos; en la RC2, el cordobés Federico Villagra aventaja al puntano Miguel Baldoni por 36,5 puntos.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/potrero-de-los-funes-el-epicentro-de-la-ultima-fecha-de-rally-argentino/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261201-Potrero-de-los-Funes.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-01T15:28:27.000Z",
-      "addedAt": "2026-12-02T10:43:09.838Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
       "id": "campeones-com-ar-avanza-la-construccion-de-otro-mercedes-benz-de-tc",
       "title": "Avanza la construcción de otro Mercedes-Benz de TC",
       "summary": "En el taller de Daniel Uranga aceleran los trabajos sobre la unidad que utilizará Marcos Quijada el próximo año.",
@@ -593,21 +608,6 @@
       "addedAt": "2026-12-29T20:15:08.067Z",
       "category": "general",
       "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-en-que-pueden-trabajar-los-equipos-de-formula-1-durante-el-receso",
-      "title": "¿En qué pueden trabajar los equipos de Fórmula 1 durante el receso?",
-      "summary": "Si bien la temporada terminó, las escuderías continúan trabajando para dejar listo el coche para el próximo campeonato. Aunque, la FIA limita las actividades durante las fiestas.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/en-que-pueden-trabajar-los-equipos-de-formula-1-durante-el-receso/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-F1-Start.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-28T17:09:55.000Z",
-      "addedAt": "2026-12-28T21:36:49.061Z",
-      "category": "general",
-      "tag": "Reglamento"
     },
     {
       "id": "www-tycsports-com-automovilismo-la-fia-ratifico-los-cinco-segundos-de-sancion-a-norris-y-mclaren-cayo-al-cuarto-puesto-d",
@@ -670,6 +670,21 @@
       "tag": "F1"
     },
     {
+      "id": "campeones-com-ar-en-que-pueden-trabajar-los-equipos-de-formula-1-durante-el-receso",
+      "title": "¿En qué pueden trabajar los equipos de Fórmula 1 durante el receso?",
+      "summary": "Si bien la temporada terminó, las escuderías continúan trabajando para dejar listo el coche para el próximo campeonato. Aunque, la FIA limita las actividades durante las fiestas.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/en-que-pueden-trabajar-los-equipos-de-formula-1-durante-el-receso/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-F1-Start.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-28T17:09:55.000Z",
+      "addedAt": "2026-12-28T21:36:49.061Z",
+      "category": "general",
+      "tag": "Reglamento"
+    },
+    {
       "id": "campeones-com-ar-el-elantra-n-de-hyundai-se-lleva-la-distincion-al-auto-del-ano-en-el-tcr",
       "title": "El Elantra N de Hyundai se lleva la distinción al auto del año en el TCR",
       "summary": "Con seis títulos y 72 victorias en 17 campeonatos bajo este reglamento, el modelo surcoreano recibió el galardón por primera vez.",
@@ -681,21 +696,6 @@
       "language": "es",
       "publishedAt": "2026-12-26T19:00:52.000Z",
       "addedAt": "2026-12-30T08:11:09.997Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-el-tc2000-presento-su-calendario-2027",
-      "title": "El TC2000 presentó su calendario 2027 | Campeones",
-      "summary": "Sin sedes confirmadas, la categoría iniciará su camino el 21 de marzo y lo cerrará el 5 de diciembre. Qué fecha es la tentativa para la visita al \"Gálvez\".",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/el-tc2000-presento-su-calendario-2027/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/tc2000-1.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-24T13:58:33.000Z",
-      "addedAt": "2026-12-24T14:58:22.961Z",
       "category": "general",
       "tag": "F1"
     },
@@ -1495,51 +1495,6 @@
       "tag": "Argentino"
     },
     {
-      "id": "campeones-com-ar-los-cambios-para-2027-y-la-nueva-era-de-motogp",
-      "title": "Los cambios para 2027 y la nueva era de MotoGP",
-      "summary": "Motores de 850cc, combustible sostenible, menos peso, sin dispositivos de altura, reducción aerodinámica y nuevo proveedor de neumáticos.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-cambios-para-2027-y-la-nueva-era-de-motogp/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/MOTOGP-850CC-APRILIA.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-01T15:19:23.000Z",
-      "addedAt": "2026-12-02T10:43:10.113Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
-      "id": "campeones-com-ar-abuchearon-a-santero-y-canapino-pidio-respeto-al-publico-se-gane-o-se-pierda",
-      "title": "Abuchearon a Santero y Canapino pidió respeto al público \"se gane o se pierda\"",
-      "summary": "En Mesa de Campeones, Agustín Canapino habló a los fanáticos del automovilismo para pedir muestras de respeto hacia los pilotos.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/abuchearon-a-santero-y-canapino-pidio-respeto-al-publico-se-gane-o-se-pierda/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/AGUSTIN-CANAPINO-TN-APAT-GALLARDO.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-01T13:55:45.000Z",
-      "addedAt": "2026-12-02T10:43:10.128Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-agustin-canapino-10-titulos-en-5-categorias-unidos-por-el-mismo-sentimiento",
-      "title": "Agustín Canapino: 10 títulos en 5 categorías, unidos por el mismo sentimiento",
-      "summary": "Tras la consagración con el Cruze de Clase 3, el “Titán” llegó a los 10 campeonatos como representante de Chevrolet, marca con la que ya que se coronó en TC Pista, Turismo Carretera, TC2000, TC Pick Up y TN.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/agustin-canapino-10-titulos-en-5-categorias-unidos-por-el-mismo-sentimiento/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Canapino-Campeon-TN-C3-2026.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-01T12:29:19.000Z",
-      "addedAt": "2026-12-02T10:43:08.580Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-agustin-canapino-gano-la-final-del-turismo-carretera-en-neuquen-en-una-carrera-accidenta",
       "title": "Agustín Canapino ganó la final del Turismo Carretera en Neuquén en una carrera accidentada",
       "summary": "El Titán de Arrecifes aprovechó el problema que tuvo Matías Rossi y se convirtió en el primer piloto en ganar dos veces en ese autódromo.",
@@ -1823,6 +1778,21 @@
       "addedAt": "2026-11-21T21:44:49.543Z",
       "category": "argentino",
       "tag": "Franco"
+    },
+    {
+      "id": "campeones-com-ar-el-tc2000-presento-su-calendario-2027",
+      "title": "El TC2000 presentó su calendario 2027 | Campeones",
+      "summary": "Sin sedes confirmadas, la categoría iniciará su camino el 21 de marzo y lo cerrará el 5 de diciembre. Qué fecha es la tentativa para la visita al \"Gálvez\".",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/el-tc2000-presento-su-calendario-2027/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/tc2000-1.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-24T13:58:33.000Z",
+      "addedAt": "2026-12-24T14:58:22.961Z",
+      "category": "general",
+      "tag": "F1"
     },
     {
       "id": "campeones-com-ar-es-urgente-recuperar-la-credibilidad-en-el-tc",
@@ -2335,6 +2305,21 @@
       "tag": "F1"
     },
     {
+      "id": "campeones-com-ar-potrero-de-los-funes-el-epicentro-de-la-ultima-fecha-de-rally-argentino",
+      "title": "Potrero de los Funes, el epicentro de la última fecha de Rally Argentino",
+      "summary": "La competencia que cerrará la 47.ª temporada del certamen nacional contará con cinco divisiones que definen sus títulos; en la RC2, el cordobés Federico Villagra aventaja al puntano Miguel Baldoni por 36,5 puntos.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/potrero-de-los-funes-el-epicentro-de-la-ultima-fecha-de-rally-argentino/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261201-Potrero-de-los-Funes.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-01T15:28:27.000Z",
+      "addedAt": "2026-12-02T10:43:09.838Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
       "id": "campeones-com-ar-moto3-morelli-y-perrone-clasificaron-13-y-14-en-el-cierre-en-valencia",
       "title": "Moto3: Morelli y Perrone clasificaron 13° y 14° en el cierre en Valencia",
       "summary": "Los pilotos hispano-argentinos arrancarán hacia la mitad de la grilla mañana en el último GP del año. La “pole” fue para Brian Uriarte, seguido por Almansa y Quiles, todos con KTM.",
@@ -2498,6 +2483,51 @@
       "addedAt": "2026-11-30T23:19:08.236Z",
       "category": "general",
       "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-los-cambios-para-2027-y-la-nueva-era-de-motogp",
+      "title": "Los cambios para 2027 y la nueva era de MotoGP",
+      "summary": "Motores de 850cc, combustible sostenible, menos peso, sin dispositivos de altura, reducción aerodinámica y nuevo proveedor de neumáticos.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/los-cambios-para-2027-y-la-nueva-era-de-motogp/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/MOTOGP-850CC-APRILIA.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-01T15:19:23.000Z",
+      "addedAt": "2026-12-02T10:43:10.113Z",
+      "category": "general",
+      "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-abuchearon-a-santero-y-canapino-pidio-respeto-al-publico-se-gane-o-se-pierda",
+      "title": "Abuchearon a Santero y Canapino pidió respeto al público \"se gane o se pierda\"",
+      "summary": "En Mesa de Campeones, Agustín Canapino habló a los fanáticos del automovilismo para pedir muestras de respeto hacia los pilotos.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/abuchearon-a-santero-y-canapino-pidio-respeto-al-publico-se-gane-o-se-pierda/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/AGUSTIN-CANAPINO-TN-APAT-GALLARDO.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-01T13:55:45.000Z",
+      "addedAt": "2026-12-02T10:43:10.128Z",
+      "category": "argentino",
+      "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-agustin-canapino-10-titulos-en-5-categorias-unidos-por-el-mismo-sentimiento",
+      "title": "Agustín Canapino: 10 títulos en 5 categorías, unidos por el mismo sentimiento",
+      "summary": "Tras la consagración con el Cruze de Clase 3, el “Titán” llegó a los 10 campeonatos como representante de Chevrolet, marca con la que ya que se coronó en TC Pista, Turismo Carretera, TC2000, TC Pick Up y TN.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/agustin-canapino-10-titulos-en-5-categorias-unidos-por-el-mismo-sentimiento/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Canapino-Campeon-TN-C3-2026.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-12-01T12:29:19.000Z",
+      "addedAt": "2026-12-02T10:43:08.580Z",
+      "category": "argentino",
+      "tag": "Argentino"
     },
     {
       "id": "campeones-com-ar-agustin-canapino-repaso-su-titulo-de-tn-clase-3-en-mesa-de-campeones",
@@ -2708,42 +2738,12 @@
       "addedAt": "2026-12-25T15:13:24.500Z",
       "category": "argentino",
       "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-wec-cadillac-gana-en-monza-y-toyota-obtiene-el-titulo-de-pilotos",
-      "title": "WEC: Cadillac gana en Monza y Toyota obtiene el título de pilotos",
-      "summary": "Aitken-Bourdais-Bamber vencieron en la última fecha en Hypercar y Buemi-Hirakawa-Hartley se adjudicaron el Campeonato. En LMGT3, José María “Pechito” López abandonó con el Lexus.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/wec-cadillac-gana-en-monza-y-toyota-obtiene-el-titulo-de-pilotos/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/toyota-campeon-wec-26.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-08T18:01:31.000Z",
-      "addedAt": "2026-12-31T02:52:17.819Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-wec-antonio-fuoco-pone-a-ferrari-en-la-hyperpole-en-monza",
-      "title": "WEC: Antonio Fuoco pone a Ferrari en la “Hyperpole” en Monza",
-      "summary": "Al volante de la 499P del equipo AF Corse, el piloto local hizo delirar a los miles de “tifosi” en el mítico autódromo italiano. En LMGT3, el Lexus de “Pechito” López partirá desde el 5° puesto.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/wec-antonio-fuoco-pone-a-ferrari-en-la-hyperpole-en-monza/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/11/fuoco-ferrari-wec.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-11-07T21:04:03.000Z",
-      "addedAt": "2026-12-31T10:35:28.560Z",
-      "category": "argentino",
-      "tag": "Argentino"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2026-12-31T10:35:28.576Z",
+      "createdAt": "2026-12-31T18:14:41.143Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-los-pilotos-la-formula-1-eligieron-a-los-mejores-de-2026-como-le-fue-a-colapinto-id77681",
@@ -2791,21 +2791,6 @@
           "tag": "Franco"
         },
         {
-          "id": "campeones-com-ar-colapinto-destaco-el-ano-de-alpine-y-reconocio-estabamos-en-el-piso-pero-nos-levantamos",
-          "title": "Colapinto destacó el año de Alpine y reconoció: \"Estábamos en el piso, pero nos levantamos\"",
-          "summary": "En diálogo con Motorsport, el piloto argentino se refirió a su año con la escudería de Enstone y señaló los puntos altos y bajos. \"Madrid fue mi mejor fin de semana\" dijo.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/colapinto-destaco-el-ano-de-alpine-y-reconocio-estabamos-en-el-piso-pero-nos-levantamos/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261201-F1-Colapinto.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-30T16:33:11.000Z",
-          "addedAt": "2026-12-30T22:15:46.169Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
           "id": "www-tycsports-com-automovilismo-pierre-gasly-menciono-una-gran-actuacion-de-franco-colapinto-como-uno-de-los-mejores-mom",
           "title": "Pierre Gasly mencionó una gran actuación de Franco Colapinto como uno de los mejores momentos de 2026",
           "summary": "El francés realizaba un balance de la temporada de Fórmula 1 cuando se centró en una de sus performances más destacadas en Alpine como equipo junto al argentino.",
@@ -2832,6 +2817,21 @@
           "language": "es",
           "publishedAt": "2026-12-24T19:43:40.000Z",
           "addedAt": "2026-12-24T20:34:30.193Z",
+          "category": "argentino",
+          "tag": "Franco"
+        },
+        {
+          "id": "campeones-com-ar-colapinto-destaco-el-ano-de-alpine-y-reconocio-estabamos-en-el-piso-pero-nos-levantamos",
+          "title": "Colapinto destacó el año de Alpine y reconoció: \"Estábamos en el piso, pero nos levantamos\"",
+          "summary": "En diálogo con Motorsport, el piloto argentino se refirió a su año con la escudería de Enstone y señaló los puntos altos y bajos. \"Madrid fue mi mejor fin de semana\" dijo.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/colapinto-destaco-el-ano-de-alpine-y-reconocio-estabamos-en-el-piso-pero-nos-levantamos/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261201-F1-Colapinto.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-30T16:33:11.000Z",
+          "addedAt": "2026-12-30T22:15:46.169Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -3019,7 +3019,7 @@
     },
     {
       "page": 2,
-      "createdAt": "2026-12-31T10:35:28.576Z",
+      "createdAt": "2026-12-31T18:14:41.143Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-practica-libre-de-colapinto-en-el-gp-de-abu-dabi-id773850",
@@ -3295,20 +3295,35 @@
     },
     {
       "page": 3,
-      "createdAt": "2026-12-31T10:35:28.576Z",
+      "createdAt": "2026-12-31T18:14:41.143Z",
       "items": [
         {
-          "id": "campeones-com-ar-motor-peso-y-aerodinamica-en-las-novedades-del-reglamento-tecnico-del-tc-2027",
-          "title": "Motor, peso y aerodinámica en las novedades del reglamento técnico del TC 2027",
-          "summary": "La ACTC dio a conocer los cambios reglamentarios para la próxima temporada. Mercedes-Benz achicará el alerón en 200 mm., Ford tendrá 150 RPM más y seis de las siete marcas aumentan su peso.",
+          "id": "campeones-com-ar-landa-sigue-en-el-tc-y-vuelve-al-trotta-racing",
+          "title": "Landa sigue en el TC y vuelve al Trotta Racing",
+          "summary": "Luego de haber reconocido que su continuidad en la categoría corría peligro, el piloto de Mar del Plata finalmente estará el próximo año y volverá a subirse a un Torino.",
           "source": "Campeones",
           "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/motor-peso-y-aerodinamica-en-las-novedades-del-reglamento-tecnico-del-tc-2027/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/TURISMO-CARRETERA-2026-LA-PLATA.jpg",
+          "url": "https://campeones.com.ar/landa-sigue-en-el-tc-y-vuelve-al-trotta-racing/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2024/02/Marcos-Landa-TC-Torino-Trotta-El-Calafate.jpg",
           "body": "",
           "language": "es",
-          "publishedAt": "2026-12-30T17:13:04.000Z",
-          "addedAt": "2026-12-30T22:15:46.778Z",
+          "publishedAt": "2026-12-31T16:17:32.000Z",
+          "addedAt": "2026-12-31T18:14:33.614Z",
+          "category": "general",
+          "tag": "F1"
+        },
+        {
+          "id": "campeones-com-ar-nico-rosberg-recordo-como-anuncio-su-retiro-de-la-formula-1",
+          "title": "Nico Rosberg recordó cómo anunció su retiro de la Fórmula 1",
+          "summary": "El campeón mundial de 2016 habló sobre su inesperada salida de Mercedes y explicó por qué decidió comunicarla rápidamente.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/nico-rosberg-recordo-como-anuncio-su-retiro-de-la-formula-1/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/WOLFF-LAUDA.webp",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-31T15:46:01.000Z",
+          "addedAt": "2026-12-31T18:14:34.749Z",
           "category": "general",
           "tag": "F1"
         },
@@ -3358,32 +3373,17 @@
           "tag": "Carrera"
         },
         {
-          "id": "campeones-com-ar-los-tc-que-se-alistan-en-catalan-magni-motorsports",
-          "title": "Los TC que se alistan en Catalán Magni Motorsports",
-          "summary": "Julio César Catalán Magni habló con Campeones sobre cómo se enfocará la preparación en el taller de Arrecifes, con miras a la próxima temporada.",
+          "id": "campeones-com-ar-motor-peso-y-aerodinamica-en-las-novedades-del-reglamento-tecnico-del-tc-2027",
+          "title": "Motor, peso y aerodinámica en las novedades del reglamento técnico del TC 2027",
+          "summary": "La ACTC dio a conocer los cambios reglamentarios para la próxima temporada. Mercedes-Benz achicará el alerón en 200 mm., Ford tendrá 150 RPM más y seis de las siete marcas aumentan su peso.",
           "source": "Campeones",
           "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/los-tc-que-se-alistan-en-catalan-magni-motorsports/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-TC-Catalan-Magni.jpg",
+          "url": "https://campeones.com.ar/motor-peso-y-aerodinamica-en-las-novedades-del-reglamento-tecnico-del-tc-2027/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/TURISMO-CARRETERA-2026-LA-PLATA.jpg",
           "body": "",
           "language": "es",
-          "publishedAt": "2026-12-28T16:12:43.000Z",
-          "addedAt": "2026-12-28T21:36:49.333Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
-          "id": "campeones-com-ar-max-verstappen-hubiera-preferido-correr-en-f1-hace-40-anos",
-          "title": "Max Verstappen: «Hubiera preferido correr en F1 hace 40 años»",
-          "summary": "El neerlandés aseguró que con el tiempo encontró recursos para adaptarse al nuevo reglamento, aunque reconoció que no le gustó para nada.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/max-verstappen-hubiera-preferido-correr-en-f1-hace-40-anos/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/max-verstappen-red-bull-racing-2-2.webp",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-30T15:18:01.000Z",
-          "addedAt": "2026-12-30T16:20:38.453Z",
+          "publishedAt": "2026-12-30T17:13:04.000Z",
+          "addedAt": "2026-12-30T22:15:46.778Z",
           "category": "general",
           "tag": "F1"
         },
@@ -3416,6 +3416,21 @@
           "addedAt": "2026-12-11T08:00:23.748Z",
           "category": "general",
           "tag": "Reglamento"
+        },
+        {
+          "id": "campeones-com-ar-los-tc-que-se-alistan-en-catalan-magni-motorsports",
+          "title": "Los TC que se alistan en Catalán Magni Motorsports",
+          "summary": "Julio César Catalán Magni habló con Campeones sobre cómo se enfocará la preparación en el taller de Arrecifes, con miras a la próxima temporada.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/los-tc-que-se-alistan-en-catalan-magni-motorsports/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261228-TC-Catalan-Magni.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-28T16:12:43.000Z",
+          "addedAt": "2026-12-28T21:36:49.333Z",
+          "category": "general",
+          "tag": "F1"
         },
         {
           "id": "campeones-com-ar-ebarlin-se-ilusiona-con-su-nuevo-proyecto-en-el-tc",
@@ -3551,6 +3566,27 @@
           "addedAt": "2026-12-27T01:44:40.860Z",
           "category": "general",
           "tag": "Carrera"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "createdAt": "2026-12-31T18:14:41.143Z",
+      "items": [
+        {
+          "id": "campeones-com-ar-max-verstappen-hubiera-preferido-correr-en-f1-hace-40-anos",
+          "title": "Max Verstappen: «Hubiera preferido correr en F1 hace 40 años»",
+          "summary": "El neerlandés aseguró que con el tiempo encontró recursos para adaptarse al nuevo reglamento, aunque reconoció que no le gustó para nada.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/max-verstappen-hubiera-preferido-correr-en-f1-hace-40-anos/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/max-verstappen-red-bull-racing-2-2.webp",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-30T15:18:01.000Z",
+          "addedAt": "2026-12-30T16:20:38.453Z",
+          "category": "general",
+          "tag": "F1"
         },
         {
           "id": "campeones-com-ar-la-caf-de-la-actc-autorizo-el-ascenso-de-cuatro-pilotos-a-turismo-carretera-en-2027",
@@ -3566,13 +3602,7 @@
           "addedAt": "2026-12-30T01:25:37.168Z",
           "category": "general",
           "tag": "F1"
-        }
-      ]
-    },
-    {
-      "page": 4,
-      "createdAt": "2026-12-31T10:35:28.576Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-adrian-sutil-de-piloto-de-f1-a-juicio-por-fraude-en-alemania-con-hulkenberg-y-zverev-com",
           "title": "Adrian Sutil, de piloto de F1 a juicio por fraude en Alemania con Hulkenberg y Zverev como víctimas",
@@ -3630,36 +3660,6 @@
           "language": "es",
           "publishedAt": "2026-12-12T15:11:26.000Z",
           "addedAt": "2026-12-12T15:47:10.950Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
-          "id": "campeones-com-ar-el-balance-de-tobias-martinez-que-en-2026-celebro-sus-triunfos-en-tc-y-tc-pick-up",
-          "title": "El balance de Tobías Martínez: en 2026 celebró sus triunfos en TC y TC Pick Up",
-          "summary": "Con el respaldo de RUS Med Team, el sanjuanino tuvo resultados victoriosos en ambas categorías y proyecta un 2027 con el objetivo de repetirlos.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/el-balance-de-tobias-martinez-que-en-2026-celebro-sus-triunfos-en-tc-y-tc-pick-up/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261227-TC-Tobias-Martinez.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-27T17:53:16.000Z",
-          "addedAt": "2026-12-27T19:37:45.365Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-luto-en-el-automovilismo-muerto-a-expiloto-tc-pista-ricardo-degoumois-id776191-html",
-          "title": "Luto en el automovilismo: encontraron muerto a un expiloto de TC Pista",
-          "summary": "Ricardo Degoumois fue hallado sin vida en su domicilio de Reconquista, Santa Fe. Tenía 27 años.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/luto-en-el-automovilismo-muerto-a-expiloto-tc-pista-ricardo-degoumois-id776191.html",
-          "image": "https://media.tycsports.com/files/2026/12/23/1013073/ricardo-ruben-degoumois_1440x810.webp",
-          "body": "Ricardo Degoumois fue hallado sin vida en su domicilio de Reconquista, Santa Fe. Tenía 27 años.\n\nAgregar a TyC Sports como fuente preferida en Google Ricardo Rubén Degoumois, expiloto de TC Pista, fue encontrado sin vida en su casa; tenia 27 años Ricardo Rubén Degoumois, expiloto de TC Pista, fue hallado sin vida en su casaquinta del barrio La Loma de Reconquista, Santa Fe, durante el martes a la noche y dejó de luto a todo el automovilismo argentino. Tenía solo 27 años.\n\nSu fallecimiento aún está en investigación por parte de personal de Criminalística, integrantes de la Policía de Investigaciones y un médico policial, que trabajaron en el lugar donde encontraron el cuerpo, aunque las primeras averiguaciones señalan un posible suicidio.\n\nNacido el 17 de febrero de 1999, Degoumois inició su camino en el karting antes de pasar a los monopostos. Ahí logró ser campeón de la Fórmula Metropolitana en 2016 con apenas 17 años.\n\nSu trayectoria continuó en las categorías fiscalizadas por la Asociación Corredores Turismo Carretera (ACTC), en las que compitió en el TC Mouras y en el TC Pista al volante de Ford, Torino y Dodge.",
-          "language": "es",
-          "publishedAt": "2026-12-23T11:06:53.000Z",
-          "addedAt": "2026-12-23T15:14:08.479Z",
           "category": "general",
           "tag": "F1"
         },
@@ -3847,7 +3847,7 @@
     },
     {
       "page": 5,
-      "createdAt": "2026-12-31T10:35:28.576Z",
+      "createdAt": "2026-12-31T18:14:41.143Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-colapinto-estallo-contra-sainz-por-una-polemica-maniobra-en-la-ultima-practica-libre-mal",
@@ -3863,21 +3863,6 @@
           "addedAt": "2026-11-21T08:12:15.021Z",
           "category": "argentino",
           "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-el-campeonato-de-rally-argentino-delinea-sus-carreras-de-2027",
-          "title": "El campeonato de Rally Argentino delinea sus carreras de 2027",
-          "summary": "La categoría afrontará su 48.ª temporada y va confirmando los lugares de las 9 fechas programadas; su apertura será con la competencia que será válida por certamen sudamericano y test para el futuro Rally de Argentina.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/el-campeonato-de-rally-argentino-delinea-sus-carreras-de-2027/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261217-Rally-Argentino.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-24T15:45:30.000Z",
-          "addedAt": "2026-12-24T20:34:32.452Z",
-          "category": "argentino",
-          "tag": "Argentino"
         },
         {
           "id": "campeones-com-ar-colapinto-era-muy-dificil-pasar-al-ultimo-corte-clasificatorio",
@@ -3951,21 +3936,6 @@
           "language": "es",
           "publishedAt": "2026-12-25T00:10:51.000Z",
           "addedAt": "2026-12-24T14:58:22.973Z",
-          "category": "argentino",
-          "tag": "Franco"
-        },
-        {
-          "id": "campeones-com-ar-franco-colapinto-manejo-un-tc-en-san-nicolas",
-          "title": "VIDEO: Franco Colapinto manejó un TC en San Nicolás | Campeones",
-          "summary": "En el marco del \"Sponsor Day\" de su amigo Gabriel Gandulia, el piloto de Fórmula 1 estuvo al volante del Ford Mustang y se divirtió en el \"Juan María Traverso\".",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/franco-colapinto-manejo-un-tc-en-san-nicolas/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_966321444_18676989871048190_5384519466905066987_n-e1798121466392.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-24T14:14:29.000Z",
-          "addedAt": "2026-12-24T14:58:22.504Z",
           "category": "argentino",
           "tag": "Franco"
         },
@@ -4118,6 +4088,36 @@
           "addedAt": "2026-12-27T19:37:45.763Z",
           "category": "argentino",
           "tag": "Argentino"
+        },
+        {
+          "id": "campeones-com-ar-el-campeonato-de-rally-argentino-delinea-sus-carreras-de-2027",
+          "title": "El campeonato de Rally Argentino delinea sus carreras de 2027",
+          "summary": "La categoría afrontará su 48.ª temporada y va confirmando los lugares de las 9 fechas programadas; su apertura será con la competencia que será válida por certamen sudamericano y test para el futuro Rally de Argentina.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/el-campeonato-de-rally-argentino-delinea-sus-carreras-de-2027/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261217-Rally-Argentino.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-24T15:45:30.000Z",
+          "addedAt": "2026-12-24T20:34:32.452Z",
+          "category": "argentino",
+          "tag": "Argentino"
+        },
+        {
+          "id": "campeones-com-ar-franco-colapinto-manejo-un-tc-en-san-nicolas",
+          "title": "VIDEO: Franco Colapinto manejó un TC en San Nicolás | Campeones",
+          "summary": "En el marco del \"Sponsor Day\" de su amigo Gabriel Gandulia, el piloto de Fórmula 1 estuvo al volante del Ford Mustang y se divirtió en el \"Juan María Traverso\".",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/franco-colapinto-manejo-un-tc-en-san-nicolas/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2026/12/SaveClip.App_966321444_18676989871048190_5384519466905066987_n-e1798121466392.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-24T14:14:29.000Z",
+          "addedAt": "2026-12-24T14:58:22.504Z",
+          "category": "argentino",
+          "tag": "Franco"
         }
       ]
     }
