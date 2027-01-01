@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T04:05:41.135Z",
-  "checkedAt": "2027-01-01T04:05:41.135Z",
+  "updatedAt": "2027-01-01T12:39:21.715Z",
+  "checkedAt": "2027-01-01T12:39:21.715Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,21 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-colapinto-ganador-del-olimpia-de-plata-y-fangio-distinguido-con-el-olimpia-infinito",
-      "title": "Colapinto, ganador del Olimpia de Plata y Fangio distinguido con el Olimpia Infinito",
-      "summary": "El pilarense, que este año completó su primera temporada completa dentro de la Fórmula 1 siendo 12°, se quedó con la presea. Por su parte, el quíntuple recibió la distinción en la nueva terna.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/colapinto-ganador-del-olimpia-de-plata-y-fangio-distinguido-con-el-olimpia-infinito/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/09/260905-F1-Colapinto.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-22T13:49:36.000Z",
-      "addedAt": "2026-12-30T01:25:40.333Z",
-      "category": "argentino",
-      "tag": "Franco"
-    },
     {
       "id": "www-tycsports-com-automovilismo-el-fuerte-mensaje-interno-de-briatore-en-alpine-antes-de-la-ultima-carrera-del-ano-id774",
       "title": "El fuerte mensaje interno de Briatore en Alpine antes de la última carrera del año",
@@ -531,21 +516,6 @@
       "language": "es",
       "publishedAt": "2026-12-02T13:17:53.000Z",
       "addedAt": "2026-12-03T12:54:24.108Z",
-      "category": "argentino",
-      "tag": "Argentino"
-    },
-    {
-      "id": "campeones-com-ar-experiencia-audi-con-la-formula-1-desde-argentina",
-      "title": "Experiencia Audi con la Fórmula 1 desde Argentina",
-      "summary": "El Audi Lounge en Buenos Aires sigue siendo el centro de las jornadas especiales con la Fórmula 1 en pantalla gigante y muchas cosas más.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/experiencia-audi-con-la-formula-1-desde-argentina/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Audi-Lpounge-F1-vfertial-e1796231313613.jpg",
-      "body": "El Audi Lounge en Buenos Aires sigue siendo el centro de las jornadas especiales con la Fórmula 1 en pantalla gigante y muchas cosas más.",
-      "language": "es",
-      "publishedAt": "2026-12-02T08:00:45.000Z",
-      "addedAt": "2026-12-03T12:54:29.419Z",
       "category": "argentino",
       "tag": "Argentino"
     },
@@ -2140,21 +2110,6 @@
       "tag": "F1"
     },
     {
-      "id": "campeones-com-ar-los-cambios-aerodinamicos-del-turismo-carretera-2000-para-la-temporada-2027",
-      "title": "Los cambios aerodinámicos del Turismo Carretera 2000 para la temporada 2027",
-      "summary": "Se aprobó la configuración técnica que tendrán los vehículos y oficializó las primeras novedades reglamentarias.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/los-cambios-aerodinamicos-del-turismo-carretera-2000-para-la-temporada-2027/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/TURCAR2000-TURISMO-CARRETERA-2000-AERODINAMICA-KIT.jpeg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-02T12:16:29.000Z",
-      "addedAt": "2026-12-20T00:48:54.936Z",
-      "category": "general",
-      "tag": "F1"
-    },
-    {
       "id": "www-tycsports-com-automovilismo-gasly-frustracion-post-gp-de-catar-f1-id773492-html",
       "title": "Gasly, frustrado con el rendimiento de Alpine en el GP de Qatar: “No parecía un auto de carreras”",
       "summary": "El francés finalizó 14° en la carrera de este domingo en el Circuito de Lusail y no ocultó su decepción con la pobre performance de su A526. “Fue terrible”, aseguró.",
@@ -2228,6 +2183,21 @@
       "addedAt": "2026-11-20T19:11:07.766Z",
       "category": "general",
       "tag": "F1"
+    },
+    {
+      "id": "campeones-com-ar-experiencia-audi-con-la-formula-1-desde-argentina",
+      "title": "Experiencia Audi con la Fórmula 1 desde Argentina",
+      "summary": "El Audi Lounge en Buenos Aires sigue siendo el centro de las jornadas especiales con la Fórmula 1 en pantalla gigante y muchas cosas más.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/experiencia-audi-con-la-formula-1-desde-argentina/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/Audi-Lpounge-F1-vfertial-e1796231313613.jpg",
+      "body": "El Audi Lounge en Buenos Aires sigue siendo el centro de las jornadas especiales con la Fórmula 1 en pantalla gigante y muchas cosas más.",
+      "language": "es",
+      "publishedAt": "2026-12-02T08:00:45.000Z",
+      "addedAt": "2026-12-03T12:54:29.419Z",
+      "category": "argentino",
+      "tag": "Argentino"
     },
     {
       "id": "campeones-com-ar-potrero-de-los-funes-el-epicentro-de-la-ultima-fecha-de-rally-argentino",
@@ -2738,12 +2708,42 @@
       "addedAt": "2027-01-01T04:05:42.042Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-bernardo-llaver-grito-campeon-en-el-turismo-carretera-2000",
+      "title": "Bernardo Llaver gritó campeón en el Turismo Carretera 2000 | Campeones",
+      "summary": "El mendocino llegó tercero en un final vibrante en Rafaela. Con el Honda Civic del Coiro Competición, dominó durante gran parte del año y se alzó con un primera corona a nivel nacional. Mario Valle ganó la carrera tras una sanción al campeón y a Humberto Krujoski.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/bernardo-llaver-grito-campeon-en-el-turismo-carretera-2000/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/05/Llaver-TurCar2000-2026-1.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-22T16:53:51.000Z",
+      "addedAt": "2027-01-01T12:39:28.725Z",
+      "category": "general",
+      "tag": "Carrera"
+    },
+    {
+      "id": "carburando-com-ar-blog-formula-1-confirma-fecha-para-el-gp-de-mexico-2027-y-un-calendario-de-24",
+      "title": "Fórmula 1 confirma fecha para el GP de México 2027 y un calendario de 24 carreras",
+      "summary": "La categoría reveló el calendario 2027 con el Gran Premio de México en su lugar habitual de octubre. Analizamos cómo se estructura un año récord de 24…",
+      "source": "Carburando",
+      "sourceLabel": "Carburando",
+      "url": "https://carburando.com.ar/blog/formula-1-confirma-fecha-para-el-gp-de-mexico-2027-y-un-calendario-de-24",
+      "image": "https://carburando.com.ar/covers/22/formula-1-confirma-fecha-para-el-gp-de-mexico-2027-y-un-cale-24882.webp",
+      "body": "La categoría reveló el calendario 2027 con el Gran Premio de México en su lugar habitual de octubre. Analizamos cómo se estructura un año récord de 24 fechas y qué significa para el equilibrio técnico y logístico.\n\nLa Fórmula 1 oficializó el calendario para la temporada 2027, que alcanzará un récord de 24 Grandes Premios. Entre las confirmaciones más esperadas por el público latinoamericano está la fecha del Gran Premio de México, que mantendrá su tradicional ubicación en el mes de octubre.\n\nEste anuncio llega en un momento en que la categoría busca equilibrar el crecimiento global con la sostenibilidad y la exigencia física sobre pilotos, equipos y logística. Un calendario de semejante extensión no es solo una lista de fechas: es un desafío de ingeniería y estrategia que impacta directamente en el desarrollo de los autos y en cómo se preparan las escuderías.\n\nEl Autódromo Hermanos Rodríguez volverá a recibir a la categoría en la segunda mitad de la temporada, manteniendo el esquema que ha funcionado bien en los últimos años. Ubicado después de las carreras asiáticas y antes del cierre en América y Oriente Medio, México sirve como puente natural entre continentes y permite optimizar los traslados transatlánticos.\n\nDesde el punto de vista técnico, el circuito mexicano es uno de los más exigentes en cuanto a altitud. Los 2.240 metros sobre el nivel del mar reducen la densidad del aire, lo que afecta de manera directa el rendimiento aerodinámico y la refrigeración de los motores. Los equipos deben preparar paquetes específicos de alas, difusores y radiadores para compensar la pérdida de carga y la menor eficiencia de los turbo. Esa adaptación es uno de los laboratorios más interesantes que luego se traduce, aunque diluido, en los autos de calle que se venden en mercados co",
+      "language": "es",
+      "publishedAt": "2026-09-25T21:30:58.000Z",
+      "addedAt": "2027-01-01T12:39:22.972Z",
+      "category": "general",
+      "tag": "Carrera"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2027-01-01T04:05:49.191Z",
+      "createdAt": "2027-01-01T12:39:30.634Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-los-pilotos-la-formula-1-eligieron-a-los-mejores-de-2026-como-le-fue-a-colapinto-id77681",
@@ -3019,23 +3019,8 @@
     },
     {
       "page": 2,
-      "createdAt": "2027-01-01T04:05:49.191Z",
+      "createdAt": "2027-01-01T12:39:30.634Z",
       "items": [
-        {
-          "id": "www-tycsports-com-automovilismo-nicolas-varrone-seguira-en-corvette-y-disputara-el-imsa-en-2027-id773840-html",
-          "title": "Nico Varrone confirmó su futuro tras su salida de la F2",
-          "summary": "El piloto argentino renovó su vínculo con Pratt Miller Motorsports y participará de las principales pruebas de resistencia del campeonato norteamericano.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/nicolas-varrone-seguira-en-corvette-y-disputara-el-imsa-en-2027-id773840.html",
-          "image": "https://media.tycsports.com/files/2026/09/25/990536/varrone_416x234.webp",
-          "body": "El piloto argentino renovó su vínculo con Pratt Miller Motorsports y participará de las principales pruebas de resistencia del campeonato norteamericano.\n\nAgregar a TyC Sports como fuente preferida en Google Nicolás Varrone. Nicolás Varrone tiene asegurado un lugar en el automovilismo de resistencia para 2027. Tras su experiencia en la Fórmula 2 durante 2026, el oriundo de Ingeniero Maschwitz confirmó que continuará ligado a Corvette Racing y Pratt Miller Motorsports para afrontar una nueva temporada del IMSA WeatherTech SportsCar Championship.\n\nEl bonaerense transitará su tercer año consecutivo junto a la marca estadounidense y volverá a integrar uno de los programas oficiales de Chevrolet en el plano internacional, dentro de una especialidad en la que cosechó grandes resultados a lo largo de su carrera.\n\nBack for round three! Nico Varrone returns to Corvette Racing by Pratt Miller Motorsports for his third season with the team, continuing as our Michelin Endurance Cup driver aboard the No. 4 Corvette Z06 GT3.R. Welcome back Nico! #PrattMillerMotorsports #IMSA #CRbyPMM https://t.co/IN7wlPFhWw\n\nEl argentino formará parte de la tripulación del Corvette Z06 GT3.R N° 4 de la categoría GTD Pro. Sus compañeros serán el estadounidense Tommy Milner y el neerlandés Nicky Catsburg, quienes tienen a su cargo la conducción del vehículo durante todo el certamen.",
-          "language": "es",
-          "publishedAt": "2026-12-02T11:14:26.000Z",
-          "addedAt": "2026-12-03T12:54:20.997Z",
-          "category": "argentino",
-          "tag": "Argentino"
-        },
         {
           "id": "www-tycsports-com-automovilismo-colapinto-manejo-un-tc-en-san-nicolas-y-no-pudo-ocultar-su-felicidad-al-fin-id776282-htm",
           "title": "Colapinto manejó un TC en San Nicolás y no pudo ocultar su felicidad",
@@ -3290,12 +3275,27 @@
           "addedAt": "2026-12-06T21:24:26.993Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-colapinto-palpito-la-despedida-de-tevez-soy-medio-patadura-y-que-me-meta-un-cano-messi-i",
+          "title": "Colapinto palpitó la despedida de Tevez: \"Soy medio patadura\" y \"que me meta un caño Messi\"",
+          "summary": "Fiel a su estilo, el piloto argentino se mostró contento por ser parte de la despedida del ídolo Xeneize.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/colapinto-palpito-la-despedida-de-tevez-soy-medio-patadura-y-que-me-meta-un-cano-messi-id774348.html",
+          "image": "https://media.tycsports.com/files/2026/11/26/1007696/colapinto_1440x810.webp",
+          "body": "Fiel a su estilo, el piloto argentino se mostró contento por ser parte de la despedida del ídolo Xeneize.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto palpitó la despedida de Tevez (Getty Images) Franco Colapinto palpitó lo que será el partido de despedida de Carlos Tevez en La Bombonera el domingo 20. El piloto ya se visualizó en la cancha y adelantó que no es muy hábil con la pelota. \"Voy a estar sácandoles fotos\" , ironizó.\n\nColapinto, en diálogo con ESPN en la previa del Gran Premio de Abu Dhabi, describió su estilo de juego entre risas: \" Soy medio patadura, por algo manejo, ja . De chiquito jugaba bien, después dejé de jugar, hace mucho que no toco una pelota\".\n\nEl pilarense también se mostró con ganas y contento de ir: \" Va a ser divertido y un gran momento para la historia de Boca, del fútbol. En general, estar ahí va a ser un día único. Estoy con muchas ganas, agradecidísimo de haber sido invitado por Carlitos. Para mí es un sueño y es un ídolo. Va a ser un orgullo enorme\".\n\nFiel a su estilo, Franco deslizó que podría llegar a hacer y se imaginó un escenario: \" Capaz toco la pelota, que me meta un caño Leo (Messi), algo . Me muero de la presión si pateo un penal, encima en La Bombonera\".",
+          "language": "es",
+          "publishedAt": "2026-12-06T13:38:25.000Z",
+          "addedAt": "2026-12-06T21:24:27.383Z",
+          "category": "argentino",
+          "tag": "Franco"
         }
       ]
     },
     {
       "page": 3,
-      "createdAt": "2027-01-01T04:05:49.191Z",
+      "createdAt": "2027-01-01T12:39:30.634Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-la-formula-1-evalua-modificar-el-calendario-2027-por-los-conflictos-en-medio-oriente-id7",
@@ -3324,21 +3324,6 @@
           "language": "es",
           "publishedAt": "2026-12-29T15:56:20.000Z",
           "addedAt": "2026-12-29T20:15:05.786Z",
-          "category": "general",
-          "tag": "F1"
-        },
-        {
-          "id": "campeones-com-ar-landa-sigue-en-el-tc-y-vuelve-al-trotta-racing",
-          "title": "Landa sigue en el TC y vuelve al Trotta Racing",
-          "summary": "Luego de haber reconocido que su continuidad en la categoría corría peligro, el piloto de Mar del Plata finalmente estará el próximo año y volverá a subirse a un Torino.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/landa-sigue-en-el-tc-y-vuelve-al-trotta-racing/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2024/02/Marcos-Landa-TC-Torino-Trotta-El-Calafate.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2026-12-31T16:17:32.000Z",
-          "addedAt": "2026-12-31T18:14:33.614Z",
           "category": "general",
           "tag": "F1"
         },
@@ -3523,6 +3508,21 @@
           "tag": "Previa"
         },
         {
+          "id": "campeones-com-ar-landa-sigue-en-el-tc-y-vuelve-al-trotta-racing",
+          "title": "Landa sigue en el TC y vuelve al Trotta Racing",
+          "summary": "Luego de haber reconocido que su continuidad en la categoría corría peligro, el piloto de Mar del Plata finalmente estará el próximo año y volverá a subirse a un Torino.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/landa-sigue-en-el-tc-y-vuelve-al-trotta-racing/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2024/02/Marcos-Landa-TC-Torino-Trotta-El-Calafate.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2026-12-31T16:17:32.000Z",
+          "addedAt": "2026-12-31T18:14:33.614Z",
+          "category": "general",
+          "tag": "F1"
+        },
+        {
           "id": "campeones-com-ar-nico-rosberg-recordo-como-anuncio-su-retiro-de-la-formula-1",
           "title": "Nico Rosberg recordó cómo anunció su retiro de la Fórmula 1",
           "summary": "El campeón mundial de 2016 habló sobre su inesperada salida de Mercedes y explicó por qué decidió comunicarla rápidamente.",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2027-01-01T04:05:49.191Z",
+      "createdAt": "2027-01-01T12:39:30.634Z",
       "items": [
         {
           "id": "campeones-com-ar-gianini-completo-una-temporada-con-avatares-en-turismo-carretera",
@@ -3662,21 +3662,6 @@
           "addedAt": "2026-12-14T09:34:55.970Z",
           "category": "general",
           "tag": "Mercado"
-        },
-        {
-          "id": "www-tycsports-com-automovilismo-colapinto-palpito-la-despedida-de-tevez-soy-medio-patadura-y-que-me-meta-un-cano-messi-i",
-          "title": "Colapinto palpitó la despedida de Tevez: \"Soy medio patadura\" y \"que me meta un caño Messi\"",
-          "summary": "Fiel a su estilo, el piloto argentino se mostró contento por ser parte de la despedida del ídolo Xeneize.",
-          "source": "TyC Sports",
-          "sourceLabel": "TyC Sports",
-          "url": "https://www.tycsports.com/automovilismo/colapinto-palpito-la-despedida-de-tevez-soy-medio-patadura-y-que-me-meta-un-cano-messi-id774348.html",
-          "image": "https://media.tycsports.com/files/2026/11/26/1007696/colapinto_1440x810.webp",
-          "body": "Fiel a su estilo, el piloto argentino se mostró contento por ser parte de la despedida del ídolo Xeneize.\n\nAgregar a TyC Sports como fuente preferida en Google Colapinto palpitó la despedida de Tevez (Getty Images) Franco Colapinto palpitó lo que será el partido de despedida de Carlos Tevez en La Bombonera el domingo 20. El piloto ya se visualizó en la cancha y adelantó que no es muy hábil con la pelota. \"Voy a estar sácandoles fotos\" , ironizó.\n\nColapinto, en diálogo con ESPN en la previa del Gran Premio de Abu Dhabi, describió su estilo de juego entre risas: \" Soy medio patadura, por algo manejo, ja . De chiquito jugaba bien, después dejé de jugar, hace mucho que no toco una pelota\".\n\nEl pilarense también se mostró con ganas y contento de ir: \" Va a ser divertido y un gran momento para la historia de Boca, del fútbol. En general, estar ahí va a ser un día único. Estoy con muchas ganas, agradecidísimo de haber sido invitado por Carlitos. Para mí es un sueño y es un ídolo. Va a ser un orgullo enorme\".\n\nFiel a su estilo, Franco deslizó que podría llegar a hacer y se imaginó un escenario: \" Capaz toco la pelota, que me meta un caño Leo (Messi), algo . Me muero de la presión si pateo un penal, encima en La Bombonera\".",
-          "language": "es",
-          "publishedAt": "2026-12-06T13:38:25.000Z",
-          "addedAt": "2026-12-06T21:24:27.383Z",
-          "category": "argentino",
-          "tag": "Franco"
         },
         {
           "id": "www-tycsports-com-automovilismo-f1-hora-y-donde-ver-en-vivo-la-clasificacion-de-colapinto-en-el-gp-de-abu-dabi-id773851-",
@@ -3842,13 +3827,7 @@
           "addedAt": "2026-12-13T06:06:16.894Z",
           "category": "argentino",
           "tag": "Argentino"
-        }
-      ]
-    },
-    {
-      "page": 5,
-      "createdAt": "2027-01-01T04:05:49.191Z",
-      "items": [
+        },
         {
           "id": "www-tycsports-com-automovilismo-fia-f1-2027-numeros-equipos-pilotos-colapinto-antonelli-campeon-id776328-html",
           "title": "Qué número usará cada piloto de la F1 en 2027: por qué Antonelli rechazó el 1 y qué cambió en Alpine",
@@ -3863,7 +3842,13 @@
           "addedAt": "2026-12-25T00:50:16.079Z",
           "category": "argentino",
           "tag": "Franco"
-        },
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "createdAt": "2027-01-01T12:39:30.634Z",
+      "items": [
         {
           "id": "www-tycsports-com-automovilismo-briatore-gasly-colapinto-alpine-temporada-2027-id775313-html",
           "title": "Briatore le metió presión a Gasly y Colapinto: qué tendrá que hacer Alpine para estar \"contento\" en 2027",
@@ -4103,6 +4088,21 @@
           "addedAt": "2026-12-30T22:15:53.081Z",
           "category": "argentino",
           "tag": "Franco"
+        },
+        {
+          "id": "www-tycsports-com-automovilismo-nicolas-varrone-seguira-en-corvette-y-disputara-el-imsa-en-2027-id773840-html",
+          "title": "Nico Varrone confirmó su futuro tras su salida de la F2",
+          "summary": "El piloto argentino renovó su vínculo con Pratt Miller Motorsports y participará de las principales pruebas de resistencia del campeonato norteamericano.",
+          "source": "TyC Sports",
+          "sourceLabel": "TyC Sports",
+          "url": "https://www.tycsports.com/automovilismo/nicolas-varrone-seguira-en-corvette-y-disputara-el-imsa-en-2027-id773840.html",
+          "image": "https://media.tycsports.com/files/2026/09/25/990536/varrone_416x234.webp",
+          "body": "El piloto argentino renovó su vínculo con Pratt Miller Motorsports y participará de las principales pruebas de resistencia del campeonato norteamericano.\n\nAgregar a TyC Sports como fuente preferida en Google Nicolás Varrone. Nicolás Varrone tiene asegurado un lugar en el automovilismo de resistencia para 2027. Tras su experiencia en la Fórmula 2 durante 2026, el oriundo de Ingeniero Maschwitz confirmó que continuará ligado a Corvette Racing y Pratt Miller Motorsports para afrontar una nueva temporada del IMSA WeatherTech SportsCar Championship.\n\nEl bonaerense transitará su tercer año consecutivo junto a la marca estadounidense y volverá a integrar uno de los programas oficiales de Chevrolet en el plano internacional, dentro de una especialidad en la que cosechó grandes resultados a lo largo de su carrera.\n\nBack for round three! Nico Varrone returns to Corvette Racing by Pratt Miller Motorsports for his third season with the team, continuing as our Michelin Endurance Cup driver aboard the No. 4 Corvette Z06 GT3.R. Welcome back Nico! #PrattMillerMotorsports #IMSA #CRbyPMM https://t.co/IN7wlPFhWw\n\nEl argentino formará parte de la tripulación del Corvette Z06 GT3.R N° 4 de la categoría GTD Pro. Sus compañeros serán el estadounidense Tommy Milner y el neerlandés Nicky Catsburg, quienes tienen a su cargo la conducción del vehículo durante todo el certamen.",
+          "language": "es",
+          "publishedAt": "2026-12-02T11:14:26.000Z",
+          "addedAt": "2026-12-03T12:54:20.997Z",
+          "category": "argentino",
+          "tag": "Argentino"
         },
         {
           "id": "campeones-com-ar-formula-1-cuando-la-realidad-desmiente-a-la-estadistica",
