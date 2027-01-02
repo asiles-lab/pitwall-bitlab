@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T01:42:19.716Z",
-  "checkedAt": "2027-01-02T01:42:19.716Z",
+  "updatedAt": "2027-01-02T08:32:13.901Z",
+  "checkedAt": "2027-01-02T08:32:13.901Z",
   "pageSize": 18,
   "sources": [
     {
@@ -39,21 +39,6 @@
     "fallbackPerRun": 1
   },
   "backlog": [
-    {
-      "id": "campeones-com-ar-formula-1-cuando-la-realidad-desmiente-a-la-estadistica",
-      "title": "Fórmula 1: Cuando la realidad desmiente a la estadística",
-      "summary": "Al analizar y evaluar la temporada que Franco Colapinto hizo en Fórmula 1, se destaca su performance en comparación con Pierre Gasly, su precisión para largar y la gestión sobre el Alpine A526, aunque hay ciertos intereses en denostar esto y relegarlo en el ranking anual.",
-      "source": "Campeones",
-      "sourceLabel": "Campeones",
-      "url": "https://campeones.com.ar/formula-1-cuando-la-realidad-desmiente-a-la-estadistica/",
-      "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261224-F1-Colapinto-Alpine.jpg",
-      "body": "",
-      "language": "es",
-      "publishedAt": "2026-12-25T00:10:51.000Z",
-      "addedAt": "2027-01-02T01:42:23.787Z",
-      "category": "argentino",
-      "tag": "Franco"
-    },
     {
       "id": "campeones-com-ar-franco-colapinto-manejo-un-tc-en-san-nicolas",
       "title": "VIDEO: Franco Colapinto manejó un TC en San Nicolás | Campeones",
@@ -2738,12 +2723,27 @@
       "addedAt": "2027-01-01T04:05:42.042Z",
       "category": "argentino",
       "tag": "Argentino"
+    },
+    {
+      "id": "campeones-com-ar-bernardo-llaver-grito-campeon-en-el-turismo-carretera-2000",
+      "title": "Bernardo Llaver gritó campeón en el Turismo Carretera 2000 | Campeones",
+      "summary": "El mendocino llegó tercero en un final vibrante en Rafaela. Con el Honda Civic del Coiro Competición, dominó durante gran parte del año y se alzó con un primera corona a nivel nacional. Mario Valle ganó la carrera tras una sanción al campeón y a Humberto Krujoski.",
+      "source": "Campeones",
+      "sourceLabel": "Campeones",
+      "url": "https://campeones.com.ar/bernardo-llaver-grito-campeon-en-el-turismo-carretera-2000/",
+      "image": "https://campeones.com.ar/wp-content/uploads/2026/05/Llaver-TurCar2000-2026-1.jpg",
+      "body": "",
+      "language": "es",
+      "publishedAt": "2026-11-22T16:53:51.000Z",
+      "addedAt": "2027-01-02T08:32:20.365Z",
+      "category": "general",
+      "tag": "Carrera"
     }
   ],
   "pages": [
     {
       "page": 1,
-      "createdAt": "2027-01-02T01:42:31.264Z",
+      "createdAt": "2027-01-02T08:32:22.829Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-calendario-f1-2027-carreras-y-grandes-premios-uno-por-uno-id776227-html",
@@ -3019,7 +3019,7 @@
     },
     {
       "page": 2,
-      "createdAt": "2027-01-02T01:42:31.264Z",
+      "createdAt": "2027-01-02T08:32:22.829Z",
       "items": [
         {
           "id": "www-tycsports-com-automovilismo-sensaciones-encontradas-franco-colapinto-tras-probar-neumaticos-2027-vas-patinando-mas-i",
@@ -3295,23 +3295,8 @@
     },
     {
       "page": 3,
-      "createdAt": "2027-01-02T01:42:31.264Z",
+      "createdAt": "2027-01-02T08:32:22.829Z",
       "items": [
-        {
-          "id": "campeones-com-ar-asi-se-gesto-la-eleccion-de-un-piloto-y-se-lo-moldeo-para-ganar-el-campeonato-de-tc",
-          "title": "Así se gestó la elección de un piloto y se lo moldeó para ganar el campeonato de TC",
-          "summary": "Rody Agut contó en Campeones quién sugirió en una cena a Walter Hernández para conducir el Ford Falcon con el cual ganaría el título de 1993.",
-          "source": "Campeones",
-          "sourceLabel": "Campeones",
-          "url": "https://campeones.com.ar/asi-se-gesto-la-eleccion-de-un-piloto-y-se-lo-moldeo-para-ganar-el-campeonato-de-tc/",
-          "image": "https://campeones.com.ar/wp-content/uploads/2027/01/270101-TC-WHernandez-Ford-Trepat-BsAs-2.jpg",
-          "body": "",
-          "language": "es",
-          "publishedAt": "2027-01-01T16:45:26.000Z",
-          "addedAt": "2027-01-01T20:32:01.195Z",
-          "category": "general",
-          "tag": "F1"
-        },
         {
           "id": "campeones-com-ar-motor-peso-y-aerodinamica-en-las-novedades-del-reglamento-tecnico-del-tc-2027",
           "title": "Motor, peso y aerodinámica en las novedades del reglamento técnico del TC 2027",
@@ -3508,6 +3493,21 @@
           "tag": "Previa"
         },
         {
+          "id": "campeones-com-ar-asi-se-gesto-la-eleccion-de-un-piloto-y-se-lo-moldeo-para-ganar-el-campeonato-de-tc",
+          "title": "Así se gestó la elección de un piloto y se lo moldeó para ganar el campeonato de TC",
+          "summary": "Rody Agut contó en Campeones quién sugirió en una cena a Walter Hernández para conducir el Ford Falcon con el cual ganaría el título de 1993.",
+          "source": "Campeones",
+          "sourceLabel": "Campeones",
+          "url": "https://campeones.com.ar/asi-se-gesto-la-eleccion-de-un-piloto-y-se-lo-moldeo-para-ganar-el-campeonato-de-tc/",
+          "image": "https://campeones.com.ar/wp-content/uploads/2027/01/270101-TC-WHernandez-Ford-Trepat-BsAs-2.jpg",
+          "body": "",
+          "language": "es",
+          "publishedAt": "2027-01-01T16:45:26.000Z",
+          "addedAt": "2027-01-01T20:32:01.195Z",
+          "category": "general",
+          "tag": "F1"
+        },
+        {
           "id": "campeones-com-ar-piloto-de-motogp-fue-denunciado-por-provocar-un-choque-contra-media-docena-de-vehiculos",
           "title": "Piloto de MotoGP fue denunciado por provocar un choque contra media docena de vehículos",
           "summary": "El brasileño Diogo Moreira protagonizó el incidente vial en las horas previas a la Nochebuena en España, siendo demorado al test de alcoholemia.",
@@ -3571,7 +3571,7 @@
     },
     {
       "page": 4,
-      "createdAt": "2027-01-02T01:42:31.264Z",
+      "createdAt": "2027-01-02T08:32:22.829Z",
       "items": [
         {
           "id": "campeones-com-ar-nico-rosberg-recordo-como-anuncio-su-retiro-de-la-formula-1",
@@ -3847,7 +3847,7 @@
     },
     {
       "page": 5,
-      "createdAt": "2027-01-02T01:42:31.264Z",
+      "createdAt": "2027-01-02T08:32:22.829Z",
       "items": [
         {
           "id": "campeones-com-ar-colapinto-era-muy-dificil-pasar-al-ultimo-corte-clasificatorio",
